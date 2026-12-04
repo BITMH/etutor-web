@@ -1,0 +1,440 @@
+{
+  "chapterId": "matematik-t5-bab03",
+  "form": 5,
+  "subject": "Matematik",
+  "bab": 3,
+  "title": "Matematik Pengguna: Insurans",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 5 (m.s. 74–93)",
+  "practiceUrl": "../kssm/tingkatan-5/matematik/bab-3/",
+  "lessons": [
+    {
+      "id": "t5-3-1a",
+      "code": "3.1A",
+      "title": "Risiko, Perlindungan Insurans & Pengiraan Premium",
+      "shortTitle": "Risiko & Kira Premium",
+      "pages": "m.s. 74–82",
+      "sp": "SP 3.1.1 – 3.1.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Insurans Menjadi Perisai Risiko Kewangan?",
+          "hook": "Kemalangan, kebakaran dan bil pembedahan membawa risiko kerugian kewangan yang tidak dapat ditentukan. Insurans memindahkan beban risiko kepada syarikat insurans melalui bayaran premium mengikut Akta Insurans 1996.",
+          "objectives": [
+            "Menjelaskan maksud risiko, prinsip indemniti serta perbezaan antara insurans hayat dengan lima kategori insurans am dan berkelompok.",
+            "Membezakan skop perlindungan empat jenis polisi insurans motor serta syarat hak milik kenderaan.",
+            "Mengira premium insurans hayat (termasuk rider penyakit kritikal) dan premium insurans motor mengikut Jadual Tarif Motor dan NCD."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Lima, Bab Tiga, Matematik Pengguna Insurans. Hari ini kita belajar tiga perpuluhan satu ei mengikut buku teks muka surat tujuh puluh empat hingga lapan puluh dua. Mari kita kuasai konsep risiko, prinsip indemniti, jenis polisi motor serta pengiraan premium hayat dan motor."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Prinsip Indemniti, 4 Polisi Motor & Rumus Premium Hayat/Motor",
+          "diagramType": "t5-insurance-premium",
+          "diagramCaption": "Rajah 3.1A: Premium insurans hayat dihitung menggunakan (Nilai Muka / RM1,000) × Kadar mengikut umur, jantina dan status merokok. Premium kasar motor pula menolak Diskaun Tanpa Tuntutan (NCD) daripada premium asas.",
+          "formulaBox": "Premium Hayat = (Nilai Muka / RMx) × Kadar   |   Premium Kasar Motor = Premium Asas - Diskaun NCD",
+          "diagramSpoken": "Perhatikan dua panel rumus pada kad dua. Panel kiri memaparkan pengiraan premium insurans hayat iaitu nilai muka polisi dibahagi seribu ringgit lalu didarab kadar mengikut umur, jantina dan status merokok. Panel kanan memaparkan pengiraan premium kasar motor dengan menolak diskaun tanpa tuntutan daripada premium asas.",
+          "conceptsSpoken": "Kad tiga merumuskan empat teras subtopik ini. Pertama, prinsip indemniti memulihkan kedudukan kewangan tanpa membenarkan keuntungan. Kedua, keempat empat polisi motor tidak melindungi kecederaan pemandu atau penumpang sendiri. Ketiga, tarif komprehensif Semenanjung menambah dua puluh enam ringgit setiap seribu ringgit baki berbanding dua puluh ringgit tiga puluh sen di Sabah dan Sarawak. Keempat, kereta terpakai wajib ditukar hak milik di jabatan pengangkutan jalan.",
+          "concepts": [
+            {
+              "term": "Risiko & Prinsip Indemniti",
+              "desc": "Risiko melibatkan ketidakpastian kejadian dan kerugian kewangan. Indemniti membayar setakat kerugian sebenar tanpa keuntungan."
+            },
+            {
+              "term": "Insurans Hayat vs 5 Insurans Am",
+              "desc": "Hayat melindungi kematian/hilang upaya kekal. Am merangkumi motor, kebakaran, perubatan, kemalangan diri dan perjalanan (+ TPSM)."
+            },
+            {
+              "term": "Hirarki 4 Polisi Motor",
+              "desc": "Akta, Pihak Ketiga, P3 Kebakaran & Kecurian (75% Komprehensif), dan Komprehensif. Semua TIDAK melindungi kecederaan pemandu/penumpang sendiri."
+            },
+            {
+              "term": "Tarif Motor 2015 & NCD",
+              "desc": "Komprehensif = Kadar RM1 000 pertama + baki unit RM1 000 × RM26 (Semenanjung) atau × RM20.30 (Sabah & Sarawak), lalu tolak NCD."
+            }
+          ],
+          "spokenText": "Teliti rajah rumus dan empat konsep di zon dua. Perangkap yang paling kerap diuji ialah semua polisi motor tidak menanggung bil hospital pemandu atau penumpang kereta sendiri, serta perbezaan kadar baki dua puluh enam ringgit di Semenanjung berbanding dua puluh ringgit tiga puluh sen di Sabah dan Sarawak."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks m.s. 79–82: Premium Hayat + Rider & Tarif Motor",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 79–80): Premium Hayat & Rider Penyakit Kritikal",
+              "problem": "Puan Aina (36 tahun, bukan perokok) membeli polisi hayat asas RM200 000 (kadar RM1.50 per RM1 000) dan rider penyakit kritikal 30% nilai muka asas (kadar RM1.77 per RM1 000). Kira jumlah premium tahunannya.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kira premium asas",
+                  "math": "(RM200 000 / RM1 000) × RM1.50 = 200 × RM1.50 = RM300.00",
+                  "note": "Bahagi nilai muka asas dengan RM1 000 dahulu."
+                },
+                {
+                  "label": "Langkah 2 — Kira nilai muka & premium rider, lalu jumlahkan",
+                  "math": "Rider = 30% × RM200 000 = RM60 000  =>  (60 000 / 1 000) × RM1.77 = RM106.20  =>  Jumlah = RM406.20",
+                  "note": "Jangan darab kadar rider dengan RM200 000 penuh!"
+                }
+              ],
+              "answer": "Jumlah premium tahunan = RM406.20.",
+              "spokenText": "Pada kad empat, kita mengira premium insurans hayat Puan Aina. Polisi asas dua ratus ribu ringgit pada kadar satu ringgit lima puluh sen per seribu memberi tiga ratus ringgit. Untuk rider penyakit kritikal tiga puluh peratus, nilai mukanya ialah enam puluh ribu ringgit, memberi seratus enam ringgit dua puluh sen dan jumlah keseluruhan empat ratus enam ringgit dua puluh sen."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 81–82): Tarif Motor Semenanjung & NCD",
+              "problem": "Hafiz di Melaka mempunyai kereta 1 500 cc (kadar RM1 000 pertama = RM305.50), nilai diinsuranskan RM70 000 dan NCD 30%. Hitung premium kasar Polisi Komprehensifnya.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kira premium asas Komprehensif Semenanjung",
+                  "math": "RM305.50 + [(70 000 - 1 000) / 1 000] × RM26 = RM305.50 + (69 × RM26) = RM2 099.50",
+                  "note": "Melaka berada di Semenanjung Malaysia, jadi guna +RM26 setiap RM1 000 baki."
+                },
+                {
+                  "label": "Langkah 2 — Tolak diskaun NCD 30%",
+                  "math": "NCD = 30% × RM2 099.50 = RM629.85  =>  Premium kasar = RM2 099.50 - RM629.85 = RM1 469.65",
+                  "note": "Diskaun NCD ditolak daripada premium asas, bukan kadar RM1 000 pertama sahaja."
+                }
+              ],
+              "answer": "Premium kasar = RM1 469.65.",
+              "spokenText": "Kad lima menunjukkan kiraan Tarif Motor bagi Hafiz di Melaka. Ambil kadar seribu ringgit pertama iaitu tiga ratus lima ringgit lima puluh sen, lalu tambah enam puluh sembilan unit darab dua puluh enam ringgit untuk mendapat premium asas dua ribu sembilan puluh sembilan ringgit lima puluh sen. Selepas menolak diskaun tiga puluh peratus, premium kasarnya ialah seribu empat ratus enam puluh sembilan ringgit enam puluh lima sen."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh pengiraan di papan putih zon tiga. Sentiasa periksa peratusan nilai muka bagi rider penyakit kritikal serta negeri pemilik kenderaan sebelum memilih kadar baki dua puluh enam ringgit atau dua puluh ringgit tiga puluh sen."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 3.1A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Puan Dayang di Sabah menginsuranskan kereta 1 600 cc (kadar S&S RM1 000 pertama = RM220.00, baki +RM20.30/RM1 000) bernilai RM55 000 dengan NCD 30%. Hitung premium kasar Polisi Komprehensifnya.",
+              "options": [
+                "RM921.34",
+                "RM1 316.20",
+                "RM1 148.35",
+                "RM691.01"
+              ],
+              "answer": 0,
+              "explanation": "Premium asas = 220 + (54 × 20.30) = 220 + 1 096.20 = RM1 316.20. Tolak NCD 30% (RM394.86) = RM921.34.",
+              "spokenText": "Soalan pertama pada kad enam membawa kita ke Sabah. Gunakan kadar seribu ringgit pertama dua ratus dua puluh ringgit dan kadar baki dua puluh ringgit tiga puluh sen bagi lima puluh empat unit baki, kemudian tolak diskaun tanpa tuntutan tiga puluh peratus."
+            },
+            {
+              "q": "Irfan memegang Polisi Pihak Ketiga. Dia membawa penumpang Danial dan melanggar kereta Cikgu Mei hingga kedua-dua kereta rosak serta ketiga-tiganya cedera. Apakah tuntutan yang layak dibayar bawah polisi Irfan?",
+              "options": [
+                "Kecederaan dan kerosakan kereta Cikgu Mei sahaja",
+                "Kerosakan kedua-dua kereta dan rawatan Danial",
+                "Kos rawatan Irfan, Danial dan Cikgu Mei",
+                "Kerosakan kereta Irfan dan rawatan Irfan sahaja"
+              ],
+              "answer": 0,
+              "explanation": "Polisi Pihak Ketiga hanya menanggung liabiliti kecederaan dan kerosakan harta pihak ketiga (Cikgu Mei), bukan kereta atau kecederaan pemandu dan penumpang sendiri.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, kenali siapakah pihak ketiga dan apakah perlindungan di bawah Polisi Pihak Ketiga sebelum memilih jawapan."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan semak faham di zon empat ini. Pastikan wilayah kenderaan dan skop polisi motor disemak dengan tepat."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 3.1A & Jambatan ke Deduktibel & Ko-Insurans",
+          "takeaways": [
+            "Insurans memindahkan risiko kewangan berpandukan prinsip indemniti (pulih seperti sediakala tanpa keuntungan).",
+            "Premium hayat = (Nilai muka / RMx) × kadar; rider penyakit kritikal dikira atas peratusan nilai muka yang ditetapkan.",
+            "Komprehensif Motor menambah RM26 (Semenanjung) atau RM20.30 (Sabah/Sarawak) bagi setiap RM1 000 baki sebelum ditolak NCD."
+          ],
+          "examReminder": "Dalam soalan kereta terpakai, sentiasa nyatakan dua tindakan wajib: tukar hak milik di JPJ dan beli polisi insurans baharu atas nama pemilik baharu.",
+          "nextLessonId": "t5-3-1b",
+          "nextLessonLabel": "Sambung Kelas 3.1B: Deduktibel & Ko-Insurans Harta",
+          "spokenText": "Bagus, kamu sudah menguasai konsep risiko dan pengiraan premium dalam tiga perpuluhan satu ei. Seterusnya, klik ke Kelas tiga perpuluhan satu bi untuk mendalami deduktibel serta koinsurans dalam insurans harta."
+        }
+      }
+    },
+    {
+      "id": "t5-3-1b",
+      "code": "3.1B",
+      "title": "Deduktibel & Ko-Insurans dalam Insurans Harta",
+      "shortTitle": "Deduktibel & Ko-Insurans Harta",
+      "pages": "m.s. 83–88",
+      "sp": "SP 3.1.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Kenapa Pemilik Rumah Perlu Menanggung Sebahagian Kerugian?",
+          "hook": "Untuk memastikan bayaran premium tahunan lebih rendah dan mengelakkan tuntutan remeh, polisi insurans memasukkan peruntukan deduktibel dan syarat ko-insurans harta seperti 80% daripada nilai boleh insurans.",
+          "objectives": [
+            "Mengira pampasan selepas deduktibel (termasuk deduktibel wajib RM400 motor) dan mengenal pasti kes tiada tuntutan.",
+            "Menghitung jumlah insurans yang harus dibeli (IHD) serta pampasan dan penalti ko-insurans apabila M < R.",
+            "Menentukan pampasan maksimum bagi kerugian menyeluruh dan mematuhi Prinsip Indemniti."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas tiga perpuluhan satu bi mengikut buku teks muka surat lapan puluh tiga hingga lapan puluh lapan. Hari ini kita belajar pengiraan deduktibel, deduktibel wajib empat ratus ringgit serta tiga kes koinsurans bagi insurans harta."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Ambang Deduktibel, Wajib RM400 & Penalti Ko-Insurans Harta",
+          "diagramType": "t5-property-coinsurance",
+          "diagramCaption": "Rajah 3.1B: Kira jumlah insurans harus dibeli (IHD) dahulu. Jika Nilai Polisi >= IHD, bayaran = Kerugian - Deduktibel. Jika Nilai Polisi < IHD, penalti ko-insurans dikenakan: Bayaran = (Nilai Polisi / IHD) × Kerugian - Deduktibel.",
+          "formulaBox": "IHD (R) = % × Nilai Boleh Insurans   |   Jika M ≥ R: L - D   |   Jika M < R: (M / R) × L - D",
+          "diagramSpoken": "Perhatikan carta aliran tiga langkah pada kad dua. Langkah pertama, kira jumlah insurans yang harus dibeli dengan mendarab peratus koinsurans dengan nilai boleh insurans harta. Langkah kedua, jika nilai polisi mencukupi, tolak deduktibel terus daripada kerugian. Langkah ketiga, jika kurang insurans, darabkan nisbah nilai polisi per jumlah harus dibeli dengan kerugian lalu tolak deduktibel.",
+          "conceptsSpoken": "Kad tiga merumuskan empat hukum penting deduktibel dan koinsurans harta. Pertama, tiada tuntutan jika kerugian kurang atau sama dengan deduktibel. Kedua, deduktibel wajib empat ratus ringgit dikenakan kepada pemandu muda atau lesen sementara. Ketiga, dalam kerugian menyeluruh, pampasan maksimum ialah nilai polisi dibeli tolak deduktibel. Keempat, penalti koinsurans ialah beza antara kerugian dengan bahagian yang dibayar nisbah.",
+          "concepts": [
+            {
+              "term": "Aturan Deduktibel (L > D)",
+              "desc": "Jika kerugian L ≤ deduktibel D, tiada tuntutan dibayar (RM0). Jika L > D, pampasan = L - D. Tiada dalam hayat & liabiliti diri."
+            },
+            {
+              "term": "Deduktibel Wajib RM400 Motor",
+              "desc": "Tambahan RM400 dikenakan jika pemandu tidak dinamakan, berumur < 21 tahun, pemegang lesen L, atau lesen penuh < 2 tahun."
+            },
+            {
+              "term": "Kurang Insurans (M < R)",
+              "desc": "Pampasan = (M / R) × L - D. Penalti ko-insurans = L - (M / R) × L. Pemegang polisi tanggung penalti + deduktibel."
+            },
+            {
+              "term": "Kerugian Menyeluruh & Indemniti",
+              "desc": "Jika musnah menyeluruh, pampasan maksimum = M - D (tidak melebihi polisi dibeli). Jika M > R, pampasan tetap tidak melebihi L - D."
+            }
+          ],
+          "spokenText": "Teliti rajah aliran dan empat konsep di zon dua. Sentiasa bandingkan jumlah insurans yang dibeli dengan jumlah yang harus dibeli terlebih dahulu sebelum memilih rumus. Jangan sekali kali menggunakan rumus nisbah em per ar jika nilai polisi sudah mencukupi atau apabila seluruh bangunan hangus terbakar."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks m.s. 84–88: Deduktibel Wajib RM400 & Kurang Insurans",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 84–85): Deduktibel Biasa & Wajib RM400",
+              "problem": "Polisi motor Ahmad ada deduktibel RM300. Keretanya mengalami kerosakan RM2 800 ketika dipandu adiknya berusia 19 tahun yang dinamakan dalam polisi. Hitung bayaran pampasan dan kos ditanggung Ahmad.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Semak syarat deduktibel wajib RM400",
+                  "math": "Adik berumur 19 tahun (< 21 tahun)  =>  Deduktibel wajib RM400 dikenakan",
+                  "note": "Walaupun dinamakan dalam polisi, umur < 21 tahun tetap kena RM400."
+                },
+                {
+                  "label": "Langkah 2 — Jumlahkan deduktibel & tolak daripada kerugian",
+                  "math": "Jumlah ditanggung Ahmad = RM300 + RM400 = RM700  |  Pampasan = RM2 800 - RM700 = RM2 100",
+                  "note": "Syarikat insurans membayar baki RM2 100."
+                }
+              ],
+              "answer": "Ahmad tanggung RM700; syarikat bayar pampasan RM2 100.",
+              "spokenText": "Pada kad empat, kita selesaikan kes deduktibel wajib motor. Walaupun adik Ahmad dinamakan dalam polisi, umurnya sembilan belas tahun iaitu di bawah dua puluh satu tahun, maka deduktibel wajib empat ratus ringgit tetap dikenakan. Bersama deduktibel biasa tiga ratus ringgit, Ahmad menanggung tujuh ratus ringgit dan syarikat membayar dua ribu seratus ringgit."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 86–87): Ko-Insurans Harta & Penalti (M < R)",
+              "problem": "Rumah bernilai boleh insurans RM300 000 bersyarat ko-insurans 80% dan deduktibel RM2 000 diinsuranskan sebanyak M = RM150 000. Jika kerugian kebakaran ialah RM24 000, hitung pampasan dan penalti ko-insurans.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kira jumlah harus dibeli R & semak M < R",
+                  "math": "R = 80% × RM300 000 = RM240 000  |  Kerana M (RM150 000) < R, penalti dikenakan",
+                  "note": "Kurang insurans sebanyak RM90 000 daripada syarat 80%."
+                },
+                {
+                  "label": "Langkah 2 — Hitung pampasan & penalti ko-insurans",
+                  "math": "Nisbah = (150 000 / 240 000) × 24 000 = RM15 000  |  Pampasan = 15 000 - 2 000 = RM13 000  |  Penalti = 24 000 - 15 000 = RM9 000",
+                  "note": "Jumlah ditanggung pemilik = Penalti RM9 000 + Deduktibel RM2 000 = RM11 000."
+                }
+              ],
+              "answer": "Pampasan = RM13 000; Penalti ko-insurans = RM9 000.",
+              "spokenText": "Kad lima mengira penalti koinsurans harta bagi rumah bernilai tiga ratus ribu ringgit. Lapan puluh peratus memberi jumlah harus dibeli dua ratus empat puluh ribu ringgit. Oleh sebab hanya seratus lima puluh ribu ringgit dibeli, bahagian nisbah ialah lima belas ribu ringgit, menjadikan pampasan tiga belas ribu ringgit selepas tolak deduktibel dan penalti sembilan ribu ringgit."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh pengiraan di papan putih zon tiga. Sentiasa asingkan antara nilai penalti koinsurans dengan jumlah keseluruhan yang ditanggung pemegang polisi yang turut merangkumi deduktibel."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 3.1B Dalam Kelas",
+          "checks": [
+            {
+              "q": "Nilai boleh insurans rumah Encik Daniel ialah RM250 000 dengan syarat ko-insurans 80% (tiada deduktibel). Beliau membeli tepat RM200 000 dan seluruh rumah hangus terbakar. Adakah beliau menerima RM250 000?",
+              "options": [
+                "Tidak, bayaran maksimum terhad kepada jumlah insurans yang dibeli iaitu RM200 000",
+                "Ya, kerana beliau telah mematuhi syarat ko-insurans 80%",
+                "Tidak, beliau hanya menerima 80% daripada RM200 000 iaitu RM160 000",
+                "Ya, syarikat wajib mengganti penuh nilai pasaran rumah RM250 000"
+              ],
+              "answer": 0,
+              "explanation": "Dalam kerugian menyeluruh, bayaran maksimum ialah nilai muka polisi yang dibeli (M = RM200 000, tolak deduktibel jika ada). Syarikat tidak membayar melebihi jumlah yang dibeli.",
+              "spokenText": "Soalan pertama pada kad enam menguji kes kerugian menyeluruh apabila syarat lapan puluh peratus dipatuhi. Tentukan sama ada syarikat membayar nilai rumah atau terhad kepada nilai polisi yang dibeli."
+            },
+            {
+              "q": "Gudang bernilai boleh insurans RM1 000 000 bersyarat ko-insurans 80% dan deduktibel RM4 000. Selepas kerugian RM200 000, pampasan diterima ialah RM146 000. Hitung jumlah insurans M yang telah dibeli.",
+              "options": [
+                "RM600 000",
+                "RM800 000",
+                "RM584 000",
+                "RM730 000"
+              ],
+              "answer": 0,
+              "explanation": "R = 80% × RM1 000 000 = RM800 000. Oleh sebab pampasan < (200 000 - 4 000 = 196 000), maka M < R. Guna (M / 800 000) × 200 000 - 4 000 = 146 000 => M / 4 = 150 000 => M = RM600 000.",
+              "spokenText": "Soalan kedua pada kad tujuh ialah masalah songsang mencari jumlah insurans yang dibeli. Bentukkan persamaan daripada rumus kurang insurans yang menghasilkan pampasan seratus empat puluh enam ribu ringgit."
+            }
+          ],
+          "spokenText": "Uji kefahaman kamu pada zon empat ini. Bezakan antara kerugian separa, kerugian menyeluruh serta kaedah mencari nilai polisi yang hilang."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 3.1B & Jambatan ke Ko-Insurans Perubatan",
+          "takeaways": [
+            "Deduktibel ditanggung pemegang polisi terlebih dahulu; kerugian kurang atau sama dengan deduktibel tidak boleh dituntut.",
+            "Deduktibel wajib RM400 motor dikenakan bagi pemandu tidak dinamakan, berumur bawah 21 tahun, lesen L atau lesen penuh bawah 2 tahun.",
+            "Dalam ko-insurans harta, sentiasa uji M berbanding R = % × Nilai Boleh Insurans sebelum mengira pampasan."
+          ],
+          "examReminder": "Penalti ko-insurans = L - (M/R) × L, manakala jumlah keseluruhan ditanggung pemegang polisi = Penalti + Deduktibel!",
+          "nextLessonId": "t5-3-1c",
+          "nextLessonLabel": "Sambung Kelas 3.1C: Ko-Insurans Perubatan & KBAT",
+          "spokenText": "Syabas, kamu telah menguasai deduktibel dan koinsurans harta dalam tiga perpuluhan satu bi. Klik ke Kelas terakhir Bab Tiga iaitu tiga perpuluhan satu si untuk menguasai koinsurans perubatan dan strategi memilih polisi terbaik."
+        }
+      }
+    },
+    {
+      "id": "t5-3-1c",
+      "code": "3.1C",
+      "title": "Ko-Insurans Insurans Perubatan & Masalah KBAT",
+      "shortTitle": "Ko-Insurans Perubatan & KBAT",
+      "pages": "m.s. 89–93",
+      "sp": "SP 3.1.2",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengira Bil Hospital Dengan Fasal 80/20 & Memilih Pelan Terbaik",
+          "hook": "Apabila menerima bil rawatan hospital di bawah polisi ko-insurans 80/20 berserta deduktibel, bil manakah yang ditolak dahulu dan bagaimanakah kita membandingkan dua pelan perubatan yang berbeza?",
+          "objectives": [
+            "Mengira bahagian bayaran syarikat insurans dan pemegang polisi dalam fasal ko-insurans perubatan (cth. 80/20 atau 75/25) berserta deduktibel.",
+            "Mengaplikasikan konsep deduktibel tahunan dan had tahunan dalam tuntutan bil perubatan berturutan.",
+            "Menilai dan memilih polisi insurans terbaik menggunakan empat panduan pengguna bijak dalam soalan KBAT SPM."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Bab Tiga, tiga perpuluhan satu si mengikut buku teks muka surat lapan puluh sembilan hingga sembilan puluh tiga. Hari ini kita belajar aturan koinsurans perubatan, had tahunan serta cara memilih polisi insurans yang paling berbaloi."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Tolak Deduktibel Dahulu Dalam Ko-Insurans Perubatan & 4 Panduan Polisi",
+          "diagramType": "t5-medical-coinsurance",
+          "diagramCaption": "Rajah 3.1C: Dalam ko-insurans perubatan (cth. 80/20), tolak deduktibel daripada bil perubatan dilindungi dahulu. Syarikat membayar 80% baki kos, manakala pemegang polisi membayar Deduktibel + 20% baki kos.",
+          "formulaBox": "Baki = Bil - D   |   Syarikat Bayar = 80% × (Bil - D)   |   Pemegang Polisi = D + 20% × (Bil - D)",
+          "diagramSpoken": "Perhatikan carta aliran koinsurans perubatan pada kad dua. Langkah paling atas mewajibkan penolakan deduktibel daripada bil perubatan sebenar terlebih dahulu. Selepas itu, syarikat insurans menanggung lapan puluh peratus daripada baki kos, manakala pemegang polisi membayar deduktibel ditambah dua puluh peratus baki kos.",
+          "conceptsSpoken": "Kad tiga merumuskan empat panduan penting subtopik ini. Pertama, sentiasa tolak deduktibel sebelum mendarab peratusan koinsurans kesihatan. Kedua, fahami perbezaan deduktibel tahunan dan had tahunan dalam bil perubatan besar. Ketiga, guna empat panduan pengguna untuk menilai polisi terbaik. Keempat, jangan lupa mencampurkan semula amaun deduktibel ke dalam jumlah bayaran pesakit.",
+          "concepts": [
+            {
+              "term": "Urutan Wajib Ko-Insurans 80/20",
+              "desc": "Tolak deduktibel D daripada bil dilindungi dahulu; darab 80% (syarikat) dan 20% (pesakit) dengan baki (Bil - D)."
+            },
+            {
+              "term": "Jumlah Kos Pemegang Polisi",
+              "desc": "Pemegang polisi membayar Deduktibel + bahagian % sendiri. Kesilapan lazim ialah terlupa menambah semula nilai D."
+            },
+            {
+              "term": "Deduktibel & Had Tahunan",
+              "desc": "Jika deduktibel tahunan ialah RM30 000 dan had tahunan RM300 000, bil RM4 500 ditanggung sendiri manakala bil RM210 000 dibayar RM180 000."
+            },
+            {
+              "term": "4 Panduan Pilih Polisi Terbaik",
+              "desc": "Ketahui jumlah perlindungan diperlukan, fahami terma/pengecualian, bandingkan premium serta manfaat (cth. had ICU), elakkan perlindungan bertindih."
+            }
+          ],
+          "spokenText": "Teliti carta dan konsep di zon dua. Jangan sesekali mendarab dua puluh peratus dengan jumlah bil sebelum menolak deduktibel, dan pastikan amaun deduktibel dimasukkan semula semasa menjumlahkan keseluruhan kos yang dibayar oleh pemegang polisi."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks m.s. 89–92: Ko-Insurans 80/20 & Had Tahunan",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 89): Pengiraan Bil Perubatan Nadiah (80/20)",
+              "problem": "Kos perubatan Nadiah yang dilindungi ialah RM18 400. Polisi perubatannya menetapkan deduktibel RM400 dan ko-insurans 80/20. Hitung jumlah bayaran syarikat insurans dan jumlah kos ditanggung Nadiah.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tolak deduktibel RM400 daripada jumlah bil",
+                  "math": "Baki kos selepas deduktibel = RM18 400 - RM400 = RM18 000",
+                  "note": "Deduktibel wajib ditolak sebelum mengira peratusan 80/20."
+                },
+                {
+                  "label": "Langkah 2 — Bahagi baki 80/20 & tambah semula deduktibel untuk Nadiah",
+                  "math": "Syarikat = 80% × 18 000 = RM14 400  |  Nadiah = RM400 + (20% × 18 000) = RM400 + RM3 600 = RM4 000",
+                  "note": "Semak: RM14 400 + RM4 000 = RM18 400 (tepat sama dengan bil asal)."
+                }
+              ],
+              "answer": "Syarikat bayar RM14 400; Nadiah tanggung RM4 000.",
+              "spokenText": "Pada kad empat, kita selesaikan bil perubatan Nadiah berjumlah lapan belas ribu empat ratus ringgit. Tolakkan deduktibel empat ratus ringgit dahulu untuk mendapat baki lapan belas ribu ringgit. Syarikat insurans membayar lapan puluh peratus iaitu empat belas ribu empat ratus ringgit, manakala Nadiah menanggung empat ratus ringgit ditambah tiga ribu enam ratus ringgit menjadi empat ribu ringgit."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 90–91): Deduktibel Tahunan & Had Tahunan",
+              "problem": "Polisi perubatan Encik Lim ada deduktibel tahunan RM30 000 dan had tahunan RM300 000 (tiada ko-insurans). Jika beliau menjalani pembedahan kecil RM4 500 pada Mac dan pembedahan jantung RM210 000 pada Ogos dalam tahun sama, berapakah bayaran syarikat?",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Semak tuntutan Mac (RM4 500)",
+                  "math": "RM4 500 ≤ RM30 000 (deduktibel tahunan)  =>  Syarikat bayar RM0",
+                  "note": "Encik Lim tanggung RM4 500; baki deduktibel tahunan tinggal RM25 500."
+                },
+                {
+                  "label": "Langkah 2 — Semak tuntutan Ogos (RM210 000) & had tahunan",
+                  "math": "Jumlah kos tahunan = 4 500 + 210 000 = RM214 500 (< RM300 000)  =>  Syarikat bayar 214 500 - 30 000 = RM184 500",
+                  "note": "Jika kes tunggal RM210 000 tanpa bil Mac, syarikat bayar 210 000 - 30 000 = RM180 000."
+                }
+              ],
+              "answer": "Mac = RM0; jumlah bayaran syarikat sepanjang tahun = RM184 500 (dalam had RM300 000).",
+              "spokenText": "Kad lima menerangkan deduktibel tahunan tiga puluh ribu ringgit dan had tahunan tiga ratus ribu ringgit. Bil pertama empat ribu lima ratus ringgit masih di bawah had deduktibel tahunan, jadi ditanggung sendiri sepenuhnya. Apabila pembedahan kedua bernilai dua ratus sepuluh ribu ringgit berlaku pada tahun sama, jumlah kos tahunan ialah dua ratus empat belas ribu lima ratus ringgit dan syarikat membayar baki selepas tiga puluh ribu ringgit iaitu seratus lapan puluh empat ribu lima ratus ringgit."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh kerja di papan putih zon tiga. Sentiasa semak sama ada soalan menyebut deduktibel per tuntutan ataupun deduktibel tahunan serta jangan lupa memastikan jumlah bayaran tidak melebihi had tahunan."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 3.1C & Pemilihan Polisi KBAT",
+          "checks": [
+            {
+              "q": "Bil perubatan dilindungi berjumlah RM32 500 dengan deduktibel RM500 dan fasal ko-insurans 75/25 (syarikat 75%, pemegang polisi 25%). Hitung jumlah kos yang ditanggung pemegang polisi.",
+              "options": [
+                "RM8 000",
+                "RM8 125",
+                "RM8 500",
+                "RM24 000"
+              ],
+              "answer": 2,
+              "explanation": "Baki selepas deduktibel = RM32 500 - RM500 = RM32 000. Bahagian 25% = 25% × RM32 000 = RM8 000. Jumlah ditanggung = RM8 000 + RM500 = RM8 500.",
+              "spokenText": "Soalan pertama pada kad enam menguji fasal koinsurans perubatan tujuh puluh lima per dua puluh lima. Tolakkan deduktibel lima ratus ringgit daripada tiga puluh dua ribu lima ratus ringgit dahulu, kira dua puluh lima peratus bakinya, dan jangan lupa menambah semula deduktibel lima ratus ringgit."
+            },
+            {
+              "q": "Pelan perubatan P (premium RM180/bulan, had bilik RM200/hari, ICU tiada had caj harian selama 90 hari) berbanding Pelan Q (premium RM240/bulan, had bilik RM200/hari, ICU terhad RM400/hari). Mengapakah Pelan P lebih wajar dipilih?",
+              "options": [
+                "Kerana Pelan P mempunyai premium lebih mahal supaya tuntutan diluluskan cepat",
+                "Kerana Pelan P berpremium lebih rendah dan tiada had caj harian ICU sehingga 90 hari",
+                "Kerana Pelan P mengecualikan semua bayaran ko-insurans secara automatik",
+                "Kerana Pelan Q mempunyai had bilik harian yang lebih rendah"
+              ],
+              "answer": 1,
+              "explanation": "Mengikut panduan memilih polisi terbaik, Pelan P memberi manfaat perlindungan ICU lebih tinggi (tiada had caj harian) pada kadar premium yang lebih rendah (RM180 berbanding RM240).",
+              "spokenText": "Soalan kedua pada kad tujuh ialah soalan kei bat membandingkan dua pelan perubatan. Nilai kadar premium bulanan dan perlindungan unit rawatan rapi setiap satu pelan untuk memilih jawapan paling rasional."
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan di zon empat ini untuk mengesahkan penguasaan koinsurans perubatan serta keupayaan menilai polisi terbaik sebelum ke latihan topikal."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 3! Sedia Untuk Latihan Topikal Insurans",
+          "takeaways": [
+            "Dalam ko-insurans kesihatan (cth. 80/20), sentiasa tolak deduktibel D daripada bil dahulu sebelum mendarab peratusan.",
+            "Jumlah kos pesakit = Deduktibel + (% bahagian pesakit × baki kos selepas deduktibel).",
+            "Anda telah menamatkan keseluruhan Bab 3 Matematik Pengguna: Insurans (3.1A hingga 3.1C) mengikut buku teks KSSM!"
+          ],
+          "examReminder": "Untuk soalan KBAT membandingkan dua pelan polisi di Kertas 2, nyatakan perbandingan nilai premium DAN perbezaan manfaat spesifik (seperti had ICU atau had tahunan).",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Latihan Topikal Bab 3: Insurans",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua tiga kelas dalam Bab Tiga Matematik Pengguna Insurans daripada konsep risiko hingga koinsurans perubatan. Klik pautan latihan di bawah untuk menguji penguasaan kamu dengan soalan topikal es pi em."
+        }
+      }
+    }
+  ]
+}

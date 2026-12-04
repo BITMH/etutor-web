@@ -1,0 +1,588 @@
+{
+  "chapterId": "matematik-t4-bab02",
+  "form": 4,
+  "subject": "Matematik",
+  "bab": 2,
+  "title": "Asas Nombor",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 4 (m.s. 32–53)",
+  "practiceUrl": "../kssm/tingkatan-4/matematik/bab-2/",
+  "lessons": [
+    {
+      "id": "2-1a",
+      "code": "2.1A",
+      "title": "Digit Sah, Nilai Tempat, Nilai Digit & Nilai Nombor",
+      "shortTitle": "Digit Sah & Nilai Nombor",
+      "pages": "m.s. 34–41",
+      "sp": "SP 2.1.1",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Kenapa Komputer Hanya Faham Sifar dan Satu?",
+          "hook": "Setiap muat turun pantas, teknologi hologram dan kereta swapandu beroperasi menggunakan sistem asas nombor. Hari ini kita teroka bagaimana asas dua hingga asas sembilan berfungsi daripada digit sah sehingga nilai nombornya.",
+          "objectives": [
+            "Mengenal pasti digit yang sah bagi setiap asas nombor dari asas dua hingga asas sepuluh.",
+            "Menentukan nilai tempat (a⁰ hingga aⁿ) serta nilai digit bagi mana-mana digit bergaris.",
+            "Menghitung nilai nombor dalam asas sepuluh melalui proses pengumpulan hasil tambah nilai digit."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Empat, Bab Dua. Hari ini kita belajar dua perpuluhan satu ei mengikut buku teks muka surat tiga puluh empat hingga empat puluh satu. Pernahkah kamu terfikir bagaimana komputer memproses data hanya menggunakan sifar dan satu? Mari kita kuasai digit sah, nilai tempat serta nilai nombor."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Peraturan Digit Sah, Nilai Tempat aⁿ & Nilai Digit",
+          "diagramType": "base-place-value",
+          "diagramCaption": "Rajah 2.1A: Bagi 2132₄, semua digit mesti kurang daripada 4. Nilai tempat bermula dari kanan (4⁰ = 1) ke kiri, lalu didarabkan dengan digit untuk memperoleh nilai nombor 158₁₀.",
+          "formulaBox": "Digit Sah Asas a: 0 hingga (a - 1)   |   Nilai Tempat: aⁿ ... a², a¹, a⁰   |   Nilai Digit = Digit × Nilai Tempat",
+          "diagramSpoken": "Perhatikan rajah jadual nilai tempat pada kad dua bagi nombor dua satu tiga dua asas empat. Semua digitnya hanya terdiri daripada sifar hingga tiga. Dari kanan ke kiri, nilai tempatnya bermula dengan empat kuasa sifar, empat kuasa satu, empat kuasa dua dan empat kuasa tiga, memberi nilai nombor seratus lima puluh lapan.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan asas nombor. Pertama, digit sah sentiasa kurang daripada nilai asasnya. Kedua, nilai tempat bergerak dari kanan bermula kuasa sifar. Ketiga, nilai digit ialah hasil darab digit dengan nilai tempat. Keempat, hasil tambah semua nilai digit memberi nilai nombor asas sepuluh.",
+          "concepts": [
+            {
+              "term": "Syarat Digit Sah (< a)",
+              "desc": "Nombor dalam asas a hanya membenarkan digit 0 hingga (a - 1). Contohnya asas 6 hanya memakai digit 0 hingga 5; angka 371 bukan asas 6 kerana ada digit 7."
+            },
+            {
+              "term": "Susunan Nilai Tempat",
+              "desc": "Dari kanan ke kiri, nilai tempat bagi asas a ialah a⁰ (= 1), a¹, a², a³, ..., aⁿ. Bilangan digit 4 memberi kuasa tertinggi a³."
+            },
+            {
+              "term": "Nilai Tempat vs Nilai Digit",
+              "desc": "Nilai tempat ialah kuasanya (cth. 9³ = 729), manakala nilai digit ialah digit didarab nilai tempat (cth. 5 × 9³ = 3 645)."
+            },
+            {
+              "term": "Nilai Nombor (Pengumpulan)",
+              "desc": "Cerakin dan jumlahkan kesemua hasil darab (digit × nilai tempat) untuk memperoleh nilai nombor tersebut dalam asas 10."
+            }
+          ],
+          "spokenText": "Lihat pada rajah jadual nilai tempat di zon dua. Setiap asas nombor hanya membenarkan digit daripada sifar hingga satu kurang daripada asasnya. Nilai tempat pula bermula dari kanan pada kuasa sifar dan bertambah ke kiri. Untuk mencari nilai nombor dalam asas sepuluh, darabkan setiap digit dengan nilai tempatnya dan jumlahkan kesemuanya."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 2–4: Nilai Tempat, Nilai Digit & Nilai Nombor",
+          "examples": [
+            {
+              "title": "Contoh 2 & 3 (Buku Teks m.s. 37–38): Nilai Tempat & Nilai Digit",
+              "problem": "Nyatakan nilai tempat bagi digit dalam 6231₈ dan hitung nilai digit 5 bagi (a) 5037₉ serta (b) 3501₆.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Susun nilai tempat 6231₈",
+                  "math": "Dari kanan ke kiri: 1 -> 8⁰, 3 -> 8¹, 2 -> 8², 6 -> 8³",
+                  "note": "Kuasa tertinggi bagi 4 digit ialah 8³ (bukan 8⁴)."
+                },
+                {
+                  "label": "Langkah 2 — Hitung nilai digit 5 dalam 5037₉",
+                  "math": "Kedudukan ke-4 dari kanan (9³): 5 × 9³ = 5 × 729 = 3 645",
+                  "note": "Darabkan digit 5 dengan nilai tempat 9³."
+                },
+                {
+                  "label": "Langkah 3 — Hitung nilai digit 5 dalam 3501₆",
+                  "math": "Kedudukan ke-3 dari kanan (6²): 5 × 6² = 5 × 36 = 180",
+                  "note": "Semak lajur kanan: 6⁰, 6¹, kemudian 6²."
+                }
+              ],
+              "answer": "6231₈: 8³, 8², 8¹, 8⁰; nilai digit 5 ialah 3 645 dan 180.",
+              "spokenText": "Pada kad empat, kita bezakan nilai tempat dengan nilai digit. Bagi nombor enam dua tiga satu asas lapan, nilai tempat bermula lapan kuasa sifar dari kanan hingga lapan kuasa tiga. Bagi lima sifar tiga tujuh asas sembilan pula, nilai digit lima ialah lima darab sembilan kuasa tiga bersamaan tiga ribu enam ratus empat puluh lima."
+            },
+            {
+              "title": "Contoh 4 & Zon Interaktif (Buku Teks m.s. 39–40): Banding 243₈ vs 243₅",
+              "problem": "Tentukan nilai nombor berikut dalam asas 10: (a) 340₅  (b) 243₈  (c) 243₅. Adakah 243₈ sama dengan 243₅?",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cerakin 340₅ ke asas 10",
+                  "math": "(3 × 5²) + (4 × 5¹) + (0 × 5⁰) = 75 + 20 + 0 = 95₁₀",
+                  "note": "Digit 0 tetap ditulis atau bernilai sifar."
+                },
+                {
+                  "label": "Langkah 2 — Bandingkan 243₈ dan 243₅",
+                  "math": "243₈ = (2 × 64) + (4 × 8) + 3 = 163₁₀  |  243₅ = (2 × 25) + (4 × 5) + 3 = 73₁₀",
+                  "note": "Asas lebih besar memberi nilai nombor lebih besar."
+                }
+              ],
+              "answer": "340₅ = 95₁₀; 243₈ (163₁₀) ≠ 243₅ (73₁₀).",
+              "spokenText": "Kad lima membuktikan mengapa tanda asas sangat penting. Walaupun dua empat tiga asas lapan dan dua empat tiga asas lima berkongsi digit yang sama, nilainya berbeza jauh. Apabila dicerakin, dua empat tiga asas lapan bersamaan seratus enam puluh tiga, manakala dua empat tiga asas lima hanya bernilai tujuh puluh tiga."
+            }
+          ],
+          "spokenText": "Perhatikan contoh kerja di papan putih zon tiga. Sentiasa bilang lajur dari kanan bermula kuasa sifar supaya kamu tidak tersilap kuasa tertinggi. Apabila mencerakin sesuatu nombor untuk mendapatkan nilainya dalam asas sepuluh, darabkan setiap digit dengan nilai tempatnya dan perhatikan bahawa angka yang sama dalam asas berbeza mempunyai nilai yang berlainan."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 2.1A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Hitung beza nilai digit 5 antara nombor 1576₈ dengan nombor 125₇. (Praktis Kendiri 2.1a Q11)",
+              "options": [
+                "35₁₀",
+                "315₁₀",
+                "325₁₀",
+                "45₁₀"
+              ],
+              "answer": 1,
+              "explanation": "Dalam 1576₈, digit 5 pada 8² bernilai 5 × 64 = 320. Dalam 125₇, digit 5 pada 7⁰ bernilai 5 × 1 = 5. Beza = 320 - 5 = 315₁₀.",
+              "spokenText": "Soalan pertama pada kad enam menguji kemahiran mengira nilai digit. Cari nilai digit lima pada kedudukan lapan kuasa dua dalam satu lima tujuh enam asas lapan, kemudian tolakkan dengan nilai digit lima pada kedudukan tujuh kuasa sifar dalam satu dua lima asas tujuh."
+            },
+            {
+              "q": "Apakah nilai nombor dalam asas sepuluh bagi 12021₃?",
+              "options": [
+                "124₁₀",
+                "136₁₀",
+                "142₁₀",
+                "160₁₀"
+              ],
+              "answer": 2,
+              "explanation": "Cerakin mengikut kuasa 3: (1 × 3⁴) + (2 × 3³) + (0 × 3²) + (2 × 3¹) + (1 × 3⁰) = 81 + 54 + 0 + 6 + 1 = 142₁₀.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, cerakinkan satu dua sifar dua satu asas tiga mengikut kuasa tiga dari kanan ke kiri. Pastikan nilai tempat paling kiri untuk lima digit ini ialah tiga kuasa empat iaitu lapan puluh satu sebelum menjumlahkan kesemua nilai digitnya."
+            }
+          ],
+          "spokenText": "Kini masa untuk semak kefahaman kamu di zon empat. Teliti kedudukan setiap digit dari kanan ke kiri dan bezakan antara nilai tempat dengan nilai digit sebelum memilih jawapan terbaik."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 2.1A & Jambatan Penukaran Asas",
+          "takeaways": [
+            "Digit sah bagi asas a sentiasa dalam julat 0 hingga (a - 1); asas mestilah lebih besar daripada digit terbesar.",
+            "Nilai tempat bermula dari kanan pada a⁰ = 1; nilai digit = digit × nilai tempat.",
+            "Nilai nombor asas 10 diperoleh dengan menjumlahkan semua nilai digitnya."
+          ],
+          "examReminder": "Dalam SPM, jangan tertukar antara 'nilai tempat' (tulis kuasa seperti 8² atau 64) dengan 'nilai digit' (wajib darab dengan digit, cth. 5 × 64 = 320).",
+          "nextLessonId": "2-1b",
+          "nextLessonLabel": "Sambung Kelas 2.1B: Penukaran Asas p -> 10 -> q",
+          "spokenText": "Syabas, kamu sudah menguasai digit sah, nilai tempat, nilai digit dan nilai nombor dalam dua perpuluhan satu ei. Sentiasa ingat bahawa digit dalam suatu nombor tidak boleh menyamai nilai asasnya. Bila sudah bersedia, klik ke Kelas dua perpuluhan satu bi untuk belajar cara menukar nombor antara pelbagai asas."
+        }
+      }
+    },
+    {
+      "id": "2-1b",
+      "code": "2.1B",
+      "title": "Penukaran Asas 10 ke Asas Lain & Jambatan Asas p -> 10 -> q",
+      "shortTitle": "Jambatan Penukaran Asas",
+      "pages": "m.s. 42–44, 46",
+      "sp": "SP 2.1.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Menukar Sebarang Asas p Kepada Asas q?",
+          "hook": "Panjang Sungai Rajang ialah 563 km dalam asas sepuluh, tetapi bagaimana pula nilainya dalam asas lima atau asas lapan? Mari kita bina jambatan asas sepuluh untuk menukar sebarang nombor antara mana-mana asas.",
+          "objectives": [
+            "Menukar nombor dalam asas sepuluh kepada asas lain dengan kaedah pembahagian berulang atau nilai tempat.",
+            "Menukar nombor dari asas p kepada asas q melalui jambatan asas sepuluh (Asas p -> Asas 10 -> Asas q).",
+            "Membaca baki pembahagian berulang dengan tepat dari bawah ke atas hingga hasil bahagi menjadi sifar."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke Kelas dua perpuluhan satu bi mengikut buku teks muka surat empat puluh dua hingga empat puluh enam. Dalam kelas ini, kita akan pelajari cara menukarkan nombor daripada asas sepuluh kepada asas lain menggunakan pembahagian berulang, serta strategi jambatan asas sepuluh untuk menukar antara sebarang dua asas berbeza."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Laluan Dua Langkah: Asas p -> Asas 10 -> Asas q",
+          "diagramType": "base-conversion-bridge",
+          "diagramCaption": "Rajah 2.1B: Untuk menukar 234₅ kepada asas 8, darab dengan kuasa 5 dahulu untuk singgah di jambatan 69₁₀, kemudian bahagi berulang dengan 8 dan baca baki dari bawah ke atas (105₈).",
+          "formulaBox": "Asas p  --(Cerakinan × pⁿ)-->  Asas 10  --(Bahagi berulang ÷ q)-->  Asas q   (Baca baki: Bawah -> Atas)",
+          "diagramSpoken": "Rajah pada kad dua memaparkan jambatan penukaran asas. Pertama, tukar nombor asas pi seperti dua tiga empat asas lima kepada asas sepuluh melalui pendaraban kuasa lima untuk mendapat enam puluh sembilan. Kedua, bahagikan enam puluh sembilan secara berulang dengan lapan dan baca baki dari bawah ke atas.",
+          "conceptsSpoken": "Kad tiga merumuskan empat tip penting penukaran asas. Pertama, gunakan kaedah pembahagian berulang atau lajur nilai tempat dari asas sepuluh. Kedua, teruskan membahagi sehingga hasil bahagi menjadi sifar. Ketiga, baca baki dari bawah ke atas. Keempat, asas sepuluh ialah jambatan wajib bagi asas umum.",
+          "concepts": [
+            {
+              "term": "Kaedah Pembahagian Berulang",
+              "desc": "Bahagi nombor asas 10 secara berulang dengan asas sasaran q dan catat bakinya di sebelah kanan hingga hasil bahagi 0."
+            },
+            {
+              "term": "Arah Membaca Baki",
+              "desc": "Sentiasa baca baki daripada pembahagian terakhir (bawah) naik ke pembahagian pertama (atas) untuk susunan digit tepat."
+            },
+            {
+              "term": "Kaedah Nilai Tempat (Alternatif)",
+              "desc": "Senaraikan kuasa asas sasaran (cth. 125, 25, 5, 1) dan bahagi nilai secara berturutan sambil memindahkan baki ke kanan."
+            },
+            {
+              "term": "Jambatan Asas 10",
+              "desc": "Untuk menukar asas p kepada asas q (selain pasangan khas 2 dan 8), wajib singgah di asas 10 dahulu sebelum dibahagi dengan q."
+            }
+          ],
+          "spokenText": "Teliti rajah jambatan penukaran di zon dua. Untuk menukar nombor daripada satu asas kepada asas lain, kita tidak boleh terus membahagi tanpa singgah di asas sepuluh. Cerakin nombor asal kepada asas sepuluh terlebih dahulu, kemudian bahagi berulang dengan asas baharu hingga hasil bahagi menjadi sifar dan baca baki dari bawah ke atas."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 5–7: Sungai Rajang & Jambatan Asas",
+          "examples": [
+            {
+              "title": "Contoh 5 (Buku Teks m.s. 42–43): Tukar 563₁₀ kepada Asas 5 & Asas 8",
+              "problem": "Panjang Sungai Rajang ialah 563 km. Tukarkan 563₁₀ kepada (a) asas lima dan (b) asas lapan.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bahagi berulang dengan 5",
+                  "math": "563÷5 = 112 baki 3; 112÷5 = 22 baki 2; 22÷5 = 4 baki 2; 4÷5 = 0 baki 4",
+                  "note": "Baca baki dari bawah ke atas: 4223₅."
+                },
+                {
+                  "label": "Langkah 2 — Bahagi dengan nilai tempat asas 8",
+                  "math": "563 ÷ 512 = 1 baki 51; 51 < 64 (0); 51 ÷ 8 = 6 baki 3; 3 ÷ 1 = 3",
+                  "note": "Letak digit 0 pada lajur 64 kerana 51 < 64 -> 1063₈."
+                }
+              ],
+              "answer": "(a) 4223₅   (b) 1063₈",
+              "spokenText": "Kad empat memaparkan Contoh Lima daripada buku teks. Untuk menukar lima ratus enam puluh tiga kepada asas lima, bahagikan secara berulang dengan lima dan baca baki dari bawah ke atas untuk mendapat empat dua dua tiga asas lima. Bagi asas lapan pula, masukkan digit sifar apabila baki lebih kecil daripada nilai tempat enam puluh empat."
+            },
+            {
+              "title": "Contoh 6 & 7 (Buku Teks m.s. 43–44): 253₆ -> Asas 9 & 334₅ -> Asas 2",
+              "problem": "Tukarkan (a) 253₆ kepada asas sembilan dan (b) 334₅ kepada asas dua.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tukar 253₆ ke asas 10 lalu bahagi 9",
+                  "math": "253₆ = 2(36) + 5(6) + 3 = 105₁₀  |  105÷9 = 11 baki 6; 11÷9 = 1 baki 2; 1÷9 = 0 baki 1",
+                  "note": "Baca baki bawah ke atas -> 126₉."
+                },
+                {
+                  "label": "Langkah 2 — Tukar 334₅ ke asas 10 lalu bahagi 2",
+                  "math": "334₅ = 3(25) + 3(5) + 4 = 94₁₀  |  94÷2 = 47(0), 23(1), 11(1), 5(1), 2(1), 1(0), 0(1)",
+                  "note": "Baca baki bawah ke atas -> 1011110₂."
+                }
+              ],
+              "answer": "(a) 126₉   (b) 1011110₂",
+              "spokenText": "Dalam kad lima, kita gunakan laluan jambatan asas sepuluh bagi Contoh Enam dan Tujuh. Tukar dua lima tiga asas enam menjadi seratus lima dalam asas sepuluh dahulu sebelum dibahagi sembilan untuk memperoleh satu dua enam asas sembilan. Kaedah sama menukarkan tiga tiga empat asas lima kepada sembilan puluh empat lalu asas dua."
+            }
+          ],
+          "spokenText": "Perhatikan contoh kerja pada zon tiga. Pastikan pembahagian berulang diteruskan sehingga hasil bahagi terakhir menjadi sifar supaya digit paling kiri tidak tertinggal. Apabila membina jambatan dari asas pi ke asas kiu, semak nilai asas sepuluh di tengah jalan agar pengiraan seterusnya bebas daripada kesilapan cuai."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 2.1B Dalam Kelas",
+          "checks": [
+            {
+              "q": "Tukarkan nombor 494₁₀ kepada nombor dalam asas lima. (Praktis Kendiri 2.1b Q1c)",
+              "options": [
+                "3434₅",
+                "4343₅",
+                "3344₅",
+                "3443₅"
+              ],
+              "answer": 0,
+              "explanation": "494 ÷ 5 = 98 baki 4; 98 ÷ 5 = 19 baki 3; 19 ÷ 5 = 3 baki 4; 3 ÷ 5 = 0 baki 3. Baca baki dari bawah ke atas: 3434₅.",
+              "spokenText": "Uji pembahagian berulang kamu pada kad enam. Bahagikan empat ratus sembilan puluh empat dengan lima secara berulang sambil mencatatkan baki di sebelah kanan setiap langkah, kemudian susun baki tersebut dari bawah ke atas."
+            },
+            {
+              "q": "Tukarkan 43₈ kepada nombor dalam asas tiga melalui jambatan asas sepuluh. (Praktis Kendiri 2.1b Q2a)",
+              "options": [
+                "1012₃",
+                "1022₃",
+                "1102₃",
+                "2201₃"
+              ],
+              "answer": 1,
+              "explanation": "Langkah 1: 43₈ = (4 × 8¹) + (3 × 8⁰) = 35₁₀. Langkah 2: 35 ÷ 3 = 11 baki 2; 11 ÷ 3 = 3 baki 2; 3 ÷ 3 = 1 baki 0; 1 ÷ 3 = 0 baki 1 -> 1022₃.",
+              "spokenText": "Untuk soalan kad tujuh ini, tukar empat tiga asas lapan kepada asas sepuluh dahulu dengan mendarab empat bersama lapan dan menambah tiga. Selepas itu, bahagikan hasil asas sepuluh tersebut secara berulang dengan tiga dan baca baki dari bawah ke atas."
+            }
+          ],
+          "spokenText": "Sekarang uji kefahaman penukaran asas kamu di zon empat. Berhati hati mencatat setiap baki pembahagian dan pastikan bacaan dibuat dari bawah ke atas."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 2.1B & Pintas Asas 2 <-> Asas 8",
+          "takeaways": [
+            "Penukaran Asas 10 -> Asas q menggunakan pembahagian berulang dengan q sehingga hasil bahagi sifar.",
+            "Baki pembahagian sentiasa dibaca dari bawah ke atas (digit paling kanan terhasil dahulu).",
+            "Sebarang penukaran Asas p -> Asas q singgah di jambatan Asas 10 dahulu sebelum dibahagi q."
+          ],
+          "examReminder": "Calon kerap tersilap berhenti membahagi sebelum hasil bahagi mencapai 0 atau membaca baki dari atas ke bawah — sentiasa semak semula dengan mencerakin jawapan akhir!",
+          "nextLessonId": "2-1c",
+          "nextLessonLabel": "Sambung Kelas 2.1C: Pintas Asas 2 <-> Asas 8",
+          "spokenText": "Bagus! Kamu kini mahir membina jambatan asas sepuluh untuk menukar sebarang nombor antara asas berbeza. Dalam Kelas dua perpuluhan satu si seterusnya, cikgu akan tunjukkan satu jalan pintas istimewa yang membolehkan asas dua dan asas lapan bertukar terus tanpa singgah di asas sepuluh."
+        }
+      }
+    },
+    {
+      "id": "2-1c",
+      "code": "2.1C",
+      "title": "Jalan Pintas Asas 2 <-> Asas 8 & Semakan Kalkulator BASE",
+      "shortTitle": "Pintas Asas 2 <-> Asas 8",
+      "pages": "m.s. 44–46, 52",
+      "sp": "SP 2.1.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Rahsia Tiga Bit Komputer: Kenapa 8 Bersamaan 2³?",
+          "hook": "Ahli sains komputer tidak perlu singgah di asas sepuluh apabila menukar antara asas dua dengan asas lapan. Kerana lapan ialah dua kuasa tiga, setiap digit asas lapan sepadan tepat dengan satu triplet tiga bit!",
+          "objectives": [
+            "Menukar nombor asas dua terus kepada asas lapan dengan mengumpulkan tiga digit dari kanan ke kiri.",
+            "Menukar nombor asas lapan terus kepada asas dua dengan mengembangkan setiap digit menjadi tiga bit.",
+            "Menggunakan jadual triplet 4-2-1 serta mod BASE kalkulator saintifik untuk menyemak penukaran."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas dua perpuluhan satu si mengikut buku teks muka surat empat puluh empat hingga empat puluh enam. Inilah jalan pintas kegemaran dalam sains komputer. Kerana lapan ialah dua kuasa tiga, kita boleh menukar nombor asas dua dan asas lapan secara terus menggunakan kumpulan tiga digit."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Hukum Triplet 3-Bit (Pemberat 4-2-1) & Jadual Oktal",
+          "diagramType": "base2-base8-shortcut",
+          "diagramCaption": "Rajah 2.1C: Asingkan 110101011₂ kepada kumpulan tiga digit dari kanan ke kiri: 110 (4+2+0 = 6), 101 (4+0+1 = 5), dan 011 (0+2+1 = 3) menghasilkan 653₈.",
+          "formulaBox": "Triplet Emas (4-2-1): 000=0, 001=1, 010=2, 011=3, 100=4, 101=5, 110=6, 111=7",
+          "diagramSpoken": "Rajah pada kad dua menunjukkan cara menghimpun tiga digit dari kanan ke kiri mengikut pemberat empat, dua, satu. Kumpulan satu satu sifar bernilai enam, satu sifar satu bernilai lima, dan sifar satu satu bernilai tiga. Maka nombor asas dua itu terus menjadi enam lima tiga asas lapan.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan pintas triplet. Pertama, kumpul tiga digit dari kanan ke kiri dan tambah sifar di hujung kiri jika perlu. Kedua, kembangkan setiap digit oktal kepada tiga bit penuh. Ketiga, guna pemberat empat dua satu. Keempat, semak jawapan menggunakan mod beis kalkulator.",
+          "concepts": [
+            {
+              "term": "Asas 2 -> Asas 8 (Kanan ke Kiri)",
+              "desc": "Asingkan setiap 3 digit bermula dari KANAN ke KIRI. Jika kumpulan paling kiri kurang 3 digit, tambahkan 0 di sebelah kiri."
+            },
+            {
+              "term": "Asas 8 -> Asas 2 (Pecah 3 Bit)",
+              "desc": "Setiap digit oktal wajib digantikan dengan tepat 3 bit (cth. digit 1 di tengah menjadi 001, bukan 1 sahaja!)."
+            },
+            {
+              "term": "Pemberat Pantas 4-2-1",
+              "desc": "Setiap triplet mempunyai nilai tempat 2² = 4, 2¹ = 2, 2⁰ = 1. Jumlahkan nilai bit yang bernilai 1 sahaja."
+            },
+            {
+              "term": "Semakan Kalkulator Mod BASE",
+              "desc": "Tekan MODE ke BASE (BIN/OCT/DEC/HEX) untuk menyemak penukaran asas 2, 8, 10 dan 16 dalam peperiksaan."
+            }
+          ],
+          "spokenText": "Perhatikan rajah pemetaan triplet di zon dua. Apabila menukar asas dua kepada asas lapan, asingkan tiga digit bermula dari kanan ke kiri dan jumlahkan nilai pemberat empat, dua, satu. Sebaliknya apabila menukar asas lapan ke asas dua, pastikan setiap digit di tengah dikembangkan menjadi tiga bit penuh."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 8 & 9: Penukaran Terus Asas 2 <-> Asas 8",
+          "examples": [
+            {
+              "title": "Contoh 8 (Buku Teks m.s. 44–45): Asas 2 kepada Asas 8",
+              "problem": "Tukarkan nombor asas dua berikut terus kepada asas lapan: (a) 110111₂  (b) 1101101₂",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Asingkan 3 digit dari kanan untuk (a)",
+                  "math": "110 | 111  ->  (4+2+0) | (4+2+1)  =  6 | 7  ->  67₈",
+                  "note": "6 digit terbahagi tepat kepada dua triplet."
+                },
+                {
+                  "label": "Langkah 2 — Tambah sifar di kiri untuk (b)",
+                  "math": "1 | 101 | 101  ->  001 | 101 | 101  ->  1 | 5 | 5  ->  155₈",
+                  "note": "Jangan sekali-kali asingkan dari kiri ke kanan!"
+                }
+              ],
+              "answer": "(a) 67₈   (b) 155₈",
+              "spokenText": "Pada kad empat, kita laksanakan Contoh Lapan buku teks. Untuk satu satu sifar satu satu satu asas dua, kita bahagi dari kanan menjadi dua kumpulan lalu mendapat enam tujuh asas lapan. Bagi satu satu sifar satu satu sifar satu asas dua, tambah dua sifar di hujung kiri menjadi satu lima lima asas lapan."
+            },
+            {
+              "title": "Contoh 9 (Buku Teks m.s. 45): Asas 8 kepada Asas 2",
+              "problem": "Tukarkan nombor asas lapan berikut terus kepada asas dua: (a) 517₈  (b) 725₈",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Pecahkan setiap digit 517₈ kepada 3 bit",
+                  "math": "5 -> 101  |  1 -> 001  |  7 -> 111  =>  101001111₂",
+                  "note": "Awas: digit tengah 1 wajib ditulis 001 (tiga bit penuh)."
+                },
+                {
+                  "label": "Langkah 2 — Pecahkan setiap digit 725₈ kepada 3 bit",
+                  "math": "7 -> 111  |  2 -> 010  |  5 -> 101  =>  111010101₂",
+                  "note": "Digit 2 bernilai 010 dengan 0 di hadapan dan belakang."
+                }
+              ],
+              "answer": "(a) 101001111₂   (b) 111010101₂",
+              "spokenText": "Kad lima menunjukkan Contoh Sembilan dari asas lapan kepada asas dua. Kembangkan setiap digit lima, satu dan tujuh kepada tiga bit masing masing menjadi satu sifar satu, sifar sifar satu dan satu satu satu. Awas perangkap lazim iaitu melupakan dua sifar di hadapan digit tengah satu."
+            }
+          ],
+          "spokenText": "Teliti contoh lapan dan sembilan di zon tiga. Dua kesilapan paling kerap berlaku ialah mengumpulkan tiga digit dari kiri ke kanan serta terlupa meletakkan sifar pengisi pada digit tengah apabila menukar asas lapan ke asas dua. Sentiasa semak semula kumpulan tiga bit dari kanan."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 2.1C Dalam Kelas",
+          "checks": [
+            {
+              "q": "Tukarkan 11110111₂ terus kepada nombor dalam asas lapan. (Praktis Kendiri 2.1b Q4c)",
+              "options": [
+                "753₈",
+                "367₈",
+                "376₈",
+                "747₈"
+              ],
+              "answer": 1,
+              "explanation": "Asingkan 3 digit dari kanan ke kiri: 11 | 110 | 111 -> padankan 011 | 110 | 111 = 3 | 6 | 7 = 367₈.",
+              "spokenText": "Soalan pertama pada kad enam menguji pertukaran lapan bit satu satu satu satu sifar satu satu satu asas dua kepada asas lapan. Kumpulkan tiga digit bermula dari kanan ke kiri, tambahkan satu sifar di paling kiri, dan jumlahkan pemberat empat dua satu."
+            },
+            {
+              "q": "Tukarkan 1217₈ terus kepada nombor dalam asas dua. (Praktis Kendiri 2.1b Q5d)",
+              "options": [
+                "1010001111₂",
+                "11001111₂",
+                "101001111₂",
+                "1010101111₂"
+              ],
+              "answer": 0,
+              "explanation": "Pecahkan setiap digit kepada 3 bit: 1 (001->1), 2 (010), 1 (001), 7 (111). Digabungkan menjadi 1010001111₂.",
+              "spokenText": "Pada kad tujuh, tukarkan satu dua satu tujuh asas lapan kepada asas dua secara terus. Pecahkan setiap digit satu, dua, satu dan tujuh kepada tiga bit penuh terlebih dahulu sebelum menggabungkannya tanpa meninggalkan sifar di tengah nombor."
+            }
+          ],
+          "spokenText": "Uji kepantasan triplet kamu dalam zon empat ini. Pastikan arah pengumpulan dari kanan ke kiri serta bilangan tiga bit bagi setiap digit tengah dijaga dengan cermat."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 2.1C & Operasi Tambah Tolak Asas",
+          "takeaways": [
+            "Asas 2 <-> Asas 8 boleh ditukar terus tanpa melalui Asas 10 kerana 8 = 2³.",
+            "Asas 2 -> Asas 8: asingkan 3 digit dari kanan ke kiri dan guna pemberat 4-2-1.",
+            "Asas 8 -> Asas 2: setiap digit oktal mesti dikembangkan menjadi 3 bit (cth. 1 -> 001, 2 -> 010)."
+          ],
+          "examReminder": "Kalkulator mod BASE hanya menyokong asas 2 (BIN), 8 (OCT), 10 (DEC) dan 16 (HEX); gunakan triplet atau pembahagian manual untuk asas lain.",
+          "nextLessonId": "2-1d",
+          "nextLessonLabel": "Sambung Kelas 2.1D: Tambah, Tolak & Masalah KBAT",
+          "spokenText": "Hebat! Kamu sudah menguasai jalan pintas tiga bit antara asas dua dengan asas lapan serta fungsi semakan kalkulator mod beis. Jom teruskan ke kelas terakhir Bab Dua iaitu dua perpuluhan satu di untuk mempelajari operasi tambah, tolak dan penyelesaian masalah kei bat."
+        }
+      }
+    },
+    {
+      "id": "2-1d",
+      "code": "2.1D",
+      "title": "Operasi Tambah & Tolak Pelbagai Asas serta Masalah KBAT",
+      "shortTitle": "Tambah, Tolak & Masalah KBAT",
+      "pages": "m.s. 46–53",
+      "sp": "SP 2.1.2",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Kenapa Meminjam 1 Memberi +a (Bukan +10)?",
+          "hook": "Apabila menambah atau menolak nombor dalam asas lima, enam atau lapan, kita tidak lagi membawa atau meminjam sepuluh. Setiap kali meminjam daripada lajur di sebelah kiri, nilai yang dipinjam ialah tepat nilai asasnya!",
+          "objectives": [
+            "Menambah dua nombor dalam pelbagai asas menggunakan Bentuk Lazim (bawa ke kiri apabila >= a) atau penukaran asas 10.",
+            "Menolak nombor dalam pelbagai asas secara Bentuk Lazim dengan konsep pinjaman bernilai +a.",
+            "Menyelesaikan masalah harian dan KBAT yang menggabungkan peratusan, wang dan penukaran asas nombor."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Bab Dua, dua perpuluhan satu di mengikut buku teks muka surat empat puluh enam hingga lima puluh tiga. Di sini kita akan menguasai operasi tambah dan tolak pelbagai asas secara bentuk lazim serta menyelesaikan soalan aplikasi harian dan kei bat gaya peperiksaan."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Bentuk Lazim Tambah (Bawa ÷ a) & Tolak (Pinjam = +a)",
+          "diagramType": "base-arithmetic",
+          "diagramCaption": "Rajah 2.1D: Dalam asas 5, hasil tambah 4 + 3 = 7₁₀ = 12₅ (tulis 2, bawa 1). Dalam operasi tolak asas 6, meminjam 1 dari lajur kiri memberi +6 kepada lajur kanan.",
+          "formulaBox": "Tambah Asas a: Jumlah S >= a -> Tukar S ke asas a   |   Tolak Asas a: Pinjam 1 dari kiri = tambah (+a)",
+          "diagramSpoken": "Rajah pada kad dua membandingkan operasi tambah dan tolak asas berbeza. Dalam asas lima, empat tambah tiga menjadi tujuh iaitu satu dua asas lima, maka tulis dua dan bawa satu ke kiri. Dalam operasi tolak asas enam pula, pinjaman satu bernilai enam.",
+          "conceptsSpoken": "Kad tiga menekankan empat panduan utama pengiraan. Pertama, tambah dari kanan dan tukar jumlah yang mencecah nilai asas. Kedua, nilai pinjaman dalam operasi tolak ialah nilai asas, bukan sepuluh. Ketiga, guna penukaran asas sepuluh sebagai semakan alternatif. Keempat, selesaikan masalah harian langkah demi langkah.",
+          "concepts": [
+            {
+              "term": "Tambah Bentuk Lazim",
+              "desc": "Tambah lajur dari kanan ke kiri. Jika jumlah >= a, tukar jumlah ke asas a: tulis digit sa dan bawa digit puluh ke kiri."
+            },
+            {
+              "term": "Tolak Pinjam Nilai (+a)",
+              "desc": "Jika digit atas < digit bawah, pinjam 1 dari lajur kiri; lajur yang meminjam menerima nilai +a (cth. +6 dalam asas 6)."
+            },
+            {
+              "term": "Kaedah Penukaran Asas 10",
+              "desc": "Kaedah alternatif: tukar kedua-dua nombor ke asas 10, tambah atau tolak seperti biasa, lalu tukar semula ke asas asal."
+            },
+            {
+              "term": "Strategi Masalah KBAT",
+              "desc": "Tukarkan semua kuantiti daripada jadual atau peratusan kepada asas 10 dahulu sebelum menukar ke asas yang dikehendaki soalan."
+            }
+          ],
+          "spokenText": "Lihat perbandingan tambah dan tolak pada rajah zon dua. Ingat peraturan emas bentuk lazim: dalam asas ei, nilai yang dibawa atau dipinjam antara lajur ialah nilai ei itu sendiri, bukannya sepuluh. Jika kamu berasa ragu pada asas tujuh atau sembilan, tukar sahaja ke asas sepuluh untuk semakan."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 10–12: Tambah, Tolak & Kajian 200 Murid",
+          "examples": [
+            {
+              "title": "Contoh 10 & 11 (Buku Teks m.s. 47–49): Bentuk Lazim 673₈ + 175₈ & 4005₆ - 325₆",
+              "problem": "Hitung nilai bagi (a) 673₈ + 175₈ dan (b) 4005₆ - 325₆.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tambah (a) dalam asas 8",
+                  "math": "3 + 5 = 8₁₀ = 10₈ (tulis 0, bawa 1); 1 + 7 + 7 = 15₁₀ = 17₈; 1 + 6 + 1 = 10₈ -> 1070₈",
+                  "note": "Setiap jumlah >= 8 ditukar kepada asas 8."
+                },
+                {
+                  "label": "Langkah 2 — Tolak (b) pinjam melintasi sifar (asas 6)",
+                  "math": "Lajur 6³ (4->3), lajur 6² (0->6->5), lajur 6¹ (0->6): 6-2 = 4, 5-3 = 2 -> 3240₆",
+                  "note": "Semak dalam asas 10: 869 - 125 = 744₁₀ = 3240₆."
+                }
+              ],
+              "answer": "(a) 1070₈   (b) 3240₆",
+              "spokenText": "Pada kad empat, perhatikan Contoh Sepuluh dan Sebelas buku teks. Dalam enam tujuh tiga asas lapan tambah satu tujuh lima asas lapan, setiap hasil tambah lapan ditulis sebagai satu sifar asas lapan. Untuk empat sifar sifar lima tolak tiga dua lima dalam asas enam, pinjaman melintasi sifar meninggalkan lima di tengah."
+            },
+            {
+              "title": "Contoh 12 (Buku Teks m.s. 50): Cara 200 Murid ke Sekolah",
+              "problem": "Daripada 200 murid, 25% menaiki bas dan 40% menaiki kereta. Hitung jumlah murid menaiki bas dan kereta dalam asas empat.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kira bilangan murid & tukar ke asas 4",
+                  "math": "Bas: 25% × 200 = 50₁₀ = 302₄  |  Kereta: 40% × 200 = 80₁₀ = 1100₄",
+                  "note": "Tukarkan peratusan kepada bilangan murid dahulu."
+                },
+                {
+                  "label": "Langkah 2 — Tambah dalam asas 4",
+                  "math": "1100₄ + 302₄ = 2002₄  (Semak: 80 + 50 = 130₁₀ = 2002₄)",
+                  "note": "Pada lajur 4², 1 + 3 = 4₁₀ = 10₄ (tulis 0, bawa 1)."
+                }
+              ],
+              "answer": "Bas = 302₄, Kereta = 1100₄, Jumlah = 2002₄.",
+              "spokenText": "Kad lima membimbing Contoh Dua Belas berkaitan kajian dua ratus murid ke sekolah. Tukarkan dua puluh lima peratus dan empat puluh peratus kepada lima puluh dan lapan puluh murid dahulu. Apabila ditukar kepada asas empat dan dijumlahkan, kita memperoleh jawapan tepat dua sifar sifar dua asas empat."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh operasi dan aplikasi di zon tiga. Untuk soalan menolak merentasi sifar seperti empat sifar sifar lima tolak tiga dua lima asas enam, lajur sifar tengah akan turun menjadi asas tolak satu iaitu lima selepas meminjam ke kanan. Semak hasil akhir dalam asas sepuluh."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 2.1D & KBAT",
+          "checks": [
+            {
+              "q": "Hitung nilai bagi 3244₅ + 203₅ dalam asas lima. (Praktis Kendiri 2.1c Q1h)",
+              "options": [
+                "3442₅",
+                "4002₅",
+                "3502₅",
+                "4102₅"
+              ],
+              "answer": 1,
+              "explanation": "Lajur 5⁰: 4 + 3 = 7₁₀ = 12₅ (tulis 2, bawa 1). Lajur 5¹: 1 + 4 + 0 = 5₁₀ = 10₅. Lajur 5²: 1 + 2 + 2 = 5₁₀ = 10₅. Lajur 5³: 1 + 3 = 4 -> 4002₅.",
+              "spokenText": "Uji pengiraan bentuk lazim asas lima pada kad enam ini. Mulakan dari kanan iaitu empat tambah tiga menjadi tujuh dalam asas sepuluh atau satu dua asas lima, tulis dua dan bawa satu ke kiri hingga selesai kesemua empat lajur."
+            },
+            {
+              "q": "Harga asal kemeja batik ialah RM220₄ dengan potongan diskaun 25%. Berapakah harga selepas diskaun dalam asas tujuh? (Praktis Komprehensif Q13)",
+              "options": [
+                "RM35₇",
+                "RM42₇",
+                "RM45₇",
+                "RM52₇"
+              ],
+              "answer": 1,
+              "explanation": "Harga asal = 2(16) + 2(4) = RM40₁₀. Harga selepas diskaun 25% = 75% × RM40 = RM30₁₀. Tukar 30₁₀ ke asas 7 (30 ÷ 7 = 4 baki 2) = RM42₇.",
+              "spokenText": "Soalan kei bat terakhir pada kad tujuh menguji gabungan wang, diskaun dan penukaran asas. Tukarkan dua dua sifar asas empat kepada nilai asas sepuluh dahulu, kira harga selepas potongan dua puluh lima peratus, kemudian bahagi berulang dengan tujuh untuk memperoleh jawapan dalam asas tujuh."
+            }
+          ],
+          "spokenText": "Cuba jawab dua soalan terakhir dalam zon empat ini untuk mengesahkan penguasaan tambah, tolak dan aplikasi kei bat Bab Dua sebelum meneruskan latihan topikal."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 2! Sedia Untuk Ujian Topikal SPM",
+          "takeaways": [
+            "Operasi tambah membawa ke kiri apabila jumlah lajur >= a; operasi tolak meminjam nilai tepat +a dari kiri.",
+            "Sentiasa tukar kedua-dua nombor ke asas 10 jika ingin menyemak jawapan bentuk lazim.",
+            "Anda telah menamatkan keseluruhan Bab 2 Asas Nombor (2.1A hingga 2.1D) mengikut buku teks KSSM!"
+          ],
+          "examReminder": "Dalam soalan KBAT Bab 2, semak asas yang diminta pada akhir soalan dan pastikan digit jawapan anda sentiasa lebih kecil daripada asas tersebut.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Ujian Topikal Bab 2 (20 MCQ + 6 Kertas 2 TP1–TP6)",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua empat kelas dalam Bab Dua Asas Nombor daripada digit sah hingga penyelesaian masalah kei bat. Sebagai langkah seterusnya, klik terus ke halaman Ujian Topikal Bab Dua untuk menguji kecekapan dengan dua puluh soalan objektif dan enam soalan kertas dua bersama Cikgu ei ai."
+        }
+      }
+    }
+  ]
+}

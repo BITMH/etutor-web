@@ -1,0 +1,311 @@
+{
+  "chapterId": "matematik-t2-bab09",
+  "form": 2,
+  "subject": "Matematik",
+  "subjectCode": "1449",
+  "bab": 9,
+  "title": "Laju dan Pecutan",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 2",
+  "pages": "Subtopik 9.1–9.2",
+  "spRange": "SP 9.1.1 – 9.2.3",
+  "summary": "Kuasai konsep laju, laju seragam, laju purata, penukaran unit kelajuan serta pengiraan pecutan dan nyahpecutan dalam situasi sebenar.",
+  "practiceUrl": "../flashcard/",
+  "lessons": [
+    {
+      "id": "m2-9-1",
+      "code": "9.1",
+      "title": "Laju, Laju Purata & Penukaran Unit",
+      "shortTitle": "Laju & Laju Purata",
+      "pages": "Subtopik 9.1",
+      "sp": "SP 9.1.1 – 9.1.4",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengapa Laju Purata Bukan Purata Dua Kelajuan?",
+          "hook": "Jika sebuah bas memandu pada 80 km/j kemudian berhenti rehat setengah jam sebelum meneruskan perjalanan, bagaimanakah cara mengira laju purata sebenar seluruh perjalanan? Mari fahami kadar laju, laju purata dan penukaran unit.",
+          "objectives": [
+            "Menerangkan maksud laju sebagai kadar jarak terhadap masa serta membezakan laju seragam dan tak seragam.",
+            "Melaksanakan penukaran unit laju antara km/j, m/s dan unit lain.",
+            "Mengira laju purata dan menyelesaikan masalah perjalanan bersegmen."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Dua, Bab Sembilan iaitu Laju dan Pecutan. Hari ini kita belajar subtopik sembilan perpuluhan satu tentang laju, perbezaan laju seragam dengan tak seragam, penukaran unit serta rumus laju purata."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Segi Tiga Laju, Penukaran Unit & Laju Purata",
+          "diagramType": "m2-speed-triangle",
+          "diagramCaption": "Rajah 9.1: Segi tiga rumus menghubungkan Jarak (d), Laju (v) dan Masa (t), bersama pintasan penukaran unit ÷ 3.6 dan × 3.6 serta rumus laju purata.",
+          "formulaBox": "Laju = Jarak / Masa   |   Laju Purata = Jumlah Jarak / Jumlah Masa   |   km/j ÷ 3.6 = m/s",
+          "diagramSpoken": "Perhatikan rajah pada kad dua. Segi tiga laju menunjukkan jarak di atas, manakala laju dan masa di bawah. Untuk menukar kilometer per jam kepada meter per saat, bahagikan nilai dengan tiga perpuluhan enam. Sebaliknya, darabkan dengan tiga perpuluhan enam untuk menukar meter per saat kepada kilometer per jam.",
+          "conceptsSpoken": "Kad tiga merumuskan empat teras subtopik laju. Pertama, laju ialah jarak dibahagi masa. Kedua, laju seragam bermaksud jarak sama dilalui dalam selang masa yang sama. Ketiga, laju purata ialah jumlah jarak dibahagi jumlah masa termasuk masa rehat. Keempat, samakan unit masa dan jarak sebelum mengira.",
+          "concepts": [
+            {
+              "term": "Rumus Segi Tiga Laju",
+              "desc": "Laju = Jarak / Masa; Jarak = Laju × Masa; Masa = Jarak / Laju."
+            },
+            {
+              "term": "Laju Seragam vs Tak Seragam",
+              "desc": "Laju seragam mengekalkan jarak sama bagi setiap selang masa sama; laju tak seragam berubah-ubah sepanjang perjalanan."
+            },
+            {
+              "term": "Laju Purata (Awas Perangkap!)",
+              "desc": "Laju Purata = Jumlah Jarak ÷ Jumlah Masa (wajib masukkan masa rehat atau berhenti; bukan (v1 + v2)/2)."
+            },
+            {
+              "term": "Penukaran Unit Laju",
+              "desc": "1 km = 1 000 m dan 1 jam = 3 600 s, maka km/j -> m/s bahagi 3.6, manakala m/s -> km/j darab 3.6."
+            }
+          ],
+          "spokenText": "Jangan sekali kali mengambil purata dua laju sebagai laju purata dalam peperiksaan! Sentiasa jumlahkan kesemua jarak dan bahagikan dengan jumlah keseluruhan masa termasuk tempoh berhenti rehat."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Penukaran Unit ETS & Laju Purata Bas Ekspres",
+          "examples": [
+            {
+              "title": "Contoh 1: Kelajuan Kereta Api ETS dalam km/j dan m/s",
+              "problem": "Sebuah kereta api ETS bergerak sejauh 180 km dalam masa 1 jam 30 minit. Hitung lajunya dalam (a) km/j dan (b) m/s.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tukar masa ke jam dan kira laju (km/j)",
+                  "math": "Masa = 1 jam 30 min = 1.5 jam   |   Laju = 180 / 1.5 = 120 km/j",
+                  "note": "30 minit = 0.5 jam, bukan 0.3 jam!"
+                },
+                {
+                  "label": "Langkah 2 — Tukar km/j kepada m/s",
+                  "math": "120 × (1 000 / 3 600) = 120 / 3.6 = 33.33 m/s",
+                  "note": "Atau tepat sebagai pecahan 33 1/3 m/s."
+                }
+              ],
+              "answer": "(a) 120 km/j; (b) 33.33 m/s.",
+              "spokenText": "Pada kad empat, kita kira kelajuan kereta api laju yang bergerak seratus lapan puluh kilometer dalam satu jam tiga puluh minit. Tukar tiga puluh minit kepada sifar perpuluhan lima jam supaya jumlah masa ialah satu perpuluhan lima jam. Seratus lapan puluh bahagi satu perpuluhan lima memberi seratus dua puluh kilometer per jam, atau tiga puluh tiga perpuluhan tiga tiga meter per saat."
+            },
+            {
+              "title": "Contoh 2: Laju Purata Perjalanan Johor Bahru ke Melaka",
+              "problem": "Sebuah bas ekspres bergerak sejauh 120 km pada laju 80 km/j, berehat selama 30 minit dan meneruskan baki 105 km dalam masa 1 jam. Hitung laju purata seluruh perjalanan.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kira masa setiap segmen dalam jam",
+                  "math": "t1 = 120 / 80 = 1.5 jam  |  t rehat = 0.5 jam  |  t2 = 1 jam",
+                  "note": "Masa rehat mesti dimasukkan ke dalam jumlah masa."
+                },
+                {
+                  "label": "Langkah 2 — Kira jumlah jarak dan jumlah masa",
+                  "math": "Jumlah Jarak = 120 + 105 = 225 km  |  Jumlah Masa = 1.5 + 0.5 + 1 = 3 jam",
+                  "note": "Jumlah masa keseluruhan ialah 3 jam."
+                },
+                {
+                  "label": "Langkah 3 — Bahagi jumlah jarak dengan jumlah masa",
+                  "math": "Laju purata = 225 / 3 = 75 km/j",
+                  "note": "Unit selaras dalam km dan jam."
+                }
+              ],
+              "answer": "Laju purata ialah 75 km/j.",
+              "spokenText": "Kad lima menunjukkan masalah laju purata bas ekspres dengan tiga fasa perjalanan. Masa fasa pertama ialah seratus dua puluh bahagi lapan puluh bersamaan satu perpuluhan lima jam, ditambah masa rehat setengah jam dan satu jam terakhir menjadi tiga jam. Jumlah jarak dua ratus dua puluh lima kilometer dibahagi tiga jam memberi tujuh puluh lima kilometer per jam."
+            }
+          ],
+          "spokenText": "Teliti kesilapan biasa pada contoh di zon tiga: satu jam tiga puluh minit ialah satu perpuluhan lima jam, bukan satu perpuluhan tiga jam kerana satu jam mempunyai enam puluh minit."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 9.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Tukarkan kelajuan 25 m/s kepada unit km/j.",
+              "options": [
+                "60 km/j",
+                "75 km/j",
+                "90 km/j",
+                "108 km/j"
+              ],
+              "answer": 2,
+              "explanation": "Untuk menukar m/s ke km/j, darabkan dengan 3.6: 25 × 3.6 = 90 km/j.",
+              "spokenText": "Soalan pertama pada kad enam menguji penukaran unit kelajuan daripada meter per saat kepada kilometer per jam. Darabkan dua puluh lima dengan tiga perpuluhan enam, atau darab tiga ribu enam ratus meter dan bahagi seribu untuk mendapatkan jawapan."
+            },
+            {
+              "q": "Seorang penunggang basikal mengayuh sejauh 18 km dalam masa 45 minit dan kemudian 12 km lagi dalam masa 15 minit. Berapakah laju purata keseluruhannya dalam km/j?",
+              "options": [
+                "24 km/j",
+                "30 km/j",
+                "36 km/j",
+                "40 km/j"
+              ],
+              "answer": 1,
+              "explanation": "Jumlah jarak = 18 + 12 = 30 km. Jumlah masa = 45 + 15 = 60 minit = 1 jam. Laju purata = 30 ÷ 1 = 30 km/j.",
+              "spokenText": "Pada kad tujuh, hitung laju purata penunggang basikal yang mengayuh dalam dua bahagian perjalanan. Jumlahkan kedua dua jarak dalam kilometer dan jumlahkan kedua dua masa dalam minit, tukarkan kepada jam sebelum membahagi."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan dalam zon empat ini sebelum meneruskan pembelajaran ke subtopik pecutan dan nyahpecutan."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 9.1 & Sambung ke Pecutan",
+          "takeaways": [
+            "Laju = Jarak / Masa; sentiasa tukar minit ke jam dengan membahagi 60.",
+            "Laju Purata = Jumlah Jarak / Jumlah Masa (termasuk masa berhenti rehat).",
+            "Gunakan faktor 3.6 untuk penukaran pantas antara km/j dan m/s."
+          ],
+          "examReminder": "Jangan tulis 1 jam 30 minit sebagai 1.3 jam; bahagikan minit dengan 60 iaitu 30 ÷ 60 = 0.5, maka 1.5 jam.",
+          "nextLessonId": "m2-9-2",
+          "nextLessonLabel": "Sambung Kelas 9.2: Pecutan, Nyahpecutan & Masalah Laju-Masa",
+          "spokenText": "Syabas! Kamu telah menguasai subtopik sembilan perpuluhan satu tentang laju, laju purata dan penukaran unit. Dalam kelas sembilan perpuluhan dua selepas ini, kita akan meneroka pecutan, nyahpecutan serta perubahan laju terhadap masa."
+        }
+      }
+    },
+    {
+      "id": "m2-9-2",
+      "code": "9.2",
+      "title": "Pecutan, Nyahpecutan & Masalah Laju-Masa",
+      "shortTitle": "Pecutan & Nyahpecutan",
+      "pages": "Subtopik 9.2",
+      "sp": "SP 9.2.1 – 9.2.3",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Apa Bezanya Apabila Kereta Menekan Minyak Dengan Menekan Brek?",
+          "hook": "Apabila lampu isyarat bertukar hijau, kereta menambah kelajuan dengan cepat; apabila menghampiri tol lebuh raya, pemandu menekan brek sehingga kelajuan berkurang. Kedua-dua perubahan laju terhadap masa ini diukur oleh pecutan dan nyahpecutan.",
+          "objectives": [
+            "Menerangkan maksud pecutan dan nyahpecutan sebagai kadar perubahan laju terhadap masa.",
+            "Mengira pecutan dan nyahpecutan menggunakan rumus a = (v - u) / t dengan unit yang konsisten.",
+            "Menyelesaikan masalah kontekstual yang melibatkan pecutan dan penukaran unit."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Bab Sembilan iaitu subtopik sembilan perpuluhan dua tentang Pecutan dan Nyahpecutan. Hari ini kita belajar rumus pecutan, perbezaan antara pecutan negatif dengan nyahpecutan serta cara menukar unit sebelum mengira."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Rumus Pecutan, Laju Seragam & Nyahpecutan",
+          "diagramType": "m2-acceleration-slope",
+          "diagramCaption": "Rajah 9.2: Graf laju-masa menunjukkan fasa pecutan (laju naik, a > 0), laju seragam (mendatar, a = 0) dan nyahpecutan (laju turun, a < 0).",
+          "formulaBox": "a = (v - u) / t   |   u = laju awal, v = laju akhir   |   Nyahpecutan = nilai positif bagi -a",
+          "diagramSpoken": "Perhatikan graf laju lawan masa pada kad dua. Garis menaik bermaksud laju akhir vi melebihi laju awal iu, iaitu objek sedang memecut. Garis mendatar bermaksud laju seragam dengan pecutan sifar. Garis menurun pula bermaksud laju berkurang iaitu objek mengalami nyahpecutan.",
+          "conceptsSpoken": "Kad tiga menyusun empat peraturan penting pecutan. Pertama, pecutan ialah laju akhir tolak laju awal dibahagi masa. Kedua, objek memecut dari keadaan pegun bermaksud laju awal ialah sifar. Ketiga, nyahpecutan bernilai positif apabila ditulis bersama perkataan nyahpecutan. Keempat, samakan unit laju dan masa dahulu.",
+          "concepts": [
+            {
+              "term": "Rumus Pecutan",
+              "desc": "a = (v - u) / t, dengan u ialah laju awal, v ialah laju akhir dan t ialah masa yang diambil."
+            },
+            {
+              "term": "Keadaan Pegun & Berhenti",
+              "desc": "'Dari keadaan pegun' bermaksud u = 0; 'sehingga berhenti sepenuhnya' bermaksud v = 0."
+            },
+            {
+              "term": "Pecutan Negatif vs Nyahpecutan",
+              "desc": "Jika a = -3 m/s², maka pecutannya ialah -3 m/s² atau nyahpecutannya ialah 3 m/s² (tanpa tanda negatif)."
+            },
+            {
+              "term": "Konsistensi Unit (m/s² vs km/j²)",
+              "desc": "Jika jawapan diminta dalam m/s², tukar semua kelajuan dari km/j kepada m/s (÷ 3.6) dan masa ke saat terlebih dahulu."
+            }
+          ],
+          "spokenText": "Awas dengan susunan rumus pada zon dua: sentiasa tolak laju awal daripada laju akhir iaitu vi tolak iu, bukan sebaliknya. Susunan ini memastikan tanda positif dan negatif pecutan tepat."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Pengiraan Pecutan Kereta & Nyahpecutan Bas",
+          "examples": [
+            {
+              "title": "Contoh 1: Pecutan Daripada Keadaan Pegun (Penukaran Unit)",
+              "problem": "Sebuah kereta memecut daripada keadaan pegun sehingga mencapai kelajuan 72 km/j dalam masa 8 saat. Hitung pecutan kereta itu dalam m/s².",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kenal pasti u dan tukar v kepada m/s",
+                  "math": "u = 0 m/s   |   v = 72 km/j ÷ 3.6 = 20 m/s",
+                  "note": "Masa diberi dalam saat (8 s), jadi v wajib ditukar ke m/s."
+                },
+                {
+                  "label": "Langkah 2 — Guna rumus pecutan",
+                  "math": "a = (v - u) / t = (20 - 0) / 8 = 2.5 m/s²",
+                  "note": "Nilai positif menunjukkan laju bertambah setiap saat."
+                }
+              ],
+              "answer": "Pecutan kereta ialah 2.5 m/s².",
+              "spokenText": "Pada kad empat, kereta bermula daripada keadaan pegun maka laju awal iu ialah sifar. Tukarkan laju akhir tujuh puluh dua kilometer per jam dengan membahagi tiga perpuluhan enam, mendapat dua puluh meter per saat. Tolak sifar dan bahagi lapan saat memberi pecutan dua perpuluhan lima meter per saat kuasa dua."
+            },
+            {
+              "title": "Contoh 2: Nyahpecutan Bas Apabila Brek Ditekan",
+              "problem": "Sebuah bas bergerak dengan laju 28 m/s sebelum pemandunya menekan brek dan mengurangkan laju kepada 10 m/s dalam masa 6 saat. Hitung nyahpecutan bas itu.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kenal pasti u, v dan t",
+                  "math": "u = 28 m/s,   v = 10 m/s,   t = 6 s",
+                  "note": "Laju berkurang kerana v lebih kecil daripada u."
+                },
+                {
+                  "label": "Langkah 2 — Kira nilai pecutan a",
+                  "math": "a = (10 - 28) / 6 = -18 / 6 = -3 m/s²",
+                  "note": "Tanda negatif bermaksud bas mengalami nyahpecutan."
+                },
+                {
+                  "label": "Langkah 3 — Nyatakan nilai nyahpecutan",
+                  "math": "Nyahpecutan = 3 m/s²",
+                  "note": "Apabila menulis perkataan nyahpecutan, buang tanda negatif."
+                }
+              ],
+              "answer": "Pecutan = -3 m/s²; Nyahpecutan = 3 m/s².",
+              "spokenText": "Kad lima mengira nyahpecutan bas yang mengurangkan laju daripada dua puluh lapan meter per saat kepada sepuluh meter per saat dalam masa enam saat. Sepuluh tolak dua puluh lapan ialah negatif lapan belas, lalu bahagi enam mendapat negatif tiga meter per saat kuasa dua. Oleh itu, nyahpecutannya ialah tiga meter per saat kuasa dua."
+            }
+          ],
+          "spokenText": "Perhatikan langkah penulisan pada contoh kedua dalam zon tiga. Jangan tulis nyahpecutan sebagai nombor negatif kerana perkataan nyahpecutan itu sendiri sudah membawa maksud pengurangan laju."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 9.2 & KBAT",
+          "checks": [
+            {
+              "q": "Sebuah motosikal meningkatkan lajunya daripada 6 m/s kepada 24 m/s dalam tempoh 4 saat. Berapakah pecutannya?",
+              "options": [
+                "3.5 m/s²",
+                "4.5 m/s²",
+                "6.0 m/s²",
+                "7.5 m/s²"
+              ],
+              "answer": 1,
+              "explanation": "a = (v - u)/t = (24 - 6)/4 = 18/4 = 4.5 m/s².",
+              "spokenText": "Soalan pertama pada kad enam meminta pecutan motosikal yang meningkat lajunya daripada enam kepada dua puluh empat meter per saat dalam empat saat. Tolak laju awal daripada laju akhir terlebih dahulu, kemudian bahagi dengan empat."
+            },
+            {
+              "q": "Sebuah tren komuter bergerak pada 30 m/s dan berhenti sepenuhnya selepas 12 saat apabila brek dikenakan. Berapakah nyahpecutan tren tersebut?",
+              "options": [
+                "1.5 m/s²",
+                "2.0 m/s²",
+                "2.5 m/s²",
+                "3.0 m/s²"
+              ],
+              "answer": 2,
+              "explanation": "Berhenti sepenuhnya bermaksud v = 0 m/s. a = (0 - 30)/12 = -2.5 m/s², maka nyahpecutan ialah 2.5 m/s².",
+              "spokenText": "Pada kad tujuh, tren komuter berhenti sepenuhnya selepas dua belas saat dari laju awal tiga puluh meter per saat. Ingat bahawa berhenti sepenuhnya bermaksud laju akhir vi sama dengan sifar. Kira kadar penurunan laju itu bagi menentukan nilai nyahpecutan."
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan dalam zon empat ini untuk melengkapkan penguasaan Bab Sembilan Laju dan Pecutan."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 9! Sedia Untuk Latihan Lanjutan",
+          "takeaways": [
+            "Pecutan a = (v - u) / t; pecutan sifar bermaksud objek bergerak pada laju seragam.",
+            "Nyahpecutan ialah pengurangan laju (a < 0) dan dinyatakan sebagai magnitud positif.",
+            "Sentiasa seragamkan unit laju dan masa sebelum menggantikan nilai ke dalam rumus."
+          ],
+          "examReminder": "Kata kunci 'pegun' atau 'berhenti' dalam soalan pecutan sentiasa memberi nilai kelajuan 0; kenal pasti sama ada ia u = 0 atau v = 0.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Teruskan Latihan Kad Imbas Bab 9 Laju dan Pecutan",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua subtopik dalam Bab Sembilan Laju dan Pecutan. Teruskan berlatih dengan soalan penukaran unit serta pengiraan nyahpecutan menerusi latihan kad imbas interaktif."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,592 @@
+{
+  "chapterId": "matematik-t2-bab11",
+  "form": 2,
+  "subject": "Matematik",
+  "subjectCode": "1449",
+  "bab": 11,
+  "title": "Transformasi Isometri",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 2",
+  "pages": "Subtopik 11.1 – 11.6",
+  "spRange": "SP 11.1.1 – 11.6.3",
+  "summary": "Mengenal pasti sifat isometri serta menghuraikan dan menentukan imej bagi transformasi translasi, pantulan, putaran dan simetri putaran.",
+  "practiceUrl": "../flashcard/",
+  "lessons": [
+    {
+      "id": "m2-11-1",
+      "code": "11.1–11.2",
+      "title": "Transformasi, Kekongruenan & Translasi",
+      "shortTitle": "Transformasi & Translasi",
+      "pages": "Subtopik 11.1 – 11.2",
+      "sp": "SP 11.1.1 – 11.2.4",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Corak Songket & Lif Menggerakkan Bentuk Tanpa Mengubah Saiz?",
+          "hook": "Perhatikan pergerakan lif yang naik dan turun secara tegak atau susunan motif bunga pada kain songket Melayu. Setiap titik bergerak pada jarak dan arah yang tepat sama tanpa berpusing. Dalam matematik, ini dipanggil translasi.",
+          "objectives": [
+            "Memahami maksud transformasi dan mengenal pasti bentuk yang kongruen.",
+            "Menghuraikan translasi menggunakan vektor lajur (a / b) dan arah pergerakan.",
+            "Menentukan koordinat imej atau objek di bawah suatu translasi."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke Bab Sebelas Matematik Tingkatan Dua iaitu Transformasi Isometri. Dalam pelajaran pertama ini kita meneroka subtopik sebelas perpuluhan satu hingga sebelas perpuluhan dua tentang konsep transformasi, kekongruenan serta pergerakan seragam iaitu translasi."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Objek, Imej & Vektor Lajur Translasi",
+          "diagramType": "m2-translation-vector",
+          "diagramCaption": "Rajah 11.1: Di bawah translasi (a / b), setiap titik objek P(x, y) beralih a unit mengufuk dan b unit mencancang ke imej P'(x + a, y + b).",
+          "formulaBox": "Imej (x', y') = (x + a, y + b)   |   Vektor translasi = (x' - x / y' - y)",
+          "diagramSpoken": "Teliti rajah pada kad dua yang memaparkan segi tiga objek pi yang digerakkan ke imej pi prima. Setiap bucu bergerak sebanyak ei unit ke kanan secara mengufuk dan bi unit ke atas secara mencancang. Saiz, bentuk dan arah hadap segi tiga kekal sama selepas translasi.",
+          "conceptsSpoken": "Kad tiga merangkumkan empat prinsip asas transformasi dan translasi. Pertama, transformasi memetakan objek asal kepada imej. Kedua, bentuk kongruen mempunyai saiz dan sudut sama. Ketiga, nombor atas dalam vektor menunjukkan gerakan kiri atau kanan manakala nombor bawah menunjukkan gerakan atas atau bawah. Keempat, koordinat imej diperoleh dengan menambah vektor pada objek.",
+          "concepts": [
+            {
+              "term": "Transformasi & Kekongruenan",
+              "desc": "Transformasi memindahkan objek kepada imej; dua bentuk adalah kongruen jika bentuk dan saiznya tepat sama."
+            },
+            {
+              "term": "Maksud Translasi",
+              "desc": "Pemindahan semua titik pada satu satah mengikut jarak dan arah yang sama secara seragam."
+            },
+            {
+              "term": "Vektor Translasi (a / b)",
+              "desc": "a ialah anjakan mengufuk (positif ke kanan, negatif ke kiri); b ialah anjakan mencancang (positif ke atas, negatif ke bawah)."
+            },
+            {
+              "term": "Mencari Imej atau Objek",
+              "desc": "Imej = Objek + Vektor; jika mencari Objek apabila Imej diberi, tolak vektor daripada imej: Objek = Imej - Vektor."
+            }
+          ],
+          "spokenText": "Ingat susunan vektor translasi pada zon dua: komponen atas sentiasa merujuk paksi mengufuk eks, manakala komponen bawah merujuk paksi mencancang wai. Jangan sekali kali terbalikkan kedua dua komponen tersebut."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Menentukan Koordinat Imej & Vektor Translasi",
+          "examples": [
+            {
+              "title": "Contoh 1: Mencari Koordinat Imej Selepas Translasi",
+              "problem": "Titik A(-3, 4) ditranslasikan oleh vektor (5 / -2). Cari koordinat imej A'.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tafsir arah pergerakan vektor",
+                  "math": "a = +5 (5 unit ke kanan),   b = -2 (2 unit ke bawah)",
+                  "note": "Nilai positif bergerak ke kanan/atas; nilai negatif ke kiri/bawah."
+                },
+                {
+                  "label": "Langkah 2 — Tambah vektor kepada koordinat objek A",
+                  "math": "x' = -3 + 5 = 2,   y' = 4 + (-2) = 2  ->  A'(2, 2)",
+                  "note": "Koordinat baharu imej ialah (2, 2)."
+                }
+              ],
+              "answer": "Koordinat imej ialah A'(2, 2).",
+              "spokenText": "Pada kad empat, titik ei negatif tiga koma empat digerakkan oleh vektor translasi lima di atas dan negatif dua di bawah. Maksudnya kita gerak lima unit ke kanan dan dua unit ke bawah. Tambahkan negatif tiga dengan lima menjadi dua, dan empat tolak dua menjadi dua. Maka koordinat imej ei prima ialah dua koma dua."
+            },
+            {
+              "title": "Contoh 2: Mencari Vektor Translasi Daripada Objek & Imej",
+              "problem": "Titik B'(7, -1) ialah imej bagi titik B(2, 3) di bawah suatu translasi. Nyatakan vektor translasi tersebut.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Gunakan rumus Imej tolak Objek",
+                  "math": "a = x' - x = 7 - 2 = 5,   b = y' - y = -1 - 3 = -4",
+                  "note": "Sentiasa tolak koordinat objek daripada koordinat imej."
+                },
+                {
+                  "label": "Langkah 2 — Tulis dalam bentuk vektor lajur",
+                  "math": "Vektor translasi = (5 / -4)",
+                  "note": "Bermaksud 5 unit ke kanan dan 4 unit ke bawah."
+                }
+              ],
+              "answer": "Vektor translasi ialah (5 / -4).",
+              "spokenText": "Kad lima mencari vektor translasi apabila objek bi dua koma tiga bertukar kepada imej bi prima tujuh koma negatif satu. Tolak koordinat objek daripada koordinat imej. Tujuh tolak dua memberi lima unit ke kanan, manakala negatif satu tolak tiga memberi negatif empat unit ke bawah."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh dalam zon tiga. Sentiasa tulis anak panah pengiraan daripada objek kepada imej supaya operasi tambah dan tolak tidak tersilap arah."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 11.1–11.2 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Titik P(4, -6) mengalami translasi (-3 / 8). Apakah koordinat imej P'?",
+              "options": [
+                "(1, 2)",
+                "(7, -14)",
+                "(-1, 2)",
+                "(1, -14)"
+              ],
+              "answer": 0,
+              "explanation": "x' = 4 + (-3) = 1 dan y' = -6 + 8 = 2, maka imej ialah (1, 2).",
+              "spokenText": "Soalan pertama pada kad enam meminta koordinat imej bagi titik pi empat koma negatif enam selepas translasi negatif tiga dan lapan. Tambah komponen mengufuk dan komponen mencancang masing masing kepada koordinat asal."
+            },
+            {
+              "q": "Titik K(-1, 5) dipetakan kepada imej K'(-6, 1) di bawah satu translasi. Apakah vektor translasinya?",
+              "options": [
+                "(5 / 4)",
+                "(-5 / -4)",
+                "(-7 / 6)",
+                "(5 / -4)"
+              ],
+              "answer": 1,
+              "explanation": "a = -6 - (-1) = -5 dan b = 1 - 5 = -4, maka vektor translasi ialah (-5 / -4).",
+              "spokenText": "Pada kad tujuh, tentukan vektor translasi yang memindahkan titik kei negatif satu koma lima kepada imej negatif enam koma satu. Ingat rumus mencari vektor ialah koordinat imej ditolak koordinat objek."
+            }
+          ],
+          "spokenText": "Lengkapkan kedua dua soalan dalam zon empat sebelum melangkah ke transformasi pantulan."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas Translasi & Jambatan Ke Pantulan",
+          "takeaways": [
+            "Translasi menggerakkan semua titik secara seragam tanpa putaran atau terbalik.",
+            "Dalam vektor (a / b), a = kiri/kanan dan b = bawah/atas.",
+            "Vektor translasi = Koordinat imej - Koordinat objek."
+          ],
+          "examReminder": "Apabila diminta menghuraikan translasi dalam kertas peperiksaan, tulis: 'Translasi dengan vektor (a / b)'.",
+          "nextLessonId": "m2-11-2",
+          "nextLessonLabel": "Sambung Kelas 11.3: Pantulan pada Paksi dan Garis Lurus",
+          "spokenText": "Bagus! Kamu telah menguasai konsep transformasi, kekongruenan dan pengiraan vektor translasi dalam subtopik sebelas perpuluhan satu dan dua. Seterusnya, kita akan meneroka transformasi pantulan pada paksi koordinat dan garis lurus."
+        }
+      }
+    },
+    {
+      "id": "m2-11-2",
+      "code": "11.3",
+      "title": "Pantulan pada Paksi dan Garis Lurus",
+      "shortTitle": "Pantulan",
+      "pages": "Subtopik 11.3",
+      "sp": "SP 11.3.1 – 11.3.4",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengapa Tulisan 'AMBULANCE' Di Hadapan Van Terbalik Secara Sisi?",
+          "hook": "Apabila pemandu melihat cermin pandang belakang, tulisan yang songsang sisi kembali normal! Cermin bertindak sebagai paksi pantulan yang menghasilkan imej pada jarak sama di sebalik cermin. Mari pelajari sifat dan rumus pantulan.",
+          "objectives": [
+            "Memerihalkan sifat pantulan serta kedudukan objek dan imej terhadap paksi pantulan.",
+            "Menentukan imej bagi pantulan pada paksi-x, paksi-y, garis x = k, y = k dan y = x.",
+            "Menghuraikan sesuatu pantulan dengan menyatakan persamaan paksi pantulannya."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas sebelas perpuluhan tiga iaitu Pantulan. Dalam kelas ini kita mengkaji sifat jarak serenjang sama pada cermin, cara menentukan koordinat imej bagi pantulan pada paksi koordinat dan garis lurus, serta cara mencari persamaan paksi pantulan."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Sifat Pantulan & Paksi Pantulan Utama",
+          "diagramType": "m2-reflection-axis",
+          "diagramCaption": "Rajah 11.2: Objek dan imej berada pada sisi bertentangan paksi pantulan dengan jarak serenjang d yang sama; orientasi imej menjadi songsang sisi.",
+          "formulaBox": "Paksi-x: (x, -y)  |  Paksi-y: (-x, y)  |  y = x: (y, x)  |  x = k: (2k - x, y)",
+          "diagramSpoken": "Lihat rajah pantulan pada kad dua. Garis putus putus merah ialah paksi pantulan yang bertindak seperti cermin. Jarak serenjang di dari objek biru ke paksi adalah sama tepat dengan jarak dari paksi ke imej merah jambu, tetapi bentuk imej terbalik menghadap objek.",
+          "conceptsSpoken": "Kad tiga menyusun empat peraturan penting pantulan. Pertama, garis penghubung objek dan imej bersudut tegak dengan paksi pantulan. Kedua, pantulan pada paksi eks menukar tanda wai, manakala pada paksi wai menukar tanda eks. Ketiga, garis wai sama dengan eks menukar tempat koordinat. Keempat, titik di atas paksi tidak bergerak.",
+          "concepts": [
+            {
+              "term": "Jarak Serenjang & Songsang Sisi",
+              "desc": "Setiap titik objek dan imej berjarak serenjang yang sama dari paksi pantulan tetapi orientasinya terbalik seperti imej cermin."
+            },
+            {
+              "term": "Pantulan Pada Paksi-x & Paksi-y",
+              "desc": "Pantulan pada paksi-x memetakan (x, y) -> (x, -y); pantulan pada paksi-y memetakan (x, y) -> (-x, y)."
+            },
+            {
+              "term": "Pantulan Pada Garis x = k atau y = k",
+              "desc": "Kira bilangan kotak dari titik ke garis pantulan, lalu kira bilangan kotak yang sama melepasi garis tersebut."
+            },
+            {
+              "term": "Titik Invarian & Mencari Paksi",
+              "desc": "Titik di atas paksi pantulan kekal tidak berubah. Paksi pantulan ialah pembahagi dua sama serenjang bagi pasangan objek-imej."
+            }
+          ],
+          "spokenText": "Teliti ringkasan rumus dan teknik mengira petak serenjang pada zon dua. Untuk menghuraikan pantulan dengan lengkap, kamu mesti menyebut frasa pantulan pada garis berserta persamaan garis yang tepat."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Pantulan Pada Paksi-x, Garis y = x & Garis x = 3",
+          "examples": [
+            {
+              "title": "Contoh 1: Pantulan Titik M(4, -3) Pada Paksi-x dan Garis y = x",
+              "problem": "Tentukan koordinat imej bagi titik M(4, -3) di bawah pantulan pada (a) paksi-x dan (b) garis y = x.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Pantulan pada paksi-x: tukar tanda y",
+                  "math": "(4, -3)  ->  (4, -(-3)) = M'(4, 3)",
+                  "note": "Koordinat x kekal sama; koordinat y bertukar tanda."
+                },
+                {
+                  "label": "Langkah 2 — Pantulan pada garis y = x: tukar tempat x dan y",
+                  "math": "(4, -3)  ->  M''(-3, 4)",
+                  "note": "Di bawah garis y = x, nilai x menjadi y dan nilai y menjadi x."
+                }
+              ],
+              "answer": "(a) M'(4, 3); (b) M''(-3, 4).",
+              "spokenText": "Pada kad empat, kita memantulkan titik em empat koma negatif tiga. Bagi pantulan pada paksi eks, nilai eks kekal empat manakala nilai wai bertukar tanda daripada negatif tiga menjadi positif tiga. Bagi pantulan pada garis wai bersamaan eks pula, kita hanya tukar tempat kedua dua koordinat menjadi negatif tiga koma empat."
+            },
+            {
+              "title": "Contoh 2: Pantulan Titik R(-2, 5) Pada Garis Menegak x = 3",
+              "problem": "Cari koordinat imej R' apabila objek R(-2, 5) dipantulkan pada garis x = 3.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kira jarak mengufuk dari objek R ke garis x = 3",
+                  "math": "Jarak = 3 - (-2) = 5 unit (R berada 5 unit di kiri garis)",
+                  "note": "Garis x = 3 ialah garis menegak, maka koordinat y = 5 tidak berubah."
+                },
+                {
+                  "label": "Langkah 2 — Bergerak 5 unit ke sebelah kanan garis x = 3",
+                  "math": "x' = 3 + 5 = 8,   y' = 5  ->  R'(8, 5)",
+                  "note": "Semak rumus: x' = 2(3) - (-2) = 6 + 2 = 8."
+                }
+              ],
+              "answer": "Koordinat imej ialah R'(8, 5).",
+              "spokenText": "Kad lima menunjukkan pantulan titik ar negatif dua koma lima pada garis menegak eks bersamaan tiga. Jarak dari negatif dua ke tiga ialah lima unit di sebelah kiri garis. Oleh itu imej berada lima unit ke kanan garis tiga iaitu pada lapan, manakala koordinat wai kekal lima. Jawapannya ialah lapan koma lima."
+            }
+          ],
+          "spokenText": "Kaji kedua dua contoh pada zon tiga. Melakar paksi pantulan secara ringkas di tepi kertas soalan amat membantu untuk mengelak kesilapan mengira jarak ke garis cermin."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 11.3 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Apakah koordinat imej bagi titik T(-5, 2) apabila dipantulkan pada paksi-y?",
+              "options": [
+                "(-5, -2)",
+                "(5, 2)",
+                "(2, -5)",
+                "(5, -2)"
+              ],
+              "answer": 1,
+              "explanation": "Pantulan pada paksi-y menukar tanda koordinat x sambil mengekalkan y: (-5, 2) -> (5, 2).",
+              "spokenText": "Soalan pertama pada kad enam menguji pantulan titik ti negatif lima koma dua pada paksi wai. Ingat paksi wai ialah garis menegak yang memisahkan kiri dan kanan, maka hanya koordinat mana yang berubah tanda?"
+            },
+            {
+              "q": "Titik Q(1, 6) dipetakan kepada imej Q'(1, -2) di bawah suatu pantulan. Apakah persamaan paksi pantulan tersebut?",
+              "options": [
+                "Garis y = 2",
+                "Garis x = 1",
+                "Garis y = 4",
+                "Garis y = -2"
+              ],
+              "answer": 0,
+              "explanation": "Koordinat x kekal 1 manakala y berubah dari 6 ke -2. Titik tengah bagi y ialah (6 + (-2)) / 2 = 4 / 2 = 2, maka paksi pantulan ialah garis mengufuk y = 2.",
+              "spokenText": "Pada kad tujuh, titik kiu satu koma enam dipantulkan kepada satu koma negatif dua. Perhatikan koordinat eks tidak berubah tetapi koordinat wai berubah. Cari titik tengah antara enam dan negatif dua untuk menentukan garis cerminnya."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan pantulan dalam zon empat ini sebelum meneruskan ke transformasi putaran."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas Pantulan & Jambatan Ke Putaran",
+          "takeaways": [
+            "Objek dan imej berada pada jarak serenjang sama di sisi bertentangan paksi pantulan.",
+            "Pantulan menyongsangkan orientasi objek (seperti tulisan dalam cermin).",
+            "Paksi pantulan boleh dicari dengan mengira titik tengah di antara objek dan imejnya."
+          ],
+          "examReminder": "Dalam huraian transformasi pantulan, wajib tulis kedua-dua perkataan dan persamaan garis, contohnya: 'Pantulan pada garis y = 2'.",
+          "nextLessonId": "m2-11-3",
+          "nextLessonLabel": "Sambung Kelas 11.4: Putaran Mengikut Pusat, Sudut & Arah",
+          "spokenText": "Tahniah! Kamu telah memahami sifat pantulan dan cara mencari koordinat imej serta paksi pantulan dalam subtopik sebelas perpuluhan tiga. Dalam kelas seterusnya, kita akan mempelajari putaran yang melibatkan pusat, sudut dan arah."
+        }
+      }
+    },
+    {
+      "id": "m2-11-3",
+      "code": "11.4",
+      "title": "Putaran Mengikut Pusat, Sudut & Arah",
+      "shortTitle": "Putaran",
+      "pages": "Subtopik 11.4",
+      "sp": "SP 11.4.1 – 11.4.4",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Jarum Jam & Bilah Kincir Angin Berputar Pada Satu Pusat?",
+          "hook": "Setiap kali jarum jam bergerak dari angka 12 ke angka 3, ia berputar 90° ikut arah jam mengelilingi pusat di tengah muka jam. Untuk menghuraikan putaran dengan tepat dalam matematik, tiga maklumat penting mesti dinyatakan.",
+          "objectives": [
+            "Mengenal pasti tiga sifat utama putaran: pusat, sudut dan arah putaran.",
+            "Menentukan imej putaran 90° dan 180° berpusat di asalan dan titik bukan asalan.",
+            "Menghuraikan suatu putaran secara lengkap daripada objek dan imejnya."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas sebelas perpuluhan empat iaitu Putaran. Hari ini kita belajar bagaimana memutarkan titik atau objek sebanyak sembilan puluh darjah dan seratus lapan puluh darjah mengikut arah jam atau lawan arah jam, sama ada berpusat di asalan mahupun pada titik lain."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "3 Maklumat Wajib Putaran & Pemetaan Asalan",
+          "diagramType": "m2-rotation-center",
+          "diagramCaption": "Rajah 11.3: Putaran 90° lawan arah jam berpusat di O(0, 0) mengekalkan jarak ke pusat O sambil memetakan (x, y) kepada (-y, x).",
+          "formulaBox": "Pusat (0,0): 90° Lawan Jam (-y, x)  |  90° Ikut Jam (y, -x)  |  180° (-x, -y)",
+          "diagramSpoken": "Perhatikan rajah putaran pada kad dua. Segi tiga biru diputarkan sembilan puluh darjah lawan arah jam mengelilingi pusat ou untuk membentuk segi tiga kuning. Garis putus putus hijau menunjukkan laluan suku bulatan. Di kotak kanan tercatat pemetaan koordinat jika pusat berada di asalan.",
+          "conceptsSpoken": "Kad tiga menyusun empat teras putaran. Pertama, putaran memerlukan pusat, sudut dan arah. Kedua, putaran seratus lapan puluh darjah memberi imej sama tanpa mengira arah jam. Ketiga, jarak pusat ke objek sentiasa sama dengan jarak ke imej. Keempat, pusat putaran boleh dicari menggunakan pembahagi dua sama serenjang.",
+          "concepts": [
+            {
+              "term": "3 Maklumat Wajib Putaran",
+              "desc": "Huraian lengkap mesti menyatakan: (1) sudut putaran, (2) arah (ikut/lawan jam kecuali 180°), dan (3) koordinat pusat putaran."
+            },
+            {
+              "term": "Pemetaan Berpusat Di Asalan O(0, 0)",
+              "desc": "90° lawan jam: (x, y) -> (-y, x); 90° ikut jam: (x, y) -> (y, -x); 180°: (x, y) -> (-x, -y)."
+            },
+            {
+              "term": "Putaran Berpusat Di P(h, k)",
+              "desc": "Kira vektor relatif dari pusat P ke titik objek, putar vektor relatif itu seperti di asalan, kemudian tambah semula koordinat P."
+            },
+            {
+              "term": "Pusat Putaran Tidak Bergerak",
+              "desc": "Jarak pusat ke setiap bucu objek sama dengan jarak pusat ke bucu imejnya, dan pusat terletak di persilangan pembahagi dua sama serenjang."
+            }
+          ],
+          "spokenText": "Kuasai kaedah anjakan relatif pada zon dua kerana banyak soalan peperiksaan menggunakan pusat putaran selain asalan seperti satu koma dua atau dua koma dua."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Putaran Di Asalan & Pusat Bukan Asalan",
+          "examples": [
+            {
+              "title": "Contoh 1: Putaran 90° Ikut Arah Jam Berpusat Di Asalan O(0, 0)",
+              "problem": "Titik A(3, 5) diputarkan 90° ikut arah jam berpusat di asalan O(0, 0). Tentukan koordinat imej A'.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Gunakan pemetaan putaran 90° ikut arah jam di asalan",
+                  "math": "(x, y)  ->  (y, -x)",
+                  "note": "Titik di sukuan I (3, 5) akan bergerak ke sukuan IV apabila mengikut arah jam."
+                },
+                {
+                  "label": "Langkah 2 — Ganti x = 3 dan y = 5",
+                  "math": "A(3, 5)  ->  A'(5, -3)",
+                  "note": "Semak jarak: 3² + 5² = 34 dan 5² + (-3)² = 34 (sama!)."
+                }
+              ],
+              "answer": "Koordinat imej ialah A'(5, -3).",
+              "spokenText": "Pada kad empat, titik ei tiga koma lima diputarkan sembilan puluh darjah ikut arah jam berpusat di asalan. Pemetaan ikut arah jam menukar eks dan wai menjadi wai koma negatif eks. Maka koordinat lima dibawa ke hadapan dan tiga ditukar menjadi negatif tiga, menghasilkan imej lima koma negatif tiga."
+            },
+            {
+              "title": "Contoh 2: Putaran 90° Lawan Arah Jam Berpusat Di P(2, 2)",
+              "problem": "Cari koordinat imej B' bagi titik B(4, 1) di bawah putaran 90° lawan arah jam berpusat di P(2, 2).",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari anjakan relatif dari pusat P(2, 2) ke B(4, 1)",
+                  "math": "(dx, dy) = (4 - 2, 1 - 2) = (2, -1)",
+                  "note": "Dari pusat P, objek B berada 2 unit ke kanan dan 1 unit ke bawah."
+                },
+                {
+                  "label": "Langkah 2 — Putar anjakan (2, -1) sebanyak 90° lawan jam: (-dy, dx)",
+                  "math": "(2, -1)  ->  (-(-1), 2) = (1, 2)",
+                  "note": "Selepas diputar 90° lawan jam, imej berada 1 unit ke kanan dan 2 unit ke atas dari P."
+                },
+                {
+                  "label": "Langkah 3 — Tambah semula koordinat pusat P(2, 2)",
+                  "math": "B' = (2 + 1, 2 + 2) = (3, 4)",
+                  "note": "Semak: 2 unit kanan 1 unit bawah bertukar menjadi 1 unit kanan 2 unit atas!"
+                }
+              ],
+              "answer": "Koordinat imej ialah B'(3, 4).",
+              "spokenText": "Kad lima memutarkan titik bi empat koma satu sebanyak sembilan puluh darjah lawan arah jam pada pusat pi dua koma dua. Mula mula tolak koordinat pusat daripada titik untuk mendapat anjakan dua ke kanan dan satu ke bawah. Putar sembilan puluh darjah lawan jam menjadi satu ke kanan dan dua ke atas, lalu tambah kembali kepada pusat pi untuk mendapat tiga koma empat."
+            }
+          ],
+          "spokenText": "Perhatikan kaedah tiga langkah pada kad lima untuk sebarang pusat bukan asalan. Kaedah ini sangat tepat dan mudah disemak dengan membayangkan pergerakan bentuk huruf el di atas kertas grid."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 11.4 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Apakah koordinat imej bagi titik D(-2, 7) di bawah putaran 90° lawan arah jam berpusat di asalan (0, 0)?",
+              "options": [
+                "(7, 2)",
+                "(-7, -2)",
+                "(2, -7)",
+                "(-7, 2)"
+              ],
+              "answer": 1,
+              "explanation": "Putaran 90° lawan arah jam di asalan memetakan (x, y) kepada (-y, x). Maka (-2, 7) -> (-7, -2).",
+              "spokenText": "Soalan pertama pada kad enam menguji putaran titik di negatif dua koma tujuh sebanyak sembilan puluh darjah lawan arah jam pada asalan. Gunakan pemetaan negatif wai koma eks dan berhati hati dengan tanda negatifnya."
+            },
+            {
+              "q": "Dalam satu putaran berpusat di P(1, 1), titik A(4, 1) dipetakan ke A'(-2, 1). Apakah huraian putaran yang betul?",
+              "options": [
+                "Putaran 90° ikut arah jam berpusat di (1, 1)",
+                "Putaran 90° lawan arah jam berpusat di (1, 1)",
+                "Putaran 180° berpusat di (1, 1)",
+                "Pantulan pada garis y = 1"
+              ],
+              "answer": 2,
+              "explanation": "Dari pusat (1, 1), titik A(4, 1) berada 3 unit ke kanan, manakala A'(-2, 1) berada 3 unit ke kiri (bertentangan arah 180°). Maka ia ialah putaran 180° berpusat di (1, 1).",
+              "spokenText": "Pada kad tujuh, pusat putaran berada di satu koma satu. Titik ei empat koma satu terletak tiga unit di sebelah kanan pusat, manakala imejnya negatif dua koma satu terletak tiga unit di sebelah kiri pusat. Berapakah sudut putaran dari kanan terus ke kiri?"
+            }
+          ],
+          "spokenText": "Lengkapkan kedua dua soalan pada zon empat untuk mengesahkan kemahiran putaran kamu."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas Putaran & Jambatan Ke Isometri",
+          "takeaways": [
+            "Huraian putaran wajib ada 3 unsur: sudut, arah (untuk 90°) dan koordinat pusat.",
+            "Putaran 180° sentiasa memberi imej sama bagi kedua-dua arah dan menukar tanda vektor relatif.",
+            "Untuk pusat bukan asalan, gunakan kaedah vektor relatif dari pusat putaran."
+          ],
+          "examReminder": "Jangan tulis 'Putaran 90° di (0, 0)' sahaja tanpa menyatakan arah! Nyatakan 'ikut arah jam' atau 'lawan arah jam' untuk mendapat markah penuh.",
+          "nextLessonId": "m2-11-4",
+          "nextLessonLabel": "Sambung Kelas 11.5–11.6: Isometri & Simetri Putaran",
+          "spokenText": "Syabas! Kamu telah menguasai transformasi putaran bagi pelbagai sudut dan pusat dalam kelas sebelas perpuluhan empat. Dalam pelajaran terakhir Bab Sebelas, kita akan menggabungkan konsep isometri dan simetri putaran."
+        }
+      }
+    },
+    {
+      "id": "m2-11-4",
+      "code": "11.5–11.6",
+      "title": "Isometri, Kekongruenan & Simetri Putaran",
+      "shortTitle": "Isometri & Simetri Putaran",
+      "pages": "Subtopik 11.5 – 11.6",
+      "sp": "SP 11.5.1 – 11.6.3",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Apakah Persamaan Bilah Kipas, Roda Kereta & Corak Bunga Berulang?",
+          "hook": "Apabila kipas siling atau logo kitar semula diputar sebelum melengkapkan satu pusingan penuh, bentuknya kelihatan sama tepat berulang kali. Sifat ini dikenali sebagai simetri putaran dan berkait rapat dengan transformasi isometri.",
+          "objectives": [
+            "Menghubungkan translasi, pantulan dan putaran sebagai transformasi isometri yang mengekalkan saiz dan bentuk.",
+            "Membezakan orientasi objek dan imej bagi ketiga-tiga transformasi isometri.",
+            "Menentukan peringkat simetri putaran dan sudut putaran terkecil bagi suatu objek."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Bab Sebelas iaitu subtopik sebelas perpuluhan lima dan sebelas perpuluhan enam tentang Isometri serta Simetri Putaran. Hari ini kita belajar mengapa translasi, pantulan dan putaran adalah isometri serta cara mengira peringkat simetri putaran."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Sifat Isometri, Orientasi & Peringkat Simetri Putaran",
+          "diagramType": "m2-isometry-symmetry",
+          "diagramCaption": "Rajah 11.4: Ketiga-tiga isometri mengekalkan jarak dan saiz; poligon sekata bersisi n mempunyai peringkat simetri putaran n dengan sudut 360° ÷ n.",
+          "formulaBox": "Isometri: Translasi, Pantulan, Putaran   |   Sudut putaran simetri = 360° ÷ Peringkat",
+          "diagramSpoken": "Lihat rajah pada kad dua yang terbahagi kepada dua bahagian. Bahagian kiri menyenaraikan tiga transformasi isometri iaitu translasi, putaran dan pantulan berserta sifat orientasinya. Bahagian kanan menunjukkan contoh segi tiga sama sisi berperingkat tiga dan segi empat sama berperingkat empat.",
+          "conceptsSpoken": "Kad tiga merumuskan empat konsep penutup Bab Sebelas. Pertama, isometri mengekalkan jarak antara mana mana dua titik, menjadikan imej sentiasa kongruen. Kedua, pembesaran bukan isometri kerana saiz berubah. Ketiga, pantulan songsangkan orientasi manakala translasi dan putaran mengekalkannya. Keempat, peringkat simetri ialah bilangan padanan dalam satu pusingan penuh.",
+          "concepts": [
+            {
+              "term": "Definisi Transformasi Isometri",
+              "desc": "Transformasi yang mengekalkan jarak antara mana-mana dua titik pada objek asal; bentuk dan saiz imej sentiasa kongruen dengan objek."
+            },
+            {
+              "term": "Orientasi Dalam Isometri",
+              "desc": "Translasi dan putaran mengekalkan orientasi bucu (urutan ikut/lawan jam sama), manakala pantulan menyongsangkan orientasi."
+            },
+            {
+              "term": "Maksud Simetri Putaran",
+              "desc": "Suatu bentuk mempunyai simetri putaran jika ia kelihatan tepat sama apabila diputarkan kurang daripada 360° mengelilingi pusatnya."
+            },
+            {
+              "term": "Peringkat Simetri Putaran",
+              "desc": "Bilangan kali bentuk berpadan dengan dirinya dalam satu pusingan penuh 360° (peringkat ≥ 2 untuk ada simetri putaran)."
+            }
+          ],
+          "spokenText": "Fahami perbezaan orientasi antara pantulan dengan putaran pada zon dua. Jika susunan label bucu segi tiga bertukar daripada ikut arah jam menjadi lawan arah jam pada imejnya, itu tanda jelas berlakunya pantulan."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Menentukan Peringkat Simetri Putaran & Sudut Terkecil",
+          "examples": [
+            {
+              "title": "Contoh 1: Peringkat Simetri Putaran Segi Tiga Sama Sisi & Segi Empat Tepat",
+              "problem": "Tentukan peringkat simetri putaran bagi (a) segi tiga sama sisi dan (b) segi empat tepat yang bukan segi empat sama.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Uji padanan bagi segi tiga sama sisi",
+                  "math": "Berpadan pada 120°, 240° dan 360°  ->  Peringkat = 3",
+                  "note": "Tiga sisi dan tiga sudut sama memberi 3 kali padanan dalam satu pusingan."
+                },
+                {
+                  "label": "Langkah 2 — Uji padanan bagi segi empat tepat",
+                  "math": "Berpadan pada 180° dan 360° sahaja  ->  Peringkat = 2",
+                  "note": "Pada 90° sisi panjang dan pendek bertukar tempat, jadi belum berpadan."
+                }
+              ],
+              "answer": "(a) Peringkat 3; (b) Peringkat 2.",
+              "spokenText": "Pada kad empat, kita menentukan peringkat simetri putaran dua poligon biasa. Segi tiga sama sisi berpadan semula dengan bentuk asalnya setiap seratus dua puluh darjah, iaitu sebanyak tiga kali dalam satu pusingan penuh. Segi empat tepat pula hanya berpadan pada seratus lapan puluh dan tiga ratus enam puluh darjah, maka peringkatnya ialah dua."
+            },
+            {
+              "title": "Contoh 2: Heksagon Sekata & Sudut Putaran Simetri",
+              "problem": "Sebuah jubin lantai berbentuk heksagon sekata mempunyai peringkat simetri putaran 6. Hitung sudut putaran terkecil supaya heksagon itu berpadan dengan dirinya sendiri dan nyatakan status kekongruenan imej.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bahagikan satu pusingan penuh 360° dengan peringkat",
+                  "math": "Sudut putaran terkecil = 360° ÷ 6 = 60°",
+                  "note": "Heksagon sekata berpadan setiap gandaan 60° (60°, 120°, 180°, 240°, 300°, 360°)."
+                },
+                {
+                  "label": "Langkah 2 — Semak kekongruenan dan orientasi",
+                  "math": "Putaran ialah isometri -> saiz, bentuk dan orientasi kekal kongruen",
+                  "note": "Setiap sisi dan sudut tidak berubah apabila jubin diputar."
+                }
+              ],
+              "answer": "Sudut terkecil ialah 60°; imej sentiasa kongruen dan orientasi kekal sama.",
+              "spokenText": "Kad lima mengira sudut putaran terkecil bagi jubin heksagon sekata yang mempunyai peringkat simetri enam. Bahagikan tiga ratus enam puluh darjah dengan enam untuk mendapat sudut enam puluh darjah. Kerana putaran ialah suatu isometri, jubin kekal kongruen serta mengekalkan saiz dan orientasinya."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh pada zon tiga. Jika sesuatu bentuk hanya berpadan pada tiga ratus enam puluh darjah iaitu peringkat satu, bentuk tersebut dianggap tidak mempunyai simetri putaran."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 11.5–11.6 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Antara transformasi berikut, yang manakah BUKAN suatu transformasi isometri?",
+              "options": [
+                "Translasi oleh vektor (4 / -1)",
+                "Pantulan pada garis y = 2",
+                "Putaran 90° ikut arah jam di asalan",
+                "Pembesaran dengan faktor skala 2"
+              ],
+              "answer": 3,
+              "explanation": "Transformasi isometri mengekalkan bentuk dan saiz (kongruen). Pembesaran dengan faktor skala 2 menggandakan panjang sisi, maka ia bukan isometri.",
+              "spokenText": "Soalan pertama pada kad enam meminta kamu mengenal pasti transformasi yang bukan isometri. Ingat syarat utama isometri ialah bentuk dan saiz imej mesti kekal kongruen dengan objek asal tanpa menjadi lebih besar atau lebih kecil."
+            },
+            {
+              "q": "Sebuah kipas siling berbilah 4 yang seragam berputar mengelilingi pusatnya. Berapakah peringkat simetri putaran dan sudut putaran terkecilnya?",
+              "options": [
+                "Peringkat 2, sudut 180°",
+                "Peringkat 4, sudut 90°",
+                "Peringkat 4, sudut 60°",
+                "Peringkat 8, sudut 45°"
+              ],
+              "answer": 1,
+              "explanation": "Empat bilah seragam menghasilkan 4 kali padanan dalam 360° (peringkat 4), dan sudut putaran terkecil ialah 360° ÷ 4 = 90°.",
+              "spokenText": "Pada kad tujuh, bayangkan kipas siling dengan empat bilah yang sama saiz dan jarak sekata. Berapa kalikah kipas itu kelihatan sama tepat dalam satu pusingan penuh tiga ratus enam puluh darjah, dan berapakah sudut setiap langkah putaran tersebut?"
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan ini untuk menamatkan Bab Sebelas Transformasi Isometri."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 11! Sedia Untuk Latihan Flashcard",
+          "takeaways": [
+            "Translasi, pantulan dan putaran adalah isometri kerana mengekalkan jarak, saiz dan bentuk.",
+            "Pantulan menyongsangkan orientasi; translasi dan putaran mengekalkan orientasi.",
+            "Sudut putaran terkecil simetri = 360° ÷ Peringkat simetri putaran."
+          ],
+          "examReminder": "Untuk menyemak sama ada imej terhasil daripada pantulan atau putaran, perhatikan urutan label bucu (cth. A-B-C): jika arah urutan terbalik, ia melibatkan pantulan.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Teruskan ke Latihan Flashcard Bab 11",
+          "spokenText": "Tahniah! Kamu telah melengkapkan keseluruhan Bab Sebelas Transformasi Isometri dari translasi, pantulan dan putaran hingga ke simetri putaran. Teruskan ke halaman kad imbas untuk menguji ketangkasan kamu."
+        }
+      }
+    }
+  ]
+}

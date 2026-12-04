@@ -1,0 +1,474 @@
+{
+  "chapterId": "matematik-t3-bab03",
+  "form": 3,
+  "subject": "Matematik",
+  "subjectCode": "1449",
+  "bab": 3,
+  "title": "Matematik Pengguna: Simpanan dan Pelaburan, Kredit dan Hutang",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 3",
+  "pages": "Subtopik 3.1 – 3.2",
+  "spRange": "SP 3.1.1 – 3.2.2",
+  "summary": "Fahami jenis simpanan dan pelaburan, pengiraan faedah mudah, faedah kompaun, nilai pulangan pelaburan serta pengurusan bijak kad kredit dan pinjaman.",
+  "practiceUrl": "../flashcard/",
+  "lessons": [
+    {
+      "id": "m3-3-1",
+      "code": "3.1A",
+      "title": "Simpanan, Faedah Mudah & Faedah Kompaun",
+      "shortTitle": "Simpanan & Pengiraan Faedah",
+      "pages": "Subtopik 3.1",
+      "sp": "SP 3.1.1 – 3.1.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengapa Simpanan Bank Mampu Berganda Dari Masa Ke Semasa?",
+          "hook": "Apabila kamu menyimpan wang di bank atau Tabung Haji, wang bukan sekadar tersimpan selamat tetapi turut menjana pulangan. Apakah beza antara akaun simpanan, simpanan tetap dan akaun semasa, serta bagaimana faedah kompaun menggandakan wang?",
+          "objectives": [
+            "Mengenal pasti jenis akaun simpanan (akaun simpanan, simpanan tetap, akaun semasa) serta simpanan patuh syariah seperti Tabung Haji.",
+            "Mengira jumlah faedah mudah menggunakan rumus I = Prt.",
+            "Mengira nilai matang simpanan berfaedah kompaun menggunakan rumus MV = P(1 + r/n)ⁿᵗ."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Tiga, Bab Tiga iaitu Matematik Pengguna. Dalam kelas tiga perpuluhan satu ei ini, kita belajar tentang pelbagai jenis akaun simpanan termasuk simpanan patuh syariah, serta cara mengira faedah mudah dan faedah kompaun."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Jenis Akaun Simpanan & Perbandingan Faedah Mudah vs Kompaun",
+          "diagramType": "m3-interest-compare",
+          "diagramCaption": "Rajah 3.1A: Faedah mudah (I = Prt) meningkat secara linear, manakala faedah kompaun MV = P(1 + r/n)ⁿᵗ melengkung naik kerana faedah dijana atas faedah.",
+          "formulaBox": "Faedah Mudah: I = Prt   |   Faedah Kompaun: MV = P(1 + r/n)ⁿᵗ",
+          "diagramSpoken": "Perhatikan graf perbandingan pada rajah di kad dua. Garis biru mewakili faedah mudah yang meningkat secara tetap setiap tahun kerana hanya dikira atas prinsipal asal. Garis hijau melengkung lebih tinggi mewakili faedah kompaun kerana faedah yang diperoleh pada setiap tempoh ditambah semula ke dalam modal untuk menjana faedah berganda.",
+          "conceptsSpoken": "Kad tiga menghimpunkan empat konsep teras simpanan. Pertama, akaun simpanan, simpanan tetap dan akaun semasa mempunyai fungsi serta kadar faedah berbeza. Kedua, perbankan Islamik seperti Tabung Haji mengamalkan prinsip syariah seperti wakalah dan hibah. Ketiga, rumus faedah mudah ialah ai sama dengan pi ar ti. Keempat, rumus nilai matang kompaun melibatkan kekerapan en.",
+          "concepts": [
+            {
+              "term": "Tiga Jenis Akaun Bank",
+              "desc": "Akaun Simpanan (keluar bila-bila masa, faedah rendah); Simpanan Tetap (tempoh tetap, faedah lebih tinggi); Akaun Semasa (guna cek, tiada faedah)."
+            },
+            {
+              "term": "Simpanan Patuh Syariah (cth. Tabung Haji)",
+              "desc": "Berlandaskan kontrak syariah (seperti wakalah atau wadiah) tanpa unsur riba; agihan keuntungan atau hibah tidak dijamin tetap."
+            },
+            {
+              "term": "Faedah Mudah (I = Prt)",
+              "desc": "P = prinsipal (modal awal), r = kadar faedah tahunan dalam perpuluhan (cth. 4% = 0.04), t = tempoh dalam tahun."
+            },
+            {
+              "term": "Faedah Kompaun (MV = P(1 + r/n)ⁿᵗ)",
+              "desc": "MV ialah nilai matang akhir dan n ialah kekerapan pengkompaunan setahun (cth. bulanan n = 12, suku tahunan n = 4, setengah tahun n = 2)."
+            }
+          ],
+          "spokenText": "Sentiasa tukarkan kadar peratus kepada perpuluhan dan tempoh kepada unit tahun sebelum memasukkan nilai ke dalam rumus di zon dua. Jika tempoh diberi dalam bulan, bahagikan bilangan bulan itu dengan dua belas."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Pengiraan Faedah Mudah & Faedah Kompaun",
+          "examples": [
+            {
+              "title": "Contoh 1: Mengira Faedah Mudah & Jumlah Simpanan",
+              "problem": "Puan Aina menyimpan RM8 000 dalam akaun simpanan tetap selama 3 tahun dengan kadar faedah mudah 3.5% setahun. Hitung jumlah faedah dan jumlah simpanannya selepas 3 tahun.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kenal pasti P, r dan t",
+                  "math": "P = 8 000,   r = 3.5 ÷ 100 = 0.035,   t = 3 tahun",
+                  "note": "Tukar kadar peratus 3.5% kepada perpuluhan 0.035."
+                },
+                {
+                  "label": "Langkah 2 — Kira faedah mudah I = Prt",
+                  "math": "I = 8 000 × 0.035 × 3 = RM840.00",
+                  "note": "Setiap tahun menjana RM280.00 faedah tetap."
+                },
+                {
+                  "label": "Langkah 3 — Tambah pada prinsipal asal",
+                  "math": "Jumlah simpanan = RM8 000 + RM840 = RM8 840.00",
+                  "note": "Nilai akhir ialah prinsipal campur jumlah faedah."
+                }
+              ],
+              "answer": "Jumlah faedah RM840.00; jumlah simpanan RM8 840.00.",
+              "spokenText": "Pada kad empat, kita selesaikan contoh faedah mudah Puan Aina. Dengan prinsipal lapan ribu ringgit, kadar sifar perpuluhan sifar tiga lima dan tempoh tiga tahun, darabkan ketiga tiganya untuk memperoleh faedah mudah lapan ratus empat puluh ringgit. Jumlah simpanan akhirnya ialah lapan ribu lapan ratus empat puluh ringgit."
+            },
+            {
+              "title": "Contoh 2: Mengira Nilai Matang Faedah Kompaun",
+              "problem": "Encik Hafiz menyimpan RM10 000 di bank dengan kadar faedah 4% setahun yang dikompaun setengah tahun sekali selama 2 tahun. Hitung nilai matang simpanannya.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kenal pasti P, r, n dan t",
+                  "math": "P = 10 000,   r = 0.04,   n = 2 (setengah tahun),   t = 2",
+                  "note": "Setengah tahun bermaksud dikompaun 2 kali setahun."
+                },
+                {
+                  "label": "Langkah 2 — Ganti ke dalam rumus MV = P(1 + r/n)ⁿᵗ",
+                  "math": "MV = 10 000(1 + 0.04 ÷ 2)^(2×2) = 10 000(1.02)⁴",
+                  "note": "1.02⁴ = 1.0404 × 1.0404 = 1.08243216."
+                },
+                {
+                  "label": "Langkah 3 — Bundar kepada sen terdekat",
+                  "math": "MV = 10 000 × 1.08243216 = RM10 824.32",
+                  "note": "Faedah diperoleh ialah RM824.32 (lebih tinggi berbanding RM800 faedah mudah)."
+                }
+              ],
+              "answer": "RM10 824.32",
+              "spokenText": "Kad lima menunjukkan pengiraan faedah kompaun Encik Hafiz. Kerana faedah dikompaun setengah tahun sekali, nilai en ialah dua. Gantikan semua nilai ke dalam rumus nilai matang untuk mendapat sepuluh ribu darab satu perpuluhan sifar dua kuasa empat, menghasilkan sepuluh ribu lapan ratus dua puluh empat ringgit tiga puluh dua sen."
+            }
+          ],
+          "spokenText": "Bandingkan kedua dua contoh di zon tiga ini. Perhatikan bagaimana faedah kompaun memberi pulangan dua puluh empat ringgit tiga puluh dua sen lebih banyak berbanding faedah mudah bagi modal, kadar dan tempoh yang sama."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 3.1A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Encik Daniel menyimpan RM5 000 dengan kadar faedah mudah 4% setahun selama 2 tahun. Berapakah jumlah faedah yang diperolehnya?",
+              "options": [
+                "RM200",
+                "RM400",
+                "RM5 200",
+                "RM5 400"
+              ],
+              "answer": 1,
+              "explanation": "Menggunakan I = Prt: I = 5 000 × 0.04 × 2 = RM400. (Soalan meminta jumlah faedah sahaja, bukan jumlah simpanan akhir.)",
+              "spokenText": "Soalan pertama pada kad enam menguji rumus faedah mudah. Baca kehendak soalan dengan teliti sama ada ia meminta jumlah faedah sahaja ataupun jumlah simpanan akhir. Gunakan modal lima ribu ringgit, kadar empat peratus dan tempoh dua tahun."
+            },
+            {
+              "q": "Manakah antara pernyataan berikut membezakan faedah kompaun daripada faedah mudah?",
+              "options": [
+                "Faedah dikira atas prinsipal asal sahaja setiap tahun",
+                "Kadar faedah sentiasa berkurang pada setiap tahun berikutnya",
+                "Faedah yang diperoleh ditambah ke dalam prinsipal untuk menjana faedah seterusnya",
+                "Hanya ditawarkan bagi akaun semasa yang menggunakan cek"
+              ],
+              "answer": 2,
+              "explanation": "Dalam faedah kompaun, faedah yang terkumpul pada setiap tempoh pengkompaunan dimasukkan ke dalam prinsipal untuk mengira faedah tempoh berikutnya.",
+              "spokenText": "Pada kad tujuh, pilih pernyataan yang paling tepat membezakan konsep faedah kompaun daripada faedah mudah. Fikirkan apa yang berlaku kepada faedah yang sudah terhasil selepas tamat satu tempoh pengkompaunan."
+            }
+          ],
+          "spokenText": "Jawab dua soalan di zon empat ini untuk memastikan kamu benar benar memahami perbezaan serta rumus faedah mudah dan faedah kompaun."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 3.1A & Jambatan Ke Pelaburan",
+          "takeaways": [
+            "Simpanan bertujuan menjamin keselamatan wang dengan risiko amat rendah; contoh patuh syariah ialah Tabung Haji.",
+            "Faedah mudah I = Prt sentiasa dikira atas prinsipal asal P sahaja.",
+            "Faedah kompaun MV = P(1 + r/n)ⁿᵗ memberi pulangan lebih tinggi apabila kekerapan n dan tempoh t bertambah."
+          ],
+          "examReminder": "Baca soalan dengan cermat: bezakan sama ada soalan meminta 'jumlah faedah' (I = MV - P) ataupun 'nilai matang / jumlah simpanan' (MV).",
+          "nextLessonId": "m3-3-2",
+          "nextLessonLabel": "Sambung Kelas 3.1B: Pelaburan, Nilai Pulangan (ROI) & Pemurataan Kos Seunit",
+          "spokenText": "Bagus! Kamu telah menguasai konsep simpanan serta rumus faedah mudah dan kompaun. Dalam kelas tiga perpuluhan satu bi selepas ini, kita akan meneroka dunia pelaburan seperti amanah saham dan hartanah, pengiraan pulangan atas pelaburan serta strategi pemurataan kos seunit."
+        }
+      }
+    },
+    {
+      "id": "m3-3-2",
+      "code": "3.1B",
+      "title": "Pelaburan, Nilai Pulangan (ROI) & Pemurataan Kos Seunit",
+      "shortTitle": "Pelaburan, ROI & Kos Seunit",
+      "pages": "Subtopik 3.1",
+      "sp": "SP 3.1.3 – 3.1.6",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Mengukur Keuntungan Sebenar ASB, Saham & Hartanah?",
+          "hook": "Selain menyimpan di bank, ramai rakyat Malaysia melabur dalam Amanah Saham Bumiputera (ASB), saham syarikat atau hartanah. Bagaimana kita membandingkan keberkesanan dua pelaburan berbeza dan mengurangkan risiko turun naik harga?",
+          "objectives": [
+            "Membandingkan jenis pelaburan (amanah saham, saham, hartanah) dari segi risiko, tahap pulangan dan kecairan.",
+            "Mengira Nilai Pulangan Pelaburan (ROI) termasuk dividen dan keuntungan modal.",
+            "Mengira kos purata seunit dan menerangkan kelebihan strategi pemurataan kos seunit."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke kelas tiga perpuluhan satu bi. Hari ini kita belajar membandingkan jenis pelaburan seperti amanah saham bumiputera, saham dan hartanah dari segi risiko serta kecairan, mengira peratus pulangan atas pelaburan, dan mengaplikasikan strategi pemurataan kos seunit."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Rumus ROI, Strategi Pemurataan Kos & Segitiga Risiko-Pulangan",
+          "diagramType": "m3-roi-cost-avg",
+          "diagramCaption": "Rajah 3.1B: ROI mengukur peratus keuntungan berbanding modal asal; pemurataan kos seunit merendahkan kos purata apabila melabur secara konsisten setiap bulan.",
+          "formulaBox": "ROI = (Jumlah Pulangan ÷ Modal Awal) × 100%   |   Kos Purata Seunit = Jumlah Pelaburan ÷ Jumlah Unit",
+          "diagramSpoken": "Perhatikan dua kotak rumus pada rajah di kad dua. Kotak ungu menunjukkan pulangan atas pelaburan iaitu jumlah pulangan dibahagi modal awal didarab seratus peratus, di mana jumlah pulangan merangkumi dividen dan untung modal. Kotak hijau menunjukkan kos purata seunit iaitu jumlah wang dilaburkan dibahagi jumlah unit yang berjaya dibeli.",
+          "conceptsSpoken": "Kad tiga merumuskan empat prinsip pelaburan bijak. Pertama, semakin tinggi potensi pulangan suatu pelaburan, semakin tinggi risikonya. Kedua, tahap kecairan merujuk kelajuan aset ditukar semula kepada tunai. Ketiga, jumlah pulangan merangkumi dividen, sewa dan keuntungan modal. Keempat, pemurataan kos seunit mengurangkan kesan turun naik harga.",
+          "concepts": [
+            {
+              "term": "Risiko, Pulangan & Kecairan",
+              "desc": "Saham: risiko tinggi, kecairan tinggi. Amanah saham (ASB): risiko rendah-sederhana, kecairan baik. Hartanah: modal besar, kecairan rendah."
+            },
+            {
+              "term": "Nilai Pulangan Pelaburan (ROI)",
+              "desc": "ROI = (Jumlah Pulangan ÷ Modal Awal) × 100%. Jumlah pulangan = Dividen / Sewa + (Harga Jual - Harga Beli)."
+            },
+            {
+              "term": "Pemurataan Kos Seunit",
+              "desc": "Melabur jumlah wang tetap secara berkala tanpa mengira harga pasaran; apabila harga unit turun, lebih banyak unit dibeli."
+            },
+            {
+              "term": "Faktor Pelaburan Hartanah",
+              "desc": "Ambil kira kesan sewa, kos guaman, duti setem, insurans dan penyelenggaraan sebelum mengira pulangan bersih sebenar."
+            }
+          ],
+          "spokenText": "Fahami perbezaan antara tahap kecairan saham dengan hartanah di zon dua. Walaupun hartanah memberi pendapatan sewa dan kenaikan nilai, ia sukar dijual serta merta berbanding unit amanah atau saham di bursa."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Pengiraan ROI & Pemurataan Kos Seunit",
+          "examples": [
+            {
+              "title": "Contoh 1: Mengira Nilai Pulangan Pelaburan (ROI)",
+              "problem": "Encik Lim melabur RM15 000 membeli unit amanah saham. Sepanjang tempoh pegangan, beliau menerima dividen RM600 dan menjual kesemua unit pada harga RM16 200. Hitung ROI Encik Lim.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung keuntungan modal",
+                  "math": "Keuntungan modal = RM16 200 - RM15 000 = RM1 200",
+                  "note": "Lebihan harga jual berbanding modal pembelian asal."
+                },
+                {
+                  "label": "Langkah 2 — Hitung jumlah pulangan keseluruhan",
+                  "math": "Jumlah pulangan = RM600 (dividen) + RM1 200 (untung modal) = RM1 800",
+                  "note": "Gabungkan semua pendapatan yang diterima daripada pelaburan."
+                },
+                {
+                  "label": "Langkah 3 — Kira peratus ROI",
+                  "math": "ROI = (1 800 ÷ 15 000) × 100% = 12%",
+                  "note": "Pulangan 12% jauh mengatasi kadar simpanan tetap biasa."
+                }
+              ],
+              "answer": "ROI = 12%",
+              "spokenText": "Pada kad empat, kita hitung pulangan atas pelaburan Encik Lim. Modal asalnya ialah lima belas ribu ringgit dan dijual pada harga enam belas ribu dua ratus ringgit, memberi keuntungan modal seribu dua ratus ringgit. Campurkan dengan dividen enam ratus ringgit menjadi seribu lapan ratus ringgit, lalu bahagi dengan lima belas ribu ringgit dan darab seratus memberi dua belas peratus."
+            },
+            {
+              "title": "Contoh 2: Strategi Pemurataan Kos Seunit",
+              "problem": "Puan Farah melabur RM1 200 setiap bulan selama 3 bulan ke dalam dana amanah saham. Harga seunit bagi Bulan 1, 2 dan 3 ialah RM1.00, RM0.80 dan RM1.20. Hitung kos purata seunit Puan Farah.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kira bilangan unit dibeli setiap bulan",
+                  "math": "Bulan 1: 1 200 ÷ 1.00 = 1 200 unit  |  Bulan 2: 1 200 ÷ 0.80 = 1 500 unit  |  Bulan 3: 1 200 ÷ 1.20 = 1 000 unit",
+                  "note": "Perhatikan lebih banyak unit diperoleh semasa harga jatuh ke RM0.80."
+                },
+                {
+                  "label": "Langkah 2 — Jumlahkan modal dan jumlah unit",
+                  "math": "Jumlah pelaburan = 3 × RM1 200 = RM3 600   |   Jumlah unit = 1 200 + 1 500 + 1 000 = 3 700 unit",
+                  "note": "Bahagi jumlah modal dengan jumlah unit terkumpul."
+                },
+                {
+                  "label": "Langkah 3 — Hitung kos purata seunit",
+                  "math": "Kos purata seunit = RM3 600 ÷ 3 700 ≈ RM0.97",
+                  "note": "Lebih rendah daripada harga RM1.00 jika dibeli sekali gus pada Bulan 1."
+                }
+              ],
+              "answer": "RM0.97 seunit (3 700 unit dimiliki).",
+              "spokenText": "Kad lima membimbing strategi pemurataan kos seunit Puan Farah yang melabur seribu dua ratus ringgit setiap bulan. Pada bulan pertama beliau mendapat seribu dua ratus unit, bulan kedua seribu lima ratus unit dan bulan ketiga seribu unit. Jumlah modal tiga ribu enam ratus ringgit dibahagi tiga ribu tujuh ratus unit memberi kos purata sembilan puluh tujuh sen seunit."
+            }
+          ],
+          "spokenText": "Perhatikan kekuatan strategi pemurataan kos seunit pada contoh kedua di zon tiga. Pelabur tetap memperoleh kos purata di bawah satu ringgit walaupun harga sempat naik ke satu ringgit dua puluh sen pada bulan ketiga."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 3.1B Dalam Kelas",
+          "checks": [
+            {
+              "q": "Encik Azman melabur RM10 000 dalam unit amanah ASB. Selepas setahun, beliau menerima dividen RM520 dan bonus RM80. Berapakah nilai pulangan pelaburan (ROI) beliau?",
+              "options": [
+                "0.6%",
+                "5.2%",
+                "5.8%",
+                "6.0%"
+              ],
+              "answer": 3,
+              "explanation": "Jumlah pulangan = RM520 + RM80 = RM600. ROI = (600 ÷ 10 000) × 100% = 6.0%.",
+              "spokenText": "Soalan pertama pada kad enam meminta kamu mengira peratus pulangan atas pelaburan Encik Azman dalam amanah saham bumiputera. Pastikan kamu menjumlahkan dividen dan bonus terlebih dahulu sebelum membahagikan dengan modal awal sepuluh ribu ringgit."
+            },
+            {
+              "q": "Mengapakah pelaburan dalam saham syarikat umumnya berisiko lebih tinggi berbanding simpanan di Tabung Haji?",
+              "options": [
+                "Harga saham berubah mengikut pasaran dan tiada jaminan modal berbanding simpanan",
+                "Saham mempunyai tahap kecairan sifar dan tidak boleh dijual semula",
+                "Tabung Haji mengenakan caj pengurusan yang jauh lebih tinggi setiap bulan",
+                "Dividen saham sentiasa tetap setiap tahun"
+              ],
+              "answer": 0,
+              "explanation": "Harga saham di pasaran saham sentiasa turun naik mengikut prestasi syarikat dan ekonomi serta tidak menjamin modal asal, tidak seperti simpanan di Tabung Haji.",
+              "spokenText": "Pada kad tujuh, fikirkan faktor utama yang menjadikan saham syarikat lebih berisiko daripada simpanan Tabung Haji. Bandingkan kestabilan nilai modal simpanan dengan turun naik harga pasaran saham."
+            }
+          ],
+          "spokenText": "Uji pemahaman kamu melalui dua soalan di zon empat ini sebelum melangkah ke subtopik terakhir tentang kredit dan hutang."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 3.1B & Jambatan Ke Pengurusan Kredit",
+          "takeaways": [
+            "Pulangan tinggi lazimnya disertai risiko tinggi; sentiasa nilai risiko, pulangan dan kecairan sebelum melabur.",
+            "ROI = (Jumlah Pulangan ÷ Modal Awal) × 100% membantu membandingkan prestasi pelbagai instrumen pelaburan.",
+            "Strategi pemurataan kos seunit merendahkan kos purata seunit dengan membeli secara berkala dengan jumlah tetap."
+          ],
+          "examReminder": "Dalam soalan kos purata seunit, JANGAN kira purata harga seunit (tambah 3 harga bahagi 3); sentiasa kira Jumlah Modal ÷ Jumlah Unit!",
+          "nextLessonId": "m3-3-3",
+          "nextLessonLabel": "Sambung Kelas 3.2: Pengurusan Kredit, Kad Kredit & Pinjaman",
+          "spokenText": "Syabas! Kamu telah menamatkan keseluruhan subtopik simpanan dan pelaburan. Dalam kelas terakhir Bab Tiga iaitu tiga perpuluhan dua selepas ini, kita akan belajar tentang pengurusan kredit dan hutang melibatkan penggunaan kad kredit serta pengiraan ansuran pinjaman kereta."
+        }
+      }
+    },
+    {
+      "id": "m3-3-3",
+      "code": "3.2",
+      "title": "Pengurusan Kredit, Kad Kredit & Pinjaman",
+      "shortTitle": "Kredit, Kad Kredit & Pinjaman",
+      "pages": "Subtopik 3.2",
+      "sp": "SP 3.2.1 – 3.2.2",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Menggunakan Kad Kredit & Pinjaman Kereta Secara Bijak?",
+          "hook": "Kredit membantu kita memiliki rumah, kereta atau memulakan perniagaan, namun salah urus kad kredit dengan hanya membayar amaun minimum boleh memerangkap kita dalam caj faedah tinggi. Mari fahami pengiraan caj kad kredit dan pinjaman kadar rata.",
+          "objectives": [
+            "Menerangkan maksud kredit dan hutang serta tanggungjawab pengurusan kredit yang berhemah.",
+            "Mengira bayaran minimum dan caj kewangan ke atas baki tertunggak kad kredit.",
+            "Mengira jumlah bayaran balik A = P + Prt dan ansuran bulanan bagi pinjaman berkadar faedah rata."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Bab Tiga iaitu subtopik tiga perpuluhan dua tentang Pengurusan Kredit dan Hutang. Hari ini kita belajar kegunaan bijak kredit, kesan membayar jumlah minimum pada kad kredit, serta cara mengira jumlah bayaran dan ansuran bulanan bagi pinjaman kereta berkadar rata."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Kad Kredit vs Pinjaman Kadar Rata (A = P + Prt)",
+          "diagramType": "m3-credit-loan",
+          "diagramCaption": "Rajah 3.2: Pembayaran penuh kad kredit mengelak caj faedah. Bagi pinjaman kereta berkadar rata, jumlah perlu dibayar ialah A = P + Prt dan dibahagi 12t bulan.",
+          "formulaBox": "Bayaran Min Kad = maks(5% baki, RM50)   |   Pinjaman Rata: A = P + Prt,  Ansuran = A ÷ (12t)",
+          "diagramSpoken": "Perhatikan dua panel pada rajah di kad dua. Panel merah menerangkan kad kredit iaitu jika dibayar penuh dalam tempoh tanpa faedah tiada caj dikenakan, tetapi jika hanya membayar minimum lima peratus atau lima puluh ringgit, baki tertunggak dikenakan caj kewangan tinggi. Panel biru menunjukkan rumus pinjaman kereta iaitu jumlah perlu dibayar ialah prinsipal tambah faedah kadar rata dibahagi dua belas ti bulan.",
+          "conceptsSpoken": "Kad tiga menyusun empat peraturan penting pengurusan kredit. Pertama, kredit ialah kemudahan berbelanja sekarang dan bayar kemudian. Kedua, bayar penuh penyata kad kredit sebelum tarikh akhir untuk mengelak caj faedah. Ketiga, lewat membayar dikenakan caj bayaran lewat tambahan. Keempat, pinjaman kereta menggunakan faedah rata atas prinsipal pinjaman selepas menolak pendahuluan.",
+          "concepts": [
+            {
+              "term": "Kredit vs Hutang",
+              "desc": "Kredit ialah perjanjian meminjam wang atau membeli dahulu dan bayar kemudian; hutang ialah jumlah wang yang wajib dibayar balik termasuk faedah."
+            },
+            {
+              "term": "Kad Kredit & Tempoh Tanpa Faedah",
+              "desc": "Lazimnya 20 hari tempoh tanpa faedah. Jika dibayar penuh sebelum tarikh akhir, caj faedah ialah 0%. Jika tidak, caj kewangan (15%–18% setahun) dikenakan."
+            },
+            {
+              "term": "Bayaran Minimum & Caj Lewat",
+              "desc": "Bayaran minimum ialah 5% daripada baki penyata atau RM50 (mana lebih tinggi). Pembayaran lewat pula dikenakan caj 1% (min RM10, maks RM100)."
+            },
+            {
+              "term": "Pinjaman Kadar Rata (A = P + Prt)",
+              "desc": "Bagi pinjaman kereta atau peribadi, P ialah jumlah pinjaman (Harga - Pendahuluan), I = Prt, A = P + I, dan ansuran bulanan = A ÷ (12t)."
+            }
+          ],
+          "spokenText": "Ingat perbezaan antara harga kereta dengan jumlah pinjaman pi di zon dua. Sebelum mengira faedah rata pinjaman kereta, pastikan kamu menolak bayaran pendahuluan daripada harga jualan kereta terlebih dahulu."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Pengiraan Kad Kredit & Ansuran Pinjaman Kereta",
+          "examples": [
+            {
+              "title": "Contoh 1: Bayaran Minimum & Caj Kewangan Kad Kredit",
+              "problem": "Penyata kad kredit Encik Zaki menunjukkan baki RM4 000. Bank mengenakan bayaran minimum 5% daripada baki atau RM50 (mana lebih tinggi), dan caj kewangan 18% setahun atas baki belum jelas. Jika beliau membayar amaun minimum pada tarikh akhir, hitung bayaran minimum dan caj kewangan untuk 15 hari.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kira bayaran minimum",
+                  "math": "5% × RM4 000 = RM200.00  (lebih tinggi daripada RM50)",
+                  "note": "Encik Zaki perlu membayar sekurang-kurangnya RM200.00."
+                },
+                {
+                  "label": "Langkah 2 — Tentukan baki belum jelas selepas bayaran minimum",
+                  "math": "Baki tertunggak = RM4 000 - RM200 = RM3 800",
+                  "note": "Caj kewangan dikenakan atas baki RM3 800 ini."
+                },
+                {
+                  "label": "Langkah 3 — Kira caj kewangan 18% setahun bagi 15 hari",
+                  "math": "Caj = RM3 800 × 0.18 × (15 ÷ 365) = RM28.11",
+                  "note": "Gunakan 365 hari setahun bagi pengiraan harian kad kredit."
+                }
+              ],
+              "answer": "Bayaran minimum RM200.00; caj kewangan 15 hari ialah RM28.11.",
+              "spokenText": "Pada kad empat, kita kaji kes kad kredit Encik Zaki dengan baki empat ribu ringgit. Lima peratus daripada empat ribu ialah dua ratus ringgit, melebihi lima puluh ringgit, maka bayaran minimumnya dua ratus ringgit. Baki tertunggak tiga ribu lapan ratus ringgit dikenakan caj kewangan lapan belas peratus setahun untuk lima belas hari sebanyak dua puluh lapan ringgit sebelas sen."
+            },
+            {
+              "title": "Contoh 2: Ansuran Bulanan Pinjaman Kereta Kadar Rata",
+              "problem": "Cik Nadia membeli kereta berharga RM60 000 dengan bayaran pendahuluan 10%. Bakinya dipinjam selama 5 tahun pada kadar faedah rata 3% setahun. Hitung bayaran ansuran bulanan Cik Nadia.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kira pendahuluan dan prinsipal pinjaman P",
+                  "math": "Pendahuluan = 10% × 60 000 = RM6 000  →  P = 60 000 - 6 000 = RM54 000",
+                  "note": "Hanya baki RM54 000 yang dipinjam daripada bank."
+                },
+                {
+                  "label": "Langkah 2 — Kira faedah rata I = Prt dan jumlah bayaran A",
+                  "math": "I = 54 000 × 0.03 × 5 = RM8 100  →  A = 54 000 + 8 100 = RM62 100",
+                  "note": "Jumlah faedah selama 5 tahun ialah RM8 100."
+                },
+                {
+                  "label": "Langkah 3 — Bahagi dengan bilangan bulan (5 × 12 = 60 bulan)",
+                  "math": "Ansuran bulanan = RM62 100 ÷ 60 = RM1 035.00",
+                  "note": "Cik Nadia perlu membayar RM1 035.00 setiap bulan."
+                }
+              ],
+              "answer": "RM1 035.00 sebulan.",
+              "spokenText": "Kad lima mengira ansuran pinjaman kereta Cik Nadia. Harga enam puluh ribu ringgit ditolak pendahuluan sepuluh peratus iaitu enam ribu ringgit memberi pinjaman lima puluh empat ribu ringgit. Faedah rata tiga peratus selama lima tahun ialah lapan ribu seratus ringgit, jadi enam puluh dua ribu seratus ringgit dibahagi enam puluh bulan memberi seribu tiga puluh lima ringgit sebulan."
+            }
+          ],
+          "spokenText": "Teliti kedua dua pengiraan di zon tiga. Untuk kad kredit, caj kewangan dikira mengikut bilangan hari menggunakan penyebut tiga ratus enam puluh lima; untuk pinjaman kereta, bahagikan jumlah akhir dengan dua belas kali bilangan tahun."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 3.2 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Encik Kumar mengambil pinjaman peribadi RM20 000 selama 4 tahun dengan faedah kadar rata 5% setahun. Berapakah bayaran ansuran bulanannya?",
+              "options": [
+                "RM416.67",
+                "RM500.00",
+                "RM520.00",
+                "RM600.00"
+              ],
+              "answer": 1,
+              "explanation": "I = 20 000 × 0.05 × 4 = RM4 000. Jumlah perlu dibayar A = 20 000 + 4 000 = RM24 000. Ansuran bulanan = RM24 000 ÷ (4 × 12) = RM24 000 ÷ 48 = RM500.00.",
+              "spokenText": "Soalan pertama pada kad enam menguji pengiraan ansuran pinjaman peribadi Encik Kumar. Mula mula hitung faedah rata selama empat tahun ke atas modal dua puluh ribu ringgit, tambahkan kepada modal asal untuk mendapat jumlah bayaran, dan bahagikan dengan empat puluh lapan bulan."
+            },
+            {
+              "q": "Apakah kesan jangka panjang sekiranya pemegang kad kredit sentiasa membayar amaun minimum sahaja setiap bulan?",
+              "options": [
+                "Caj kewangan akan dibatalkan secara automatik oleh bank",
+                "Hutang dapat dilangsaikan dengan lebih cepat tanpa sebarang faedah",
+                "Baki hutang mengambil masa lama untuk habis dan jumlah caj faedah meningkat tinggi",
+                "Had kredit kad akan bertambah secara automatik setiap bulan"
+              ],
+              "answer": 2,
+              "explanation": "Membayar amaun minimum sahaja menyebabkan baki tertunggak terus dikenakan caj kewangan kompaun (15%–18% setahun), memanjangkan tempoh hutang dan menaikkan jumlah faedah.",
+              "spokenText": "Pada kad tujuh, nilai kesan tabiat membayar amaun minimum sahaja setiap bulan bagi kad kredit. Fikirkan apa yang berlaku kepada baki hutang yang masih tinggal apabila terus dikenakan kadar faedah tahunan yang tinggi."
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan di zon empat ini sebagai semakan terakhir sebelum menamatkan Bab Tiga."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 3! Jadilah Pengguna Kewangan Yang Bijak",
+          "takeaways": [
+            "Bayar penyata kad kredit secara penuh sebelum tarikh akhir untuk mengelak caj kewangan 15%–18% dan caj lewat.",
+            "Untuk pinjaman berkadar faedah rata (kereta/peribadi), sentiasa tolak bayaran pendahuluan dahulu sebelum mengira I = Prt.",
+            "Ansuran bulanan = (P + Prt) ÷ (12t); bandingkan kadar faedah dan tempoh sebelum menandatangani perjanjian pinjaman."
+          ],
+          "examReminder": "Dalam soalan kad kredit, sentiasa periksa dua syarat minimum: bayaran minimum (maksimum antara 5% baki atau RM50) dan caj lewat (maksimum antara 1% baki atau RM10, terhad RM100).",
+          "nextLessonId": null,
+          "nextLessonLabel": "Teroka Kad Imbasan Matematik Pengguna",
+          "spokenText": "Tahniah! Kamu telah menamatkan keseluruhan Bab Tiga Matematik Pengguna melibatkan simpanan, pelaburan, kad kredit dan pinjaman. Teruskan ke kad imbasan untuk mengukuhkan lagi kefahaman rumus dan konsep kewangan."
+        }
+      }
+    }
+  ]
+}

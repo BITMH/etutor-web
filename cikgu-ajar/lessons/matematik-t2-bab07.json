@@ -1,0 +1,459 @@
+{
+  "chapterId": "matematik-t2-bab07",
+  "form": 2,
+  "subject": "Matematik",
+  "subjectCode": "1449",
+  "bab": 7,
+  "title": "Koordinat",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 2",
+  "pages": "Subtopik 7.1–7.3",
+  "spRange": "SP 7.1.1 – 7.3.1",
+  "summary": "Kuasai pengiraan jarak antara dua titik, penentuan koordinat titik tengah dan penyelesaian masalah geometri pada sistem koordinat Cartes.",
+  "practiceUrl": "../flashcard/",
+  "lessons": [
+    {
+      "id": "m2-7-1",
+      "code": "7.1",
+      "title": "Jarak dalam Sistem Koordinat Cartes",
+      "shortTitle": "Jarak Dua Titik",
+      "pages": "Subtopik 7.1",
+      "sp": "SP 7.1.1 – 7.1.4",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Mengukur Jarak Lurus Antara Dua Lokasi Pada Peta?",
+          "hook": "Apabila menggunakan peta digital untuk melihat jarak penerbangan dron antara dua buah sekolah di bandar, jarak mengufuk dan mencancang membentuk segi tiga bersudut tegak. Mari teroka rumus jarak pada satah Cartes.",
+          "objectives": [
+            "Menerangkan maksud jarak antara dua titik pada satah Cartes termasuk garis mengufuk dan mencancang.",
+            "Menerbitkan dan menggunakan rumus jarak menggunakan Teorem Pythagoras.",
+            "Menyelesaikan masalah jarak sebenar menggunakan skala pada sistem koordinat Cartes."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Dua, Bab Tujuh iaitu Koordinat. Hari ini kita belajar subtopik tujuh perpuluhan satu tentang jarak dalam sistem koordinat Cartes. Mari kuasai cara mengira jarak mengufuk, jarak mencancang serta rumus jarak menggunakan Teorem Pythagoras."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Rumus Jarak Dua Titik & Teorem Pythagoras",
+          "diagramType": "m2-coord-distance",
+          "diagramCaption": "Rajah 7.1: Jarak antara A(x1, y1) dan B(x2, y2) diterbitkan daripada segi tiga bersudut tegak dengan sisi mengufuk x2 - x1 dan sisi mencancang y2 - y1.",
+          "formulaBox": "Jarak AB = √[(x2 - x1)² + (y2 - y1)²]   |   Sama y: |x2 - x1|   |   Sama x: |y2 - y1|",
+          "diagramSpoken": "Perhatikan rajah pada kad dua. Untuk mencari jarak garis condong dari titik ei ke titik bi, kita membina segi tiga bersudut tegak dengan sisi mengufuk eks dua tolak eks satu dan sisi mencancang wai dua tolak wai satu. Menggunakan Teorem Pythagoras, jarak ei bi ialah punca kuasa dua bagi hasil tambah kuasa dua kedua dua sisi itu.",
+          "conceptsSpoken": "Kad tiga menyusun empat konsep utama jarak. Pertama, jika nilai wai sama, jarak ialah beza mutlak eks. Kedua, jika nilai eks sama, jarak ialah beza mutlak wai. Ketiga, rumus am jarak sentiasa menghasilkan nilai positif. Keempat, apabila soalan memberi skala peta, darabkan jarak unit dengan nilai skala sebenar.",
+          "concepts": [
+            {
+              "term": "Jarak Mengufuk (Koordinat-y Sama)",
+              "desc": "Apabila dua titik berada pada garis mengufuk yang sama (y1 = y2), jaraknya ialah |x2 - x1| unit."
+            },
+            {
+              "term": "Jarak Mencancang (Koordinat-x Sama)",
+              "desc": "Apabila dua titik berada pada garis mencancang yang sama (x1 = x2), jaraknya ialah |y2 - y1| unit."
+            },
+            {
+              "term": "Rumus Jarak Am (Teorem Pythagoras)",
+              "desc": "Bagi sebarang dua titik (x1, y1) dan (x2, y2), jarak = √[(x2 - x1)² + (y2 - y1)²]; sentiasa positif."
+            },
+            {
+              "term": "Aplikasi Skala Satah Cartes",
+              "desc": "Jika skala diberi (cth: 1 unit = 100 m), tukar unit Cartes kepada jarak sebenar dengan mendarab skala."
+            }
+          ],
+          "spokenText": "Teliti kedua dua kes khas dan rumus am pada zon dua. Sentiasa berwaspada dengan tanda negatif apabila menolak koordinat dalam rumus jarak supaya pengiraan kuasa dua kekal tepat dan tidak tersilap tanda."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Pengiraan Jarak Berskala & Koordinat Anu",
+          "examples": [
+            {
+              "title": "Contoh 1: Jarak Sebenar Rumah Hakim ke Sekolah",
+              "problem": "Pada peta satah Cartes, rumah Hakim berada di P(1, 2) dan sekolahnya di Q(7, 10) dengan skala 1 unit mewakili 100 meter. Hitung jarak sebenar dari rumah Hakim ke sekolah.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari perubahan x dan y",
+                  "math": "x2 - x1 = 7 - 1 = 6 unit   |   y2 - y1 = 10 - 2 = 8 unit",
+                  "note": "Kedua-dua beza ini membentuk dua sisi tegak segi tiga."
+                },
+                {
+                  "label": "Langkah 2 — Guna rumus jarak",
+                  "math": "PQ = √(6² + 8²) = √(36 + 64) = √100 = 10 unit",
+                  "note": "Pasangan 6, 8, 10 ialah trplet Pythagoras."
+                },
+                {
+                  "label": "Langkah 3 — Tukar kepada jarak sebenar",
+                  "math": "Jarak sebenar = 10 × 100 m = 1 000 m = 1 km",
+                  "note": "Sentiasa nyatakan unit akhir yang diminta."
+                }
+              ],
+              "answer": "10 unit atau 1 km (1 000 m).",
+              "spokenText": "Pada kad empat, kita kira jarak dari rumah Hakim di titik pi satu koma dua ke sekolah di titik kiu tujuh koma sepuluh. Beza eks ialah enam dan beza wai ialah lapan. Punca kuasa dua bagi enam kuasa dua tambah lapan kuasa dua ialah sepuluh unit. Didarab dengan seratus meter per unit, jarak sebenar ialah seribu meter atau satu kilometer."
+            },
+            {
+              "title": "Contoh 2: Mencari Koordinat Anu Daripada Jarak Diberi",
+              "problem": "Jarak antara titik A(-2, 3) dengan titik B(3, k) ialah 13 unit dengan keadaan k > 3. Cari nilai k.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Masukkan ke dalam rumus jarak",
+                  "math": "13 = √[(3 - (-2))² + (k - 3)²] = √[5² + (k - 3)²]",
+                  "note": "Hati-hati dengan tolakan nombor negatif: 3 - (-2) = 5."
+                },
+                {
+                  "label": "Langkah 2 — Kuasa duakan kedua-dua belah",
+                  "math": "169 = 25 + (k - 3)²  ->  (k - 3)² = 169 - 25 = 144",
+                  "note": "Menghapuskan punca kuasa dua memudahkan persamaan."
+                },
+                {
+                  "label": "Langkah 3 — Selesaikan nilai k",
+                  "math": "k - 3 = 12 (kerana k > 3)  ->  k = 15",
+                  "note": "Pilih punca positif kerana syarat menyatakan k > 3."
+                }
+              ],
+              "answer": "k = 15.",
+              "spokenText": "Kad lima menunjukkan cara mencari koordinat yang tidak diketahui apabila jarak diberi. Jarak antara titik ei negatif dua koma tiga dan titik bi tiga koma kei ialah tiga belas unit. Tolak negatif dua daripada tiga untuk mendapat lima, lalu kuasa duakan tiga belas menjadi seratus enam puluh sembilan. Tolak dua puluh lima memberi seratus empat puluh empat, maka kei ialah lima belas."
+            }
+          ],
+          "spokenText": "Perhatikan langkah sistematik dalam zon tiga. Sama ada mencari jarak antara dua titik mahupun mencari koordinat anu, rumus yang sama digunakan dan kesilapan tanda negatif dapat dielakkan jika kurungan ditulis dengan kemas."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 7.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Hitung jarak antara titik K(-1, 4) dengan titik L(2, 8) pada satah Cartes.",
+              "options": [
+                "3 unit",
+                "5 unit",
+                "7 unit",
+                "25 unit"
+              ],
+              "answer": 1,
+              "explanation": "KL = √[(2 - (-1))² + (8 - 4)²] = √(3² + 4²) = √(9 + 16) = √25 = 5 unit.",
+              "spokenText": "Soalan pertama pada kad enam menguji penggunaan rumus jarak bagi titik kei negatif satu koma empat dan titik el dua koma lapan. Kira dahulu beza koordinat eks dan beza koordinat wai, kuasa duakan kedua duanya, campurkan dan cari punca kuasa dua untuk memilih jarak yang tepat."
+            },
+            {
+              "q": "Titik R(4, -3) dan titik S(4, 9) terletak pada garis mencancang yang sama. Apakah jarak RS?",
+              "options": [
+                "6 unit",
+                "8 unit",
+                "12 unit",
+                "13 unit"
+              ],
+              "answer": 2,
+              "explanation": "Kedua-dua titik mempunyai koordinat-x yang sama iaitu 4, maka jarak RS = |9 - (-3)| = 12 unit.",
+              "spokenText": "Pada kad tujuh, titik ar empat koma negatif tiga dan titik es empat koma sembilan berkongsi koordinat eks yang sama. Ini bermakna kedua dua titik terletak pada garis mencancang yang sama, jadi kamu hanya perlu mencari beza mutlak bagi koordinat wai."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan dalam zon empat ini untuk memastikan kamu benar benar mahir menggunakan rumus jarak sebelum beralih ke subtopik titik tengah."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 7.1 & Sambung ke Titik Tengah",
+          "takeaways": [
+            "Jarak garis mengufuk = |x2 - x1|; jarak garis mencancang = |y2 - y1|.",
+            "Rumus jarak am AB = √[(x2 - x1)² + (y2 - y1)²] berasal daripada Teorem Pythagoras.",
+            "Sentiasa darab jarak dalam unit Cartes dengan skala peta apabila mencari jarak sebenar."
+          ],
+          "examReminder": "Jangan lupa meletakkan tanda kurung semasa menolak koordinat negatif seperti 2 - (-1) = 3 sebelum mengkuasa duakan nilainya.",
+          "nextLessonId": "m2-7-2",
+          "nextLessonLabel": "Sambung Kelas 7.2: Titik Tengah dalam Sistem Koordinat Cartes",
+          "spokenText": "Syabas! Kamu telah menguasai subtopik tujuh perpuluhan satu tentang jarak dalam sistem koordinat Cartes. Dalam kelas tujuh perpuluhan dua selepas ini, kita akan belajar cara menentukan titik tengah antara dua koordinat dengan tepat."
+        }
+      }
+    },
+    {
+      "id": "m2-7-2",
+      "code": "7.2",
+      "title": "Titik Tengah dalam Sistem Koordinat Cartes",
+      "shortTitle": "Titik Tengah",
+      "pages": "Subtopik 7.2",
+      "sp": "SP 7.2.1 – 7.2.4",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Di Manakah Titik Pertemuan Yang Paling Adil Untuk Dua Rakan?",
+          "hook": "Jika rumah Amir di barat bandar dan rumah Mei Ling di timur bandar, di manakah lokasi paling adil tepat di tengah-tengah untuk mereka berjumpa? Konsep titik tengah pada satah Cartes menjawab soalan ini dengan tepat.",
+          "objectives": [
+            "Menerangkan maksud titik tengah antara dua titik pada satah Cartes.",
+            "Menerbitkan dan menggunakan rumus titik tengah M((x1 + x2)/2, (y1 + y2)/2).",
+            "Menentukan koordinat satu hujung tembereng garis apabila titik tengah diberi."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas tujuh perpuluhan dua mengenai Titik Tengah dalam Sistem Koordinat Cartes. Hari ini kita belajar maksud titik tengah sebagai pembahagi dua sama panjang serta cara mengira koordinat titik tengah dan juga titik hujung apabila titik tengah diketahui."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Rumus Titik Tengah & Mencari Titik Hujung",
+          "diagramType": "m2-coord-midpoint",
+          "diagramCaption": "Rajah 7.2: Titik tengah M membahagi tembereng garis PQ kepada dua bahagian sama panjang (PM = MQ) dengan mengambil purata koordinat x dan purata koordinat y.",
+          "formulaBox": "M = ((x1 + x2)/2 , (y1 + y2)/2)   |   Cari Q: x2 = 2(xM) - x1 , y2 = 2(yM) - y1",
+          "diagramSpoken": "Perhatikan rajah pada kad dua. Titik em terletak tepat di tengah antara pi dan kiu supaya panjang pi em sama dengan em kiu. Untuk mendapatkan koordinat em, kita hanya perlu menambah eks satu dengan eks dua lalu bahagi dua, dan menambah wai satu dengan wai dua lalu bahagi dua.",
+          "conceptsSpoken": "Kad tiga merumuskan empat fakta penting titik tengah. Pertama, titik tengah membahagi garis kepada dua bahagian sama panjang. Kedua, rumusnya ialah purata bagi koordinat eks dan purata koordinat wai. Ketiga, pastikan operasi tambah digunakan, bukan tolak. Keempat, rumus boleh disongsangkan untuk mencari satu hujung yang hilang.",
+          "concepts": [
+            {
+              "term": "Maksud Titik Tengah",
+              "desc": "Titik M yang terletak di atas tembereng garis PQ dengan keadaan jarak PM adalah sama dengan jarak MQ."
+            },
+            {
+              "term": "Rumus Titik Tengah",
+              "desc": "M = ((x1 + x2)/2, (y1 + y2)/2); iaitu nilai purata bagi koordinat-x dan koordinat-y kedua-dua hujung."
+            },
+            {
+              "term": "Perbezaan dengan Rumus Jarak",
+              "desc": "Titik tengah MENAMBAH koordinat dan membahagi dengan 2, manakala jarak MENOLAK koordinat."
+            },
+            {
+              "term": "Mencari Titik Hujung (Songsangan)",
+              "desc": "Jika M(xM, yM) dan P(x1, y1) diberi, maka koordinat hujung Q ialah (2xM - x1, 2yM - y1)."
+            }
+          ],
+          "spokenText": "Berhati hati supaya tidak tertukar antara operasi tolak untuk rumus jarak dengan operasi tambah untuk rumus titik tengah. Mengambil purata dua koordinat sentiasa bermaksud tambah dan bahagi dua."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Mencari Titik Tengah & Koordinat Hujung",
+          "examples": [
+            {
+              "title": "Contoh 1: Koordinat Tiang Lampu di Tengah-tengah Dua Pondok",
+              "problem": "Sebatang tiang lampu dipasang tepat di tengah-tengah antara pondok A(-4, 7) dan pondok B(6, -3). Tentukan koordinat tiang lampu tersebut.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung purata koordinat-x",
+                  "math": "xM = (-4 + 6) / 2 = 2 / 2 = 1",
+                  "note": "Tambah kedua-dua nilai x termasuk tanda negatif."
+                },
+                {
+                  "label": "Langkah 2 — Hitung purata koordinat-y",
+                  "math": "yM = (7 + (-3)) / 2 = 4 / 2 = 2",
+                  "note": "7 + (-3) bersamaan dengan 7 - 3 = 4."
+                }
+              ],
+              "answer": "Koordinat tiang lampu ialah (1, 2).",
+              "spokenText": "Pada kad empat, kita tentukan koordinat tiang lampu di tengah antara pondok ei negatif empat koma tujuh dan pondok bi enam koma negatif tiga. Tambah negatif empat dengan enam memberi dua, lalu bahagi dua mendapat satu. Bagi wai, tujuh tambah negatif tiga ialah empat, bahagi dua mendapat dua. Jawapannya satu koma dua."
+            },
+            {
+              "title": "Contoh 2: Mencari Koordinat Q Apabila Titik Tengah M Diberi",
+              "problem": "Titik M(3, -1) ialah titik tengah bagi tembereng garis PQ. Jika koordinat P ialah (-1, 5), cari koordinat titik Q.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bentukkan persamaan untuk xQ",
+                  "math": "(-1 + xQ) / 2 = 3  ->  -1 + xQ = 6  ->  xQ = 7",
+                  "note": "Darab kedua-dua belah dengan 2 dahulu."
+                },
+                {
+                  "label": "Langkah 2 — Bentukkan persamaan untuk yQ",
+                  "math": "(5 + yQ) / 2 = -1  ->  5 + yQ = -2  ->  yQ = -7",
+                  "note": "Semak semula: purata (-1, 5) dan (7, -7) ialah (3, -1)."
+                }
+              ],
+              "answer": "Koordinat titik Q ialah (7, -7).",
+              "spokenText": "Kad lima menerangkan cara mencari titik hujung kiu apabila titik tengah em tiga koma negatif satu dan hujung pi negatif satu koma lima diberi. Gantikan nilai ke dalam rumus titik tengah, darab silang dua dengan tiga mendapat enam, maka eks kiu ialah tujuh. Lakukan langkah sama untuk wai dan kamu mendapat negatif tujuh."
+            }
+          ],
+          "spokenText": "Semak jawapan kamu dalam zon tiga dengan menggantikan semula titik hujung yang diperoleh ke dalam rumus purata. Jika purata itu menghasilkan koordinat titik tengah asal, pengiraan kamu pasti betul."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 7.2 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Apakah koordinat titik tengah bagi garis yang menyambungkan titik J(2, -5) dan titik K(8, 1)?",
+              "options": [
+                "(5, -2)",
+                "(3, -3)",
+                "(6, -4)",
+                "(10, -4)"
+              ],
+              "answer": 0,
+              "explanation": "Titik tengah = ((2 + 8)/2, (-5 + 1)/2) = (10/2, -4/2) = (5, -2).",
+              "spokenText": "Soalan pertama pada kad enam meminta koordinat titik tengah bagi titik jei dua koma negatif lima dan titik kei lapan koma satu. Tambah dua dengan lapan dan bahagi dua untuk koordinat eks, kemudian tambah negatif lima dengan satu dan bahagi dua untuk koordinat wai."
+            },
+            {
+              "q": "Diberi M(4, 3) ialah titik tengah bagi garisan AB. Jika koordinat A ialah (1, 7), apakah koordinat B?",
+              "options": [
+                "(2.5, 5)",
+                "(5, 10)",
+                "(7, -1)",
+                "(3, -4)"
+              ],
+              "answer": 2,
+              "explanation": "xB = 2(4) - 1 = 7 dan yB = 2(3) - 7 = -1, maka koordinat B ialah (7, -1).",
+              "spokenText": "Pada kad tujuh, titik tengah em empat koma tiga dan satu hujung ei satu koma tujuh telah diberi. Gunakan hubungan dua kali koordinat titik tengah tolak koordinat titik ei untuk mendapatkan koordinat titik bi dengan pantas."
+            }
+          ],
+          "spokenText": "Cuba kedua dua soalan dalam zon empat ini untuk mengukuhkan kemahiran mengira titik tengah dan menyongsangkan rumusnya."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 7.2 & Sambung ke Aplikasi Koordinat",
+          "takeaways": [
+            "Titik tengah M((x1 + x2)/2, (y1 + y2)/2) membahagi tembereng garis kepada dua bahagian sama panjang.",
+            "Gunakan operasi tambah (purata), bukan tolak, apabila mencari titik tengah.",
+            "Untuk mencari hujung yang hilang, darab koordinat titik tengah dengan 2 lalu tolak koordinat hujung yang diketahui."
+          ],
+          "examReminder": "Dalam soalan mencari titik hujung, ramai pelajar tersilap dengan mencari titik tengah antara M dan P. Ingat: M berada di tengah, bukan di hujung!",
+          "nextLessonId": "m2-7-3",
+          "nextLessonLabel": "Sambung Kelas 7.3: Aplikasi Sistem Koordinat Cartes",
+          "spokenText": "Bagus sekali! Kamu kini mahir menentukan titik tengah serta titik hujung dalam subtopik tujuh perpuluhan dua. Dalam kelas tujuh perpuluhan tiga nanti, kita akan menggabungkan jarak dan titik tengah untuk menyelesaikan masalah poligon pada satah Cartes."
+        }
+      }
+    },
+    {
+      "id": "m2-7-3",
+      "code": "7.3",
+      "title": "Aplikasi Sistem Koordinat Cartes",
+      "shortTitle": "Aplikasi Koordinat Cartes",
+      "pages": "Subtopik 7.3",
+      "sp": "SP 7.3.1",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Menentukan Bucu Keempat Segi Empat Selari & Luas Poligon?",
+          "hook": "Dalam reka bentuk grafik, seni bina dan pengaturcaraan permainan, bentuk poligon ditakrifkan oleh bucu koordinat. Dengan menggabungkan rumus jarak dan titik tengah, kita boleh membuktikan sifat bentuk dan mencari luas poligon.",
+          "objectives": [
+            "Menggunakan sifat pepenjuru bersilang pada titik tengah sama untuk mencari bucu segi empat selari.",
+            "Menentukan perimeter dan luas segi tiga atau segi empat pada satah Cartes.",
+            "Menyelesaikan masalah KBAT yang melibatkan sistem koordinat Cartes."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Bab Tujuh iaitu subtopik tujuh perpuluhan tiga tentang Aplikasi Sistem Koordinat Cartes. Hari ini kita menggabungkan rumus jarak dan rumus titik tengah untuk menyelesaikan masalah bucu poligon, perimeter serta luas pada satah Cartes."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Strategi Poligon, Pepenjuru & Luas pada Satah Cartes",
+          "diagramType": "m2-coord-system",
+          "diagramCaption": "Rajah 7.3: Dalam segi empat selari PQRS, kedua-dua pepenjuru PR dan QS saling membahagi dua sama pada titik tengah M yang sama.",
+          "formulaBox": "Segi empat selari PQRS: Titik tengah PR = Titik tengah QS   |   Luas Δ = 1/2 × tapak × tinggi",
+          "diagramSpoken": "Perhatikan rajah pada kad dua. Bagi sebarang segi empat selari pi kiu ar es, pepenjuru pi ar dan pepenjuru kiu es sentiasa bersilang pada titik tengah em yang sama. Sifat geometri ini membolehkan kita mencari bucu keempat dengan mudah apabila tiga bucu lain diketahui.",
+          "conceptsSpoken": "Kad tiga menyusun empat strategi penyelesaian masalah Cartes. Pertama, pepenjuru segi empat selari berkongsi titik tengah yang sama. Kedua, perimeter diperoleh dengan menjumlahkan panjang semua sisi. Ketiga, luas segi tiga ialah setengah darab tapak darab tinggi serenjang. Keempat, sentiasa semak skala paksi eks dan wai.",
+          "concepts": [
+            {
+              "term": "Sifat Pepenjuru Segi Empat Selari",
+              "desc": "Pepenjuru PR dan QS bertemu pada titik tengah M yang sama; guna titik tengah ini untuk mencari bucu keempat."
+            },
+            {
+              "term": "Pengelasan Segi Tiga & Perimeter",
+              "desc": "Guna rumus jarak pada ketiga-tiga sisi untuk menentukan segi tiga sama kaki, sama sisi atau jumlah perimeter."
+            },
+            {
+              "term": "Luas pada Satah Cartes",
+              "desc": "Kenal pasti tapak mengufuk/mencancang dan tinggi serenjang untuk mengira luas segi tiga (1/2 × tapak × tinggi)."
+            },
+            {
+              "term": "Lakaran Satah Cartes Sebagai Panduan",
+              "desc": "Sentiasa lakar titik mengikut kedudukan sukuan agar urutan bucu (P-Q-R-S) dan tinggi tegak mudah dilihat."
+            }
+          ],
+          "spokenText": "Lakaran ringkas di atas kertas amat membantu dalam zon dua sebelum mula mengira. Dengan melakar kedudukan titik, kamu dapat melihat sisi mana yang mengufuk atau mencancang serta urutan pepenjuru yang betul."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Bucu Segi Empat Selari & Luas Segi Tiga",
+          "examples": [
+            {
+              "title": "Contoh 1: Bucu Keempat Segi Empat Selari PQRS",
+              "problem": "PQRS ialah sebuah segi empat selari mengikut turutan bucu dengan P(1, 2), Q(5, 2) dan R(7, 6). Cari koordinat bucu S.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari titik tengah pepenjuru PR",
+                  "math": "M = ((1 + 7)/2, (2 + 6)/2) = (8/2, 8/2) = (4, 4)",
+                  "note": "P dan R ialah bucu bertentangan yang membentuk pepenjuru."
+                },
+                {
+                  "label": "Langkah 2 — Guna M yang sama bagi pepenjuru QS",
+                  "math": "(5 + xS)/2 = 4 -> xS = 3   |   (2 + yS)/2 = 4 -> yS = 6",
+                  "note": "Titik tengah PR bersamaan dengan titik tengah QS."
+                }
+              ],
+              "answer": "Koordinat bucu S ialah (3, 6).",
+              "spokenText": "Pada kad empat, kita cari bucu es bagi segi empat selari pi kiu ar es. Pertama, cari titik tengah pepenjuru pi ar iaitu purata satu koma dua dan tujuh koma enam, menghasilkan empat koma empat. Oleh sebab pepenjuru kiu es berkongsi titik tengah yang sama, selesaikan persamaan dan kita memperoleh koordinat es iaitu tiga koma enam."
+            },
+            {
+              "title": "Contoh 2: Perimeter dan Luas Segi Tiga Bersudut Tegak",
+              "problem": "Sebuah segi tiga mempunyai bucu A(1, 1), B(7, 1) dan C(1, 9). Hitung perimeter dan luas segi tiga ABC.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari panjang sisi mengufuk dan mencancang",
+                  "math": "Tapak AB = |7 - 1| = 6 unit   |   Tinggi AC = |9 - 1| = 8 unit",
+                  "note": "AB mengufuk (y = 1) dan AC mencancang (x = 1), maka sudut A = 90°."
+                },
+                {
+                  "label": "Langkah 2 — Cari hipotenus BC",
+                  "math": "BC = √[(7 - 1)² + (1 - 9)²] = √(36 + 64) = √100 = 10 unit",
+                  "note": "Ketiga-tiga sisi ialah 6, 8 dan 10 unit."
+                },
+                {
+                  "label": "Langkah 3 — Hitung perimeter dan luas",
+                  "math": "Perimeter = 6 + 8 + 10 = 24 unit   |   Luas = 1/2 × 6 × 8 = 24 unit²",
+                  "note": "Luas menggunakan tapak AB dan tinggi serenjang AC."
+                }
+              ],
+              "answer": "Perimeter = 24 unit, Luas = 24 unit².",
+              "spokenText": "Kad lima menunjukkan pengiraan perimeter dan luas segi tiga ei bi si. Sisi ei bi ialah garis mengufuk sepanjang enam unit dan sisi ei si ialah garis mencancang sepanjang lapan unit. Menggunakan rumus jarak, hipotenus bi si ialah sepuluh unit. Jumlah perimeter ialah dua puluh empat unit dan luasnya juga dua puluh empat unit persegi."
+            }
+          ],
+          "spokenText": "Perhatikan bagaimana kedua dua contoh dalam zon tiga menggabungkan konsep jarak, titik tengah dan sifat poligon. Sentiasa pastikan urutan bucu segi empat selari dibaca mengikut pusingan jam atau lawan jam."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 7.3 & KBAT",
+          "checks": [
+            {
+              "q": "Sebuah segi empat selari ABCD mengikut turutan bucu mempunyai A(0, 1), B(4, 1) dan C(6, 5). Apakah koordinat bucu D?",
+              "options": [
+                "(2, 4)",
+                "(3, 5)",
+                "(2, 5)",
+                "(4, 5)"
+              ],
+              "answer": 2,
+              "explanation": "Titik tengah AC = ((0+6)/2, (1+5)/2) = (3, 3). Bagi BD: xD = 2(3) - 4 = 2 dan yD = 2(3) - 1 = 5, maka D(2, 5).",
+              "spokenText": "Soalan pertama pada kad enam menguji sifat pepenjuru segi empat selari ei bi si di. Cari dahulu titik tengah pepenjuru ei si, kemudian gunakan titik tengah yang sama untuk mencari koordinat bucu di yang bertentangan dengan bucu bi."
+            },
+            {
+              "q": "Titik P(2, 1), Q(6, 1) dan R(4, 5) membentuk segi tiga PQR. Berapakah luas segi tiga PQR?",
+              "options": [
+                "6 unit²",
+                "8 unit²",
+                "12 unit²",
+                "16 unit²"
+              ],
+              "answer": 1,
+              "explanation": "Tapak PQ = 6 - 2 = 4 unit (pada y = 1). Tinggi serenjang dari y = 1 ke y = 5 ialah 4 unit. Luas = 1/2 × 4 × 4 = 8 unit².",
+              "spokenText": "Pada kad tujuh, tentukan luas segi tiga pi kiu ar. Perhatikan bahawa titik pi dan kiu berkongsi nilai wai yang sama iaitu satu, jadi tapak pi kiu mudah dikira. Tinggi serenjang pula diukur dari garis tapak ke koordinat wai bagi titik ar."
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan kei bat dalam zon empat ini untuk melengkapkan penguasaan Bab Tujuh Koordinat."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 7! Sedia Menguji Diri",
+          "takeaways": [
+            "Pepenjuru segi empat selari bersilang pada titik tengah yang sama.",
+            "Gabungan rumus jarak dan titik tengah membolehkan pengiraan perimeter, luas dan bucu poligon.",
+            "Tahniah, anda telah menamatkan keseluruhan Bab 7 Koordinat (7.1 hingga 7.3)!"
+          ],
+          "examReminder": "Dalam soalan poligon pada satah Cartes, sentiasa lakar rajah ringkas mengikut turutan bucu supaya tidak tersilap memilih pasangan pepenjuru.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Teruskan Latihan Kad Imbas Bab 7 Koordinat",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua tiga subtopik dalam Bab Tujuh Koordinat. Teruskan mengukuhkan kepantasan mengira jarak, titik tengah dan luas poligon melalui latihan kad imbas interaktif."
+        }
+      }
+    }
+  ]
+}

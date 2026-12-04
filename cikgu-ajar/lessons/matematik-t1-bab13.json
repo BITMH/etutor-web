@@ -1,0 +1,306 @@
+{
+  "chapterId": "matematik-t1-bab13",
+  "form": 1,
+  "subject": "Matematik",
+  "subjectCode": "1449",
+  "bab": 13,
+  "title": "Teorem Pythagoras",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 1",
+  "pages": "Subtopik 13.1 – 13.2",
+  "spRange": "SP 13.1.1 – 13.2.3",
+  "summary": "Kuasai hubungan hipotenus dengan dua sisi lain melalui Teorem Pythagoras serta penggunaan Akas Teorem Pythagoras untuk menentukan sudut tegak, tirus dan cakah.",
+  "practiceUrl": "../flashcard/",
+  "lessons": [
+    {
+      "id": "m1-13-1",
+      "code": "13.1",
+      "title": "Teorem Pythagoras & Panjang Sisi Segi Tiga Bersudut Tegak",
+      "shortTitle": "Teorem Pythagoras",
+      "pages": "Subtopik 13.1",
+      "sp": "SP 13.1.1 – 13.1.4",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Mengira Panjang Tangga atau Laluan Pintas Tanpa Mengukurnya?",
+          "hook": "Jika sebuah tangga sepanjang 13 m bersandar pada dinding sejauh 5 m dari tapak dinding, bolehkah kita mengira tinggi dinding yang dicapai tanpa memanjatnya? Jawapannya terletak pada Teorem Pythagoras yang terkenal!",
+          "objectives": [
+            "Mengenal pasti hipotenus sebagai sisi terpanjang yang bertentangan dengan sudut 90°.",
+            "Menyatakan hubungan c² = a² + b² bagi suatu segi tiga bersudut tegak.",
+            "Menghitung panjang sisi yang tidak diketahui bagi segi tiga bersudut tegak dan bentuk gabungan."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Satu, Bab Tiga Belas iaitu Teorem Pythagoras. Hari ini kita belajar subtopik tiga belas perpuluhan satu tentang mengenal pasti hipotenus serta menggunakan rumus si kuasa dua sama dengan ei kuasa dua tambah bi kuasa dua."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Hipotenus & Rumus Teorem Pythagoras (c² = a² + b²)",
+          "diagramType": "m1-pythagoras",
+          "diagramCaption": "Rajah 13.1: Dalam segi tiga bersudut tegak, sisi c yang bertentangan sudut 90° ialah hipotenus. Kuasa dua hipotenus menyamai hasil tambah kuasa dua dua sisi lain.",
+          "formulaBox": "c² = a² + b²   |   Cari hipotenus: c = √(a² + b²)   |   Cari sisi lain: a = √(c² - b²)",
+          "diagramSpoken": "Perhatikan segi tiga bersudut tegak pada kad dua. Sisi si yang paling panjang dan berada bertentangan dengan tanda sudut sembilan puluh darjah dinamakan hipotenus. Dua sisi yang mengapit sudut tegak ialah ei dan bi. Kuasa dua si sama dengan ei kuasa dua tambah bi kuasa dua, manakala untuk mencari sisi pendek ei kita menolak kuasa dua.",
+          "conceptsSpoken": "Kad tiga menyusun empat teras Teorem Pythagoras. Pertama, hipotenus sentiasa bertentangan dengan sudut tegak sembilan puluh darjah dan menjadi sisi terpanjang. Kedua, operasi tambah digunakan apabila mencari hipotenus. Ketiga, operasi tolak digunakan apabila mencari sisi selain hipotenus. Keempat, menghafal tigaan Pythagoras seperti tiga, empat, lima mempercepat pengiraan.",
+          "concepts": [
+            {
+              "term": "Mengenal Hipotenus (c)",
+              "desc": "Sisi yang PALING panjang dalam segi tiga bersudut tegak dan sentiasa bertentangan dengan sudut tegak 90°."
+            },
+            {
+              "term": "Mencari Hipotenus: Tambah Kuasa Dua",
+              "desc": "Apabila dua sisi tegak a dan b diberi, gunakan c² = a² + b², kemudian cari punca kuasa dua c = √(a² + b²)."
+            },
+            {
+              "term": "Mencari Sisi Pendek: Tolak Kuasa Dua",
+              "desc": "Apabila hipotenus c dan satu sisi lain diberi, tolakkan: a² = c² - b² (sentiasa kuasa dua sisi terpanjang tolak sisi pendek)."
+            },
+            {
+              "term": "Tigaan Pythagoras Lazim",
+              "desc": "Pasangan integer seperti (3, 4, 5), (5, 12, 13), (8, 15, 17), (7, 24, 25) dan gandaannya seperti (6, 8, 10) atau (9, 12, 15)."
+            }
+          ],
+          "spokenText": "Pastikan kamu mengenal pasti kedudukan sudut tegak sembilan puluh darjah terlebih dahulu sebelum melabel sisi si pada zon dua. Jika keliru antara tambah dan tolak, ingat bahawa hipotenus sentiasa paling panjang, jadi mencarinya guna tambah manakala mencari sisi lain guna tolak."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Mencari Hipotenus & Sisi Tegak Masalah Harian",
+          "examples": [
+            {
+              "title": "Contoh 1: Jarak Terpendek dari Pagar Sekolah ke Kantin",
+              "problem": "Seorang pelajar berjalan 8 m ke timur dari pintu pagar sekolah dan kemudian 15 m ke utara menuju ke kantin. Hitung jarak terpendek (garis lurus) dari pintu pagar ke kantin.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kenal pasti sisi bersudut tegak dan hipotenus",
+                  "math": "Arah timur dan utara membentuk sudut 90°, maka a = 8 m, b = 15 m, jarak terpendek = c",
+                  "note": "Garis lurus terus ke kantin ialah sisi bertentangan sudut 90°."
+                },
+                {
+                  "label": "Langkah 2 — Guna rumus c² = a² + b² dan ambil punca kuasa dua",
+                  "math": "c² = 8² + 15² = 64 + 225 = 289   ->   c = √289 = 17 m",
+                  "note": "Semak: 17 > 15 dan (8, 15, 17) ialah tigaan Pythagoras."
+                }
+              ],
+              "answer": "Jarak terpendek dari pintu pagar ke kantin ialah 17 m.",
+              "spokenText": "Pada kad empat, kita cari jarak terpendek dari pagar ke kantin. Arah timur lapan meter dan utara lima belas meter membentuk sudut tegak, menjadikan garis terus sebagai hipotenus si. Enam puluh empat tambah dua ratus dua puluh lima memberi dua ratus lapan puluh sembilan, dan punca kuasa duanya ialah tujuh belas meter."
+            },
+            {
+              "title": "Contoh 2: Tangga Bersandar pada Dinding Tegak",
+              "problem": "Sebatang tangga sepanjang 13 m disandarkan pada dinding tegak. Jika kaki tangga berada 5 m dari dinding di atas tanah mengufuk, berapakah tinggi hujung atas tangga dari paras tanah?",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kenal pasti hipotenus ialah panjang tangga",
+                  "math": "c = 13 m (hipotenus)   |   b = 5 m   |   tinggi = a",
+                  "note": "Tangga condong bertentangan dengan sudut 90° antara dinding dan tanah."
+                },
+                {
+                  "label": "Langkah 2 — Tolak kuasa dua untuk mencari sisi tegak a",
+                  "math": "a² = 13² - 5² = 169 - 25 = 144   ->   a = √144 = 12 m",
+                  "note": "Jangan lupa mengambil punca kuasa dua pada langkah akhir."
+                }
+              ],
+              "answer": "Tinggi hujung atas tangga dari paras tanah ialah 12 m.",
+              "spokenText": "Kad lima membimbing contoh kedua tentang tangga sepanjang tiga belas meter yang bersandar pada dinding. Di sini panjang tangga ialah hipotenus si, manakala jarak lima meter di tanah ialah bi. Untuk mencari tinggi dinding ei, tolak lima kuasa dua daripada tiga belas kuasa dua iaitu seratus enam puluh sembilan tolak dua puluh lima menjadi seratus empat puluh empat. Punca kuasa duanya ialah dua belas meter."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh pada zon tiga. Kesalahan paling biasa murid ialah berhenti pada jawapan kuasa dua tanpa menekan punca kuasa dua di langkah terakhir, jadi sentiasa semak kemunasabahan unit panjang jawapan."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 13.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Dalam segi tiga bersudut tegak PQR dengan sudut tegak di Q, panjang PQ = 9 cm dan QR = 12 cm. Hitung panjang hipotenus PR.",
+              "options": [
+                "15 cm",
+                "18 cm",
+                "21 cm",
+                "225 cm"
+              ],
+              "answer": 0,
+              "explanation": "PR ialah hipotenus bertentangan sudut tegak di Q: PR² = 9² + 12² = 81 + 144 = 225, maka PR = √225 = 15 cm.",
+              "spokenText": "Soalan pertama pada kad enam menguji pengiraan hipotenus pi ar apabila sudut tegak berada di kiu. Diberi sisi pi kiu sembilan sentimeter dan kiu ar dua belas sentimeter. Tambah sembilan kuasa dua dengan dua belas kuasa dua, kemudian ingat untuk mengambil punca kuasa dua hasilnya."
+            },
+            {
+              "q": "Sebuah skrin televisyen segi empat tepat mempunyai lebar 24 inci dan panjang pepenjuru 26 inci. Berapakah tinggi skrin itu?",
+              "options": [
+                "8 inci",
+                "10 inci",
+                "12 inci",
+                "14 inci"
+              ],
+              "answer": 1,
+              "explanation": "Pepenjuru 26 inci ialah hipotenus. Tinggi² = 26² - 24² = 676 - 576 = 100, maka tinggi skrin = √100 = 10 inci.",
+              "spokenText": "Pada kad tujuh, pepenjuru skrin televisyen sepanjang dua puluh enam inci bertindak sebagai hipotenus, manakala lebar dua puluh empat inci ialah satu lagi sisi tegak. Gunakan operasi tolak kuasa dua antara dua puluh enam kuasa dua dengan dua puluh empat kuasa dua untuk mencari tinggi skrin."
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan dalam zon empat ini untuk memastikan kamu mahir mengenal pasti hipotenus dan mengira sisi tidak diketahui sebelum meneroka Akas Teorem Pythagoras."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 13.1 & Sambung Ke Akas Teorem Pythagoras",
+          "takeaways": [
+            "Hipotenus c ialah sisi terpanjang dan bertentangan sudut 90° dalam segi tiga bersudut tegak.",
+            "Gunakan c² = a² + b² untuk mencari hipotenus dan a² = c² - b² untuk mencari sisi pendek.",
+            "Hafal tigaan asas (3, 4, 5), (5, 12, 13) dan (8, 15, 17) berserta gandaannya untuk semakan pantas."
+          ],
+          "examReminder": "Sentiasa ambil punca kuasa dua (√) pada langkah akhir pengiraan Teorem Pythagoras; jawapan panjang tidak boleh kekal sebagai c²!",
+          "nextLessonId": "m1-13-2",
+          "nextLessonLabel": "Sambung Kelas 13.2: Akas Teorem Pythagoras & Pengelasan Segi Tiga",
+          "spokenText": "Syabas! Kamu telah menguasai subtopik tiga belas perpuluhan satu tentang Teorem Pythagoras. Dalam kelas terakhir Tingkatan Satu iaitu tiga belas perpuluhan dua selepas ini, kita akan belajar Akas Teorem Pythagoras untuk menguji sama ada suatu segi tiga bersudut tegak, tirus atau cakah."
+        }
+      }
+    },
+    {
+      "id": "m1-13-2",
+      "code": "13.2",
+      "title": "Akas Teorem Pythagoras & Pengelasan Segi Tiga",
+      "shortTitle": "Akas Teorem Pythagoras",
+      "pages": "Subtopik 13.2",
+      "sp": "SP 13.2.1 – 13.2.3",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Tukang Kayu Mengesahkan Bucu Bingkai Tepat 90° Tanpa Jangka Sudut?",
+          "hook": "Apabila membina dinding atau bingkai pintu, tukang kayu mengukur sisi 60 cm, 80 cm dan pepenjuru 100 cm. Tanpa protraktor pun mereka yakin bucu itu tepat 90°! Itulah kuasa Akas Teorem Pythagoras.",
+          "objectives": [
+            "Menentukan sama ada suatu segi tiga ialah segi tiga bersudut tegak menggunakan Akas Teorem Pythagoras.",
+            "Mengelaskan segi tiga kepada bersudut tegak, tirus atau cakah berdasarkan perbandingan c² dengan a² + b².",
+            "Menyelesaikan masalah kehidupan sebenar melibatkan Akas Teorem Pythagoras."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Matematik Tingkatan Satu iaitu subtopik tiga belas perpuluhan dua tentang Akas Teorem Pythagoras. Hari ini kita belajar cara menentukan sama ada tiga ukuran sisi membentuk sudut tegak, sudut tirus ataupun sudut cakah tanpa menggunakan protraktor."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Membandingkan c² dengan a² + b² (Sisi Terpanjang = c)",
+          "diagramType": "m1-pythagoras-converse",
+          "diagramCaption": "Rajah 13.2: Pilih sisi terpanjang sebagai c. Jika c² = a² + b² (sudut tegak 90°); jika c² < a² + b² (sudut tirus); jika c² > a² + b² (sudut cakah).",
+          "formulaBox": "c² = a² + b² -> Tegak (90°)   |   c² < a² + b² -> Tirus (< 90°)   |   c² > a² + b² -> Cakah (> 90°)",
+          "diagramSpoken": "Perhatikan tiga kotak pengelasan pada kad dua dengan si sentiasa merujuk kepada sisi yang paling panjang. Kotak hijau menunjukkan apabila si kuasa dua sama dengan ei kuasa dua tambah bi kuasa dua, ia membentuk sudut tegak. Kotak biru menunjukkan si kuasa dua lebih kecil daripada jumlah itu memberi sudut tirus, manakala kotak merah apabila lebih besar memberi sudut cakah.",
+          "conceptsSpoken": "Kad tiga merumuskan empat langkah akas Teorem Pythagoras. Pertama, sentiasa pilih sisi paling panjang sebagai si walaupun susunan nombor dalam soalan bercampur. Kedua, hitung nilai si kuasa dua dan ei kuasa dua tambah bi kuasa dua secara berasingan. Ketiga, buat kesimpulan berdasarkan tanda sama dengan, kurang daripada atau lebih daripada. Keempat, teknik ini meluas diguna dalam pertukangan.",
+          "concepts": [
+            {
+              "term": "Pilih Sisi Terpanjang Sebagai c",
+              "desc": "Sentiasa kenal pasti nilai sisi terbesar sebagai c terlebih dahulu sebelum membandingkannya dengan dua sisi yang lebih pendek (a dan b)."
+            },
+            {
+              "term": "Segi Tiga Bersudut Tegak (c² = a² + b²)",
+              "desc": "Mengikut Akas Teorem Pythagoras, jika c² tepat menyamai a² + b², maka sudut bertentangan sisi c ialah 90°."
+            },
+            {
+              "term": "Segi Tiga Bersudut Tirus (c² < a² + b²)",
+              "desc": "Jika kuasa dua sisi terpanjang lebih kecil daripada hasil tambah kuasa dua dua sisi lain, semua sudutnya kurang daripada 90°."
+            },
+            {
+              "term": "Segi Tiga Bersudut Cakah (c² > a² + b²)",
+              "desc": "Jika kuasa dua sisi terpanjang lebih besar daripada hasil tambah kuasa dua dua sisi lain, sudut bertentangan c melebihi 90°."
+            }
+          ],
+          "spokenText": "Ingat kunci utama pada zon dua: jangan terus anggap nombor ketiga dalam soalan ialah si. Sentiasa susun dan pilih nombor paling besar sebagai si, kemudian bandingkan si kuasa dua dengan jumlah kuasa dua dua sisi lagi."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Pengujian Bucu Kayu & Pengelasan Tiga Jenis Segi Tiga",
+          "examples": [
+            {
+              "title": "Contoh 1: Mengesahkan Bucu Rangka Tingkap Tukang Kayu",
+              "problem": "Seorang tukang kayu mengukur sisi sebuah rangka segi tiga kayu sebagai 9 cm, 40 cm dan 41 cm. Adakah rangka itu membentuk sudut tegak?",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tetapkan sisi terpanjang sebagai c",
+                  "math": "c = 41 cm,  a = 9 cm,  b = 40 cm",
+                  "note": "41 ialah sisi paling panjang."
+                },
+                {
+                  "label": "Langkah 2 — Hitung c² dan a² + b² secara berasingan",
+                  "math": "c² = 41² = 1 681   |   a² + b² = 9² + 40² = 81 + 1 600 = 1 681",
+                  "note": "Jangan tulis '=' sebelum membandingkan kedua-dua nilai."
+                },
+                {
+                  "label": "Langkah 3 — Bandingkan kedua-dua nilai",
+                  "math": "Kerana c² = a² + b² (1 681 = 1 681), rangka membentuk segi tiga bersudut tegak.",
+                  "note": "Sudut 90° terletak bertentangan dengan sisi 41 cm."
+                }
+              ],
+              "answer": "Ya, rangka kayu itu membentuk segi tiga bersudut tegak mengikut Akas Teorem Pythagoras.",
+              "spokenText": "Pada kad empat, kita uji rangka kayu berukuran sembilan, empat puluh dan empat puluh satu sentimeter. Tetapkan empat puluh satu sebagai si, lalu kira empat puluh satu kuasa dua iaitu seribu enam ratus lapan puluh satu. Secara berasingan, sembilan kuasa dua tambah empat puluh kuasa dua ialah lapan puluh satu tambah seribu enam ratus, juga seribu enam ratus lapan puluh satu. Oleh kerana sama, rangka itu bersudut tegak."
+            },
+            {
+              "title": "Contoh 2: Mengelaskan Segi Tiga Bersudut Tirus dan Cakah",
+              "problem": "Tentukan jenis segi tiga bagi ukuran sisi (a) 7 cm, 8 cm, 10 cm dan (b) 5 cm, 7 cm, 9 cm.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Uji kes (a): 7 cm, 8 cm, 10 cm (c = 10)",
+                  "math": "c² = 10² = 100   |   a² + b² = 7² + 8² = 49 + 64 = 113   ->   100 < 113 (c² < a² + b²)",
+                  "note": "Kerana c² lebih kecil, segi tiga ialah bersudut tirus."
+                },
+                {
+                  "label": "Langkah 2 — Uji kes (b): 5 cm, 7 cm, 9 cm (c = 9)",
+                  "math": "c² = 9² = 81   |   a² + b² = 5² + 7² = 25 + 49 = 74   ->   81 > 74 (c² > a² + b²)",
+                  "note": "Kerana c² lebih besar, segi tiga ialah bersudut cakah."
+                }
+              ],
+              "answer": "(a) Segi tiga bersudut tirus; (b) Segi tiga bersudut cakah.",
+              "spokenText": "Kad lima menunjukkan cara mengelaskan dua lagi segi tiga. Bagi ukuran tujuh, lapan dan sepuluh, sepuluh kuasa dua ialah seratus manakala tujuh kuasa dua tambah lapan kuasa dua ialah seratus tiga belas. Kerana seratus lebih kecil, ia bersudut tirus. Bagi lima, tujuh dan sembilan pula, lapan puluh satu lebih besar daripada tujuh puluh empat, maka ia bersudut cakah."
+            }
+          ],
+          "spokenText": "Lihat cara penulisan pada zon tiga: sentiasa hitung si kuasa dua di bahagian kiri dan ei kuasa dua tambah bi kuasa dua di bahagian kanan secara terpisah sebelum membuat kesimpulan tanda sama, kurang atau lebih."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 13.2 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Antara ukuran tiga sisi berikut, yang manakah membentuk sebuah segi tiga bersudut tegak?",
+              "options": [
+                "6 cm, 7 cm, 9 cm",
+                "7 cm, 24 cm, 25 cm",
+                "8 cm, 10 cm, 13 cm",
+                "5 cm, 6 cm, 8 cm"
+              ],
+              "answer": 1,
+              "explanation": "Bagi 7, 24, 25: c² = 25² = 625, dan a² + b² = 7² + 24² = 49 + 576 = 625. Kerana c² = a² + b², ia membentuk segi tiga bersudut tegak.",
+              "spokenText": "Soalan pertama pada kad enam meminta kamu mengenal pasti ukuran sisi yang membentuk segi tiga bersudut tegak. Uji setiap pilihan dengan mengira kuasa dua sisi terpanjang dan membandingkannya dengan hasil tambah kuasa dua dua sisi lebih pendek."
+            },
+            {
+              "q": "Sebuah segi tiga mempunyai sisi berukuran 6 cm, 9 cm dan 12 cm. Apakah jenis segi tiga ini?",
+              "options": [
+                "Segi tiga bersudut tirus",
+                "Segi tiga bersudut tegak",
+                "Segi tiga bersudut cakah",
+                "Segi tiga sama sisi"
+              ],
+              "answer": 2,
+              "explanation": "Sisi terpanjang c = 12 cm: c² = 12² = 144, manakala a² + b² = 6² + 9² = 36 + 81 = 117. Kerana 144 > 117 (c² > a² + b²), ia ialah segi tiga bersudut cakah.",
+              "spokenText": "Pada kad tujuh, kelaskan segi tiga dengan panjang sisi enam, sembilan dan dua belas sentimeter. Hitung dua belas kuasa dua iaitu seratus empat puluh empat, kemudian bandingkan dengan hasil tambah enam kuasa dua dan sembilan kuasa dua untuk menentukan jenis sudutnya."
+            }
+          ],
+          "spokenText": "Jawab dua soalan terakhir ini di zon empat dengan teliti untuk menguji penguasaan Akas Teorem Pythagoras sebelum melengkapkan keseluruhan sukatan Matematik Tingkatan Satu!"
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 13 & Lengkap Silibus Matematik Tingkatan 1!",
+          "takeaways": [
+            "Sentiasa tetapkan sisi paling panjang sebagai c sebelum menguji Akas Teorem Pythagoras.",
+            "c² = a² + b² (bersudut tegak), c² < a² + b² (bersudut tirus), dan c² > a² + b² (bersudut cakah).",
+            "Tahniah, anda telah menguasai Bab 13 serta melengkapkan Bab 10 hingga Bab 13 Matematik Tingkatan 1!"
+          ],
+          "examReminder": "Dalam pembuktian Akas Teorem Pythagoras, tunjukkan pengiraan c² dan a² + b² secara berasingan dahulu sebelum menyatakan kesimpulan.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Teroka Kad Imbas Pantas (Flashcard Matematik KSSM)",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan Bab Tiga Belas Teorem Pythagoras dan melengkapkan kesemua empat bab akhir Matematik Tingkatan Satu. Teruskan menguji kecekapan kamu melalui kad imbas pantas untuk mengekalkan kecemerlangan!"
+        }
+      }
+    }
+  ]
+}

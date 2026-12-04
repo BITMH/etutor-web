@@ -1,0 +1,301 @@
+{
+  "chapterId": "matematik-t2-bab10",
+  "form": 2,
+  "subject": "Matematik",
+  "subjectCode": "1449",
+  "bab": 10,
+  "title": "Kecerunan Garis Lurus",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 2",
+  "pages": "Subtopik 10.1",
+  "spRange": "SP 10.1.1 – 10.1.5",
+  "summary": "Memahami nisbah jarak mencancang kepada jarak mengufuk, mengira kecerunan menggunakan koordinat dan pintasan, serta menyelesaikan masalah garis lurus.",
+  "practiceUrl": "../flashcard/",
+  "lessons": [
+    {
+      "id": "m2-10-1",
+      "code": "10.1A",
+      "title": "Konsep Kecerunan & Rumus m = (y₂ - y₁) / (x₂ - x₁)",
+      "shortTitle": "Konsep Kecerunan & Rumus m",
+      "pages": "Subtopik 10.1",
+      "sp": "SP 10.1.1 – 10.1.3",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengapa Jalan Bukit & Tanjakan Klinik Ada Kadar Kecuraman?",
+          "hook": "Apabila menaiki jalan berbukit ke Genting Highlands atau menolak kerusi roda di tanjakan klinik kesihatan, kecuraman laluan itu diukur dengan nisbah tinggi naik berbanding jarak mendatar. Inilah konsep kecerunan garis lurus.",
+          "objectives": [
+            "Memerihalkan kecerunan sebagai nisbah jarak mencancang kepada jarak mengufuk.",
+            "Menerbitkan dan menggunakan rumus m = (y₂ - y₁) / (x₂ - x₁) bagi dua titik.",
+            "Mengenal pasti tanda kecerunan positif, negatif, sifar dan tidak tertakrif."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Dua, Bab Sepuluh iaitu Kecerunan Garis Lurus. Hari ini kita belajar sepuluh perpuluhan satu ei mengenai konsep kecerunan sebagai nisbah jarak mencancang kepada jarak mengufuk serta rumus kecerunan em menggunakan dua titik koordinat."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Segi Tiga Kecerunan, Rumus Dua Titik & Arah Condong",
+          "diagramType": "m2-gradient-slope",
+          "diagramCaption": "Rajah 10.1A: Kecerunan m ialah nisbah perubahan menegak (y₂ - y₁) kepada perubahan mengufuk (x₂ - x₁), dengan m > 0 condong ke kanan dan m < 0 condong ke kiri.",
+          "formulaBox": "m = Jarak mencancang / Jarak mengufuk   |   m = (y₂ - y₁) / (x₂ - x₁)",
+          "diagramSpoken": "Perhatikan rajah pada kad dua yang menunjukkan segi tiga bersudut tegak di bawah garis lurus. Bahagian menegak mewakili perubahan koordinat wai dan bahagian mendatar mewakili perubahan koordinat eks. Di sebelah kanan pula ditunjukkan empat jenis arah kecerunan iaitu positif, negatif, sifar dan tidak tertakrif.",
+          "conceptsSpoken": "Kad tiga merangkumkan empat teras kecerunan. Pertama, kecerunan em ialah jarak mencancang dibahagi jarak mengufuk. Kedua, rumus dua titik membolehkan kiraan tepat tanpa melukis graf. Ketiga, garis menaik dari kiri ke kanan bertanda positif manakala yang menurun bertanda negatif. Keempat, kecuraman bergantung kepada magnitud mutlaknya.",
+          "concepts": [
+            {
+              "term": "Nisbah Kecerunan (m)",
+              "desc": "Kecerunan ialah ukuran kecuraman garis lurus: m = Jarak mencancang ÷ Jarak mengufuk."
+            },
+            {
+              "term": "Rumus Kecerunan Dua Titik",
+              "desc": "Bagi titik A(x₁, y₁) dan B(x₂, y₂), kecerunan m = (y₂ - y₁) / (x₂ - x₁) dengan x₂ ≠ x₁."
+            },
+            {
+              "term": "Tanda & Arah Garis",
+              "desc": "Condong ke kanan (menaik): m > 0; condong ke kiri (menurun): m < 0; mengufuk: m = 0; mencancang: tidak tertakrif."
+            },
+            {
+              "term": "Kecerunan Garis Lurus Adalah Malar",
+              "desc": "Mana-mana pasangan titik pada garis lurus yang sama akan sentiasa menghasilkan nilai kecerunan m yang sama."
+            }
+          ],
+          "spokenText": "Teliti rajah segi tiga kecerunan dan jadual tanda arah pada zon dua. Sentiasa pastikan susunan tolakan wai dan eks kekal konsisten pada pengangka dan penyebut supaya tanda positif atau negatif tidak tertukar."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Pengiraan Kecerunan Tanjakan & Dua Titik Koordinat",
+          "examples": [
+            {
+              "title": "Contoh 1: Kecerunan Tanjakan Kerusi Roda Klinik",
+              "problem": "Sebuah tanjakan akses di klinik komuniti mempunyai ketinggian mencancang 1.2 m dan jarak mengufuk 4.8 m. Hitung kecerunan tanjakan tersebut.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kenal pasti jarak mencancang dan mengufuk",
+                  "math": "Jarak mencancang = 1.2 m,   Jarak mengufuk = 4.8 m",
+                  "note": "Pastikan kedua-dua jarak menggunakan unit yang sama (meter)."
+                },
+                {
+                  "label": "Langkah 2 — Bahagi jarak mencancang dengan mengufuk",
+                  "math": "m = 1.2 / 4.8 = 12 / 48 = 1 / 4 = 0.25",
+                  "note": "Kecerunan tidak mempunyai unit kerana meter bahagi meter."
+                }
+              ],
+              "answer": "m = 1/4 atau 0.25.",
+              "spokenText": "Pada kad empat, kita mengira kecerunan tanjakan kerusi roda di sebuah klinik. Ketinggian mencancang ialah satu perpuluhan dua meter dan jarak mengufuk empat perpuluhan lapan meter. Bahagikan satu perpuluhan dua dengan empat perpuluhan lapan untuk mendapat satu per empat atau sifar perpuluhan dua lima tanpa unit."
+            },
+            {
+              "title": "Contoh 2: Kecerunan Garis Lurus Melalui P(-2, 5) dan Q(4, -7)",
+              "problem": "Tentukan kecerunan garis lurus yang menyambungkan titik P(-2, 5) dan Q(4, -7).",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Label koordinat titik P dan Q",
+                  "math": "(x₁, y₁) = (-2, 5),   (x₂, y₂) = (4, -7)",
+                  "note": "Berhati-hati dengan tanda negatif pada koordinat."
+                },
+                {
+                  "label": "Langkah 2 — Ganti ke dalam rumus kecerunan",
+                  "math": "m = (-7 - 5) / (4 - (-2)) = -12 / (4 + 2) = -12 / 6 = -2",
+                  "note": "Nilai m negatif menunjukkan garis condong menurun ke kanan."
+                }
+              ],
+              "answer": "Kecerunan m = -2.",
+              "spokenText": "Kad lima menunjukkan cara mencari kecerunan melalui dua titik koordinat, iaitu pi negatif dua koma lima dan kiu empat koma negatif tujuh. Gantikan ke dalam rumus wai dua tolak wai satu dibahagi eks dua tolak eks satu. Tolakan negatif tujuh dengan lima memberi negatif dua belas, dibahagi enam menghasilkan jawapan negatif dua."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh dalam zon tiga. Sama ada diberi ukuran panjang mencancang dan mengufuk atau dua titik koordinat, prinsipnya tetap sama iaitu perubahan wai dibahagikan dengan perubahan eks."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 10.1A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Suatu garis lurus melalui titik A(1, 3) dan B(5, 11). Berapakah kecerunan garis lurus AB?",
+              "options": [
+                "1/2",
+                "2",
+                "-2",
+                "4"
+              ],
+              "answer": 1,
+              "explanation": "Menggunakan rumus m = (y₂ - y₁) / (x₂ - x₁) = (11 - 3) / (5 - 1) = 8 / 4 = 2.",
+              "spokenText": "Soalan pertama pada kad enam meminta kamu mengira kecerunan garis lurus yang menyambungkan titik ei satu koma tiga dan bi lima koma sebelas. Tolak koordinat wai dan bahagikan dengan hasil tolak koordinat eks untuk memilih jawapan yang tepat."
+            },
+            {
+              "q": "Apakah ciri garis lurus yang mempunyai kecerunan bernilai negatif (m < 0)?",
+              "options": [
+                "Garis mengufuk yang selari dengan paksi-x",
+                "Garis menaik apabila bergerak dari kiri ke kanan",
+                "Garis menurun apabila bergerak dari kiri ke kanan",
+                "Garis mencancang yang selari dengan paksi-y"
+              ],
+              "answer": 2,
+              "explanation": "Apabila nilai x bertambah dari kiri ke kanan tetapi nilai y berkurang, perubahan y adalah negatif, maka garis condong menurun dari kiri ke kanan (m < 0).",
+              "spokenText": "Pada kad tujuh, fikirkan maksud geometri bagi kecerunan yang bertanda negatif. Apabila kita melihat graf dari sebelah kiri ke sebelah kanan, adakah garis tersebut mendaki ke atas, mendatar, ataupun condong menurun ke bawah?"
+            }
+          ],
+          "spokenText": "Sekarang uji kefahaman kamu dengan menjawab dua soalan dalam zon empat ini bagi mengukuhkan konsep kecerunan dan rumus dua titik."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 10.1A & Jambatan Ke Pintasan Koordinat",
+          "takeaways": [
+            "Kecerunan m = Jarak mencancang ÷ Jarak mengufuk = (y₂ - y₁) / (x₂ - x₁).",
+            "m > 0 condong ke kanan (menaik); m < 0 condong ke kiri (menurun); m = 0 mengufuk.",
+            "Jangan terbalikkan kedudukan x dan y atau mencampurkan susunan titik semasa menolak."
+          ],
+          "examReminder": "Dalam peperiksaan, tulis langkah gantian rumus dengan kurungan bagi koordinat negatif seperti 4 - (-2) supaya tidak cuai pada tanda.",
+          "nextLessonId": "m2-10-2",
+          "nextLessonLabel": "Sambung Kelas 10.1B: Pintasan-x, Pintasan-y & Masalah Kecerunan",
+          "spokenText": "Syabas! Kamu telah menguasai konsep asas kecerunan garis lurus dan pengiraan rumus em daripada dua titik koordinat dalam sepuluh perpuluhan satu ei. Dalam kelas seterusnya, kita akan mempelajari hubungan kecerunan dengan pintasan eks dan pintasan wai serta titik segaris."
+        }
+      }
+    },
+    {
+      "id": "m2-10-2",
+      "code": "10.1B",
+      "title": "Pintasan-x, Pintasan-y & Masalah Kecerunan",
+      "shortTitle": "Pintasan & Masalah Kecerunan",
+      "pages": "Subtopik 10.1",
+      "sp": "SP 10.1.3 – 10.1.5",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Mengira Kecerunan Terus Dari Pintasan Paksi?",
+          "hook": "Sering kali graf garis lurus hanya menunjukkan titik tempat garis memotong paksi-x dan paksi-y. Dengan mengetahui kedua-dua pintasan ini, kita boleh mencari kecerunan dengan pantas serta menyelesaikan masalah titik segaris dan graf gerakan.",
+          "objectives": [
+            "Menentukan pintasan-x dan pintasan-y bagi suatu garis lurus.",
+            "Mengira kecerunan menggunakan rumus m = -(pintasan-y) / (pintasan-x).",
+            "Menyelesaikan masalah melibatkan titik segaris dan nilai koordinat yang tidak diketahui."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke kelas sepuluh perpuluhan satu bi untuk Bab Sepuluh Matematik Tingkatan Dua. Hari ini kita belajar cara menentukan pintasan eks dan pintasan wai, menghitung kecerunan menggunakan kedua dua pintasan tersebut serta menyelesaikan masalah titik segaris dan koordinat tidak diketahui."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Pintasan-x, Pintasan-y & Syarat Titik Segaris",
+          "diagramType": "m2-gradient-intercepts",
+          "diagramCaption": "Rajah 10.1B: Garis lurus memotong paksi-y di (0, pintasan-y) dan paksi-x di (pintasan-x, 0), memberikan rumus m = -(pintasan-y) / (pintasan-x).",
+          "formulaBox": "m = - (pintasan-y) / (pintasan-x)   |   Segaris A, B, C: m(AB) = m(BC)",
+          "diagramSpoken": "Lihat rajah pada kad dua yang memaparkan garis lurus memotong kedua dua paksi koordinat. Titik persilangan dengan paksi menegak ialah sifar koma pintasan wai dan pada paksi mendatar ialah pintasan eks koma sifar. Di kotak kanan tercatat rumus pantas kecerunan daripada pintasan serta syarat titik segaris.",
+          "conceptsSpoken": "Kad tiga menyusun empat idea utama pelajaran ini. Pertama, pintasan eks berlaku apabila nilai wai ialah sifar. Kedua, pintasan wai berlaku apabila nilai eks ialah sifar. Ketiga, tanda negatif wajib hadir di hadapan rumus pintasan. Keempat, tiga titik dianggap segaris apabila kecerunan antara mana mana pasangan titik adalah sama.",
+          "concepts": [
+            {
+              "term": "Pintasan-x dan Pintasan-y",
+              "desc": "Pintasan-x ialah nilai x apabila garis memotong paksi-x (y = 0); pintasan-y ialah nilai y apabila garis memotong paksi-y (x = 0)."
+            },
+            {
+              "term": "Rumus Kecerunan Daripada Pintasan",
+              "desc": "m = - (pintasan-y) / (pintasan-x). Tanda negatif terhasil daripada pengiraan dua titik (0, c) dan (a, 0)."
+            },
+            {
+              "term": "Titik Segaris (Kolinear)",
+              "desc": "Tiga titik P, Q dan R terletak pada garis lurus yang sama jika dan hanya jika kecerunan PQ = kecerunan QR."
+            },
+            {
+              "term": "Mencari Koordinat Tidak Diketahui",
+              "desc": "Apabila kecerunan m dan satu titik diberi, bentuk persamaan linear daripada rumus kecerunan untuk mencari nilai pemboleh ubah."
+            }
+          ],
+          "spokenText": "Fahami perkaitan antara pintasan paksi dengan rumus kecerunan pada zon dua. Jika kamu terlupa tanda negatif di hadapan pecahan pintasan, tuliskan sahaja kedua dua pintasan dalam bentuk koordinat penuh lalu guna rumus dua titik."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Pintasan Koordinat & Masalah Titik Segaris",
+          "examples": [
+            {
+              "title": "Contoh 1: Kecerunan Daripada Pintasan-x dan Pintasan-y",
+              "problem": "Suatu garis lurus memotong paksi-x pada (6, 0) dan memotong paksi-y pada (0, -9). Hitung kecerunan garis lurus itu.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Nyatakan nilai kedua-dua pintasan",
+                  "math": "Pintasan-x = 6,   Pintasan-y = -9",
+                  "note": "Nilai pintasan mengambil kira tanda positif atau negatif pada paksi."
+                },
+                {
+                  "label": "Langkah 2 — Gunakan rumus pintasan kecerunan",
+                  "math": "m = - (pintasan-y) / (pintasan-x) = - (-9) / 6 = 9 / 6 = 3 / 2",
+                  "note": "Semakan: melalui (6, 0) ke (0, -9) garis menaik ke kanan, maka m = 1.5 > 0."
+                }
+              ],
+              "answer": "m = 3/2 atau 1.5.",
+              "spokenText": "Pada kad empat, satu garis lurus memotong paksi eks di enam koma sifar dan paksi wai di sifar koma negatif sembilan. Maka pintasan eks ialah enam dan pintasan wai ialah negatif sembilan. Gantikan ke dalam rumus negatif pintasan wai dibahagi pintasan eks, lalu negatif bertemu negatif menjadi positif sembilan per enam iaitu tiga per dua."
+            },
+            {
+              "title": "Contoh 2: Mencari Nilai k Bagi Tiga Titik Segaris",
+              "problem": "Tiga titik P(1, 2), Q(3, 8) dan R(5, k) terletak pada satu garis lurus yang sama (segaris). Cari nilai k.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung kecerunan segmen PQ",
+                  "math": "m(PQ) = (8 - 2) / (3 - 1) = 6 / 2 = 3",
+                  "note": "Semua bahagian pada garis lurus sama mempunyai kecerunan m = 3."
+                },
+                {
+                  "label": "Langkah 2 — Samakan kecerunan QR dengan m(PQ)",
+                  "math": "(k - 8) / (5 - 3) = 3  ->  (k - 8) / 2 = 3  ->  k - 8 = 6  ->  k = 14",
+                  "note": "Semak: m(PR) = (14 - 2)/(5 - 1) = 12/4 = 3 (tepat!)."
+                }
+              ],
+              "answer": "Nilai k = 14.",
+              "spokenText": "Kad lima menyelesaikan masalah tiga titik segaris pi, kiu dan ar. Mula mula kira kecerunan segmen pi kiu iaitu lapan tolak dua dibahagi tiga tolak satu yang memberi nilai tiga. Oleh sebab titik ar segaris dengan pi dan kiu, samakan kecerunan kiu ar dengan tiga lalu selesaikan persamaan untuk mendapat kei bersamaan empat belas."
+            }
+          ],
+          "spokenText": "Teliti langkah sistematik pada zon tiga. Dalam soalan mencari koordinat tidak diketahui, sentiasa semak semula jawapan akhir dengan menggantikannya ke dalam rumus kecerunan asal."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 10.1B & Aplikasi",
+          "checks": [
+            {
+              "q": "Suatu garis lurus mempunyai pintasan-x = -4 dan pintasan-y = 12. Berapakah kecerunannya?",
+              "options": [
+                "-3",
+                "-1/3",
+                "1/3",
+                "3"
+              ],
+              "answer": 3,
+              "explanation": "m = - (pintasan-y) / (pintasan-x) = - (12) / (-4) = 3.",
+              "spokenText": "Soalan pertama pada kad enam memberi nilai pintasan eks negatif empat dan pintasan wai dua belas. Berhati hati dengan dua tanda negatif apabila menggunakan rumus pintasan untuk menentukan nilai kecerunan yang betul."
+            },
+            {
+              "q": "Diberi kecerunan garis lurus yang melalui titik (2, 5) dan (6, p) ialah -2. Apakah nilai p?",
+              "options": [
+                "-3",
+                "3",
+                "-13",
+                "13"
+              ],
+              "answer": 0,
+              "explanation": "(p - 5) / (6 - 2) = -2 memberi (p - 5) / 4 = -2, maka p - 5 = -8 dan p = -8 + 5 = -3.",
+              "spokenText": "Pada kad tujuh, kita diberi nilai kecerunan iaitu negatif dua bagi garis melalui titik dua koma lima dan enam koma pi. Bentukkan persamaan kecerunan daripada dua titik tersebut, darab silang penyebut empat dengan negatif dua dan selesaikan nilai pi."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan pada zon empat sebelum menamatkan Bab Sepuluh Kecerunan Garis Lurus."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 10! Teruskan Latihan Flashcard",
+          "takeaways": [
+            "Pintasan-x terletak pada (a, 0) dan pintasan-y terletak pada (0, b).",
+            "Rumus kecerunan daripada pintasan: m = - (pintasan-y) / (pintasan-x).",
+            "Titik segaris berkongsi nilai kecerunan yang sama bagi mana-mana dua titik."
+          ],
+          "examReminder": "Jangan tertukar pintasan-x dan pintasan-y! Ingat: pintasan-y sentiasa berada di pengangka dan pintasan-x di penyebut dengan tanda negatif di hadapan.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Teruskan ke Latihan Flashcard Bab 10",
+          "spokenText": "Tahniah! Kamu telah melengkapkan kesemua pelajaran Bab Sepuluh Kecerunan Garis Lurus daripada konsep asas hingga pintasan paksi dan titik segaris. Teruskan menguji kelajuan pengiraan kamu dengan latihan kad imbas interaktif."
+        }
+      }
+    }
+  ]
+}

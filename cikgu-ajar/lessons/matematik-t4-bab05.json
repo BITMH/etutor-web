@@ -1,0 +1,462 @@
+{
+  "chapterId": "matematik-t4-bab05",
+  "form": 4,
+  "subject": "Matematik",
+  "bab": 5,
+  "title": "Rangkaian dalam Teori Graf",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 4 (m.s. 128–153)",
+  "practiceUrl": "../kssm/tingkatan-4/matematik/bab-5/",
+  "lessons": [
+    {
+      "id": "5-1a",
+      "code": "5.1A",
+      "title": "Asas Rangkaian, Graf Mudah, Gelung & Berbilang Tepi",
+      "shortTitle": "Asas Graf, Gelung & Darjah",
+      "pages": "m.s. 128–135",
+      "sp": "SP 5.1.1",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Peta Rel, Rangkaian Sosial & Vaksin Berhubung?",
+          "hook": "Pernahkah kamu lihat peta laluan LRT, rangkaian rakan media sosial atau Sistem Rangkaian Sejuk pengangkutan vaksin? Dalam matematik, semua objek diskret itu dilukis sebagai bucu yang disambungkan oleh garis tepi.",
+          "objectives": [
+            "Mengenal pasti bucu V, tepi E dan tatatanda graf G = (V, E) dalam rangkaian.",
+            "Membezakan graf mudah daripada graf yang mempunyai berbilang tepi dan gelung.",
+            "Mengira darjah bucu d(v) serta menguji syarat graf sah iaitu jumlah darjah genap (∑d(v) = 2E)."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Empat, Bab Lima. Hari ini kita pelajari lima perpuluhan satu ei mengikut buku teks muka surat seratus dua puluh lapan hingga seratus tiga puluh lima. Kamu akan kenal bucu vi, tepi ii, gelung, berbilang tepi serta teorem jumlah darjah genap."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Tatatanda G = (V, E), Berbilang Tepi, Gelung & Teorem Darjah",
+          "diagramType": "graph-basic",
+          "diagramCaption": "Rajah 5.1A: Antara bucu P dan Q terdapat berbilang tepi (2 garis), manakala di bucu Q terdapat satu gelung merah yang menyumbang 2 darjah. Jumlah darjah graf sentiasa bersamaan 2 × bilangan tepi.",
+          "formulaBox": "G = (V, E)   |   ∑d(v) = 2E   |   1 Gelung = +2 Darjah   |   Graf Sah ⇔ ∑d(v) Genap",
+          "diagramSpoken": "Perhatikan rajah pada kad dua. Antara bucu pi dan bucu kiu ada dua laluan yang dipanggil berbilang tepi. Pada bucu kiu pula ada satu gelung merah yang berpusing balik ke bucu sama, dan setiap gelung menyumbang dua darjah. Ingat rumus jumlah darjah sama dengan dua kali bilangan tepi.",
+          "conceptsSpoken": "Kad tiga merumuskan empat perkara utama. Pertama, bucu ialah titik objek manakala tepi ialah garis penghubung. Kedua, graf mudah bebas daripada gelung dan berbilang tepi. Ketiga, satu gelung bernilai dua darjah. Keempat, sesuatu jujukan darjah hanya boleh dilukis menjadi graf apabila jumlahnya bernilai genap.",
+          "concepts": [
+            { "term": "Bucu (V) & Tepi (E)", "desc": "Bucu (vertex) ialah bintik atau objek diskret seperti stesen dan individu; tepi (edge) ialah garis kaitan antara dua bucu." },
+            { "term": "Graf Mudah", "desc": "Graf yang tidak mengandungi sebarang gelung mahupun berbilang tepi; setiap pasangan bucu disambung paling banyak satu tepi." },
+            { "term": "Berbilang Tepi vs Gelung", "desc": "Berbilang tepi menghubungkan dua bucu dengan lebih daripada satu garis. Gelung berpatah balik ke satu bucu dan bernilai 2 darjah." },
+            { "term": "Syarat Jumlah Darjah Genap", "desc": "Kerana ∑d(v) = 2E, jujukan darjah berjumlah genap boleh dilukis sebagai graf, manakala jumlah ganjil tidak boleh dilukis." }
+          ]
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 3 & 6: Gelung, Darjah & Uji Jujukan",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 133–134, Contoh 3): Mengira V, E dan Darjah",
+              "problem": "Diberi V = {P, Q, R, S, T, U} dan E = {(P,Q), (P,U), (P,U), (Q,R), (Q,U), (R,S), (R,T), (S,S), (S,T), (T,U)}. Tentukan n(V), n(E), d(S) dan jumlah darjah.",
+              "steps": [
+                { "label": "Langkah 1 — Kira bucu dan tepi", "math": "n(V) = 6 bucu   |   n(E) = 10 tepi", "note": "Perhatikan (P,U) diulang 2 kali (berbilang tepi) dan (S,S) ialah gelung." },
+                { "label": "Langkah 2 — Kira darjah bucu S", "math": "d(S) = 1 [dari (R,S)] + 1 [dari (S,T)] + 2 [gelung (S,S)] = 4", "note": "Setiap gelung menyumbang 2 darjah kepada bucu asalnya." },
+                { "label": "Langkah 3 — Kira jumlah darjah graf", "math": "∑d(v) = 2 × n(E) = 2 × 10 = 20", "note": "Semak: d(P)=3, d(Q)=3, d(R)=3, d(S)=4, d(T)=3, d(U)=4 -> jumlah 20." }
+              ],
+              "answer": "n(V) = 6, n(E) = 10, d(S) = 4, jumlah darjah = 20.",
+              "spokenText": "Pada kad empat, kita kira bilangan bucu dan tepi daripada set pasangan tertib. Pasangan pi yu ditulis dua kali kerana ada berbilang tepi, manakala pasangan es es ialah satu gelung. Jadi darjah bucu es ialah satu tambah satu tambah dua bersamaan empat, dan jumlah darjah ialah dua puluh."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 134, Contoh 6): Uji Jujukan Darjah",
+              "problem": "Tentukan sama ada suatu graf boleh dilukis bagi jujukan bilangan darjah berikut: (a) 3, 2, 2, 1, 3   (b) 2, 1, 1, 3, 3, 2",
+              "steps": [
+                { "label": "Langkah 1 — Uji jujukan (a)", "math": "Jumlah darjah = 3 + 2 + 2 + 1 + 3 = 11 (GANJIL)", "note": "Kerana 11 ialah nombor ganjil, graf TIDAK boleh dilukis." },
+                { "label": "Langkah 2 — Uji jujukan (b)", "math": "Jumlah darjah = 2 + 1 + 1 + 3 + 3 + 2 = 12 (GENAP)", "note": "Kerana 12 ialah nombor genap, graf BOLEH dilukis dengan 12 ÷ 2 = 6 tepi." }
+              ],
+              "answer": "(a) Tidak boleh dilukis; (b) Boleh dilukis (E = 6 tepi).",
+              "spokenText": "Lihat kad lima untuk menguji kebolehlukisan jujukan darjah. Untuk bahagian ei, jumlahkan tiga tambah dua tambah dua tambah satu tambah tiga menjadi sebelas. Kerana sebelas ialah nombor ganjil, graf gagal dilukis. Untuk bahagian bi, jumlahnya dua belas iaitu genap, maka graf sah dilukis dengan enam tepi."
+            }
+          ]
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 5.1A Sebelum Teruskan",
+          "checks": [
+            {
+              "q": "Sebuah graf mudah mempunyai 7 bucu dan 9 tepi (Buku Teks m.s. 132–133, Contoh 2b). Berapakah jumlah bilangan darjah bagi graf tersebut?",
+              "options": [
+                "9",
+                "14",
+                "16",
+                "18"
+              ],
+              "answer": 3,
+              "explanation": "Mengikut teorem ∑d(v) = 2E, graf mudah dengan 9 tepi mempunyai jumlah darjah = 2 × 9 = 18.",
+              "spokenText": "Soalan pertama pada kad enam sangat pantas jika kamu ingat rumus asas. Graf mudah ini mempunyai tujuh bucu dan sembilan tepi. Darabkan sahaja bilangan tepi dengan dua untuk memperoleh jumlah darjah keseluruhan graf ini."
+            },
+            {
+              "q": "Antara jujukan bilangan darjah berikut, yang manakah TIDAK boleh dilukis sebagai suatu graf?",
+              "options": [
+                "2, 2, 2",
+                "3, 2, 2, 1, 3",
+                "2, 1, 1, 3, 3, 2",
+                "2, 3, 2, 3, 4"
+              ],
+              "answer": 1,
+              "explanation": "Jujukan 3 + 2 + 2 + 1 + 3 = 11 (nombor ganjil). Graf tidak boleh mempunyai jumlah darjah ganjil kerana ∑d(v) = 2E sentiasa genap.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, tambahkan setiap jujukan darjah untuk mencari mana satu yang tidak boleh dilukis. Ingat syarat mutlak teori graf, iaitu jumlah semua darjah wajib bernilai genap supaya boleh dibahagi dua menjadi bilangan tepi."
+            }
+          ]
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 5.1A & Langkah Seterusnya",
+          "takeaways": [
+            "Graf ditulis sebagai G = (V, E) dengan V ialah set bucu dan E ialah set tepi.",
+            "Setiap tepi menyumbang 2 darjah (∑d(v) = 2E), dan setiap gelung bernilai +2 darjah.",
+            "Graf hanya boleh dilukis apabila jumlah darjahnya bernilai genap."
+          ],
+          "examReminder": "Kesilapan paling kerap dalam SPM ialah mengira gelung sebagai +1 darjah. Sentiasa tambah +2 pada bucu yang mempunyai gelung!",
+          "nextLessonId": "5-1b",
+          "nextLessonLabel": "Sambung Kelas 5.1B: Graf Terarah & Berpemberat",
+          "spokenText": "Syabas, kamu telah kuasai asas bucu, tepi, gelung dan teorem jumlah darjah dalam lima perpuluhan satu ei. Sentiasa semak bahawa satu gelung memberi dua darjah dan jumlah darjah wajib genap. Seterusnya, klik ke Kelas lima perpuluhan satu bi untuk membandingkan graf terarah dengan graf berpemberat."
+        }
+      }
+    },
+    {
+      "id": "5-1b",
+      "code": "5.1B",
+      "title": "Graf Terarah, Tak Terarah & Graf Berpemberat",
+      "shortTitle": "Graf Terarah & Berpemberat",
+      "pages": "m.s. 136–139",
+      "sp": "SP 5.1.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Kenapa Jalan Sehala & Peta GPS Memerlukan Arah dan Pemberat?",
+          "hook": "Pada jalan sehala, laluan dari A ke B tidak semestinya sama dengan laluan dari B ke A. Dalam teori graf, anak panah menentukan arah aliran manakala nombor pada tepi menyatakan jarak, masa atau kos.",
+          "objectives": [
+            "Membezakan graf terarah (anak panah) dengan graf tak terarah dalam set pasangan tertib.",
+            "Mengira darjah masuk d_in(v), darjah keluar d_out(v) serta darjah gelung terarah.",
+            "Membandingkan graf berpemberat dengan graf tak berpemberat untuk mencari laluan terpendek."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas lima perpuluhan satu bi mengikut buku teks muka surat seratus tiga puluh enam hingga seratus tiga puluh sembilan. Hari ini kita bezakan graf terarah yang mempunyai anak panah dengan graf tak terarah. Kita juga belajar mengira darjah masuk, darjah keluar serta pemberat jarak."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Perbandingan Graf Terarah, Tak Terarah & Graf Berpemberat",
+          "diagramType": "graph-directed-weighted",
+          "diagramCaption": "Rajah 5.1B: Kiri — Graf terarah membezakan d_in (anak panah masuk) dengan d_out (anak panah keluar). Kanan — Graf berpemberat meletakkan nilai seperti jarak (km), masa atau kos pada setiap tepi.",
+          "formulaBox": "Terarah: (B, A) ≠ (A, B)   |   d(v) = d_in(v) + d_out(v)   |   ∑d_in = ∑d_out = n(E)",
+          "diagramSpoken": "Lihat dua panel pada kad dua. Panel kiri ialah graf terarah yang mengira bilangan anak panah masuk dan anak panah keluar pada setiap bucu seperti bucu bi. Panel kanan ialah graf berpemberat yang menandakan nilai jarak dalam kilometer pada setiap tepi supaya laluan paling singkat dapat dipilih.",
+          "conceptsSpoken": "Pada kad tiga, pegang empat konsep ini. Pertama, susunan pasangan tepi graf terarah mengikut arah panah dari bucu awal ke bucu akhir. Kedua, gelung terarah menyumbang satu masuk dan satu keluar. Ketiga, graf tak terarah bebas susunan. Keempat, pemberat menyatakan jarak, masa atau kos.",
+          "concepts": [
+            { "term": "Graf Terarah", "desc": "Tepi bertanda anak panah dari bucu awal ke bucu akhir. Pasangan (B, A) bermaksud B ke A, tidak sama dengan (A, B)." },
+            { "term": "d_in vs d_out (Gelung)", "desc": "d_in mengira panah masuk; d_out mengira panah keluar. Satu gelung terarah (T, T) menyumbang 1 kepada d_in(T) dan 1 kepada d_out(T)." },
+            { "term": "Graf Tak Terarah", "desc": "Tepi tanpa anak panah; kedudukan pasangan bucu bebas kerana (A, B) dan (B, A) merujuk tepi yang sama." },
+            { "term": "Berpemberat vs Tak Berpemberat", "desc": "Graf berpemberat ada nilai jarak, masa, arus atau kos pada tepi; graf tak berpemberat menunjukkan hierarki atau peta alir." }
+          ]
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks: Darjah Terarah & Laluan Larian Izarul",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 137–138, Jadual & Contoh 7b): Darjah Masuk & Keluar",
+              "problem": "Bagi graf terarah V = {P, Q, R, S, T} dengan E = {(P,Q), (Q,R), (R,Q), (S,Q), (T,S), (T,T), (T,P)}, tentukan d_in(T), d_out(T), d_in(Q) dan d_out(Q).",
+              "steps": [
+                { "label": "Langkah 1 — Semak tepi pada bucu T", "math": "Masuk ke T: gelung (T,T) -> d_in(T) = 1. Keluar dari T: (T,T), (T,S), (T,P) -> d_out(T) = 3", "note": "Gelung (T,T) menjadikan T sebagai bucu awal dan bucu akhir serentak." },
+                { "label": "Langkah 2 — Semak tepi pada bucu Q", "math": "Masuk ke Q: (P,Q), (R,Q), (S,Q) -> d_in(Q) = 3. Keluar dari Q: (Q,R) -> d_out(Q) = 1", "note": "Jumlah darjah Q = 3 + 1 = 4, dan ∑d_in = ∑d_out = 7 = n(E)." }
+              ],
+              "answer": "d_in(T) = 1, d_out(T) = 3; d_in(Q) = 3, d_out(Q) = 1.",
+              "spokenText": "Pada kad empat, perhatikan cara mengira darjah masuk dan darjah keluar. Bagi bucu ti, gelung ti ti menyumbang satu darjah masuk dan satu darjah keluar, manakala tepi ti es dan ti pi menambah dua lagi darjah keluar. Bagi bucu kiu pula, ada tiga panah masuk dan satu keluar."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 139, Contoh 8): Laluan Sehala Izarul",
+              "problem": "Rajah laluan larian sehala Izarul bermula dari v₁ ke v₅ mempunyai tepi terarah (v₁,v₂)=600 m, (v₂,v₅)=500 m, (v₂,v₃)=900 m, (v₃,v₄)=500 m, (v₄,v₅)=500 m. Tentukan jarak terpendek dan terpanjang.",
+              "steps": [
+                { "label": "Langkah 1 — Ikut arah panah untuk laluan terpendek", "math": "v₁ -> v₂ -> v₅ = 600 + 500 = 1 100 m = 1.1 km", "note": "Pastikan laluan tidak melawan arah anak panah." },
+                { "label": "Langkah 2 — Jumlahkan laluan terpanjang", "math": "v₁ -> v₂ -> v₃ -> v₄ -> v₅ = 600 + 900 + 500 + 500 = 2 500 m = 2.5 km", "note": "Tukar meter kepada kilometer dengan membahagi 1 000." }
+              ],
+              "answer": "Terpendek = 1.1 km; Terpanjang = 2.5 km.",
+              "spokenText": "Kad lima menunjukkan laluan larian sehala Izarul dari bucu permulaan hingga bucu terakhir. Untuk laluan terpendek, pilih lintasan vi satu ke vi dua lalu terus ke vi lima yang berjumlah seribu seratus meter atau satu perpuluhan satu kilometer. Laluan terpanjang melalui kesemua lima bucu berjumlah dua perpuluhan lima kilometer."
+            }
+          ]
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 5.1B Dalam Kelas",
+          "checks": [
+            {
+              "q": "Dalam satu graf terarah, bucu Q mempunyai satu gelung (Q, Q) serta tepi (P, Q), (R, Q), (S, Q) dan (Q, R). Apakah nilai d_in(Q) dan d_out(Q)?",
+              "options": [
+                "d_in(Q) = 3, d_out(Q) = 1",
+                "d_in(Q) = 4, d_out(Q) = 2",
+                "d_in(Q) = 2, d_out(Q) = 4",
+                "d_in(Q) = 4, d_out(Q) = 1"
+              ],
+              "answer": 1,
+              "explanation": "Tepi masuk ke Q ialah (P,Q), (R,Q), (S,Q) dan gelung (Q,Q) -> d_in(Q) = 4. Tepi keluar dari Q ialah (Q,R) dan gelung (Q,Q) -> d_out(Q) = 2.",
+              "spokenText": "Soalan pada kad enam menguji cara mengira gelung dalam graf terarah. Ingat bahawa gelung pada bucu kiu mesti dikira satu kali untuk anak panah masuk dan satu kali untuk anak panah keluar. Tambahkan dengan tepi lain yang masuk dan keluar dari kiu."
+            },
+            {
+              "q": "Berdasarkan jaringan jalan Kuala Pilah (KP) ke Rompin (R) (Praktis 5.1b Q4 m.s. 139): laluan terus (KP, R) = 40 km, manakala laluan melalui Juasseh (J) dan Bahau (B) ialah (KP, J) = 9.3 km, (J, B) = 11.6 km dan (B, R) = 20.7 km. Berapakah beza jarak kedua-dua laluan itu?",
+              "options": [
+                "1.6 km",
+                "2.4 km",
+                "11.6 km",
+                "41.6 km"
+              ],
+              "answer": 0,
+              "explanation": "Laluan Encik Benny (terpendek terus) = 40.0 km. Laluan Encik Muruges melalui J dan B = 9.3 + 11.6 + 20.7 = 41.6 km. Beza = 41.6 - 40.0 = 1.6 km.",
+              "spokenText": "Soalan ketujuh meminta beza jarak pemanduan antara Kuala Pilah ke Rompin. Hitung jumlah laluan melalui Juasseh dan Bahau terlebih dahulu, kemudian tolak jarak laluan terus empat puluh kilometer untuk mendapatkan beza jarak yang tepat."
+            }
+          ]
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 5.1B & Langkah Seterusnya",
+          "takeaways": [
+            "Graf terarah wajib mengikut susunan pasangan bucu (bucu awal, bucu akhir).",
+            "Gelung terarah pada v menyumbang +1 kepada d_in(v) dan +1 kepada d_out(v).",
+            "Graf berpemberat memudahkan pencarian laluan terpendek, terpantas atau termurah."
+          ],
+          "examReminder": "Dalam graf terarah, jangan sesekali melawan arah anak panah ketika menentukan laluan terpendek.",
+          "nextLessonId": "5-1c",
+          "nextLessonLabel": "Sambung Kelas 5.1C: Subgraf, Pokok & Pokok Minimum",
+          "spokenText": "Bagus! Kamu sudah fahami perbezaan graf terarah dengan tak terarah serta cara mengira darjah masuk, darjah keluar dan pemberat laluan dalam lima perpuluhan satu bi. Sekarang teruskan ke Kelas lima perpuluhan satu si untuk mempelajari subgraf, pokok dan pokok berpemberat minimum."
+        }
+      }
+    },
+    {
+      "id": "5-1c",
+      "code": "5.1C",
+      "title": "Subgraf, Pokok & Pokok Berpemberat Minimum",
+      "shortTitle": "Subgraf, Pokok & MST",
+      "pages": "m.s. 140–143",
+      "sp": "SP 5.1.3",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Menyambung Semua Bandar dengan Kabel Paling Minimum?",
+          "hook": "Bayangkan kamu merancang pemasangan kabel elektrik untuk lima buah kampung. Setiap kampung mesti bersambung, tetapi kita mahu elakkan jalan berulang yang membazir kos. Struktur inilah yang digelar pokok!",
+          "objectives": [
+            "Mengenal pasti subgraf H bagi suatu graf G dengan mengekalkan kedudukan dan pasangan bucu.",
+            "Menentukan ciri wajib suatu pokok iaitu graf mudah, semua bucu berkait dan tepi E = n - 1.",
+            "Membina pokok berpemberat minimum dengan membuang tepi bernilai paling tinggi tanpa memutuskan kaitan."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke kelas Cikgu Ajar untuk lima perpuluhan satu si mengikut buku teks muka surat seratus empat puluh hingga seratus empat puluh tiga. Dalam pelajaran ini, kita kenali subgraf, syarat wajib sebuah pokok, serta teknik membina pokok berpemberat minimum untuk menjimatkan kos rangkaian."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Syarat Subgraf, Ciri Pokok (E = n - 1) & Pokok Minimum",
+          "diagramType": "graph-tree-mst",
+          "diagramCaption": "Rajah 5.1C: Daripada 4 bucu, pokok hanya perlukan 4 - 1 = 3 tepi. Tepi berpemberat paling besar (10) dibuang supaya semua bucu kekal berkait tanpa kitaran dengan jumlah kos minimum 4 + 5 + 6 = 15.",
+          "formulaBox": "H Subgraf G ⇔ V(H) ⊆ V(G), E(H) ⊆ E(G)   |   Pokok: Tepi = n - 1   |   Tepi Dibuang = E_asal - (n - 1)",
+          "diagramSpoken": "Teliti rajah pada kad dua. Untuk empat bucu ini, sebuah pokok hanya memerlukan tiga tepi tanpa sebarang kitaran tertutup. Oleh itu, tepi bernilai sepuluh dibuang dan hanya tepi empat, lima dan enam dikekalkan bagi menghasilkan pokok berpemberat minimum.",
+          "conceptsSpoken": "Kad tiga meringkaskan empat konsep penting. Pertama, subgraf mesti mengekalkan pasangan bucu asal. Kedua, pokok ialah graf mudah yang menghubungkan semua bucu dengan tepat satu laluan unik. Ketiga, bilangan tepi pokok sentiasa kurang satu daripada bilangan bucu. Keempat, singkirkan pemberat tertinggi terlebih dahulu.",
+          "concepts": [
+            { "term": "Tiga Syarat Subgraf H", "desc": "V(H) subset V(G), E(H) subset E(G), dan pasangan bucu setiap tepi dalam H wajib sepadan dengan graf asal G." },
+            { "term": "Tiga Ciri Pokok", "desc": "(1) Graf mudah tiada gelung/berbilang tepi; (2) Semua bucu berkait dengan satu laluan unik; (3) Bilangan tepi = n - 1." },
+            { "term": "Bukan Pokok (2 Punca)", "desc": "Jika wujud kitaran tertutup (terlebih tepi) atau ada bucu terpencil tidak bersambung, rajah itu bukan pokok." },
+            { "term": "Pokok Berpemberat Minimum", "desc": "Buang sebanyak E_asal - (n - 1) tepi bermula daripada pemberat paling besar, tetapi jangan putuskan mana-mana bucu." }
+          ]
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 10 & 13: Kenal Pokok & Pokok Minimum",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 141, Contoh 10 & 11): Menyemak Pokok",
+              "problem": "Tentukan sama ada graf berikut ialah pokok: (a) 6 bucu, 7 tepi  (b) 6 bucu, 5 tepi semua berkait  (c) 6 bucu, 4 tepi dengan bucu R dan T terpencil.",
+              "steps": [
+                { "label": "Langkah 1 — Semak (a) 6 bucu, 7 tepi", "math": "Bilangan tepi sepatutnya 6 - 1 = 5, tetapi ada 7 tepi -> BUKAN POKOK", "note": "Wujud lebihan tepi yang membentuk pelbagai laluan (kitaran)." },
+                { "label": "Langkah 2 — Semak (b) 6 bucu, 5 tepi berkait", "math": "E = 6 - 1 = 5 dan semua bucu berkait dengan satu cara -> POKOK", "note": "Memenuhi kesemua 3 ciri pokok." },
+                { "label": "Langkah 3 — Semak (c) bucu R & T terpencil", "math": "Tepi = 4 ≠ 5, bucu R dan T tidak berkait -> BUKAN POKOK", "note": "Setiap bucu wajib bersambung dalam rangkaian pokok." }
+              ],
+              "answer": "(b) sahaja ialah pokok; (a) dan (c) bukan pokok.",
+              "spokenText": "Pada kad empat, kita uji tiga graf dengan enam bucu. Pokok berenam bucu wajib mempunyai tepat lima tepi dan semua bucu bersambung. Graf yang ada tujuh tepi membentuk litar tertutup, manakala graf dengan bucu ar dan ti terpencil gagal menyambung semua bucu."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 142, Contoh 13): Pokok Berpemberat Minimum",
+              "problem": "Graf tak terarah 5 bucu (P, Q, R, S, T) dan 7 tepi mempunyai pemberat QR=25, PT=22, PQ=19, RS=17, PR=14, PS=12, ST=10. Cari jumlah pemberat minimum pokok.",
+              "steps": [
+                { "label": "Langkah 1 — Kira bilangan tepi dibuang", "math": "Tepi pokok diperlukan = 5 - 1 = 4. Tepi dibuang = 7 - 4 = 3 tepi.", "note": "Mesti tinggalkan tepat 4 tepi yang menyambungkan semua 5 bucu." },
+                { "label": "Langkah 2 — Buang 3 tepi tertinggi tanpa putus bucu", "math": "Buang QR (25), PT (22) dan RS (17). Kekalkan PQ (19), PR (14), PS (12), ST (10).", "note": "PQ=19 dikekalkan supaya Q bersambung; RS=17 dibuang untuk pecahkan kitaran PRS." },
+                { "label": "Langkah 3 — Jumlahkan pemberat minimum", "math": "Jumlah minimum = 10 + 12 + 14 + 19 = 55", "note": "Kesemua 5 bucu kini berkait tanpa sebarang kitaran." }
+              ],
+              "answer": "Jumlah pemberat minimum = 55.",
+              "spokenText": "Lihat kad lima untuk langkah membina pokok berpemberat minimum. Graf lima bucu hanya perlukan empat tepi, jadi tiga daripada tujuh tepi mesti dibuang. Singkirkan dua puluh lima, dua puluh dua dan tujuh belas sambil kekalkan sembilan belas supaya bucu kiu tidak terputus."
+            }
+          ]
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 5.1C Sebelum Teruskan",
+          "checks": [
+            {
+              "q": "Suatu pokok mempunyai tepat 9 tepi (Buku Teks m.s. 141, Contoh 11d). Berapakah bilangan bucu bagi pokok tersebut?",
+              "options": [
+                "8 bucu",
+                "9 bucu",
+                "10 bucu",
+                "18 bucu"
+              ],
+              "answer": 2,
+              "explanation": "Bagi suatu pokok, Bilangan tepi = Bilangan bucu - 1. Jika tepi = 9, maka bilangan bucu n = 9 + 1 = 10 bucu.",
+              "spokenText": "Soalan pada kad enam menguji hubungan antara bucu dan tepi dalam sebuah pokok. Jika pokok itu mempunyai sembilan tepi, songsangkan rumus tepi sama dengan bilangan bucu tolak satu untuk mencari bilangan bucu yang tepat."
+            },
+            {
+              "q": "Sebuah graf mudah berkait mempunyai 6 bucu dan 8 tepi (Buku Teks m.s. 142, Contoh 12b). Berapakah bilangan tepi yang perlu dibuang untuk membentuk suatu pokok?",
+              "options": [
+                "2 tepi",
+                "3 tepi",
+                "5 tepi",
+                "6 tepi"
+              ],
+              "answer": 1,
+              "explanation": "Pokok dengan 6 bucu hanya memerlukan 6 - 1 = 5 tepi. Jadi bilangan tepi yang perlu dibuang = 8 - 5 = 3 tepi.",
+              "spokenText": "Dalam soalan ketujuh ini, kira dahulu bilangan tepi yang diperlukan oleh sebuah pokok berenam bucu. Kemudian tolak nilai itu daripada lapan tepi asal untuk mengetahui berapa tepi yang mesti dibuang."
+            }
+          ]
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 5.1C & Langkah Seterusnya",
+          "takeaways": [
+            "Subgraf H mesti mempunyai set bucu, set tepi dan pasangan bucu yang sepadan dengan graf asal G.",
+            "Pokok ialah graf mudah tanpa kitaran di mana semua bucu berkait dengan bilangan tepi = n - 1.",
+            "Untuk pokok berpemberat minimum, buang E - (n - 1) tepi tertinggi tanpa menyebabkan bucu terpencil."
+          ],
+          "examReminder": "Selepas membuang tepi paling berat, sentiasa buat semakan akhir: adakah semua bucu masih bersambung dan tiada litar tertutup?",
+          "nextLessonId": "5-1d",
+          "nextLessonLabel": "Sambung Kelas 5.1D: Rangkaian Sosial, GPS & Masalah",
+          "spokenText": "Tahniah, kamu sudah menguasai konsep subgraf, ciri pokok serta pembinaan pokok berpemberat minimum dalam lima perpuluhan satu si. Pastikan tiada bucu terpencil selepas menyingkirkan tepi bernilai tinggi. Teruskan ke Kelas lima perpuluhan satu di untuk aplikasi rangkaian dunia sebenar."
+        }
+      }
+    },
+    {
+      "id": "5-1d",
+      "code": "5.1D",
+      "title": "Perwakilan Rangkaian & Penyelesaian Masalah",
+      "shortTitle": "Aplikasi Rangkaian & Masalah",
+      "pages": "m.s. 144–153",
+      "sp": "SP 5.1.4 – 5.1.5",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Kenapa Laluan Paling Pendek pada GPS Tidak Semestinya Paling Cepat?",
+          "hook": "Apabila menggunakan GPS ke Melaka atau menempah tiket penerbangan dari Johor Bahru ke Miri, kita menilai jarak, masa kesesakan, kos tiket dan masa transit secara serentak untuk membuat pilihan paling bijak.",
+          "objectives": [
+            "Mewakilkan maklumat rangkaian pengangkutan dan GPS dengan pemberat jarak, masa atau kos.",
+            "Menukar jadual rangkaian sosial kepada graf dengan memilih maklumat tidak bersilang sebagai tepi.",
+            "Menyelesaikan masalah pemilihan pengangkutan awam dan penerbangan domestik berdasarkan kekangan situasi."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas penutup Bab Lima, iaitu lima perpuluhan satu di mengikut buku teks muka surat seratus empat puluh empat hingga seratus lima puluh tiga. Kali ini kita tukar jadual rangkaian sosial kepada graf serta selesaikan masalah pengangkutan dan penerbangan domestik."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Strategi Perwakilan Rangkaian & Pemilihan Laluan Optimum",
+          "diagramType": "graph-network-app",
+          "diagramCaption": "Rajah 5.1D: Membandingkan dua laluan alternatif — laluan atas berjumlah 7 + 8 = 15 (lebih pendek) berbanding laluan bawah 12 + 11 = 23. Faktor seperti kesesakan dan masa transit turut dinilai dalam masalah harian.",
+          "formulaBox": "Rangkaian Sosial: Maklumat tidak bersilang = Tepi   |   Pilihan Optimum = Nilai Kos + Masa + Keselamatan",
+          "diagramSpoken": "Perhatikan rajah perbandingan laluan pada kad dua. Laluan biru di sebelah atas memberikan jumlah tujuh tambah lapan sama dengan lima belas, jauh lebih singkat daripada laluan bawah berjumlah dua puluh tiga. Dalam situasi harian, kita membandingkan kos dan masa setiap laluan alternatif.",
+          "conceptsSpoken": "Kad tiga merumuskan empat strategi penyelesaian masalah rangkaian. Pertama, dalam sistem navigasi, laluan pendek mungkin lambat jika sesak. Kedua, jadual sosial menggunakan data tidak bersilang sebagai tepi. Ketiga, pilih pengangkutan mengikut bajet dan masa. Keempat, semak logik waktu transit penerbangan.",
+          "concepts": [
+            { "term": "GPS & Faktor Kesesakan", "desc": "Jarak terpendek boleh mengambil masa lebih lama jika melalui kawasan bandar yang sesak dan ramai pengguna jalan raya." },
+            { "term": "Tip Rangkaian Sosial", "desc": "Jika seorang murid memilih tepat 2 item (misalnya sukan atau makanan), jadikan item sebagai Bucu dan nama murid sebagai Tepi." },
+            { "term": "Penilaian Pelbagai Kekangan", "desc": "Untuk perjalanan jauh, nilai gabungan kos tiket, tempoh masa perjalanan, bilangan penumpang dan faktor keselamatan." },
+            { "term": "Logik Masa Transit", "desc": "Dalam jadual penerbangan transit, waktu berlepas penerbangan kedua wajib selepas waktu ketibaan penerbangan pertama." }
+          ]
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 14–16 & Praktis 5.1e: GPS, Sosial & Penerbangan",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 144–145, Contoh 14 & 15): GPS & Rangkaian Sosial",
+              "problem": "(a) Dari Tangkak ke A Famosa: P = 46.3 km, Q = 50.2 km, R = 53.3 km. Mengapakah P paling lambat? (b) 6 murid masing-masing memilih 2 permainan (cth. Edmund: Badminton, Catur). Bagaimana membina grafnya?",
+              "steps": [
+                { "label": "Langkah 1 — Terangkan faktor kesesakan (a)", "math": "Laluan P paling pendek (46.3 km) tetapi paling lambat.", "note": "Laluan P merentasi kawasan bandar yang sesak dan bilangan kenderaan tinggi." },
+                { "label": "Langkah 2 — Tentukan bucu dan tepi (b)", "math": "Bucu = Jenis Permainan | Tepi = Nama Murid", "note": "Setiap murid memilih tepat 2 permainan (maklumat tidak bersilang = tepi)." }
+              ],
+              "answer": "(a) Kesesakan trafik bandar; (b) Permainan sebagai bucu, nama murid sebagai tepi.",
+              "spokenText": "Pada kad empat, laluan pi dari Tangkak ke Melaka paling pendek tetapi paling lambat kerana melalui kawasan bandar yang sesak. Bagi jadual permainan murid pula, kerana setiap murid memilih tepat dua permainan, nama murid dijadikan tepi yang menyambungkan dua bucu jenis permainan."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 147–148, Contoh 16 & Praktis 5.1e): Pengangkutan & Tiket",
+              "problem": "(a) JB -> Kota Bharu: Bas (9 jam, RM64–75), Kereta api tidur (17 jam, dewasa RM49–55, kanak-kanak RM32–38), Kereta (9 jam, RM120/kereta). Pilih untuk 1 dewasa santai vs 2 dewasa + 2 kanak-kanak. (b) Penerbangan Sabtu JB -> Miri: Terus 1705–1900 (RM239.30) vs Transit 1205–1330 + 1145–1250 (RM218.30).",
+              "steps": [
+                { "label": "Langkah 1 — Kira kes (a) JB ke Kota Bharu", "math": "1 dewasa tiada kekangan masa: Kereta api tidur (RM49–55). 2 dewasa + 2 kanak-kanak: Kereta (RM120 total).", "note": "Kereta api (RM162–186) dan bas (RM256–300) lebih mahal daripada kereta RM120 bagi 4 orang." },
+                { "label": "Langkah 2 — Semak sah masa transit (b)", "math": "Transit 1205–1330 + 1145–1250 TIDAK SAH (berlepas 1145 sebelum tiba 1330!).", "note": "Pilihan terus Sabtu 1705–1900 (RM239.30) ialah penerbangan sah paling murah." }
+              ],
+              "answer": "(a) Kereta api tempat tidur; Kereta; (b) Penerbangan terus Sabtu RM239.30.",
+              "spokenText": "Kad lima menguji kemahiran membuat keputusan berpandukan jadual. Untuk empat penumpang dari Johor Bahru ke Kota Bharu, memandu kereta seratus dua puluh ringgit paling menjimatkan. Untuk penerbangan ke Miri, tolak gabungan transit yang berlepas sebelum ketibaan supaya tidak terperangkap jadual palsu."
+            }
+          ]
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 5.1D & Aplikasi KBAT",
+          "checks": [
+            {
+              "q": "Dalam Contoh 15 (Buku Teks m.s. 145), enam orang murid masing-masing meminati dua jenis permainan sukan. Antara berikut, perwakilan manakah yang betul?",
+              "options": [
+                "Nama murid sebagai bucu dan permainan sebagai tepi",
+                "Jenis permainan sebagai bucu dan nama murid sebagai tepi",
+                "Kedua-dua nama murid dan permainan dijadikan bucu",
+                "Graf tidak boleh dilukis kerana tiada pemberat jarak"
+              ],
+              "answer": 1,
+              "explanation": "Setiap murid hanya menghubungkan sepasang (2) permainan tanpa bersilang, maka jenis permainan sesuai menjadi bucu dan nama murid bertindak sebagai tepi.",
+              "spokenText": "Uji tip rangkaian sosial pada kad enam. Apabila seorang murid dikaitkan dengan tepat dua jenis permainan, maklumat tidak bersilang itu bertindak sebagai garis tepi yang menghubungkan dua bucu. Pilih pasangan perwakilan yang paling tepat."
+            },
+            {
+              "q": "Dari JB ke Kota Bharu (Contoh 16 m.s. 147): Bas (9 jam, RM64–RM75 seorang), Kereta api tempat tidur (17 jam, dewasa RM49–RM55, kanak-kanak RM32–RM38), Kereta (9 jam, RM120 sebuah kereta). Pilihan manakah PALING MENJIMATKAN bagi 2 dewasa dan 2 kanak-kanak?",
+              "options": [
+                "Bas ekspres",
+                "Kereta api dengan tempat tidur",
+                "Kereta api tanpa tempat tidur",
+                "Memandu kereta"
+              ],
+              "answer": 3,
+              "explanation": "Kos kereta ialah RM120 sahaja untuk 4 orang (9 jam), jauh lebih murah berbanding minimum kereta api (2×44 + 2×26 = RM140) atau bas (4×64 = RM256).",
+              "spokenText": "Soalan terakhir pada kad tujuh meminta pilihan paling menjimatkan bagi keluarga berempat dengan dua dewasa dan dua murid kecil. Bandingkan jumlah kos keseluruhan bagi bas, kereta api serta sebuah kereta sebelum memilih jawapan."
+            }
+          ]
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 5! Sedia Untuk Ujian Topikal SPM",
+          "takeaways": [
+            "Rangkaian pengangkutan dan sosial boleh dimodelkan sebagai graf terarah, tak terarah atau berpemberat.",
+            "Pilihan laluan terbaik menyeimbangkan faktor jarak, masa perjalanan, kos dan kesesakan trafik.",
+            "Anda telah melengkapkan keseluruhan Bab 5 Tingkatan 4 (5.1A hingga 5.1D) mengikut buku teks!"
+          ],
+          "examReminder": "Dalam soalan jadual penerbangan atau pengangkutan Kertas 2, sentiasa periksa masa transit dan jumlah kos keseluruhan untuk semua penumpang.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Ujian Topikal Bab 5",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua empat kelas dalam Bab Lima Rangkaian dalam Teori Graf. Ingat semula hubungan bucu, tepi, darjah, pokok minimum serta aplikasi jadual pengangkutan. Klik butang di bawah untuk mencuba Ujian Topikal Bab Lima."
+        }
+      }
+    }
+  ]
+}

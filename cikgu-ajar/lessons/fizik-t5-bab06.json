@@ -1,0 +1,870 @@
+{
+  "chapterId": "fizik-t5-bab06",
+  "form": 5,
+  "subject": "Fizik",
+  "subjectCode": "4531",
+  "bab": 6,
+  "title": "Fizik Nuklear",
+  "pages": "200-227",
+  "spRange": "SP 6.1.1 – 6.2.4",
+  "summary": "Kuasai reputan radioaktif rawak dan spontan bagi zarah alfa (⁴₂He), beta (⁰₋₁e) dan sinar gama (γ), persamaan reputan serta pengiraan separuh hayat N = (½)ⁿN₀, pentarikhan geologi dan aplikasi radioisotop, pembelahan berantai Uranium-235 vs pelakuran nukleus ringan, fungsi moderator dan rod pengawal reaktor, takrif 1 u.j.a. Karbon-12 serta pengiraan tenaga nuklear E = mc², dan penilaian loji kuasa nuklear sebagai tenaga alternatif Malaysia bagi KSSM Fizik Tingkatan 5.",
+  "practiceUrl": "../nota-interaktif/fizik-t5-bab06/",
+  "lessons": [
+    {
+      "id": "fz5-6-1",
+      "code": "6.1",
+      "title": "Reputan Radioaktif (α, β, γ) & Separuh Hayat",
+      "shortTitle": "Reputan Alfa, Beta, Gama & T½",
+      "pages": "m.s. 200–208",
+      "sp": "SP 6.1.1 – 6.1.3",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Rahsia Nukleus Tidak Stabil dan Jam Atom Separuh Hayat",
+          "diagramType": "f5-b06-kuasa-penembusan",
+          "diagramCaption": "Rajah 6.1: Kuasa penembusan sinar alfa (disekat kertas), beta (disekat aluminium 3–5 mm) dan gama (plumbum) serta pesongannya dalam medan elektrik.",
+          "hook": "Bagaimanakah ahli arkeologi mengetahui usia rangka purba berusia ribuan tahun, dan mengapakah sehelai kertas A4 mampu menyekat zarah alfa tetapi gagal menghalang sinar gama?",
+          "objectives": [
+            "Menerangkan reputan radioaktif yang bersifat rawak dan spontan serta membandingkan sifat zarah alfa, zarah beta dan sinar gama.",
+            "Menulis persamaan reputan alfa, beta dan gama dengan mengimbangi nombor nukleon A serta nombor proton Z.",
+            "Menghitung baki nukleus dan keaktifan sampel menggunakan rumus separuh hayat N = (½)ⁿN₀ serta memilih radioisotop yang sesuai."
+          ],
+          "spokenText": "Selamat datang ke kelas Fizik tingkatan lima bab enam mengenai fizik nuklear. Pernahkah kamu terfikir bagaimana saintis menentukan usia fosil purba atau merawat sel kanser tanpa pembedahan? Jawapannya berpunca daripada nukleus radioisotop tidak stabil yang mereput secara rawak dan spontan. Hari ini kita akan mengenali tiga sinaran radioaktif, menulis persamaan reputan dan mengira separuh hayat.",
+          "image": {
+            "src": "images/fizik/fz5-6-1-c1.webp",
+            "alt": "Rahsia Nukleus Tidak Stabil dan Jam Atom Separuh Hayat",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          },
+          "video": {
+            "src": "video/fizik/fz5-6-1.mp4",
+            "poster": "images/fizik/fz5-6-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Sifat Rawak, Spontan & 3 Sinaran",
+          "title": "Mengapa Reputan Tidak Dipengaruhi Suhu atau Tekanan?",
+          "facts": [
+            {
+              "lead": "Sifat Rawak & Spontan:",
+              "text": "Reputan radioaktif berlaku secara spontan tanpa rangsangan luar (tidak dipengaruhi suhu, tekanan atau medan luar) dan secara rawak kerana kita tidak dapat meramal nukleus mana yang akan mereput dahulu."
+            },
+            {
+              "lead": "Songsangan Pengionan vs Penembusan:",
+              "text": "Zarah alfa (⁴₂He, cas +2) paling berkuasa mengion tetapi disekat sehelai kertas; zarah beta (⁰₋₁e, cas -1) sederhana dan disekat kepingan aluminium 3–5 mm; sinar gama (neutral) paling lemah mengion tetapi menembusi paling dalam dan hanya dilemahkan plumbum atau konkrit tebal."
+            },
+            {
+              "lead": "Keselamatan Penyimpanan:",
+              "text": "Sumber radioaktif makmal disimpan di dalam bekas bertutup yang diperbuat daripada plumbum tebal untuk menghalang kebocoran sinaran mengion."
+            }
+          ],
+          "mnemonic": "Pengionan: Alfa > Beta > Gama | Penembusan: Gama > Beta > Alfa (Kertas -> Aluminium -> Plumbum).",
+          "spokenText": "Reputan radioaktif ialah penyusutan nukleus tidak stabil kepada nukleus lebih stabil secara rawak dan spontan, iaitu tidak bergantung kepada suhu atau tekanan sekeliling. Terdapat hubungan songsang yang sangat penting dalam peperiksaan: zarah alfa mempunyai kuasa pengionan tertinggi tetapi kuasa penembusan paling rendah kerana mudah disekat sehelai kertas, manakala sinar gama pula paling lemah mengion tetapi paling tinggi kuasa penembusannya.",
+          "image": {
+            "src": "images/fizik/fz5-6-1-c2.webp",
+            "alt": "Mengapa Reputan Tidak Dipengaruhi Suhu atau Tekanan?",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Pesongan Dalam Medan Elektrik",
+          "title": "Mengapa Alfa, Beta dan Gama Mengikut Lintasan Berbeza?",
+          "chain": [
+            {
+              "step": "Zarah Alfa (+2) Berat",
+              "text": "Bercas positif (+2) lalu tertarik ke plat negatif (-), tetapi jisimnya yang besar (~4 u) menyebabkan pesongannya kecil sahaja."
+            },
+            {
+              "step": "Zarah Beta (-1) Ringan",
+              "text": "Bercas negatif (-1) lalu tertarik ke plat positif (+), dan kerana jisim elektron sangat kecil, lintasan beta melengkung dengan pesongan yang kuat."
+            },
+            {
+              "step": "Sinar Gama (0) Neutral",
+              "text": "Merupakan gelombang elektromagnet tidak bercas (neutral), maka ia bergerak lurus tanpa sebarang pesongan dalam medan elektrik mahupun medan magnet."
+            }
+          ],
+          "analogy": "Lori berat (alfa) sukar dibelokkan oleh angin sisi, basikal ringan (beta) terpesong tajam ke arah berlawanan, dan bayang cahaya (gama) terus lurus tanpa peduli.",
+          "spokenText": "Apabila ketiga tiga sinaran ini melalui medan elektrik antara dua plat bercas, setiap satunya membentuk lintasan yang berbeza. Zarah alfa bercas positif dan berjisim besar, maka ia terpesong sedikit ke arah plat negatif. Zarah beta ialah elektron ringan bercas negatif, jadi ia terpesong kuat ke arah plat positif. Sinar gama pula neutral, lalu terus bergerak lurus tanpa terpesong."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Persamaan Reputan",
+          "title": "Persamaan Reputan Alfa, Beta, Gama dan Pancaran Berganda",
+          "diagramType": "f5-b06-persamaan-reputan",
+          "diagramCaption": "Rajah 6.2: Perubahan nombor nukleon A dan nombor proton Z bagi reputan alfa, beta dan gama.",
+          "clauses": [
+            {
+              "clause": "Reputan Alfa (⁴₂He):",
+              "text": "ᴬ_Z X -> ᴬ⁻⁴_{Z-2} Y + ⁴₂He (contohnya ²¹⁰₈₄Po -> ²⁰⁶₈₂Pb + ⁴₂He). Nombor nukleon A berkurang 4 dan nombor proton Z berkurang 2."
+            },
+            {
+              "clause": "Reputan Beta (⁰₋₁e):",
+              "text": "Sebiji neutron mereput menjadi proton dan elektron (¹₀n -> ¹₁p + ⁰₋₁e). Maka ᴬ_Z X -> ᴬ_{Z+1} Y + ⁰₋₁e; nombor nukleon A kekal tetapi nombor proton Z bertambah 1."
+            },
+            {
+              "clause": "Reputan Gama (γ) & Berganda:",
+              "text": "Sinar gama membebaskan tenaga lebihan tanpa menukar A atau Z (ᴬ_Z X -> ᴬ_Z X + γ). Sesetengah nukleus seperti Uranium-234 memancarkan alfa dan gama serentak: ²³⁴₉₂U -> ²³⁰₉₀Th + ⁴₂He + γ."
+            }
+          ],
+          "mnemonic": "Kunci Persamaan: Jumlah atas (A) kiri = kanan; Jumlah bawah (Z) kiri = kanan. Beta ada -1 di bawah, jadi anak mesti Z + 1!",
+          "spokenText": "Dalam menulis persamaan reputan, jumlah nombor nukleon di sebelah kiri mesti menyamai sebelah kanan, begitu juga jumlah nombor proton. Reputan alfa melepaskan nukleus helium sehingga nombor nukleon berkurang empat dan nombor proton berkurang dua. Dalam reputan beta pula, satu neutron bertukar menjadi proton dan elektron berproton negatif satu, maka nombor nukleon kekal sama manakala nombor proton nukleus anak bertambah satu.",
+          "image": {
+            "src": "images/fizik/fz5-6-1-c4.webp",
+            "alt": "Persamaan Reputan Alfa, Beta, Gama dan Pancaran Berganda",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Menyeimbangkan Persamaan Reputan Siri Uranium",
+          "q": "Nukleus Torium-234 (²³⁴₉₀Th) mengalami dua kali reputan beta berturutan diikuti satu reputan alfa untuk menjadi nukleus X. Apakah nombor nukleon A dan nombor proton Z bagi nukleus X?",
+          "options": [
+            "A = 230, Z = 88",
+            "A = 230, Z = 90",
+            "A = 232, Z = 90",
+            "A = 230, Z = 92"
+          ],
+          "answer": 1,
+          "explanation": "Dua reputan beta mengekalkan A = 234 dan menaikkan Z sebanyak +2 (90 + 2 = 92). Satu reputan alfa seterusnya mengurangkan A sebanyak 4 (234 - 4 = 230) dan mengurangkan Z sebanyak 2 (92 - 2 = 90). Jadi A = 230 dan Z = 90.",
+          "spokenText": "Mari cuba mengira hasil reputan berbilang langkah. Jika torium dua tiga empat dengan nombor proton sembilan puluh mengalami dua kali reputan beta diikuti satu kali reputan alfa, berapakah nombor nukleon dan nombor proton nukleus akhir yang terhasil?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Separuh Hayat & Simulasi Dadu",
+          "title": "Takrif Separuh Hayat (T½), Aktiviti 6.3 dan Rumus N = (½)ⁿN₀",
+          "clauses": [
+            {
+              "clause": "Takrif Separuh Hayat (T½) & Keaktifan:",
+              "text": "Separuh hayat ialah tempoh masa untuk separuh daripada bilangan nukleus asal suatu sampel radioaktif mereput. Keaktifan (bilangan reputan sesaat, s⁻¹) berkadar terus dengan bilangan nukleus belum reput."
+            },
+            {
+              "clause": "Simulasi Dadu (Aktiviti 6.3):",
+              "text": "Pengeluaran dadu bernombor '3' (atau '1' kerana kebarangkalian 1/6 adalah sama) pada setiap lambungan mensimulasikan sifat rawak reputan dan lengkung penyusutan eksponen."
+            },
+            {
+              "clause": "Rumus Bilangan Baki vs Telah Mereput:",
+              "text": "Dengan bilangan separuh hayat n = t / T½, baki belum reput ialah N = (½)ⁿ N₀ (atau A = (½)ⁿ A₀), manakala bilangan telah mereput ialah N₀ − N."
+            }
+          ],
+          "mnemonic": "Tanya diri dulu: Soalan nak YANG TINGGAL [(½)ⁿ] atau YANG TELAH REPUT [1 − (½)ⁿ]?",
+          "spokenText": "Separuh hayat ialah tempoh masa yang diambil untuk separuh daripada nukleus asal dalam suatu sampel mereput. Selepas setiap tempoh separuh hayat, bilangan nukleus yang belum reput serta bacaan keaktifan sampel akan berkurang separuh secara eksponen. Gunakan rumus en sama dengan satu per dua kuasa bilangan separuh hayat didarab nilai asal untuk mengira baki sampel.",
+          "image": {
+            "src": "images/fizik/fz5-6-1-c6.webp",
+            "alt": "Takrif Separuh Hayat (T½), Aktiviti 6.3 dan Rumus N = (½)ⁿN₀",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Aplikasi Radioisotop",
+          "title": "Lengkung Separuh Hayat & Pemilihan Radioisotop (Jadual 6.2)",
+          "diagramType": "f5-b06-lengkung-separuh-hayat",
+          "diagramCaption": "Rajah 6.3: Lengkung penyusutan eksponen N = (½)ⁿN₀ serta enam kegunaan radioisotop utama dalam perubatan, industri, arkeologi dan angkasa.",
+          "columns": [
+            "Separuh Hayat Singkat (Jam / Hari)",
+            "Separuh Hayat Panjang (Tahun / Juta Tahun)"
+          ],
+          "rows": [
+            {
+              "aspect": "Contoh Radioisotop",
+              "left": "Teknetium-99m (6 jam, sinar γ); Natrium-24 (15 jam, sinar β/γ).",
+              "right": "Karbon-14 (5 730 tahun); Kalium-40 (1 250 juta thn); Uranium-238 (~5 000 juta thn); Pu-238."
+            },
+            {
+              "aspect": "Bidang Aplikasi Utama",
+              "left": "Tc-99m: Pengimejan organ perubatan; Na-24: Kesan kebocoran paip bawah tanah; P-32: Serapan baja.",
+              "right": "C-14: Usia fosil organik; U-238 & K-40: Usia batuan/Bumi; Co-60: Radioterapi kanser & awet makanan; Pu-238: Bateri RTG."
+            },
+            {
+              "aspect": "Sebab Pemilihan",
+              "left": "Cepat menyusut ke paras selamat agar tidak memudaratkan tisu pesakit atau mencemarkan air.",
+              "right": "Keaktifan kekal dapat diukur merentasi ribuan hingga bilion tahun atau membekalkan kuasa berpanjangan di angkasa."
+            }
+          ],
+          "analogy": "Pengesan perubatan ibarat dakwat sementara yang cepat pudar demi keselamatan pesakit, manakala penentu usia geologi ibarat jam batu abadi.",
+          "spokenText": "Pemilihan radioisotop bergantung rapat pada separuh hayat dan jenis sinarannya. Bagi pengimejan perubatan dalam badan seperti teknetium sembilan sembilan em, separuh hayat yang singkat iaitu enam jam dan pancaran sinar gama sahaja dipilih supaya cepat menyusut dan tidak merosakkan tisu. Sebaliknya, pentarikhan usia fosil menggunakan karbon empat belas dan usia batuan menggunakan uranium dua tiga lapan yang berseparuh hayat sangat panjang."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Kesilapan Lazim Separuh Hayat",
+          "title": "Dua Perangkap Utama Soalan Separuh Hayat dan Pentarikhan",
+          "facts": [
+            {
+              "lead": "Perangkap 'Belum Reput' vs 'Telah Reput':",
+              "text": "Jika selepas 3 T½ baki ialah 1/8 (12.5%), maka pecahan yang TELAH mereput ialah 7/8 (87.5%)! Dalam pentarikhan batuan, nisbah anak : induk 3 : 1 bermakna induk tinggal 1/4 = (½)², iaitu 2 T½."
+            },
+            {
+              "lead": "Sinaran Latar Belakang dalam Graf Keaktifan:",
+              "text": "Jika bacaan alat pembilang Geiger-Muller merangkumi sinaran latar belakang (contoh 20 bilangan/min), TOLAK 20 daripada semua bacaan dahulu sebelum mengira T½!"
+            },
+            {
+              "lead": "Menjawab Pilihan Radioisotop (Kertas 2):",
+              "text": "Jangan tulis 'separuh hayat sesuai'; tulis tepat sama ada 'separuh hayat singkat supaya cepat menyusut ke paras selamat' atau 'panjang supaya tahan lama'."
+            }
+          ],
+          "mnemonic": "Nisbah Anak : Induk = 1:1 (1 T½) | 3:1 (2 T½) | 7:1 (3 T½). Tolak sinaran latar belakang dahulu!",
+          "spokenText": "Berhati hati dengan dua perangkap utama dalam soalan separuh hayat. Pertama, jika jadual memberikan nisbah nukleus anak kepada induk misalnya tiga nisbah satu, jumlah bahagian ialah empat, bererti baki induk tinggal satu per empat iaitu dua kali separuh hayat. Kedua, jika eksperimen merekodkan sinaran latar belakang, pastikan kamu menolak bacaan latar belakang itu terlebih dahulu sebelum mencari separuh hayat.",
+          "image": {
+            "src": "images/fizik/fz5-6-1-c8.webp",
+            "alt": "Dua Perangkap Utama Soalan Separuh Hayat dan Pentarikhan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Pentarikhan Usia Sampel dengan Karbon-14",
+          "q": "Satu sampel kayu purba hanya mempunyai keaktifan 12.5% daripada keaktifan kayu hidup yang sama jisim. Diberi separuh hayat Karbon-14 ialah 5 730 tahun, berapakah anggaran usia kayu purba itu?",
+          "options": [
+            "5 730 tahun",
+            "11 460 tahun",
+            "17 190 tahun",
+            "22 920 tahun"
+          ],
+          "answer": 2,
+          "explanation": "12.5% = 1/8 = (½)³, bermakna sampel telah melalui n = 3 separuh hayat (100% -> 50% -> 25% -> 12.5%). Usia kayu t = 3 × 5 730 = 17 190 tahun.",
+          "spokenText": "Cuba kira usia sampel kayu purba ini. Jika keaktifan karbon empat belas tinggal dua belas perpuluhan lima peratus daripada nilai asal dengan separuh hayat lima ribu tujuh ratus tiga puluh tahun, berapakah usia kayu tersebut?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Kesan Kebocoran Paip & Radiasi (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Seorang jurutera ingin mengesan kebocoran paip air bawah tanah dengan menyuntik sedikit radioisotop Natrium-24 ke dalam aliran air. (a) Apakah jenis sinaran yang paling sesuai dipancarkan dan mengapa? [2 markah] (b) Mengapakah separuh hayat 15 jam sesuai bagi tugas ini? [2 markah]",
+          "steps": [
+            {
+              "code": "S1",
+              "label": "Jenis Sinaran:",
+              "text": "Sinar beta (atau sinar gama) yang mempunyai kuasa penembusan cukup tinggi untuk menembusi tanah/dinding paip hingga ke pengesan tiub G-M di permukaan."
+            },
+            {
+              "code": "S2",
+              "label": "Pengesanan di Lokasi Bocor:",
+              "text": "Bacaan keaktifan pengesan di permukaan tanah akan meningkat mendadak tepat di atas kawasan paip yang bocor."
+            },
+            {
+              "code": "T1",
+              "label": "Tempoh Cukup Mengesan:",
+              "text": "Separuh hayat 15 jam cukup lama untuk membolehkan kerja pengesanan kebocoran di sepanjang paip disiapkan."
+            },
+            {
+              "code": "T2",
+              "label": "Cepat Selamat:",
+              "text": "Tempohnya cukup singkat supaya keaktifan menyusut pantas ke paras selamat dan tidak mencemarkan bekalan air pengguna."
+            }
+          ],
+          "tip": "Untuk huraian kewajaran separuh hayat aplikasi pengesanan (air/perubatan), beri DUA sisi: cukup lama untuk ujian berjalan dan cukup singkat supaya cepat selamat.",
+          "spokenText": "Apabila menghuraikan sebab separuh hayat lima belas jam sesuai bagi pengesanan kebocoran paip dalam kertas dua, berikan kedua dua sisi hujah: tempoh itu cukup lama untuk jurutera menyiapkan proses pengesanan, namun cukup singkat supaya keradioaktifan menyusut pantas ke paras selamat dan tidak mencemarkan bekalan air."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Sinaran Latar Belakang Dalam Bacaan Sampel",
+          "q": "Sebuah tiub pembilang G-M merekodkan bacaan latar belakang malar 40 bilangan/minit tanpa sebarang sumber. Apabila sampel radioaktif diletakkan, bacaan awal ialah 360 bilangan/minit dan jatuh kepada 120 bilangan/minit selepas 20 minit. Berapakah separuh hayat sampel itu?",
+          "options": [
+            "5 minit",
+            "10 minit",
+            "15 minit",
+            "20 minit"
+          ],
+          "answer": 1,
+          "explanation": "Tolak sinaran latar belakang 40: keaktifan sebenar awal A₀ = 360 - 40 = 320 bil/min, dan selepas 20 minit A = 120 - 40 = 80 bil/min. 320 -> 160 -> 80 ialah 2 separuh hayat. Maka T½ = 20 / 2 = 10 minit.",
+          "spokenText": "Soalan kei bat ini mengandungi perangkap sinaran latar belakang. Bacaan latar belakang ialah empat puluh bilangan seminit, bacaan awal dengan sampel ialah tiga ratus enam puluh, dan selepas dua puluh minit menjadi seratus dua puluh. Berapakah separuh hayat sebenar sampel tersebut?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 1",
+          "title": "Rumusan: Reputan Radioaktif & Separuh Hayat",
+          "takeaways": [
+            "Reputan rawak & spontan membebaskan alfa (⁴₂He: A-4, Z-2, disekat kertas), beta (⁰₋₁e: A kekal, Z+1, disekat Al) dan gama (EM neutral, dilemahkan plumbum).",
+            "Separuh hayat N = (½)ⁿN₀ dengan n = t / T½; tolak sinaran latar belakang dahulu sebelum mengira T½ dan bezakan baki dengan pecahan mereput.",
+            "Aplikasi: Tc-99m (6 jam, organ), Na-24 (15 jam, paip), Co-60 (kanser/makanan), C-14 (5 730 thn, fosil), U-238 (batuan), Pu-238 (bateri RTG)."
+          ],
+          "mnemonic": "Alfa (-4,-2, kertas) | Beta (0,+1, Al) | Gama (0,0, Pb) | N = (½)ⁿN₀.",
+          "examReminder": "Fokus SPM 6.1: Sentiasa seimbangkan jumlah atas (A) dan bawah (Z) persamaan reputan, dan tolak sinaran latar belakang dalam soalan keaktifan.",
+          "nextLessonId": "fz5-6-2",
+          "nextLessonLabel": "Teruskan ke 6.2a · Pembelahan U-235, Pelakuran & Reaktor",
+          "spokenText": "Tahniah kerana berjaya menamatkan pelajaran pertama bab enam. Kamu kini menguasai sifat dan persamaan tiga sinaran radioaktif, graf separuh hayat serta pemilihan radioisotop yang tepat. Seterusnya, kita akan meneroka pembelahan nukleus uranium dua tiga lima, pelakuran suria dan bagaimana reaktor nuklear menjana elektrik.",
+          "image": {
+            "src": "images/fizik/fz5-6-1-c12.webp",
+            "alt": "Rumusan: Reputan Radioaktif & Separuh Hayat",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz5-6-2",
+      "code": "6.2a",
+      "title": "Pembelahan Nukleus U-235, Pelakuran & Reaktor",
+      "shortTitle": "Pembelahan, Pelakuran & Reaktor",
+      "pages": "m.s. 209–218",
+      "sp": "SP 6.2.1 – 6.2.2",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Satu Neutron Mencetuskan Tindak Balas Berantai Gergasi",
+          "diagramType": "f5-b06-pembelahan-berantai",
+          "diagramCaption": "Rajah 6.4: Pembelahan nukleus ²³⁵₉₂U apabila dibedil neutron (¹₀n) melalui perantaraan ²³⁶₉₂U* menjadi Barium-141, Kripton-92 dan 3 neutron baharu.",
+          "hook": "Sebiji nukleus Uranium-235 yang dibedil oleh hanya satu neutron lambat mampu membelah dan membebaskan tiga neutron baharu serta tenaga nuklear berjuta kali ganda lebih besar daripada pembakaran arang batu! Bagaimana reaktor mengawal tindak balas berantai ini tanpa meletup?",
+          "objectives": [
+            "Menerangkan proses pembelahan nukleus berat Uranium-235 dan tindak balas berantai serta mengenal sejarah Reaktor TRIGA PUSPATI di Malaysia.",
+            "Membandingkan pembelahan nukleus dengan pelakuran nukleus ringan (Deuterium + Tritium) di Matahari dan reaktor Tokamak.",
+            "Menghuraikan fungsi komponen teras reaktor nuklear (moderator, rod pengawal, agen penyejuk, penukar haba, turbin dan perisai konkrit)."
+          ],
+          "spokenText": "Selamat kembali ke pelajaran kedua bab enam. Pernahkah kamu terfikir bagaimana tenaga di teras matahari dan di dalam reaktor nuklear dijana? Kedua duanya membebaskan tenaga nuklear yang amat besar melalui dua proses berbeza iaitu pembelahan nukleus berat dan pelakuran nukleus ringan. Mari kita selami mekanisme tindak balas berantai serta reka bentuk reaktor nuklear.",
+          "image": {
+            "src": "images/fizik/fz5-6-2-c1.webp",
+            "alt": "Satu Neutron Mencetuskan Tindak Balas Berantai Gergasi",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Pembelahan Uranium-235 & PUSPATI",
+          "title": "Dari Perantaraan U-236* ke Tindak Balas Berantai & ANM Bangi",
+          "facts": [
+            {
+              "lead": "Persamaan Pembelahan U-235 (Rajah 6.8):",
+              "text": "²³⁵₉₂U + ¹₀n -> ²³⁶₉₂U* -> ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3 ¹₀n + Tenaga. Nukleus perantaraan ²³⁶₉₂U* yang tidak stabil membelah serta-merta menjadi dua nukleus lebih ringan dan 3 neutron."
+            },
+            {
+              "lead": "Tindak Balas Berantai:",
+              "text": "Tiga neutron baharu yang terbebas akan membedil pula nukleus Uranium-235 lain secara berterusan (1 -> 3 -> 9 -> 27...) dan membebaskan tenaga haba secara berganda."
+            },
+            {
+              "lead": "Reaktor Penyelidikan Malaysia (PUSPATI / ANM):",
+              "text": "Malaysia tidak menjana elektrik nuklear tetapi mengoperasikan Reaktor TRIGA PUSPATI (RTP) di Bangi di bawah Agensi Nuklear Malaysia (ditubuhkan sebagai PUSPATI pada 19 September 1972) untuk latihan, perubatan dan penyelidikan."
+            }
+          ],
+          "mnemonic": "Sentiasa tulis perantaraan tidak stabil ²³⁶₉₂U* di tengah persamaan pembelahan Uranium-235!",
+          "spokenText": "Pembelahan nukleus berlaku apabila satu neutron membedil nukleus berat uranium dua tiga lima lalu membentuk nukleus perantaraan uranium dua tiga enam yang tidak stabil. Nukleus ini segera terbelah kepada barium satu empat satu, kripton sembilan dua, tiga neutron baharu dan tenaga besar. Di Malaysia, kita memiliki reaktor penyelidikan triga puspati di Bangi di bawah agensi nuklear malaysia.",
+          "image": {
+            "src": "images/fizik/fz5-6-2-c2.webp",
+            "alt": "Dari Perantaraan U-236* ke Tindak Balas Berantai & ANM Bangi",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Syarat Tindak Balas Berantai & Pelakuran",
+          "title": "Mengapa Pelakuran Memerlukan Suhu Ratusan Juta Kelvin?",
+          "chain": [
+            {
+              "step": "Tolakan Elektrostatik",
+              "text": "Kedua-dua nukleus ringan (seperti Deuterium ²₁H dan Tritium ³₁H) bercas positif, jadi mereka saling menolak kuat antara satu sama lain."
+            },
+            {
+              "step": "Tenaga Kinetik Ekstrem",
+              "text": "Suhu amat tinggi (~15.6 juta K di teras Matahari atau ratusan juta K dalam Tokamak) dan tekanan 250 bilion atm diperlukan agar nukleus bergerak cukup laju untuk mengatasi daya tolakan tersebut."
+            },
+            {
+              "step": "Percantuman & Tenaga",
+              "text": "Apabila cukup rapat, daya nuklear kuat mencantumkan kedua-duanya menjadi Helium-4 + 1 neutron + tenaga amat besar (²₁H + ³₁H -> ⁴₂He + ¹₀n + Tenaga)."
+            }
+          ],
+          "analogy": "Dua magnet kutub sama hanya dapat dirapatkan hingga melekat jika dilontar dengan kelajuan amat tinggi.",
+          "spokenText": "Mengapakah pelakuran nukleus jauh lebih sukar dicapai secara komersial berbanding pembelahan? Kerana dua nukleus ringan seperti deuterium dan tritium kedua duanya bercas positif dan saling menolak dengan kuat. Suhu melampau ratusan juta kelvin serta tekanan tinggi diperlukan supaya nukleus bergerak cukup pantas untuk mengatasi daya tolakan elektrostatik lalu bercantum membentuk helium."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Pelakuran Nukleus & Tokamak",
+          "title": "Persamaan Pelakuran Suria dan Cabaran Reaktor Tokamak",
+          "diagramType": "f5-b06-pelakuran-nukleus",
+          "diagramCaption": "Rajah 6.5: Percantuman Deuterium (²₁H) dan Tritium (³₁H) menghasilkan Helium-4, satu neutron dan tenaga besar.",
+          "clauses": [
+            {
+              "clause": "Persamaan Pelakuran Deuterium-Tritium:",
+              "text": "²₁H + ³₁H -> ⁴₂He + ¹₀n + Tenaga. Bahan api deuterium mudah didapati daripada air laut."
+            },
+            {
+              "clause": "Kelebihan Pelakuran Berbanding Pembelahan:",
+              "text": "Menghasilkan tenaga per unit jisim lebih tinggi, tidak membebaskan gas rumah hijau (bebas karbon) dan menghasilkan sisa radioaktif yang jauh lebih sedikit serta berhayat singkat."
+            },
+            {
+              "clause": "Mengapa Tokamak Belum Komersial?:",
+              "text": "Tiada bekas pepejal mampu menampung plasma bersuhu ratusan juta Kelvin tanpa melebur, jadi medan magnet amat kuat diperlukan dan tenaga input masih tinggi untuk mengekalkan plasma stabil."
+            }
+          ],
+          "mnemonic": "Pembelahan = Pecah 1 berat -> 2 ringan + 3 neutron. Pelakuran = Cantum 2 ringan -> 1 berat (Helium).",
+          "spokenText": "Pelakuran nukleus menjana tenaga di matahari dan menjadi harapan masa depan dalam reaktor tokamak kerana bebas karbon serta menghasilkan sisa radioaktif yang sangat minimum. Walau bagaimanapun, pelakuran belum dapat dikomersialkan untuk penjanaan elektrik kerana amat sukar mengekalkan plasma pada suhu ratusan juta kelvin secara stabil dengan medan magnet.",
+          "image": {
+            "src": "images/fizik/fz5-6-2-c4.webp",
+            "alt": "Persamaan Pelakuran Suria dan Cabaran Reaktor Tokamak",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Membezakan Pembelahan dengan Pelakuran Nukleus",
+          "q": "Manakah antara pernyataan berikut BENAR mengenai pelakuran nukleus berbanding pembelahan nukleus?",
+          "options": [
+            "Pelakuran membedil Uranium-235 dengan neutron lambat pada suhu bilik",
+            "Pelakuran mencantumkan nukleus ringan seperti Deuterium dan Tritium pada suhu ekstrem serta menghasilkan sisa radioaktif yang lebih sedikit",
+            "Pelakuran membebaskan 3 biji neutron untuk memulakan tindak balas berantai dalam rod bahan api",
+            "Pelakuran sudah digunakan di kebanyakan stesen jana kuasa komersial dunia"
+          ],
+          "answer": 1,
+          "explanation": "Pelakuran mencantumkan dua nukleus ringan (²₁H + ³₁H -> ⁴₂He + ¹₀n + tenaga) pada suhu ratusan juta Kelvin dan menghasilkan sisa radioaktif yang amat sedikit berbanding pembelahan Uranium-235.",
+          "spokenText": "Mari uji kefahaman kamu tentang perbezaan pembelahan dengan pelakuran nukleus. Antara pernyataan berikut, manakah yang benar mengenai pelakuran nukleus?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Aliran Penjanaan Elektrik Loji",
+          "title": "Bagaimana Haba Teras Reaktor Menjadi Tenaga Elektrik",
+          "clauses": [
+            {
+              "clause": "1. Teras Reaktor & Agen Penyejuk:",
+              "text": "Pembelahan U-235 di dalam rod bahan api membebaskan tenaga haba yang amat tinggi; air atau logam cecair (agen penyejuk) mengalir menyerap haba ini ke penukar haba."
+            },
+            {
+              "clause": "2. Penukar Haba, Turbin & Penjana:",
+              "text": "Di dalam penukar haba, air sekunder dididihkan menjadi stim bertekanan tinggi untuk memutarkan bilah turbin, yang seterusnya memutarkan penjana elektrik melalui aruhan elektromagnet."
+            },
+            {
+              "clause": "3. Kondensor & Perisai Konkrit:",
+              "text": "Kondensor menyejukkan stim kembali menjadi air untuk dikitar semula, manakala dinding konkrit dan keluli tebal menghalang kebocoran sinaran radioaktif keluar."
+            }
+          ],
+          "mnemonic": "Urutan Tenaga Loji: Tenaga Nuklear -> Tenaga Haba -> Tenaga Kinetik (Stim & Turbin) -> Tenaga Elektrik.",
+          "spokenText": "Di dalam loji kuasa nuklear, tenaga nuklear daripada pembelahan uranium memanaskan agen penyejuk. Haba ini dipindahkan di dalam penukar haba untuk mendidihkan air menjadi stim bertekanan tinggi. Stim memutarkan turbin dan penjana untuk menghasilkan tenaga elektrik, sebelum disejukkan semula oleh kondensor dan menara penyejuk.",
+          "image": {
+            "src": "images/fizik/fz5-6-2-c6.webp",
+            "alt": "Bagaimana Haba Teras Reaktor Menjadi Tenaga Elektrik",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Komponen Teras",
+          "title": "Moderator vs Rod Pengawal dalam Teras Reaktor (Rajah 6.12)",
+          "diagramType": "f5-b06-teras-reaktor",
+          "diagramCaption": "Rajah 6.6: Fungsi empat komponen utama loji kuasa nuklear iaitu moderator, rod pengawal, agen penyejuk/penukar haba dan turbin-kondensor.",
+          "columns": [
+            "Moderator (Grafit / Air Berat)",
+            "Rod Pengawal (Boron / Kadmium)"
+          ],
+          "rows": [
+            {
+              "aspect": "Bahan Binaan Utama",
+              "left": "Grafit atau air (H₂O / D₂O).",
+              "right": "Boron atau kadmium."
+            },
+            {
+              "aspect": "Tindakan ke atas Neutron",
+              "left": "MEMPERLAHANKAN neutron pantas menjadi neutron terma melalui perlanggaran elastik.",
+              "right": "MENYERAP neutron berlebihan supaya bilangan neutron bebas terkawal."
+            },
+            {
+              "aspect": "Tujuan Fizik Dalam Teras",
+              "left": "Neutron perlahan lebih mudah ditangkap oleh nukleus U-235 bagi mengekalkan pembelahan.",
+              "right": "Mengawal kadar tindak balas berantai atau menghentikan reaktor apabila rod diturunkan sepenuhnya."
+            }
+          ],
+          "analogy": "Moderator ialah bonggol jalan yang memperlahankan kereta (neutron) supaya sempat membelok masuk ke simpang U-235; rod pengawal ialah pintu tol yang menyekat kereta berlebihan.",
+          "spokenText": "Perhatikan perbezaan antara moderator dengan rod pengawal yang sangat kerap disoal dalam kertas dua. Moderator daripada grafit atau air berfungsi memperlahankan neutron pantas supaya mudah membelah uranium dua tiga lima. Sebaliknya, rod pengawal daripada boron atau kadmium berfungsi menyerap neutron berlebihan bagi mengawal kadar tindak balas berantai supaya reaktor kekal selamat."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Kesilapan Lazim Komponen Reaktor",
+          "title": "Jangan Tertukar Moderator dengan Rod Pengawal atau Agen Penyejuk!",
+          "facts": [
+            {
+              "lead": "Kesilapan Terbesar SPM (Moderator vs Rod Pengawal):",
+              "text": "Calon selalu menulis 'moderator menyerap neutron' — SALAH! Moderator (grafit) MEMPERLAHANKAN neutron; Rod pengawal (boron/kadmium) MENYERAP neutron!"
+            },
+            {
+              "lead": "Peranan Agen Penyejuk vs Kondensor:",
+              "text": "Agen penyejuk mengalir terus di teras reaktor untuk membawa haba keluar ke penukar haba; kondensor pula menukar stim menjadi air selepas turbin."
+            },
+            {
+              "lead": "Perisai Konkrit Tebal:",
+              "text": "Jangan lupa fungsi dinding konkrit tebal di sekeliling reaktor: menghalang sinaran radioaktif (terutama sinar gama dan neutron) daripada terbebas ke alam sekitar."
+            }
+          ],
+          "mnemonic": "M = Moderator = Memperlahankan (Grafit) | R/B = Rod Pengawal Boron = Berhenti / Serap Neutron.",
+          "spokenText": "Elakkan kesilapan paling biasa dalam subtopik reaktor nuklear iaitu menukar fungsi moderator dengan rod pengawal. Ingat huruf em bagi moderator bermaksud memperlahankan neutron menggunakan grafit, manakala rod pengawal boron atau kadmium menyerap neutron berlebihan. Juga pastikan dinding konkrit tebal sentiasa disebut apabila soalan menanyakan aspek keselamatan kebocoran sinaran.",
+          "image": {
+            "src": "images/fizik/fz5-6-2-c8.webp",
+            "alt": "Jangan Tertukar Moderator dengan Rod Pengawal atau Agen Penyejuk!",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Melaras Rod Pengawal Ketika Kuasa Reaktor Terlalu Tinggi",
+          "q": "Sekiranya suhu di teras reaktor nuklear meningkat melebihi paras selamat akibat kadar pembelahan terlalu tinggi, apakah tindakan segera pengendali loji?",
+          "options": [
+            "Mengeluarkan semua rod moderator grafit dari teras",
+            "Menurunkan rod pengawal boron/kadmium lebih dalam ke dalam teras untuk menyerap lebih banyak neutron",
+            "Menambah lebih banyak nukleus Uranium-235 ke dalam rod bahan api",
+            "Mematikan pam agen penyejuk dan kondensor serta-merta"
+          ],
+          "answer": 1,
+          "explanation": "Menurunkan rod pengawal boron atau kadmium lebih dalam meningkatkan penyerapan neutron berlebihan di teras, lalu menurunkan kadar tindak balas berantai pembelahan dengan pantas.",
+          "spokenText": "Uji pemahaman kamu sebagai jurutera reaktor. Jika kadar pembelahan di teras meningkat terlalu tinggi sehingga suhu melampaui paras selamat, apakah tindakan segera terhadap rod pengawal?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menghurai Pembelahan U-235 & Kawalan Reaktor (5 Markah)",
+          "marks": "Soalan Berstruktur KSSM (5 Markah)",
+          "question": "(a) Huraikan proses pembelahan nukleus Uranium-235 hingga berlakunya tindak balas berantai. [3 markah] (b) Nyatakan fungsi moderator grafit dan rod pengawal boron dalam reaktor nuklear. [2 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Bedilan Neutron:",
+              "text": "Satu neutron perlahan membedil nukleus berat ²³⁵₉₂U membentuk nukleus tidak stabil ²³⁶₉₂U*."
+            },
+            {
+              "code": "F2",
+              "label": "Pembelahan & Hasil:",
+              "text": "Nukleus ²³⁶₉₂U* membelah menjadi dua nukleus lebih ringan (Barium-141 dan Kripton-92), 3 neutron baharu dan tenaga besar."
+            },
+            {
+              "code": "F3",
+              "label": "Tindak Balas Berantai:",
+              "text": "Tiga neutron baharu membedil nukleus U-235 lain secara berterusan membentuk tindak balas berantai."
+            },
+            {
+              "code": "R1",
+              "label": "Moderator & Rod Pengawal:",
+              "text": "Moderator grafit memperlahankan neutron pantas; rod pengawal boron menyerap neutron berlebihan untuk mengawal kadar tindak balas."
+            }
+          ],
+          "tip": "Pastikan nukleus perantaraan ²³⁶₉₂U* dan pembebasan 3 neutron baharu disebut eksplisit untuk mendapat markah penuh pembelahan.",
+          "spokenText": "Apabila menghuraikan pembelahan uranium dua tiga lima dalam kertas dua, pastikan tiga perkara wajib ini ada: bedilan satu neutron perlahan menghasilkan nukleus perantaraan tidak stabil uranium dua tiga enam, ia membelah kepada dua nukleus lebih ringan bersama tiga neutron baharu, dan tiga neutron itu membedil uranium lain dalam tindak balas berantai."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Mengimbangi Persamaan Pembelahan Alternatif",
+          "q": "Satu lagi laluan pembelahan Uranium-235 ialah: ²³⁵₉₂U + ¹₀n -> ¹⁴⁰₅₄Xe + ⁹⁴₃₈Sr + x ¹₀n + Tenaga. Berapakah bilangan neutron x yang dibebaskan?",
+          "options": [
+            "x = 1",
+            "x = 2",
+            "x = 3",
+            "x = 4"
+          ],
+          "answer": 1,
+          "explanation": "Jumlah nombor nukleon kiri = 235 + 1 = 236. Jumlah nombor nukleon hasil kanan = 140 + 94 + x(1) = 234 + x. Oleh itu 234 + x = 236, maka x = 2 biji neutron.",
+          "spokenText": "Soalan kei bat ini menguji kemahiran mengimbang persamaan pembelahan nukleus yang lain. Jika uranium dua tiga lima dibedil satu neutron menghasilkan xenon seratus empat puluh, stronsium sembilan puluh empat serta beberapa neutron, berapakah bilangan neutron yang dibebaskan?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 2",
+          "title": "Rumusan: Pembelahan, Pelakuran & Reaktor Nuklear",
+          "takeaways": [
+            "Pembelahan U-235 (²³⁵₉₂U + ¹₀n -> ²³⁶₉₂U* -> ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3 ¹₀n + Tenaga) mencetuskan tindak balas berantai; Malaysia memiliki Reaktor TRIGA PUSPATI (ANM, Bangi).",
+            "Pelakuran (²₁H + ³₁H -> ⁴₂He + ¹₀n + Tenaga) memerlukan suhu ekstrem ratusan juta Kelvin untuk mengatasi tolakan nukleus positif.",
+            "Dalam reaktor: Moderator (grafit) memperlahankan neutron; Rod pengawal (boron/kadmium) menyerap neutron; Penukar haba menjana stim -> turbin -> elektrik."
+          ],
+          "mnemonic": "Moderator = Perlahankan | Rod Pengawal = Serap | Pembelahan = Pecah Berat | Pelakuran = Cantum Ringan.",
+          "examReminder": "Fokus SPM 6.2a: Jangan tertukar fungsi moderator dengan rod pengawal, dan nyatakan nukleus perantaraan ²³⁶₉₂U* ketika menghurai pembelahan U-235.",
+          "nextLessonId": "fz5-6-3",
+          "nextLessonLabel": "Teruskan ke 6.2b · Kecacatan Jisim (E = mc²) & Alternatif Malaysia",
+          "spokenText": "Syabas kerana menamatkan pelajaran kedua bab enam. Kamu kini menguasai mekanisme pembelahan uranium dua tiga lima, tindak balas berantai, pelakuran nukleus ringan dan fungsi setiap komponen teras reaktor. Dalam pelajaran terakhir bab enam nanti, kita akan mengira tenaga nuklear menggunakan rumus einstein dan menilai kesesuaian loji nuklear di Malaysia.",
+          "image": {
+            "src": "images/fizik/fz5-6-2-c12.webp",
+            "alt": "Rumusan: Pembelahan, Pelakuran & Reaktor Nuklear",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz5-6-3",
+      "code": "6.2b",
+      "title": "Kecacatan Jisim (E = mc²) & Tenaga Alternatif",
+      "shortTitle": "Kecacatan Jisim & Loji Nuklear",
+      "pages": "m.s. 219–227",
+      "sp": "SP 6.2.3 – 6.2.4",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Ke Mana Hilangnya Jisim Selepas Tindak Balas Nuklear?",
+          "diagramType": "f5-b06-cacat-jisim-emc2",
+          "diagramCaption": "Rajah 6.7: Takrif 1 u.j.a. berdasarkan isotop Karbon-12 (1.66 × 10⁻²⁷ kg) dan penukaran kecacatan jisim menjadi tenaga menerusi E = mc².",
+          "hook": "Apabila anda menimbang jumlah jisim reaktan sebelum pembelahan atau pelakuran, nilainya sentiasa sedikit lebih berat daripada jumlah jisim hasil selepas tindak balas! Jisim yang 'hilang' itu sebenarnya telah bertukar menjadi tenaga nuklear yang amat dahsyat melalui E = mc².",
+          "objectives": [
+            "Mentakrif unit jisim atom (u.j.a.) berpandukan isotop Karbon-12 serta menerbitkan nilai 1 u.j.a. = 1.66 × 10⁻²⁷ kg.",
+            "Menghitung kecacatan jisim m dan tenaga nuklear yang dibebaskan dalam unit Joule serta MeV menggunakan E = mc².",
+            "Menilai kesesuaian pembinaan loji kuasa nuklear sebagai tenaga alternatif di Malaysia berdasarkan enam kriteria forum KSSM."
+          ],
+          "spokenText": "Selamat datang ke pelajaran akhir bab enam Fizik tingkatan lima. Dalam tindak balas nuklear, jumlah jisim selepas tindak balas didapati sedikit kurang daripada jumlah jisim sebelum tindak balas. Kehilangan kecil jisim ini dipanggil kecacatan jisim dan ditukar kepada tenaga luar biasa melalui persamaan terkenal Einstein. Hari ini kita juga akan menilai kewajaran loji kuasa nuklear di Malaysia.",
+          "image": {
+            "src": "images/fizik/fz5-6-3-c1.webp",
+            "alt": "Ke Mana Hilangnya Jisim Selepas Tindak Balas Nuklear?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Takrif u.j.a. & Rumus Einstein",
+          "title": "Daripada 1/12 Jisim Atom Karbon-12 kepada E = mc²",
+          "facts": [
+            {
+              "lead": "Takrif 1 Unit Jisim Atom (Aktiviti 6.5):",
+              "text": "Satu unit jisim atom (1 u.j.a. atau 1 u) ditakrifkan sebagai 1/12 daripada jisim satu atom isotop Karbon-12. Dengan 1 mol C-12 = 0.012 kg dan N_A = 6.02 × 10²³ mol⁻¹, jisim 1 atom C-12 ialah 1.993 × 10⁻²⁶ kg, maka 1 u.j.a. = 1.66 × 10⁻²⁷ kg."
+            },
+            {
+              "lead": "Kecacatan Jisim (m atau Δm):",
+              "text": "Kecacatan jisim ialah perbezaan jisim sebelum tindak balas dengan jisim selepas tindak balas: m = (Jumlah jisim sebelum) − (Jumlah jisim selepas)."
+            },
+            {
+              "lead": "Persamaan Einstein E = mc²:",
+              "text": "Jisim yang hilang bertukar menjadi tenaga nuklear mengikut E = mc², dengan c = 3.00 × 10⁸ m s⁻¹. Untuk menukar unit Joule kepada MeV, bahagikan dengan 1.60 × 10⁻¹³ J."
+            }
+          ],
+          "mnemonic": "1 u.j.a. = 1/12 jisim C-12 = 1.66 × 10⁻²⁷ kg | E = mc² (c = 3.00 × 10⁸) | 1 MeV = 1.60 × 10⁻¹³ J.",
+          "spokenText": "Satu unit jisim atom ditakrifkan sebagai satu per dua belas daripada jisim satu atom isotop karbon dua belas, bersamaan satu perpuluhan enam enam darab sepuluh kuasa negatif dua puluh tujuh kilogram. Kehilangan jisim semasa tindak balas iaitu jumlah jisim sebelum ditolak jumlah jisim selepas ditukarkan kepada kilogram dahulu, kemudian didarab dengan laju cahaya kuasa dua untuk mendapatkan tenaga nuklear.",
+          "image": {
+            "src": "images/fizik/fz5-6-3-c2.webp",
+            "alt": "Daripada 1/12 Jisim Atom Karbon-12 kepada E = mc²",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Mengapa Cacat Jisim Kecil Hasilkan Tenaga Besar",
+          "title": "Kuasa Faktor Pengganda c² = 9.00 × 10¹⁶ m² s⁻²",
+          "chain": [
+            {
+              "step": "Cacat Jisim Amat Kecil",
+              "text": "Satu tindak balas tunggal U-235 hanya kehilangan sekitar 0.2 u.j.a., iaitu kira-kira 3.3 × 10⁻²⁸ kg sahaja."
+            },
+            {
+              "step": "Didarabkan dengan c²",
+              "text": "Oleh sebab laju cahaya c = 3.00 × 10⁸ m s⁻¹ dikuasaduakan menjadi 9.00 × 10¹⁶, faktor pengganda ini amat raksasa."
+            },
+            {
+              "step": "Tenaga Berjuta Kali Ganda",
+              "text": "Satu pembelahan tunggal membebaskan ~200 MeV (~3 × 10⁻¹¹ J), menjadikan 1 kg Uranium setara beribu-ribu tan arang batu."
+            }
+          ],
+          "analogy": "Walaupun setitis jisim (0.001 kg) kelihatan remeh, apabila didarab dengan 90 000 trilion (c²), ia setara tenaga puluhan juta kilowatt-jam!",
+          "spokenText": "Ramai tertanya mengapa kehilangan jisim sekecil beberapa unit jisim atom sahaja mampu menjana tenaga elektrik untuk seluruh bandar. Rahsianya terletak pada faktor laju cahaya kuasa dua dalam persamaan einstein, yang bernilai sembilan darab sepuluh kuasa enam belas. Pengganda raksasa ini menukarkan walaupun secebis jisim yang sangat kecil kepada tenaga haba yang amat besar."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Aliran Pengiraan E = mc²",
+          "title": "Empat Langkah Sistematik Pengiraan Tenaga Tindak Balas Nuklear",
+          "diagramType": "f5-b06-pengiraan-tenaga",
+          "diagramCaption": "Rajah 6.8: Empat langkah pengiraan tenaga daripada jadual jisim atom (u.j.a.) kepada Joule dan megaelektronvolt (MeV).",
+          "clauses": [
+            {
+              "clause": "Langkah 1 & 2 (Jumlah Jisim Sebelum & Selepas):",
+              "text": "Kira jumlah jisim zarah di sebelah kiri persamaan (sebelum) dan jumlah jisim hasil di sebelah kanan (selepas) dalam unit u.j.a. (jangan lupa darab bilangan neutron, contoh 3 × m_n)."
+            },
+            {
+              "clause": "Langkah 3 (Tukar Cacat Jisim ke kg):",
+              "text": "Hitung Δm = Jisim sebelum − Jisim selepas (dalam u.j.a.), kemudian tukarkan kepada kilogram: m = Δm × 1.66 × 10⁻²⁷ kg."
+            },
+            {
+              "clause": "Langkah 4 (Hitung E = mc² dan MeV):",
+              "text": "Gantikan m ke dalam E = m × (3.00 × 10⁸)² untuk jawapan dalam Joule (J). Jika soalan meminta MeV, bahagikan nilai Joule itu dengan 1.60 × 10⁻¹³."
+            }
+          ],
+          "mnemonic": "Langkah 1–4: Sebelum -> Selepas -> Tolak & darab 1.66×10⁻²⁷ -> Darab (3.00×10⁸)²!",
+          "spokenText": "Ikut empat langkah tersusun ini supaya tidak tersilap semasa mengira tenaga tindak balas nuklear. Pertama, jumlahkan jisim sebelum tindak balas; kedua, jumlahkan jisim selepas tindak balas termasuk bilangan neutron berganda; ketiga, tolak kedua duanya dan darab dengan satu perpuluhan enam enam darab sepuluh kuasa negatif dua puluh tujuh kilogram; keempat, darab dengan laju cahaya kuasa dua.",
+          "image": {
+            "src": "images/fizik/fz5-6-3-c4.webp",
+            "alt": "Empat Langkah Sistematik Pengiraan Tenaga Tindak Balas Nuklear",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Menukar Kecacatan Jisim Kepada Tenaga",
+          "q": "Dalam satu tindak balas pembelahan nukleus, jumlah jisim sebelum ialah 236.0526 u dan jumlah jisim selepas ialah 235.8676 u. Berapakah tenaga yang dibebaskan? [1 u = 1.66 × 10⁻²⁷ kg, c = 3.00 × 10⁸ m s⁻¹]",
+          "options": [
+            "9.21 × 10⁻²⁰ J",
+            "2.76 × 10⁻¹¹ J",
+            "1.67 × 10¹⁶ J",
+            "3.07 × 10⁻¹⁹ J"
+          ],
+          "answer": 1,
+          "explanation": "Cacat jisim Δm = 236.0526 − 235.8676 = 0.1850 u. Dalam kg: m = 0.1850 × 1.66 × 10⁻²⁷ = 3.071 × 10⁻²⁸ kg. Tenaga E = mc² = 3.071 × 10⁻²⁸ × (3.00 × 10⁸)² = 2.76 × 10⁻¹¹ J.",
+          "spokenText": "Cuba selesaikan pengiraan ini langkah demi langkah. Jika kecacatan jisim ialah sifar perpuluhan satu lapan lima sifar unit jisim atom, berapakah tenaga dalam unit joule yang dibebaskan melalui persamaan einstein?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Profil Tenaga Malaysia",
+          "title": "Sumber Elektrik Semasa Malaysia & Enam Kriteria Nuklear (hlm. 227)",
+          "clauses": [
+            {
+              "clause": "Profil Penjanaan Elektrik Semasa:",
+              "text": "Malaysia menjanakan elektrik terutamanya daripada arang batu, gas asli dan tenaga hidroelektrik (seperti Empangan Hidro Bakun, Sarawak), manakala Amerika Syarikat, Jepun, Perancis, India dan China mengoperasikan loji kuasa nuklear."
+            },
+            {
+              "clause": "Kriteria Kos, Lokasi & Alam Sekitar:",
+              "text": "(a) Kos pembinaan, operasi & penyelenggaraan amat tinggi; (b) Tapak mesti stabil geologi, bebas gempa/tsunami dan dekat punca air penyejuk (laut/sungai besar); (c) Jejak karbon amat rendah."
+            },
+            {
+              "clause": "Kriteria Keselamatan, Kepakaran & Sisa:",
+              "text": "(d) Keselamatan kesihatan awam dan pelan kecemasan radiasi; (e) Pemindahan teknologi & kepakaran tempatan; (f) Pengurusan simpanan sisa radioaktif jangka panjang."
+            }
+          ],
+          "mnemonic": "6 Kriteria Forum KSSM: K-L-A-K-K-S (Kos, Lokasi, Alam Sekitar, Keselamatan, Kepakaran, Sisa).",
+          "spokenText": "Pada masa ini, Malaysia menjanakan elektrik menggunakan arang batu, gas asli dan hidroelektrik seperti empangan bakun, sementara negara seperti perancis dan jepun mengoperasikan loji nuklear. Untuk menilai kewajaran loji kuasa nuklear di Malaysia, enam kriteria utama perlu dipertimbangkan iaitu kos, lokasi tapak stabil berhampiran air, kesan alam sekitar, keselamatan awam, kepakaran tempatan dan pengurusan sisa radioaktif.",
+          "image": {
+            "src": "images/fizik/fz5-6-3-c6.webp",
+            "alt": "Sumber Elektrik Semasa Malaysia & Enam Kriteria Nuklear (hlm. 227)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Kewajaran Loji Nuklear",
+          "title": "Hujah Menyokong vs Membantah Loji Kuasa Nuklear di Malaysia",
+          "diagramType": "f5-b06-alternatif-malaysia",
+          "diagramCaption": "Rajah 6.9: Enam kriteria forum buku teks (hlm. 227) bagi menimbang kesesuaian tenaga nuklear sebagai tenaga alternatif Malaysia.",
+          "columns": [
+            "Hujah Menyokong (Pro)",
+            "Hujah Membantah (Kontra)"
+          ],
+          "rows": [
+            {
+              "aspect": "Alam Sekitar & Bekalan Tenaga",
+              "left": "Bebas gas rumah hijau semasa operasi, ketumpatan tenaga tinggi dan mengurangkan kebergantungan pada arang batu/gas yang menyusut.",
+              "right": "Kemalangan kebocoran radiasi (seperti Chernobyl/Fukushima) mencemarkan ekosistem, air dan kesihatan manusia untuk tempoh amat panjang."
+            },
+            {
+              "aspect": "Kos & Kepakaran Tempatan",
+              "left": "Kos bahan api uranium rendah dalam jangka panjang dan memacu penyelidikan teknologi tinggi negara.",
+              "right": "Kos pembinaan dan penyelenggaraan permulaan amat mahal serta memerlukan kepakaran tinggi dan pelupusan sisa radioaktif berisiko."
+            },
+            {
+              "aspect": "Kesediaan Tenaga Boleh Baharu Lain",
+              "left": "Bekalan tenaga pangkalan stabil 24 jam tanpa bergantung pada cuaca berbanding suria.",
+              "right": "Malaysia kaya dengan cahaya suria khatulistiwa, biojisim dan hidroelektrik yang jauh lebih selamat untuk dibangunkan."
+            }
+          ],
+          "analogy": "Soalan esei kewajaran SPM bersifat terbuka: anda boleh bersetuju atau tidak bersetuju, asalkan alasan saintifik anda menyentuh kriteria keselamatan, sisa, kos dan karbon.",
+          "spokenText": "Dalam peperiksaan es pi em, soalan kewajaran membina loji kuasa nuklear membolehkan kamu memilih untuk menyokong atau membantah. Penyokong menekankan jejak karbon yang rendah dan kestabilan bekalan tenaga yang tinggi, manakala pembantah membangkitkan kos pembinaan yang tinggi, risiko kebocoran radiasi, masalah simpanan sisa radioaktif serta alternatif suria dan hidroelektrik yang lebih selamat di Malaysia."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Kesilapan Lazim E = mc²",
+          "title": "Tiga Kesilapan Pengiraan Cacat Jisim yang Paling Kerap Berlaku",
+          "facts": [
+            {
+              "lead": "Kesilapan 1 — Lupa Tukar u.j.a. ke kg:",
+              "text": "Calon terus mendarab cacat jisim dalam u.j.a. dengan c² tanpa mendarab 1.66 × 10⁻²⁷ kg, menyebabkan jawapan tersasar 27 kuasa sepuluh!"
+            },
+            {
+              "lead": "Kesilapan 2 — Lupa Kuasa Dua pada c:",
+              "text": "Calon menulis E = mc (lupa ² pada 3.00 × 10⁸), menyebabkan tenaga menjadi 3 × 10⁸ kali lebih kecil daripada jawapan sebenar."
+            },
+            {
+              "lead": "Kesilapan 3 — Tertinggal Bilangan Zarah Berganda:",
+              "text": "Jika persamaan menghasilkan 3 ¹₀n, pastikan jisim 3 biji neutron (3 × 1.0087 u) diambil kira di bahagian selepas, bukan hanya 1 neutron!"
+            }
+          ],
+          "mnemonic": "Semak 3 benda wajib: (1) Darab bilangan zarah (3n), (2) Tukar u -> kg (×1.66×10⁻²⁷), (3) Kuasaduakan c!",
+          "spokenText": "Tiga kesilapan mekanikal ini sering merugikan markah pengiraan bab enam. Pertama, terlupa menukar unit jisim atom kepada kilogram; kedua, terlupa mengkuasaduakan laju cahaya dalam persamaan einstein; dan ketiga, terlupa mendarab tiga kali jisim neutron apabila tiga biji neutron terhasil dalam persamaan pembelahan.",
+          "image": {
+            "src": "images/fizik/fz5-6-3-c8.webp",
+            "alt": "Tiga Kesilapan Pengiraan Cacat Jisim yang Paling Kerap Berlaku",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Mengira Tenaga Pelakuran Dalam Unit MeV",
+          "q": "Satu tindak balas pelakuran Deuterium dan Tritium mengalami kecacatan jisim sebanyak 0.0189 u.j.a. Hitungkan tenaga yang dibebaskan dalam unit MeV. [1 u.j.a. = 1.66 × 10⁻²⁷ kg, c = 3.00 × 10⁸ m s⁻¹, 1 MeV = 1.60 × 10⁻¹³ J]",
+          "options": [
+            "2.82 × 10⁻¹² MeV",
+            "17.6 MeV",
+            "1.76 MeV",
+            "176 MeV"
+          ],
+          "answer": 1,
+          "explanation": "m = 0.0189 × 1.66 × 10⁻²⁷ = 3.137 × 10⁻²⁹ kg. E(J) = 3.137 × 10⁻²⁹ × (3.00 × 10⁸)² = 2.824 × 10⁻¹² J. Dalam MeV: E = 2.824 × 10⁻¹² / 1.60 × 10⁻¹³ = 17.6 MeV.",
+          "spokenText": "Uji kecekapan kamu menukar unit joule kepada mega elektron volt. Jika tindak balas pelakuran mengalami kecacatan jisim sifar perpuluhan sifar satu lapan sembilan unit jisim atom, berapakah tenaga yang dibebaskan dalam unit mega elektron volt?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Soalan Pengiraan Cacat Jisim & Kewajaran Loji Nuklear (6 Markah)",
+          "marks": "Soalan Bahagian C KSSM (6 Markah)",
+          "question": "Dalam pembelahan U-235, cacat jisim ialah 0.215 u. (a) Hitungkan tenaga yang dibebaskan dalam Joule. [3 markah] (b) Wajarkan mengapa lokasi loji kuasa nuklear mesti berada berhampiran pantai atau sungai besar dan jauh dari kawasan gempa bumi. [3 markah]",
+          "steps": [
+            {
+              "code": "E1",
+              "label": "Tukar u ke kg:",
+              "text": "m = 0.215 × 1.66 × 10⁻²⁷ = 3.569 × 10⁻²⁸ kg."
+            },
+            {
+              "code": "E2",
+              "label": "Ganti E = mc² & Jawapan:",
+              "text": "E = 3.569 × 10⁻²⁸ × (3.00 × 10⁸)² = 3.21 × 10⁻¹¹ J."
+            },
+            {
+              "code": "W1",
+              "label": "Sumber Air Penyejuk:",
+              "text": "Berhampiran pantai/sungai besar membekalkan air sejuk berterusan untuk kondensor dan menara penyejuk menyejukkan stim."
+            },
+            {
+              "code": "W2",
+              "label": "Kestabilan Geologi:",
+              "text": "Jauh dari zon gempa bumi/tsunami mengelakkan keretakan struktur reaktor dan risiko kebocoran bahan radioaktif."
+            }
+          ],
+          "tip": "Dalam soalan pengiraan 3 markah, sentiasa tunjuk baris penukaran u.j.a. -> kg dan gantian penuh dalam E = mc² berserta unit akhir J.",
+          "spokenText": "Dalam bahagian si kertas dua, markah pengiraan diberikan mengikut langkah penukaran unit jisim atom kepada kilogram, penggantian nilai dalam persamaan einstein serta jawapan akhir berunit joule. Bagi soalan kewajaran lokasi pula, kaitkan pantai atau sungai dengan bekalan air penyejuk kondensor, serta kawasan stabil geologi dengan pencegahan kebocoran radiasi akibat gempa bumi."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menghitung Bilangan Pembelahan Per Saat Bagi Kuasa 1 000 MW",
+          "q": "Sebuah reaktor menjana kuasa haba 900 MW (9.0 × 10⁸ J s⁻¹). Jika setiap pembelahan U-235 membebaskan 3.0 × 10⁻¹¹ J tenaga, berapakah bilangan pembelahan nukleus U-235 yang berlaku dalam 1 saat?",
+          "options": [
+            "3.0 × 10¹⁸ pembelahan s⁻¹",
+            "3.0 × 10¹⁹ pembelahan s⁻¹",
+            "2.7 × 10⁻² pembelahan s⁻¹",
+            "3.3 × 10⁻¹⁹ pembelahan s⁻¹"
+          ],
+          "answer": 1,
+          "explanation": "Kuasa P = n × E_satu_pembelahan. Maka n = P / E = (9.0 × 10⁸ J s⁻¹) / (3.0 × 10⁻¹¹ J) = 3.0 × 10¹⁹ pembelahan sesaat.",
+          "spokenText": "Soalan kei bat ini menghubungkan tenaga satu pembelahan dengan kuasa output sebuah reaktor. Jika kuasa reaktor ialah sembilan ratus megawatt dan setiap pembelahan membebaskan tiga darab sepuluh kuasa negatif sebelas joule, berapakah bilangan pembelahan yang berlaku setiap saat?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Bab 6",
+          "title": "Rumusan Lengkap Bab 6: Fizik Nuklear",
+          "takeaways": [
+            "Reputan rawak & spontan: α (⁴₂He: A-4, Z-2), β (⁰₋₁e: A kekal, Z+1), γ (A,Z kekal) serta rumus separuh hayat N = (½)ⁿN₀.",
+            "Pembelahan berantai U-235 (dengan moderator grafit & rod pengawal boron/kadmium) vs Pelakuran Deuterium-Tritium pada suhu jutaan Kelvin.",
+            "1 u.j.a. = 1/12 jisim atom C-12 = 1.66 × 10⁻²⁷ kg; tenaga nuklear E = mc² (1 MeV = 1.60 × 10⁻¹³ J); nilai loji nuklear Malaysia guna 6 kriteria forum."
+          ],
+          "mnemonic": "6.1 N = (½)ⁿN₀ | 6.2a Moderator Perlahankan, Rod Serap | 6.2b Δm(u) × 1.66×10⁻²⁷ × c².",
+          "examReminder": "Fokus SPM Bab 6: Imbang persamaan reputan & pembelahan (jangan lupa ²³⁶₉₂U*), tukar u.j.a. ke kg dan kuasaduakan c dalam E = mc².",
+          "nextLessonId": null,
+          "nextLessonLabel": "Latih Tubi KSSM Fizik T5 Bab 6",
+          "spokenText": "Tahniah kerana berjaya menamatkan keseluruhan bab enam mengenai fizik nuklear. Kamu kini menguasai reputan radioaktif dan separuh hayat, pembelahan serta pelakuran di dalam reaktor, pengiraan kecacatan jisim dengan persamaan einstein serta penilaian tenaga nuklear di Malaysia. Teruskan berlatih melalui latih tubi untuk skor cemerlang dalam es pi em.",
+          "image": {
+            "src": "images/fizik/fz5-6-3-c12.webp",
+            "alt": "Rumusan Lengkap Bab 6: Fizik Nuklear",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

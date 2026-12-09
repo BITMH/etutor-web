@@ -1,0 +1,858 @@
+{
+  "chapterId": "fizik-t5-bab04",
+  "form": 5,
+  "subject": "Fizik",
+  "subjectCode": "4531",
+  "bab": 4,
+  "title": "Keelektromagnetan",
+  "pages": "134-171",
+  "spRange": "SP 4.1.1 – 4.3.4",
+  "summary": "Kuasai prinsip keelektromagnetan KSSM Tingkatan 5 merangkumi daya magnet ke atas konduktor pembawa arus, medan lastik, Petua Tangan Kiri Fleming dan motor arus terus (berberus vs tanpa berus), aruhan elektromagnet melalui Hukum Faraday, Petua Tangan Kanan Fleming, Hukum Lenz serta penjana arus terus dan arus ulang-alik, sehingga prinsip transformer (Vs/Vp = Ns/Np), empat punca kehilangan tenaga serta penghantaran tenaga elektrik melalui Rangkaian Grid Nasional.",
+  "practiceUrl": "../nota-interaktif/fizik-t5-bab04/",
+  "lessons": [
+    {
+      "id": "fz5-4-1",
+      "code": "4.1",
+      "title": "Daya Magnet, Medan Lastik & Motor Arus Terus",
+      "shortTitle": "Medan Lastik & Motor a.t.",
+      "pages": "m.s. 136–150",
+      "sp": "SP 4.1.1 – 4.1.6",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bagaimana Arus Elektrik Menghasilkan Putaran Kuat Dalam Kipas & Kereta Elektrik?",
+          "diagramType": "f5-b04-medan-lastik",
+          "diagramCaption": "Rajah 4.1: Medan lastik hasil interaksi medan magnet kekal (U–S) dengan medan bulat arus dawai serta Petua Tangan Kiri Fleming.",
+          "hook": "Letakkan sebatang dawai kuprum di antara kutub magnet kekal. Sebaik suis bateri ditekan, dawai itu melompat pantas keluar seperti dilastik! Mengapa medan magnet menolak dawai tersebut?",
+          "objectives": [
+            "Melukis corak medan lastik dan menentukan arah daya magnet menggunakan Petua Tangan Kiri Fleming.",
+            "Menerangkan mekanisme putaran gegelung dalam motor arus terus (a.t.) termasuk peranan komutator gelang terbelah dan berus karbon.",
+            "Menyenaraikan empat faktor kelajuan putaran motor dan membandingkan motor berberus dengan motor tanpa berus."
+          ],
+          "spokenText": "Selamat datang ke kelas Fizik tingkatan lima bab empat mengenai keelektromagnetan. Pernahkah kamu terfikir bagaimana tenaga elektrik boleh memutarkan kipas siling, mesin pengisar, dan motor kereta elektrik dengan begitu kuat? Semuanya bermula apabila konduktor pembawa arus berada di dalam medan magnet lalu menghasilkan medan lastik. Mari kita pelajari cara menentukan arah daya dan binaan motor arus terus.",
+          "image": {
+            "src": "images/fizik/fz5-4-1-c1.webp",
+            "alt": "Bagaimana Arus Elektrik Menghasilkan Putaran Kuat Dalam Kipas & Kereta Elektrik?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/fizik/fz5-4-1.mp4",
+            "poster": "images/fizik/fz5-4-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Medan Lastik & Petua Tangan Kiri Fleming",
+          "title": "Interaksi Dua Medan Magnet Membentuk Medan Lastik",
+          "facts": [
+            {
+              "lead": "Punca Daya Magnet (Medan Lastik):",
+              "text": "Medan magnet bulat di sekeliling dawai pembawa arus (ditentukan oleh Petua Genggaman Tangan Kanan) bersuperposisi dengan medan magnet seragam daripada magnet kekal (U ke S)."
+            },
+            {
+              "lead": "Prinsip Tarikan Lastik:",
+              "text": "Di sisi di mana kedua-dua medan SEARAH, garis medan menjadi rapat (medan kuat); di sisi BERTENTANGAN, medan saling membatal (medan lemah). Konduktor ditolak dari sisi kuat ke sisi lemah!"
+            },
+            {
+              "lead": "Petua Tangan Kiri Fleming (Khas Untuk Motor):",
+              "text": "Luruskan tiga jari tangan kiri berserenjang: Ibu jari = arah DAYA (F), Jari telunjuk = Medan Magnet (U → S), Jari tengah = arah ARUS konvensional (+ → −)."
+            }
+          ],
+          "mnemonic": "Tangan KIRI = MOTOR (F-B-I: Ibu jari = Force, Telunjuk = B medan, Jari tengah = I arus); tolakan sentiasa dari medan RAPAT ke medan RENGGANG!",
+          "spokenText": "Apabila konduktor yang membawa arus diletakkan di dalam medan magnet kekal, kedua dua medan magnet bergabung membentuk medan lastik. Pada sisi di mana arah kedua dua medan adalah sama, garis medan menjadi rapat dan kuat lalu menolak konduktor ke arah sisi medan yang lebih lemah. Untuk menentukan arah daya dengan pantas, gunakan petua tangan kiri Fleming dengan ibu jari mewakili daya, jari telunjuk mewakili medan magnet utara ke selatan, dan jari tengah mewakili arus.",
+          "image": {
+            "src": "images/fizik/fz5-4-1-c2.webp",
+            "alt": "Interaksi Dua Medan Magnet Membentuk Medan Lastik",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Kelajuan Putaran Motor & Motor Homopolar",
+          "title": "Empat Faktor yang Meningkatkan Daya Magnet & Kelajuan Putaran Motor",
+          "chain": [
+            {
+              "step": "1. Tambah Magnitud Arus (I) atau Voltan",
+              "text": "Arus lebih besar menguatkan medan magnet bulat di sekeliling gegelung, menggandakan daya putaran."
+            },
+            {
+              "step": "2. Magnet Lebih Kuat (B) & Bilangan Lilitan Gegelung (N)",
+              "text": "Penggunaan magnet neodimium atau menambahkan bilangan lilitan dawai pada gegelung menghasilkan daya kilas yang lebih tinggi."
+            },
+            {
+              "step": "3. Luas Gegelung & Teras Besi Lembut",
+              "text": "Menambah luas keratan gegelung dan meletakkan teras besi lembut berlamina di tengah gegelung menumpukan fluks magnet untuk putaran lebih laju."
+            }
+          ],
+          "analogy": "Dalam Aktiviti 4.9 (Motor Homopolar), magnet neodimium, sel kering AA dan dawai kuprum s.w.g. 18–22 berputar laju tanpa komutator kerana daya magnet bertindak terus ke atas arus jejarian!",
+          "spokenText": "Kelajuan putaran motor arus terus bergantung pada magnitud daya magnet yang terhasil. Kita boleh meningkatkan kelajuan motor dengan empat cara iaitu menambahkan magnitud arus elektrik, menggunakan magnet yang lebih kuat, menambahkan bilangan lilitan gegelung, serta membesarkan luas gegelung atau menggunakan teras besi lembut di dalam gegelung."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Binaan & Prinsip Kerja Motor a.t.",
+          "title": "Bagaimana Komutator Gelang Terbelah Mengekalkan Putaran Sehala?",
+          "diagramType": "f5-b04-motor-at",
+          "diagramCaption": "Rajah 4.2: Struktur Motor Arus Terus (a.t.) termasuk magnet kekal, gegelung, berus karbon dan komutator gelang terbelah.",
+          "clauses": [
+            {
+              "clause": "Separuh Putaran Pertama:",
+              "text": "Arus mengalir dari A ke B ke C ke D. Menggunakan Petua Tangan Kiri Fleming, sisi AB ditolak ke bawah dan sisi CD ditolak ke atas — gegelung berputar."
+            },
+            {
+              "clause": "Pada Kedudukan Menegak (Ruang Terbelah):",
+              "text": "Berus karbon berada pada celah komutator (tiada arus seketika), namun gegelung terus melepasi kedudukan menegak disebabkan oleh INERSIA."
+            },
+            {
+              "clause": "Fungsi Komutator Gelang Terbelah:",
+              "text": "Pada separuh putaran kedua, kedua-dua separuh gelang komutator bertukar sentuhan dengan berus karbon! Ini MEMBALIKKAN arah arus di dalam gegelung supaya daya pada sisi kanan/kiri kekal memutar dalam arah SAMA (sehala)."
+            }
+          ],
+          "mnemonic": "Komutator = PEMBALIK ARUS setiap 180° supaya putaran KEKAL SEHALA; kedudukan menegak terlepas kerana INERSIA!",
+          "spokenText": "Komponen paling penting dalam motor arus terus ialah komutator gelang terbelah dan berus karbon. Tanpa komutator, gegelung hanya akan berpusing separuh pusingan dan berulang alik di tempat yang sama. Apabila gegelung melepasi kedudukan menegak kerana inersia, komutator bertukar sentuhan dengan berus karbon untuk membalikkan arah arus dalam gegelung setiap separuh putaran supaya motor terus berputar dalam satu arah sahaja.",
+          "image": {
+            "src": "images/fizik/fz5-4-1-c4.webp",
+            "alt": "Bagaimana Komutator Gelang Terbelah Mengekalkan Putaran Sehala?",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mengenal Pasti Fungsi Komutator & Berus Karbon",
+          "q": "Apakah fungsi utama komutator gelang terbelah dalam sebuah motor arus terus (a.t.)?",
+          "options": [
+            "Mengurangkan rintangan gegelung kuprum supaya tidak panas",
+            "Membalikkan arah arus di dalam gegelung setiap separuh putaran supaya gegelung terus berputar dalam arah yang sama",
+            "Menghasilkan medan magnet kekal yang lebih kuat di sekitar gegelung",
+            "Menukarkan arus terus daripada bateri kepada voltan tinggi secara serta-merta"
+          ],
+          "answer": 1,
+          "explanation": "Setiap kali gegelung melepasi satah menegak (180°), komutator gelang terbelah bertukar sentuhan dengan berus karbon untuk membalikkan arah arus dalam gegelung supaya pasangan daya terus memutar gegelung secara sehala.",
+          "spokenText": "Uji kefahaman kamu tentang komponen motor. Apakah fungsi utama komutator gelang terbelah dalam sebuah motor arus terus?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Kesan Jika Magnet Melengkung & Faktor Arah Putaran",
+          "title": "Mengubah Arah Putaran & Penggunaan Magnet Kekal Melengkung",
+          "clauses": [
+            {
+              "clause": "Cara Mengubah Arah Putaran Motor:",
+              "text": "Songsangkan arah arus (tukar terminal + dan − bateri) ATAU songsangkan kutub magnet kekal (tukar U dan S). Jika KEDUA-DUANYA disongsangkan serentak, arah putaran kekal sama!"
+            },
+            {
+              "clause": "Mengapa Magnet Kekal Berbentuk Melengkung (Radial):",
+              "text": "Magnet melengkung menghasilkan medan magnet jejarian yang sentiasa berserenjang dengan sisi gegelung pada pelbagai sudut, menghasilkan daya kilas lebih seragam dan kuat."
+            },
+            {
+              "clause": "Fungsi Berus Karbon:",
+              "text": "Konduktor lembut yang mengekalkan sentuhan elektrik berterusan dengan komutator yang berputar dengan geseran yang minimum."
+            }
+          ],
+          "mnemonic": "Tukar SATU sahaja (arus ATAU magnet) -> putaran berbalik arah; Tukar DUA-DUA -> arah putaran KEKAL sama!",
+          "spokenText": "Ingat peraturan mudah ini untuk menukar arah putaran motor. Jika kamu menukar terminal bateri sahaja atau menukar kutub magnet kekal sahaja, arah putaran akan terbalik. Namun jika kamu menukar kedua duanya serentak, arah putaran kekal sama. Selain itu, penggunaan magnet berbentuk melengkung menghasilkan medan magnet jejarian supaya daya putaran lebih seragam.",
+          "image": {
+            "src": "images/fizik/fz5-4-1-c6.webp",
+            "alt": "Mengubah Arah Putaran & Penggunaan Magnet Kekal Melengkung",
+            "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Motor Berberus vs Tanpa Berus",
+          "title": "Perbandingan Motor Berberus dengan Motor Tanpa Berus (BLDC)",
+          "diagramType": "f5-b04-motor-berberus-tanpa",
+          "diagramCaption": "Rajah 4.3: Perbandingan struktur antara motor berberus dengan motor tanpa berus serta empat faktor kelajuan putaran motor.",
+          "columns": [
+            "Motor Berberus (Brushed Motor)",
+            "Motor Tanpa Berus (Brushless / BLDC)"
+          ],
+          "rows": [
+            {
+              "aspect": "Bahagian Berputar vs Pegun",
+              "left": "Gegelung dawai berputar (rotor); magnet kekal pegun (stator).",
+              "right": "Magnet kekal berputar (rotor); gegelung dawai pegun (stator)."
+            },
+            {
+              "aspect": "Kaedah Pensuisan Arus",
+              "left": "Menggunakan sentuhan mekanikal berus karbon dan komutator gelang terbelah.",
+              "right": "Tiada berus karbon; menggunakan litar suis elektronik (sensor Hall)."
+            },
+            {
+              "aspect": "Geseran, Bunyi & Penyelenggaraan",
+              "left": "Ada geseran & bunga api elektrik pada berus karbon; bunyi bising dan berus cepat haus.",
+              "right": "Tiada geseran berus & tiada percikan api; lebih senyap, kecekapan tinggi dan tahan lama (dron, EV, kipas moden)."
+            }
+          ],
+          "analogy": "Motor tanpa berus umpama suis lampu elektronik tanpa sentuhan — tiada geseran, tiada percikan bunga api dan tidak perlu mengganti berus karbon yang haus!",
+          "spokenText": "Jadual ini membandingkan motor berberus dengan motor tanpa berus mengikut sukatan kei es es em. Dalam motor berberus, gegelung yang berputar dan menggunakan berus karbon serta komutator yang menghasilkan geseran dan bunyi bising. Dalam motor tanpa berus pula, magnet yang berputar dan gegelung kekal pegun dengan kawalan suis elektronik, menjadikannya lebih senyap, cekap, dan tahan lama."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Tangan Kiri vs Genggaman Kanan",
+          "title": "Jangan Tertukar Simbol Arus Masuk (⊗) dan Arus Keluar (⊙)",
+          "facts": [
+            {
+              "lead": "Simbol ⊗ (Silang) vs ⊙ (Titik):",
+              "text": "Bayangkan anak panah terbang: ⊗ (ekor silang) bermakna arus MASUK ke dalam kertas; ⊙ (hujung tajam titik) bermakna arus KELUAR daripada kertas menuju ke mata kamu!"
+            },
+            {
+              "lead": "Menentukan Arah Medan Bulat:",
+              "text": "Guna Petua Genggaman Tangan Kanan: ibu jari ikut arus (⊗ ke dalam atau ⊙ keluar), jari lain melingkar menunjukkan arah medan magnet bulat (ikut jam bagi ⊗, lawan jam bagi ⊙) sebelum melukis medan lastik!"
+            }
+          ],
+          "mnemonic": "⊙ = Titik hujung panah KELUAR ke arah kita (Lawan Jam); ⊗ = Ekor panah MASUK ke dalam kertas (Ikut Jam).",
+          "spokenText": "Dalam soalan melukis medan lastik, ramai pelajar tertukar simbol titik dengan simbol pangkah. Ingat analogi anak panah: simbol titik bermaksud hujung tajam anak panah keluar dari kertas menuju ke arah mata kita, dengan medan magnet bulat melawan arah jam. Simbol pangkah pula bermaksud ekor anak panah masuk ke dalam kertas, dengan medan magnet bulat mengikut arah jam.",
+          "image": {
+            "src": "images/fizik/fz5-4-1-c8.webp",
+            "alt": "Jangan Tertukar Simbol Arus Masuk (⊗) dan Arus Keluar (⊙)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menentukan Arah Daya Dengan Petua Tangan Kiri Fleming",
+          "q": "Dalam satu eksperimen medan lastik, kutub Utara magnet diletakkan di sebelah KIRI dan kutub Selatan di sebelah KANAN. Jika arus elektrik mengalir MASUK ke dalam satah kertas (⊗) melalui dawai kuprum di tengahnya, ke arah manakah dawai kuprum itu akan tertolak?",
+          "options": [
+            "Ke atas",
+            "Ke bawah",
+            "Ke kiri (menuju kutub Utara)",
+            "Ke kanan (menuju kutub Selatan)"
+          ],
+          "answer": 1,
+          "explanation": "Gunakan Petua Tangan Kiri Fleming: Jari telunjuk (Medan U → S) menghala ke KANAN; jari tengah (Arus ⊗) menghala MASUK ke dalam skrin/kertas; maka ibu jari (Daya F) menunjuk KE BAWAH!",
+          "spokenText": "Mari uji penggunaan petua tangan kiri Fleming. Jika kutub utara berada di kiri, kutub selatan di kanan, dan arus mengalir masuk ke dalam kertas, ke arah manakah dawai kuprum itu akan tertolak?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Pemilihan Motor Untuk Dron Berprestasi Tinggi (4 Markah)",
+          "marks": "Soalan Berstruktur / Membuat Keputusan KSSM (4 Markah)",
+          "question": "Sebuah syarikat ingin memilih motor bagi sebuah dron kamera baharu. Terangkan dua sebab motor tanpa berus lebih sesuai digunakan berbanding motor berberus untuk dron tersebut. [4 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Sebab 1 (Tiada Berus Karbon):",
+              "text": "Motor tanpa berus tidak mempunyai berus karbon dan komutator yang bergeser secara mekanikal."
+            },
+            {
+              "code": "P1",
+              "label": "Kesan Kepada Kecekapan & Bunyi:",
+              "text": "Kurang kehilangan tenaga akibat geseran dan bunyi operasi jauh lebih senyap, memanjangkan masa penerbangan bateri dron."
+            },
+            {
+              "code": "F2",
+              "label": "Sebab 2 (Tiada Percikan & Haus):",
+              "text": "Tiada percikan bunga api elektrik dan tiada kehausan berus karbon."
+            },
+            {
+              "code": "P2",
+              "label": "Kesan Kepada Jangka Hayat:",
+              "text": "Jangka hayat motor lebih panjang dengan penyelenggaraan minimum serta tindak balas kelajuan elektronik yang lebih pantas."
+            }
+          ],
+          "tip": "Untuk soalan membanding dan memilih alat, sentiasa pasangkan Ciri Fizikal (F) dengan Sebab/Kesan (P) bagi setiap pilihan!",
+          "spokenText": "Dalam soalan membuat keputusan kertas dua mengenai pemilihan motor dron, pastikan setiap ciri diikuti dengan penerangannya. Nyatakan bahawa motor tanpa berus tidak mempunyai berus karbon yang bergeser, lalu mengurangkan kehilangan tenaga dan bunyi bising. Selain itu, ketiadaan percikan bunga api dan kehausan mekanikal menjadikan jangka hayatnya lebih panjang dan cekap."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Mengenal Pasti Punca Kegagalan Putaran Motor Apabila Gelang Tidak Terbelah",
+          "q": "Seorang pelajar tersilap menggantikan komutator gelang terbelah pada sebuah motor a.t. dengan sepasang gelang gelincir penuh seperti dalam penjana a.u., lalu menyambungkannya ke bateri. Apakah yang akan berlaku kepada gegelung motor itu?",
+          "options": [
+            "Gegelung akan berputar dua kali ganda lebih laju secara sehala",
+            "Gegelung hanya berpusing sehingga kedudukan menegak lalu berayun ulang-alik dan akhirnya berhenti",
+            "Gegelung akan terus berputar melawan arah jam tanpa henti",
+            "Bateri akan mengecas semula secara automatik"
+          ],
+          "answer": 1,
+          "explanation": "Dengan gelang gelincir penuh, arah arus dalam setiap sisi gegelung TIDAK dibalikkan selepas 180°. Akibatnya, sebaik gegelung melepasi kedudukan menegak, daya magnet menariknya berpatah balik, menyebabkan gegelung berayun seketika lalu berhenti menegak!",
+          "spokenText": "Soalan kei bat ini menguji kefahaman fungsi komutator. Jika seorang pelajar menggantikan komutator gelang terbelah dengan gelang gelincir penuh pada sebuah motor bateri, apakah yang akan berlaku kepada gerakan gegelung?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 1",
+          "title": "Rumusan: Daya Magnet & Motor Arus Terus",
+          "takeaways": [
+            "Konduktor pembawa arus dalam medan magnet mengalami daya akibat medan lastik (dari sisi medan rapat ke sisi medan renggang).",
+            "Petua Tangan Kiri Fleming menentukan arah daya motor: Ibu jari = Daya (F), Telunjuk = Medan (U → S), Jari tengah = Arus.",
+            "Komutator gelang terbelah membalikkan arus setiap 180° untuk putaran sehala; motor tanpa berus lebih senyap, cekap dan kurang penyelenggaraan."
+          ],
+          "mnemonic": "Tangan KIRI = MOTOR | Medan RAPAT tolak ke RENGGANG | Komutator balikkan arus setiap separuh pusingan!",
+          "examReminder": "Fokus SPM: Jangan keliru antara Tangan Kiri Fleming (Motor: input arus -> daya) dengan Tangan Kanan Fleming (Penjana: input gerakan -> arus aruhan)!",
+          "nextLessonId": "fz5-4-2",
+          "nextLessonLabel": "Teruskan ke 4.2 · Aruhan Elektromagnet, Hukum Faraday-Lenz & Penjana",
+          "spokenText": "Tahniah kerana menamatkan pelajaran pertama bab empat. Kamu kini menguasai medan lastik, petua tangan kiri Fleming, fungsi komutator motor arus terus, dan kelebihan motor tanpa berus. Seterusnya, kita akan mengkaji proses terbalik iaitu aruhan elektromagnet untuk menjana elektrik.",
+          "image": {
+            "src": "images/fizik/fz5-4-1-c12.webp",
+            "alt": "Rumusan: Daya Magnet & Motor Arus Terus",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz5-4-2",
+      "code": "4.2",
+      "title": "Aruhan Elektromagnet, Hukum Faraday-Lenz & Penjana",
+      "shortTitle": "Aruhan & Penjana (a.t./a.u.)",
+      "pages": "m.s. 151–161",
+      "sp": "SP 4.2.1 – 4.2.4",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bagaimana Menggerakkan Magnet Sahaja Mampu Menyalakan Seluruh Bandar?",
+          "diagramType": "f5-b04-aruhan-magnet",
+          "diagramCaption": "Rajah 4.4: Penghasilan d.g.e. aruhan melalui gerakan relatif magnet dengan solenoid, Hukum Faraday dan Petua Tangan Kanan Fleming.",
+          "hook": "Tiada bateri disambungkan ke solenoid ini — hanya sebatang magnet bar dan galvanometer. Sebaik magnet ditolak masuk, jarum galvanometer terpesong! Apabila magnet berhenti di dalam, jarum kembali ke sifar!",
+          "objectives": [
+            "Menerangkan maksud aruhan elektromagnet, fluks magnet dan syarat gerakan relatif untuk menjana d.g.e. aruhan.",
+            "Mengaplikasikan Hukum Faraday (magnitud d.g.e.), Petua Tangan Kanan Fleming (dawai lurus) dan Hukum Lenz (solenoid).",
+            "Membandingkan struktur serta graf output penjana arus terus (a.t.) dengan penjana arus ulang-alik (a.u.)."
+          ],
+          "spokenText": "Selamat kembali ke pelajaran kedua bab empat mengenai aruhan elektromagnet. Hampir semua tenaga elektrik di dunia dihasilkan bukan daripada bateri tetapi dengan memutarkan magnet dan gegelung untuk memotong fluks magnet. Hari ini kita akan menguasai hukum Faraday, hukum Lenz, petua tangan kanan Fleming, serta penjana arus terus dan ulang alik.",
+          "image": {
+            "src": "images/fizik/fz5-4-2-c1.webp",
+            "alt": "Bagaimana Menggerakkan Magnet Sahaja Mampu Menyalakan Seluruh Bandar?",
+            "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Syarat Aruhan & Hukum Faraday",
+          "title": "Penghasilan Daya Gerak Elektrik (d.g.e.) Aruhan & Hukum Faraday",
+          "facts": [
+            {
+              "lead": "Takrif Aruhan Elektromagnet:",
+              "text": "Penghasilan daya gerak elektrik (d.g.e.) aruhan merentasi konduktor apabila terdapat gerakan relatif antara konduktor dengan medan magnet (atau perubahan fluks magnet)."
+            },
+            {
+              "lead": "Syarat Wajib (Aktiviti 4.10):",
+              "text": "Arus aruhan HANYA terhasil apabila garis medan magnet (fluks magnet) DIPOTONG atau berubah. Jika magnet pegun di dalam solenoid (atau kedua-duanya bergerak pada halaju & arah sama), TIADA arus teraruh!"
+            },
+            {
+              "lead": "Pernyataan Hukum Faraday:",
+              "text": "Magnitud d.g.e. aruhan adalah berkadar terus dengan KADAR perubahan fluks magnet (atau kadar pemotongan garis medan magnet)."
+            }
+          ],
+          "mnemonic": "Hukum FARADAY = MAGNITUD (Laju gerak, Magnet kuat, Lilitan banyak -> d.g.e. besar); Magnet PEGUN = SIFAR aruhan!",
+          "spokenText": "Aruhan elektromagnet ialah penghasilan daya gerak elektrik aruhan apabila berlaku gerakan relatif antara konduktor dengan medan magnet sehingga memotong fluks magnet. Jika magnet dibiarkan pegun di dalam gegelung, tiada pemotongan fluks berlaku maka jarum galvanometer kekal pada sifar. Menurut hukum Faraday, magnitud daya gerak elektrik aruhan berkadar terus dengan kadar pemotongan fluks magnet.",
+          "image": {
+            "src": "images/fizik/fz5-4-2-c2.webp",
+            "alt": "Penghasilan Daya Gerak Elektrik (d.g.e.) Aruhan & Hukum Faraday",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Cara Menambah Magnitud Arus Aruhan & Arus Pusar",
+          "title": "Faktor Magnitud d.g.e. Aruhan & Aplikasi Pembrekan Elektromagnet",
+          "chain": [
+            {
+              "step": "1. Tingkatkan Kadar Pemotongan Fluks",
+              "text": "Gerakkan magnet atau gegelung lebih LAJU, gunakan magnet lebih KUAT (fluks lebih tumpat) dan tambah bilangan LILITAN solenoid."
+            },
+            {
+              "step": "2. Arus Pusar (Eddy Current) dalam Cakera Logam",
+              "text": "Apabila cakera aluminium atau kuprum berputar melalui medan magnet, arus pusar teraruh di dalam logam dan menghasilkan medan magnet yang menentang gerakan cakera."
+            },
+            {
+              "step": "3. Pembrekan Elektromagnet Kereta Api Laju",
+              "text": "Kesan tentangan ini memperlahankan cakera tanpa sentuhan fizikal atau kehausan brek — digunakan dalam brek kereta api laju dan roller coaster!"
+            }
+          ],
+          "analogy": "Arus pusar dalam cakera logam umpama cuba berlari di dalam kolam air — semakin laju kamu cuba bergerak, semakin kuat daya rintangan menentang gerakan kamu!",
+          "spokenText": "Berdasarkan hukum Faraday, terdapat tiga cara utama membesarkan arus aruhan iaitu menggerakkan magnet dengan lebih laju, menggunakan magnet lebih kuat, dan menambahkan bilangan lilitan gegelung. Prinsip ini juga menghasilkan arus pusar di dalam cakera logam konduktor yang bergerak merentasi medan magnet, lalu mewujudkan daya tentangan untuk brek elektromagnet tanpa sentuhan fizikal."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Hukum Lenz & Petua Tangan Kanan Fleming",
+          "title": "Menentukan Arah Arus Aruhan: Hukum Lenz (Solenoid) vs Tangan Kanan Fleming",
+          "diagramType": "f5-b04-hukum-lenz",
+          "diagramCaption": "Rajah 4.5: Hukum Lenz pada solenoid — kutub sama diaruh untuk menolak magnet mendekat; kutub berlawanan diaruh untuk menarik magnet menjauh.",
+          "clauses": [
+            {
+              "clause": "Pernyataan Hukum Lenz:",
+              "text": "Arah arus aruhan sentiasa mengalir pada arah yang MENENTANG perubahan fluks magnet yang menghasilkannya (mematuhi Prinsip Keabadian Tenaga)."
+            },
+            {
+              "clause": "Aplikasi Hukum Lenz Pada Solenoid:",
+              "text": "Jika kutub Utara (U) didekatkan, hujung solenoid mengaruh kutub U untuk MENOLAK. Jika kutub U ditarik menjauh, hujung solenoid mengaruh kutub S untuk MENARIK. Kemudian guna Petua Genggaman Tangan Kanan!"
+            },
+            {
+              "clause": "Petua Tangan Kanan Fleming (Untuk Dawai Lurus & Penjana):",
+              "text": "Ibu jari = Arah GERAKAN dawai, Jari telunjuk = Medan Magnet (U → S), Jari tengah = Arah ARUS ARUHAN."
+            }
+          ],
+          "mnemonic": "Hukum LENZ = 'Tak Suka Perubahan': Dekat -> TOLAK (kutub sama); Jauh -> TARIK (kutub lawan)! Tangan KANAN = PENJANA.",
+          "spokenText": "Untuk menentukan arah arus aruhan, kita menggunakan dua alat berbeza mengikut situasi. Bagi dawai lurus dan penjana, gunakan petua tangan kanan Fleming dengan ibu jari mengikut arah gerakan dawai. Bagi magnet yang masuk atau keluar dari solenoid pula, gunakan hukum Lenz. Hukum Lenz menyatakan bahawa arus aruhan sentiasa menentang perubahan yang menghasilkannya: jika magnet mendekat ia ditolak dengan kutub sama, jika menjauh ia ditarik dengan kutub berlawanan.",
+          "image": {
+            "src": "images/fizik/fz5-4-2-c4.webp",
+            "alt": "Menentukan Arah Arus Aruhan: Hukum Lenz (Solenoid) vs Tangan Kanan Fleming",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mengaplikasikan Hukum Lenz Pada Solenoid",
+          "q": "Kutub Selatan (S) sebatang magnet bar ditolak MASUK dengan pantas ke arah hujung kiri sebuah solenoid. Apakah kutub magnet yang teraruh pada hujung kiri solenoid itu dan apakah arah daya magnet yang bertindak ke atas magnet bar tersebut?",
+          "options": [
+            "Kutub Utara (U); menarik magnet masuk",
+            "Kutub Selatan (S); menolak magnet keluar",
+            "Kutub Utara (U); menolak magnet keluar",
+            "Tiada kutub teraruh selagi magnet tidak berhenti"
+          ],
+          "answer": 1,
+          "explanation": "Menurut Hukum Lenz, untuk menentang kutub Selatan (S) yang sedang mendekat, hujung kiri solenoid mesti mengaruh kutub SAMA iaitu kutub Selatan (S) supaya menghasilkan daya tolakan menentang kemasukan magnet!",
+          "spokenText": "Uji pemahaman kamu tentang hukum Lenz. Jika kutub selatan sebatang magnet ditolak masuk ke hujung kiri solenoid, apakah kutub yang teraruh di hujung kiri solenoid itu?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Keselarian Hukum Lenz & Keabadian Tenaga",
+          "title": "Mengapa Hukum Lenz Wajib Mematuhi Prinsip Keabadian Tenaga?",
+          "clauses": [
+            {
+              "clause": "Bukti Prinsip Keabadian Tenaga:",
+              "text": "Apabila tangan kita menolak magnet masuk melawan daya tolakan solenoid, KERJA MEKANIKAL dilakukan oleh tangan kita."
+            },
+            {
+              "clause": "Penukaran Tenaga:",
+              "text": "Kerja mekanikal yang dilakukan untuk mengatasi daya tolakan (atau daya tarikan semasa menarik magnet keluar) ditukarkan secara langsung kepada TENAGA ELEKTRIK di dalam litar."
+            },
+            {
+              "clause": "Mustahil Berlaku Sebaliknya:",
+              "text": "Jika magnet mendekat ditarik oleh solenoid, magnet akan terus memecut masuk dan menjana tenaga elektrik percuma selama-lamanya — ini melanggar Prinsip Keabadian Tenaga!"
+            }
+          ],
+          "mnemonic": "Kerja mekanikal atasi tolakan/tarikan Lenz = punca sebenar tenaga elektrik terhasil!",
+          "spokenText": "Mengapakah hukum Lenz sentiasa menentang gerakan magnet? Ini kerana alam semesta mematuhi prinsip keabadian tenaga. Tenaga elektrik tidak boleh wujud daripada tiada apa apa. Kerja mekanikal yang kita lakukan untuk menolak magnet melawan tolakan solenoid atau menariknya melawan tarikan solenoid itulah yang bertukar menjadi tenaga elektrik.",
+          "image": {
+            "src": "images/fizik/fz5-4-2-c6.webp",
+            "alt": "Mengapa Hukum Lenz Wajib Mematuhi Prinsip Keabadian Tenaga?",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Penjana a.t. vs Penjana a.u.",
+          "title": "Perbandingan Penjana Arus Terus (a.t.) dengan Penjana Arus Ulang-Alik (a.u.)",
+          "diagramType": "f5-b04-penjana-at-au",
+          "diagramCaption": "Rajah 4.6: Perbandingan komponen sesentuh (komutator vs dua gelang gelincir) dan bentuk graf output bagi penjana a.t. berbanding penjana a.u.",
+          "columns": [
+            "Penjana Arus Terus (a.t.)",
+            "Penjana Arus Ulang-Alik (a.u.)"
+          ],
+          "rows": [
+            {
+              "aspect": "Persamaan Asas (Jadual 4.8)",
+              "left": "Kedua-duanya mengaplikasikan aruhan elektromagnet: gegelung diputarkan daya luar memotong fluks magnet untuk mengaruh d.g.e.",
+              "right": "Kedua-duanya mempunyai magnet kekal, gegelung angker dan berus karbon."
+            },
+            {
+              "aspect": "Jenis Gelang Sesentuh",
+              "left": "Menggunakan satu KOMUTATOR GELANG TERBELAH (dua separuh gelang).",
+              "right": "Menggunakan DUA GELANG GELINCIR penuh yang berasingan."
+            },
+            {
+              "aspect": "Bentuk Graf d.g.e. / Arus Output",
+              "left": "Arus SEHALA berdenyut (sentiasa positif atau di atas paksi masa, berubah magnitud dari 0 ke maksimum).",
+              "right": "Gelombang SINUS ulang-alik (bertukar arah positif dan negatif setiap separuh pusingan 180°)."
+            }
+          ],
+          "analogy": "Gelang terbelah membalikkan sambungan setiap setengah pusingan supaya arus keluar ke litar luar kekal satu arah (a.t.); gelang gelincir penuh membiarkan arus bolak-balik mengikut pusingan gegelung (a.u.)!",
+          "spokenText": "Jadual ini membandingkan penjana arus terus dengan penjana arus ulang alik. Kedua duanya menggunakan prinsip aruhan elektromagnet apabila gegelung diputarkan untuk memotong fluks magnet. Perbezaan utamanya terletak pada jenis gelang: penjana arus terus menggunakan komutator gelang terbelah untuk menghasilkan arus sehala yang berdenyut, manakala penjana arus ulang alik menggunakan dua gelang gelincir penuh untuk menghasilkan gelombang sinus."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Graf Penjana & Kedudukan Gegelung",
+          "title": "Pada Kedudukan Gegelung Manakah Arus Aruhan Penjana Mencapai Maksimum?",
+          "facts": [
+            {
+              "lead": "Kedudukan MENDATAR (Selari Medan Magnet, 0° / 180°):",
+              "text": "Sisi gegelung bergerak BERSERENJANG dengan garis medan magnet — kadar pemotongan fluks adalah PALING TINGGI, maka d.g.e. aruhan ialah MAKSIMUM!"
+            },
+            {
+              "lead": "Kedudukan MENEGAK (Berserenjang Medan Magnet, 90° / 270°):",
+              "text": "Sisi gegelung bergerak SELARI dengan garis medan magnet — TIADA garis medan dipotong pada ketika itu, maka d.g.e. aruhan ialah SIFAR!"
+            }
+          ],
+          "mnemonic": "Gegelung MENDATAR = Potong fluks PALING LAJU = Graf PUNCAK MAKSIMUM; Gegelung MENEGAK = Tak potong fluks = Graf SIFAR!",
+          "spokenText": "Satu soalan perangkap yang kerap keluar dalam graf penjana ialah menentukan kedudukan gegelung semasa puncak graf. Apabila gegelung berada dalam kedudukan mendatar selari dengan garis medan magnet, sisi gegelung sedang bergerak menegak memotong garis medan secara maksimum, maka arus aruhan berada di puncak maksimum. Sebaliknya pada kedudukan menegak, tiada garis medan dipotong maka arus aruhan ialah sifar.",
+          "image": {
+            "src": "images/fizik/fz5-4-2-c8.webp",
+            "alt": "Pada Kedudukan Gegelung Manakah Arus Aruhan Penjana Mencapai Maksimum?",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menilai Kesan Halaju Putaran Penjana Terhadap Graf Output",
+          "q": "Jika kelajuan putaran gegelung sebuah penjana arus ulang-alik (a.u.) DIGANDAKAN dua kali lebih laju, apakah perubahan yang dilihat pada graf voltan output melawan masa di skrin osiloskop?",
+          "options": [
+            "Amplitud voltan berganda dua kali dan frekuensi turut berganda dua kali (tempoh menjadi separuh)",
+            "Amplitud voltan kekal sama tetapi frekuensi berganda dua kali",
+            "Amplitud voltan berganda dua kali tetapi tempoh turut berganda dua kali",
+            "Graf berubah daripada gelombang sinus kepada arus sehala berdenyut"
+          ],
+          "answer": 0,
+          "explanation": "Putaran 2 kali lebih laju menggandakan kadar pemotongan fluks magnet (Hukum Faraday), jadi amplitud voltan puncak menjadi 2 kali ganda. Pada masa yang sama, setiap pusingan lengkap mengambil separuh masa sahaja (tempoh T menjadi ½, frekuensi f menjadi 2 kali ganda)!",
+          "spokenText": "Uji pemahaman graf penjana ini. Jika gegelung penjana arus ulang alik diputarkan dua kali lebih laju daripada asal, apakah dua perubahan yang berlaku pada amplitud dan frekuensi graf gelombang di skrin osiloskop?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Eksperimen Jatuhan Magnet Melalui Solenoid (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Sebatang magnet bar dijatuhkan melalui satu solenoid panjang yang disambungkan kepada galvanometer berpusat sifar. (a) Nyatakan pemerhatian pada jarum galvanometer semasa magnet masuk dan semasa keluar dari solenoid. (b) Terangkan mengapa pesongan jarum semasa magnet keluar lebih besar daripada semasa masuk. [4 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Pemerhatian Arah Pesongan:",
+              "text": "Jarum galvanometer terpesong ke satu arah semasa magnet masuk, dan terpesong ke arah BERTENTANGAN semasa magnet keluar."
+            },
+            {
+              "code": "P1",
+              "label": "Sebab Pesongan Lebih Besar Semasa Keluar:",
+              "text": "Magnet memecut ke bawah akibat graviti, jadi halaju magnet semasa keluar lebih tinggi daripada semasa masuk."
+            },
+            {
+              "code": "P2",
+              "label": "Kaitkan Dengan Hukum Faraday:",
+              "text": "Halaju lebih tinggi meningkatkan kadar pemotongan fluks magnet."
+            },
+            {
+              "code": "J1",
+              "label": "Kesan Kepada Arus Aruhan:",
+              "text": "Magnitud d.g.e. dan arus aruhan yang terhasil menjadi lebih besar, menghasilkan pesongan jarum lebih besar."
+            }
+          ],
+          "tip": "Sentiasa nyatakan dua perkara untuk perbandingan masuk vs keluar: (1) Arah pesongan bertentangan, dan (2) Magnitud pesongan keluar lebih besar kerana pecutan graviti menambah laju!",
+          "spokenText": "Dalam soalan magnet yang jatuh melalui solenoid menegak ini, perhatikan bahawa jarum galvanometer terpesong pada arah yang bertentangan antara masa masuk dengan masa keluar. Di samping itu, pesongan ketika magnet keluar adalah lebih besar kerana magnet mengalami pecutan graviti dan bergerak lebih laju, meningkatkan kadar pemotongan fluks mengikut hukum Faraday."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menjelaskan Prinsip Pembrekan Tanpa Sentuhan Dalam Kereta Api Laju",
+          "q": "Sebuah cakera aluminium yang sedang berputar laju diletakkan di antara dua kutub elektromagnet kuat. Apabila elektromagnet dihidupkan, cakera itu berhenti dengan cepat tanpa sebarang pad brek menyentuhnya. Mengapakah ini berlaku?",
+          "options": [
+            "Aluminium ditarik melekat kekal oleh kutub magnet kerana aluminium ialah bahan feromagnet",
+            "Arus pusar teraruh di dalam cakera aluminium yang berputar memotong fluks magnet, dan menurut Hukum Lenz arus ini menghasilkan daya magnet yang menentang putaran cakera",
+            "Medan magnet memanaskan udara sehingga menyedut tenaga kinetik cakera",
+            "Cakera aluminium berubah menjadi penebat elektrik apabila terkena medan magnet"
+          ],
+          "answer": 1,
+          "explanation": "Aluminium bukan bahan magnet, tetapi merupakan konduktor elektrik. Apabila cakera berputar memotong medan magnet, arus pusar teraruh dan mengikut Hukum Lenz medan magnetnya menentang putaran cakera, menukar tenaga kinetik kepada haba dan memberhentikan cakera.",
+          "spokenText": "Soalan kei bat ini menguji aplikasi arus pusar. Mengapakah cakera aluminium yang berputar laju berhenti dengan cepat apabila melalui medan elektromagnet yang kuat walaupun aluminium tidak ditarik oleh magnet?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 2",
+          "title": "Rumusan: Aruhan Elektromagnet & Penjana",
+          "takeaways": [
+            "Aruhan elektromagnet memerlukan gerakan relatif / perubahan fluks magnet; Hukum Faraday menentukan magnitud d.g.e. berdasarkan kadar pemotongan fluks.",
+            "Petua Tangan Kanan Fleming menentukan arah arus aruhan dawai lurus/penjana; Hukum Lenz menentukan kutub aruhan solenoid (tolak bila mendekat, tarik bila menjauh).",
+            "Penjana a.t. guna komutator gelang terbelah (arus sehala berdenyut); penjana a.u. guna 2 gelang gelincir (gelombang sinus)."
+          ],
+          "mnemonic": "Tangan KANAN = PENJANA | FARADAY = Laju/Kuat/Banyak lilitan | LENZ = Tolak dekat, Tarik jauh.",
+          "examReminder": "Fokus SPM: Ingat kedudukan gegelung mendatar memberi d.g.e. MAKSIMUM, kedudukan menegak memberi d.g.e. SIFAR!",
+          "nextLessonId": "fz5-4-3",
+          "nextLessonLabel": "Teruskan ke 4.3 · Transformer, Kehilangan Tenaga & Grid Nasional",
+          "spokenText": "Syabas kerana menamatkan pelajaran kedua bab empat. Kamu kini menguasai aruhan elektromagnet, hukum Faraday, hukum Lenz, petua tangan kanan Fleming, serta penjana arus terus dan arus ulang alik. Dalam pelajaran terakhir bab empat, kita akan mengkaji transformer dan Rangkaian Grid Nasional.",
+          "image": {
+            "src": "images/fizik/fz5-4-2-c12.webp",
+            "alt": "Rumusan: Aruhan Elektromagnet & Penjana",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz5-4-3",
+      "code": "4.3",
+      "title": "Transformer, Kehilangan Tenaga & Grid Nasional",
+      "shortTitle": "Transformer & Grid Nasional",
+      "pages": "m.s. 162–169",
+      "sp": "SP 4.3.1 – 4.3.4",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Tenaga Elektrik Dihantar Pada 500 000 V di Grid Nasional dan Diturunkan ke 240 V di Rumah?",
+          "diagramType": "f5-b04-prinsip-transformer",
+          "diagramCaption": "Rajah 4.7: Prinsip kerja transformer (aruhan saling dengan bekalan a.u.), perbandingan injak naik/turun serta rumus kecekapan.",
+          "hook": "Pengecas telefon kamu menurunkan 240 V dari soket dinding kepada 5 V, manakala stesen pencawang menaikkan voltan sehingga 500 kV merentas Semenanjung Malaysia! Bagaimana transformer melakukan keajaiban ini tanpa bahagian bergerak?",
+          "objectives": [
+            "Menerangkan prinsip kerja transformer (aruhan saling menggunakan bekalan a.u.) dan membezakan transformer injak naik daripada injak turun.",
+            "Menghitung voltan, arus, bilangan lilitan dan kecekapan transformer menggunakan rumus Vs/Vp = Ns/Np dan η = (VsIs / VpIp) × 100%.",
+            "Menghuraikan empat punca kehilangan tenaga dalam transformer serta kelebihan penghantaran voltan tinggi dalam Grid Nasional."
+          ],
+          "spokenText": "Selamat datang ke pelajaran ketiga bab empat mengenai transformer dan penghantaran tenaga elektrik. Setiap hari pengecas telefon kita menukarkan voltan tinggi dua ratus empat puluh volt daripada soket dinding kepada hanya lima volt. Sebaliknya, pencawang kuasa menaikkan voltan kepada ratusan ribu volt sebelum dihantar jauh merentasi negara. Mari kita kuasai rahsia transformer dan Grid Nasional.",
+          "image": {
+            "src": "images/fizik/fz5-4-3-c1.webp",
+            "alt": "Mengapa Tenaga Elektrik Dihantar Pada 500 000 V di Grid Nasional dan Diturunkan ke 240 V di Rumah?",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Prinsip Kerja Transformer (Aruhan Saling)",
+          "title": "Mengapa Transformer Hanya Berfungsi Dengan Arus Ulang-Alik (a.u.)?",
+          "facts": [
+            {
+              "lead": "Prinsip Aruhan Saling:",
+              "text": "Arus ulang-alik (a.u.) di gegelung primer menghasilkan medan magnet yang sentiasa berubah arah dan magnitud di dalam teras besi lembut."
+            },
+            {
+              "lead": "Pemotongan Fluks di Gegelung Sekunder:",
+              "text": "Fluks magnet yang berubah-ubah itu dipautkan oleh teras besi ke gegelung sekunder lalu memotongnya, mengaruh d.g.e. a.u. output Vs."
+            },
+            {
+              "lead": "Jika Disambung ke Bekalan Arus Terus (a.t.) Tetap:",
+              "text": "Arus terus malar menghasilkan medan magnet yang TETAP (tiada perubahan fluks selepas suis ditutup), maka voltan output sekunder Vs = 0 V!"
+            }
+          ],
+          "mnemonic": "Transformer WAJIB guna a.u. kerana hanya arus berubah menghasilkan fluks magnet berubah; bateri a.t. beri Vs = SIFAR!",
+          "spokenText": "Transformer beroperasi berdasarkan prinsip aruhan saling antara gegelung primer dengan gegelung sekunder melalui teras besi lembut. Arus ulang alik dalam gegelung primer mencipta fluks magnet yang sentiasa berubah arah dan magnitud. Perubahan fluks ini memotong gegelung sekunder lalu mengaruh voltan output. Jika disambungkan kepada bateri arus terus, tiada perubahan fluks berlaku maka voltan sekunder ialah sifar.",
+          "image": {
+            "src": "images/fizik/fz5-4-3-c2.webp",
+            "alt": "Mengapa Transformer Hanya Berfungsi Dengan Arus Ulang-Alik (a.u.)?",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Injak Naik, Injak Turun & Transformer Unggul",
+          "title": "Nisbah Lilitan (Vs/Vp = Ns/Np) dan Transformer Unggul (VpIp = VsIs)",
+          "chain": [
+            {
+              "step": "Transformer Injak Naik vs Injak Turun",
+              "text": "Injak Naik: Ns > Np → Vs > Vp (voltan dinaikkan). Injak Turun: Ns < Np → Vs < Vp (voltan diturunkan)."
+            },
+            {
+              "step": "Rumus Nisbah Voltan & Lilitan",
+              "text": "Bagi sebarang transformer yang terasnya memaut fluks dengan baik: Vs / Vp = Ns / Np."
+            },
+            {
+              "step": "Transformer Unggul (Kecekapan η = 100%)",
+              "text": "Jika tiada kehilangan tenaga, Kuasa Input = Kuasa Output → Vp Ip = Vs Is. Kecekapan sebenar: η = (Vs Is / Vp Ip) × 100%."
+            }
+          ],
+          "analogy": "Voltan dan arus dalam transformer unggul bertindak seperti jongkang-jongket: apabila voltan dinaikkan (Vs tinggi), arus sekunder (Is) mengecil secara automatik supaya jumlah kuasa V × I tetap abadi!",
+          "spokenText": "Nisbah voltan sekunder kepada voltan primer adalah sama dengan nisbah bilangan lilitan sekunder kepada primer. Apabila lilitan sekunder lebih banyak daripada primer, ia ialah transformer injak naik. Jika kurang, ia transformer injak turun. Bagi transformer unggul berkecekapan seratus peratus, kuasa input menyamai kuasa output. Bagi transformer nyata, kecekapan dikira sebagai nisbah kuasa output kepada kuasa input didarab seratus peratus."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Empat Punca Kehilangan Tenaga Transformer",
+          "title": "Empat Punca Kehilangan Tenaga & Reka Bentuk Kejuruteraan Mengatasinya",
+          "diagramType": "f5-b04-kehilangan-tenaga",
+          "diagramCaption": "Rajah 4.8: Empat punca kehilangan tenaga dalam transformer serta kaedah pengubahsuaian reka bentuk bagi memaksimumkan kecekapan.",
+          "clauses": [
+            {
+              "clause": "1. Rintangan Gegelung (P = I²R) → Guna Dawai Kuprum Tebal:",
+              "text": "Mengurangkan rintangan gegelung agar kehilangan haba diminimumkan (terutamanya pada bahagian berarus tinggi)."
+            },
+            {
+              "clause": "2. Arus Pusar dalam Teras → Guna Teras Besi Berlamina:",
+              "text": "Kepingan besi nipis yang ditebat antara satu sama lain menghalang laluan arus pusar besar dan mengurangkan haba."
+            },
+            {
+              "clause": "3. Histerisis & 4. Kebocoran Fluks:",
+              "text": "Guna teras BESI LEMBUT yang mudah dimagnet dan dinyahmagnetkan (kurang histerisis), dan lilitkan gegelung sekunder BERTINDIH di atas primer (kurang kebocoran fluks)."
+            }
+          ],
+          "mnemonic": "Hafal 4 pasangan wajib: Rintangan -> Kuprum TEBAL | Arus pusar -> Teras BERLAMINA | Histerisis -> Besi LEMBUT | Kebocoran fluks -> Lilit BERTINDIH.",
+          "spokenText": "Dalam transformer sebenar, sebahagian tenaga hilang sebagai haba melalui empat punca utama. Pertama, rintangan dawai yang diatasi dengan menggunakan dawai kuprum tebal. Kedua, arus pusar yang dikurangkan dengan teras besi berlamina. Ketiga, kehilangan histerisis yang dikurangkan menggunakan teras besi lembut. Keempat, kebocoran fluks yang dikurangkan dengan melilit gegelung sekunder bertindih rapat di atas gegelung primer.",
+          "image": {
+            "src": "images/fizik/fz5-4-3-c4.webp",
+            "alt": "Empat Punca Kehilangan Tenaga & Reka Bentuk Kejuruteraan Mengatasinya",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Menghitung Bilangan Lilitan & Arus Transformer Unggul",
+          "q": "Sebuah transformer unggul disambungkan ke bekalan utama a.u. 240 V untuk menyalakan sebiji lampu '18 V, 27 W' pada kecerahan normal. Jika bilangan lilitan sekunder Ns ialah 60 lilitan, berapakah bilangan lilitan primer Np dan arus primer Ip?",
+          "options": [
+            "Np = 450, Ip = 0.25 A",
+            "Np = 800, Ip = 0.1125 A",
+            "Np = 800, Ip = 1.50 A",
+            "Np = 1200, Ip = 0.1125 A"
+          ],
+          "answer": 1,
+          "explanation": "Np = (Vp / Vs) × Ns = (240 / 18) × 60 = 800 lilitan. Oleh sebab transformer unggul, Pin = Pout = 27 W, maka Ip = 27 / 240 = 0.1125 A.",
+          "spokenText": "Uji kemahiran pengiraan transformer unggul contoh buku teks ini. Bekalan utama ialah dua ratus empat puluh volt untuk lampu lapan belas volt dua puluh tujuh watt dengan enam puluh lilitan sekunder. Berapakah bilangan lilitan primer dan arus primernya?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Dapur Aruhan & Pengecas Tanpa Wayar",
+          "title": "Aplikasi Aruhan Elektromagnet: Dapur Aruhan & Pengecas Tanpa Wayar",
+          "clauses": [
+            {
+              "clause": "Prinsip Dapur Aruhan (Induction Cooker):",
+              "text": "Gegelung di bawah permukaan kaca membawa arus ulang-alik berfrekuensi tinggi, menjana medan magnet berubah yang menembusi dasar periuk feromagnet."
+            },
+            {
+              "clause": "Penghasilan Haba Terus di Dasar Periuk:",
+              "text": "Arus pusar (eddy current) teraruh terus di dalam dasar periuk logam dan memanaskannya secara langsung (permukaan dapur kekal lebih sejuk dan kecekapan pemanasan tinggi!)."
+            },
+            {
+              "clause": "Pengecas Telefon Tanpa Wayar:",
+              "text": "Berfungsi seperti transformer tanpa teras besi fizikal yang menyambungkan gegelung pemancar di pad pengecas (primer) dengan gegelung penerima di dalam telefon (sekunder)."
+            }
+          ],
+          "mnemonic": "Dapur aruhan = arus a.u. frekuensi tinggi aruh ARUS PUSAR terus dalam dasar periuk feromagnet (keluli/besi).",
+          "spokenText": "Prinsip aruhan saling dan arus pusar turut diaplikasikan dalam peralatan moden seperti dapur aruhan dan pengecas tanpa wayar. Dalam dapur aruhan, arus ulang alik berfrekuensi tinggi melalui gegelung di bawah kaca lalu mengaruh arus pusar terus di dasar periuk keluli. Kaedah ini memanaskan makanan dengan sangat pantas dan cekap tanpa memanaskan permukaan dapur terlebih dahulu.",
+          "image": {
+            "src": "images/fizik/fz5-4-3-c6.webp",
+            "alt": "Aplikasi Aruhan Elektromagnet: Dapur Aruhan & Pengecas Tanpa Wayar",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Sistem Rangkaian Grid Nasional",
+          "title": "Penghantaran Kuasa Voltan Tinggi dalam Rangkaian Grid Nasional",
+          "diagramType": "f5-b04-grid-nasional",
+          "diagramCaption": "Rajah 4.9: Aliran tenaga dari stesen jana kuasa ke pengguna melalui transformer injak naik dan pencawang injak turun dalam Grid Nasional.",
+          "columns": [
+            "Penghantaran Voltan Tinggi (132–500 kV)",
+            "Penghantaran Voltan Rendah (Jika Tanpa Injak Naik)"
+          ],
+          "rows": [
+            {
+              "aspect": "Magnitud Arus Dalam Kabel (I = P / V)",
+              "left": "Voltan amat tinggi menjadikan arus I di dalam kabel SANGAT KECIL bagi kuasa P yang sama.",
+              "right": "Voltan rendah memaksa arus I yang SANGAT BESAR mengalir melalui kabel penghantaran."
+            },
+            {
+              "aspect": "Kehilangan Kuasa Haba (P_lesap = I²R)",
+              "left": "Kerana I kecil dan berkadar kuasa dua (I²), kehilangan tenaga haba di kabel berkurang secara mendadak!",
+              "right": "Arus besar menyebabkan kehilangan haba I²R yang amat besar dan membazirkan tenaga."
+            },
+            {
+              "aspect": "Saiz Kabel & Kelebihan Grid",
+              "left": "Kabel boleh lebih nipis dan ringan (kos menara jimat); Grid Nasional menghubungkan semua stesen bagi kestabilan bekalan.",
+              "right": "Memerlukan kabel kuprum amat tebal dan berat serta berisiko terputus bekalan apabila satu stesen rosak."
+            }
+          ],
+          "analogy": "Menghantar kuasa pada voltan tinggi umpama menghantar air menggunakan tekanan pam sangat tinggi melalui paip halus yang ringan berbanding paip gergasi bertekanan rendah!",
+          "spokenText": "Jadual ini menerangkan sebab tenaga elektrik dihantar melalui Rangkaian Grid Nasional pada voltan yang sangat tinggi sehingga lima ratus kilovolt. Apabila kuasa dihantar pada voltan tinggi, arus dalam kabel menjadi sangat kecil. Oleh sebab kehilangan kuasa haba berkadar dengan arus kuasa dua darab rintangan kabel, pengurangan arus menurunkan pembaziran haba dengan mendadak serta membolehkan kabel lebih ringan digunakan."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Pengiraan Transformer Tak Unggul & P_lesap",
+          "title": "Tiga Perangkap Pengiraan Transformer & Kabel Penghantaran",
+          "facts": [
+            {
+              "lead": "Perangkap 1 — Guna VpIp = VsIs Bila Transformer Tak Unggul:",
+              "text": "Jika kecekapan η < 100% (contoh 80%), JANGAN guna VpIp = VsIs! Sebaliknya guna η = (VsIs / VpIp) × 100%, walaupun nisbah voltan Vs/Vp = Ns/Np masih digunakan."
+            },
+            {
+              "lead": "Perangkap 2 — Kira Kuasa Hilang Kabel Dengan V²/R:",
+              "text": "Kesilapan maut! Untuk mengira kehilangan kuasa kabel penghantaran, JANGAN guna P = V_bekalan² / R kerana V_bekalan ialah voltan merentasi beban+kabel, bukan susutan voltan kabel! Sentiasa cari arus I = P / V dahulu, lalu guna P_lesap = I² R!"
+            }
+          ],
+          "mnemonic": "Kabel hilang kuasa WAJIB guna P_lesap = I² R (cari I = P/V dahulu); jika η < 100%, guna η = P_out / P_in!",
+          "spokenText": "Awas dengan dua perangkap pengiraan paling kerap memerangkap calon es pi em. Pertama, apabila soalan menyatakan kecekapan transformer kurang daripada seratus peratus, jangan sekali kali menyamakan kuasa primer dengan kuasa sekunder; gunakan rumus kecekapan. Kedua, untuk mengira kehilangan kuasa dalam kabel penghantaran, sentiasa cari arus kabel dahulu lalu gunakan rumus arus kuasa dua darab rintangan kabel.",
+          "image": {
+            "src": "images/fizik/fz5-4-3-c8.webp",
+            "alt": "Tiga Perangkap Pengiraan Transformer & Kabel Penghantaran",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menghitung Kehilangan Kuasa Dalam Kabel Penghantaran",
+          "q": "Kuasa elektrik sebanyak 100 kW dihantar melalui kabel berjumlah rintangan 4.0 Ω pada voltan penghantaran 20 kV. Berapakah kuasa yang hilang sebagai haba di dalam kabel tersebut?",
+          "options": [
+            "20 W",
+            "100 W",
+            "250 W",
+            "1000 W"
+          ],
+          "answer": 1,
+          "explanation": "Pertama, cari arus kabel: I = P / V = 100 000 / 20 000 = 5.0 A. Kedua, hitung kehilangan kuasa haba: P_lesap = I² R = (5.0)² × 4.0 = 25 × 4.0 = 100 W.",
+          "spokenText": "Cuba kira kehilangan kuasa dalam kabel penghantaran ini. Kuasa seratus kilowatt dihantar melalui kabel berintangan empat ohm pada voltan dua puluh kilovolt. Cari arus kabel dahulu, kemudian berapakah kehilangan kuasa habanya dalam unit watt?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Transformer Tidak Unggul & Kecekapan (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Sebuah transformer berkecekapan 80% menurunkan voltan a.u. 240 V kepada 12 V untuk membekalkan arus 4.0 A kepada sebuah peranti pemanas. Hitung (a) kuasa output peranti, dan (b) arus yang mengalir di dalam gegelung primer. [4 markah]",
+          "steps": [
+            {
+              "code": "K1",
+              "label": "Kuasa Output (P_out):",
+              "text": "P_out = Vs Is = 12 × 4.0 = 48 W."
+            },
+            {
+              "code": "F1",
+              "label": "Rumus Kecekapan Transformer:",
+              "text": "η = (P_out / P_in) × 100% → 80% = (48 / P_in) × 100%."
+            },
+            {
+              "code": "K2",
+              "label": "Kuasa Input (P_in):",
+              "text": "P_in = 48 / 0.80 = 60 W."
+            },
+            {
+              "code": "J1",
+              "label": "Arus Gegelung Primer (Ip):",
+              "text": "Ip = P_in / Vp = 60 / 240 = 0.25 A."
+            }
+          ],
+          "tip": "Semak logik jawapan: Kuasa input (60 W) mestilah sentiasa LEBIH BESAR daripada kuasa output (48 W) bagi transformer berkecekapan kurang daripada 100%!",
+          "spokenText": "Dalam bengkel kertas dua bagi transformer berkecekapan lapan puluh peratus ini, langkah pertama ialah mengira kuasa output iaitu dua belas darab empat sama dengan empat puluh lapan watt. Kemudian bahagikan kuasa output dengan sifar perpuluhan lapan untuk mendapat kuasa input enam puluh watt. Akhir sekali, bahagikan kuasa input dengan voltan primer dua ratus empat puluh volt untuk mendapat arus primer sifar perpuluhan dua lima ampere."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Merekabentuk Transformer Berkecekapan Tertinggi",
+          "q": "Antara gabungan ciri binaan berikut, yang manakah menghasilkan sebuah transformer injak naik yang mempunyai kecekapan PALING TINGGI?",
+          "options": [
+            "Teras keluli pejal, dawai aluminium nipis, Ns < Np, gegelung berasingan di kiri dan kanan",
+            "Teras besi lembut berlamina, dawai kuprum tebal, Ns > Np, gegelung sekunder dililit bertindih di atas primer",
+            "Teras besi lembut pejal, dawai kuprum halus, Ns > Np, disambung ke bekalan bateri a.t.",
+            "Teras kayu berlamina, dawai kuprum tebal, Ns > Np, gegelung berasingan"
+          ],
+          "answer": 1,
+          "explanation": "Transformer injak naik berkecekapan maksimum memerlukan: Ns > Np, teras besi lembut (kurang histerisis) berlamina (kurang arus pusar), dawai kuprum tebal (kurang rintangan haba I²R), dan gegelung dililit bertindih atau rapat pada teras tertutup (kurang kebocoran fluks).",
+          "spokenText": "Soalan kei bat terakhir bab empat menguji reka bentuk transformer berkecekapan tinggi. Gabungan ciri binaan manakah yang paling baik untuk membina transformer injak naik yang paling cekap?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 3 & Bab 4",
+          "title": "Rumusan: Transformer, Grid Nasional & Penguasaan Bab 4",
+          "takeaways": [
+            "Transformer beroperasi secara aruhan saling dengan bekalan a.u. sahaja (Vs/Vp = Ns/Np; kecekapan η = VsIs / VpIp × 100%).",
+            "4 cara mengurangkan kehilangan tenaga: kuprum tebal (rintangan), teras berlamina (arus pusar), besi lembut (histerisis), lilitan bertindih (kebocoran fluks).",
+            "Grid Nasional menghantar elektrik pada voltan tinggi supaya arus I kecil dan kehilangan kuasa haba I²R dalam kabel diminimumkan."
+          ],
+          "mnemonic": "Vs/Vp = Ns/Np | η = P_out/P_in × 100% | Teras Besi Lembut Berlamina + Kuprum Tebal + Lilit Bertindih | Grid = V tinggi -> I kecil -> I²R rendah!",
+          "examReminder": "Fokus SPM Bab 4: Bezakan dengan tepat Motor a.t. (Fleming Kiri), Penjana (Fleming Kanan / Lenz) dan Transformer (a.u. sahaja, P_lesap kabel = I²R)!",
+          "nextLessonId": null,
+          "nextLessonLabel": "Teruskan ke Latih Tubi Interaktif Bab 4",
+          "spokenText": "Tahniah kerana berjaya menamatkan kesemua pelajaran dalam bab empat mengenai keelektromagnetan. Kamu telah menguasai daya magnet, motor arus terus, aruhan elektromagnet, hukum Faraday dan Lenz, penjana, transformer, serta Rangkaian Grid Nasional. Teruskan ke nota interaktif untuk latihan pengukuhan es pi em.",
+          "image": {
+            "src": "images/fizik/fz5-4-3-c12.webp",
+            "alt": "Rumusan: Transformer, Grid Nasional & Penguasaan Bab 4",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

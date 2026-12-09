@@ -1,0 +1,312 @@
+{
+  "chapterId": "matematik-t5-bab08",
+  "form": 5,
+  "subject": "Matematik",
+  "bab": 8,
+  "title": "Pemodelan Matematik",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 5 (m.s. 228–245)",
+  "practiceUrl": "../kssm/tingkatan-5/matematik/bab-8/",
+  "lessons": [
+    {
+      "id": "t5-8-1a",
+      "code": "8.1A",
+      "title": "6 Komponen Pemodelan Matematik, Fungsi Linear & Kuadratik",
+      "shortTitle": "6 Komponen, Linear & Kuadratik",
+      "pages": "m.s. 228–236",
+      "sp": "SP 8.1.1 – 8.1.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Matematik Meramal Banjir Terowong SMART & Kedalaman Sungai?",
+          "hook": "Soalan dunia sebenar seperti operasi empat mod Terowong SMART Kuala Lumpur atau mengira kedalaman sebatang sungai jarang memberi semua maklumat lengkap. Mari teroka 6 komponen pemodelan matematik bersama model linear dan kuadratik.",
+          "objectives": [
+            "Membezakan soalan matematik berstruktur dengan soalan terbuka dunia sebenar.",
+            "Menyenaraikan dan mengaplikasikan 6 komponen dalam proses pemodelan matematik.",
+            "Membina, menentusah dan memurnikan model fungsi linear dan fungsi kuadratik."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Lima, Bab Lapan iaitu Pemodelan Matematik. Hari ini kita belajar lapan perpuluhan satu ei mengikut buku teks muka surat dua ratus dua puluh lapan hingga dua ratus tiga puluh enam. Mari kita teroka enam komponen pemodelan matematik serta aplikasi fungsi linear dan kuadratik."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Kitaran 6 Komponen Pemodelan, Linear & Kuadratik",
+          "diagramType": "t5-modelling-cycle",
+          "diagramCaption": "Rajah 8.1A: Kitaran 6 komponen pemodelan matematik bermula daripada masalah dunia sebenar, andaian, aplikasi matematik dan penentusahan; ulang jika perlu memurnikan model sebelum melapor dapatan.",
+          "formulaBox": "Linear: y = mx + c   |   Kuadratik: y = ax² + bx + c   |   Ulang Langkah 2 jika model tidak munasabah",
+          "diagramSpoken": "Perhatikan rajah enam komponen pada kad dua. Bermula daripada mengenal pasti masalah dan membuat andaian, kita mengaplikasikan matematik lalu menentusahkan jawapan dalam konteks dunia sebenar. Jika model kurang tepat pada langkah lima, kitaran akan berulang kembali ke langkah andaian dan pemboleh ubah sebelum melapor dapatan.",
+          "conceptsSpoken": "Kad tiga merumuskan empat teras pemodelan matematik. Pertama, masalah dunia sebenar ialah soalan terbuka yang perlukan andaian. Kedua, proses pemodelan mempunyai enam komponen berurutan. Ketiga, fungsi linear mewakili hubungan berkadar langsung dengan kecerunan malar. Keempat, fungsi kuadratik membentuk lengkung parabola yang mempunyai nilai minimum atau maksimum.",
+          "concepts": [
+            {
+              "term": "Soalan Terbuka Dunia Sebenar",
+              "desc": "Maklumat tidak dibekalkan sepenuhnya; memerlukan andaian awal yang ringkas dan pemboleh ubah yang jelas."
+            },
+            {
+              "term": "6 Komponen Pemodelan",
+              "desc": "1. Masalah, 2. Andaian & pemboleh ubah, 3. Aplikasi matematik, 4. Tentusah & tafsir, 5. Murni model (ulang jika perlu), 6. Lapor dapatan."
+            },
+            {
+              "term": "Model Fungsi Linear (y = mx + c)",
+              "desc": "Sesuai apabila kadar perubahan adalah malar atau berubah secara langsung (y = kx), menghasilkan graf garis lurus."
+            },
+            {
+              "term": "Model Fungsi Kuadratik (y = ax² + bx + c)",
+              "desc": "Sesuai bagi data yang menaik lalu menurun (atau sebaliknya) membentuk parabola; perlukan 3 titik untuk mencari a, b dan c."
+            }
+          ],
+          "spokenText": "Teliti kitaran enam komponen pada zon dua. Ingat bahawa pemodelan matematik tidak pernah berhenti hanya pada jawapan nombor, sebaliknya kita wajib menentusahkan sama ada jawapan itu rasional di dunia sebenar serta memurnikan andaian apabila perlu."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 2 & 3: Model Linear Petrol & Kuadratik Sungai",
+          "examples": [
+            {
+              "title": "Contoh 2 (Buku Teks): Model Fungsi Linear Penggunaan Petrol",
+              "problem": "Kereta Amin menggunakan 45 liter petrol untuk 405 km. Bina model linear dengan andaian kelajuan sama bagi menganggar petrol untuk jarak 198 km, dan nyatakan batasannya.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Pemboleh ubah & persamaan linear",
+                  "math": "x = jarak (km), y = petrol (liter); y = kx  ->  45 = k(405)  ->  k = 1/9  ->  y = (1/9)x",
+                  "note": "Andaian: kelajuan dan jenis jalan adalah sama bagi kedua-dua perjalanan."
+                },
+                {
+                  "label": "Langkah 2 — Aplikasi & penentusahan",
+                  "math": "Apabila x = 198 km: y = (1/9)(198) = 22 liter",
+                  "note": "Batasan: Model gagal jika 405 km di jalan bandar tetapi 198 km di lebuh raya."
+                }
+              ],
+              "answer": "Model y = (1/9)x; anggaran 22 liter (terhad jika keadaan jalan berbeza).",
+              "spokenText": "Pada kad empat, kita kaji Contoh Dua buku teks tentang penggunaan petrol kereta Amin. Dengan mengandaikan kelajuan sama dan pemboleh ubah eks untuk jarak serta wai untuk petrol, kita dapat persamaan linear wai sama dengan satu per sembilan eks. Bagi seratus sembilan puluh lapan kilometer, petrol diperlukan ialah dua puluh dua liter, namun model ini terhad jika keadaan jalan raya berubah."
+            },
+            {
+              "title": "Contoh 3 (Buku Teks): Model Fungsi Kuadratik Kedalaman Sungai",
+              "problem": "Ahli hidrologi merekod kedalaman sungai y (m) pada jarak x (m) dari tebing: (0, 0), (25, 1.7) dan (30, 0). Terbitkan model kuadratik y = ax² + bx + c dan anggar kedalaman pada x = 15 m.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari nilai c dan hubungkan a, b",
+                  "math": "Ganti (0, 0) -> c = 0  |  Ganti (30, 0) -> 900a + 30b = 0  ->  b = -30a",
+                  "note": "Sungai dianggap paling dalam di tengah dengan kedalaman 0 di tepi."
+                },
+                {
+                  "label": "Langkah 2 — Cari pemalar a dan b",
+                  "math": "Ganti (25, 1.7) dan b = -30a: 1.7 = 625a - 750a = -125a  ->  a = -0.0136, b = 0.408",
+                  "note": "Model kuadratik: y = -0.0136x² + 0.408x."
+                },
+                {
+                  "label": "Langkah 3 — Tentusah pada x = 15 m",
+                  "math": "y = -0.0136(15)² + 0.408(15) = -3.06 + 6.12 = 3.06 m",
+                  "note": "Hampir dengan anggaran graf 3 m; boleh dimurnikan dengan lebih banyak titik data."
+                }
+              ],
+              "answer": "y = -0.0136x² + 0.408x; anggaran kedalaman 3.06 m pada x = 15 m.",
+              "spokenText": "Kad lima membimbing Contoh Tiga mengenai keratan rentas sungai berbentuk parabola. Menggantikan titik sifar koma sifar memberi nilai si sama dengan sifar, manakala titik tiga puluh koma sifar memberi bi sama dengan negatif tiga puluh ei. Dengan titik ketiga, kita memperoleh model kuadratik dan menganggar kedalaman di tengah sungai sebanyak tiga perpuluhan sifar enam meter."
+            }
+          ],
+          "spokenText": "Teliti cara membina dan menentusahkan kedua dua model di zon tiga. Untuk model kuadratik, gantikan sekurang kurangnya tiga titik koordinat yang melalui lengkung penyuaian terbaik untuk membentuk sistem persamaan dan mendapatkan pemalar ei, bi dan si."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 8.1A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Dalam kitaran 6 komponen pemodelan matematik, selepas menentusahkan penyelesaian dalam konteks dunia sebenar, apakah tindakan yang perlu diambil sekiranya andaian awal didapati tidak realistik?",
+              "options": [
+                "Terus melaporkan dapatan tanpa sebarang perubahan",
+                "Memurnikan model matematik dengan menyemak semula andaian dan pemboleh ubah",
+                "Memadam graf yang telah dilukis dan menukar data sebenar",
+                "Menganggap soalan terbuka tersebut tiada penyelesaian"
+              ],
+              "answer": 1,
+              "explanation": "Komponen kelima ialah memurnikan model matematik: jika andaian awal tidak lagi sah, kita perlu menyemak semula andaian serta pemboleh ubah dan mengulang proses pemodelan.",
+              "spokenText": "Soalan pertama pada kad enam menguji kefahaman kitaran enam komponen pemodelan matematik. Apabila langkah penentusahan mendapati model tidak menggambarkan situasi sebenar dengan tepat, fikirkan apa yang perlu dilakukan pada komponen kelima sebelum laporan disediakan."
+            },
+            {
+              "q": "Suhu udara pada aras laut (altitud x = 0 m) ialah 30 °C dan menurun secara linear pada kadar 6.5 °C bagi setiap 1 000 m kenaikan altitud. Apakah fungsi linear suhu T(x)? (Latih Ekstensif Q3a)",
+              "options": [
+                "T(x) = -0.0065x + 30",
+                "T(x) = 0.0065x + 30",
+                "T(x) = -6.5x² + 30",
+                "T(x) = 30(0.935)ˣ"
+              ],
+              "answer": 0,
+              "explanation": "Penurunan 6.5 °C per 1 000 m memberi kecerunan m = -6.5 ÷ 1 000 = -0.0065 °C/m, dan pintasan-y pada x = 0 ialah 30 °C, maka T(x) = -0.0065x + 30.",
+              "spokenText": "Pada kad tujuh, bina model fungsi linear suhu mengikut ketinggian gunung. Suhu pada paras laut ialah tiga puluh darjah celsius, dan menurun sebanyak enam perpuluhan lima darjah bagi setiap seribu meter kenaikan. Tukar kadar penurunan itu kepada perubahan bagi satu meter untuk mendapatkan kecerunan negatif."
+            }
+          ],
+          "spokenText": "Sekarang jawab dua soalan dalam zon empat ini untuk mengukuhkan pemahaman tentang enam komponen pemodelan serta pembinaan model linear dan kuadratik."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 8.1A & Jambatan Ke Model Eksponen",
+          "takeaways": [
+            "6 komponen pemodelan: Masalah -> Andaian/Pemboleh ubah -> Aplikasi Math -> Tentusah -> Murni -> Lapor.",
+            "Fungsi linear y = mx + c sesuai bagi kadar perubahan malar; kuadratik y = ax² + bx + c sesuai bagi lengkung parabola.",
+            "Sentiasa nyatakan kekuatan, kelemahan serta had andaian apabila melaporkan dapatan model."
+          ],
+          "examReminder": "Dalam soalan pemodelan SPM, nyatakan dengan jelas maksud setiap pemboleh ubah berserta unitnya dan bincangkan kewajaran andaian dalam dunia sebenar.",
+          "nextLessonId": "t5-8-1b",
+          "nextLessonLabel": "Sambung Kelas 8.1B: Model Eksponen, Penilaian Model & KBAT",
+          "spokenText": "Bagus! Kamu telah menguasai enam komponen pemodelan matematik serta aplikasi fungsi linear dan kuadratik dalam lapan perpuluhan satu ei. Dalam Kelas lapan perpuluhan satu bi selepas ini, kita akan meneroka fungsi eksponen serta teknik menilai model terbaik dalam soalan kei bat."
+        }
+      }
+    },
+    {
+      "id": "t5-8-1b",
+      "code": "8.1B",
+      "title": "Fungsi Eksponen, Penilaian Model Terbaik & Aplikasi KBAT",
+      "shortTitle": "Eksponen, Penilaian Model & KBAT",
+      "pages": "m.s. 237–245",
+      "sp": "SP 8.1.2",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Memilih Model Terbaik Daripada Tiga Lengkung?",
+          "hook": "Daripada pertumbuhan faedah kompaun di bank hingga lengkung penyejukan bahan panas di makmal, tidak semua data mengikut garis lurus atau parabola. Mari kuasai fungsi eksponen dan cara menilai model terbaik untuk masa panjang.",
+          "objectives": [
+            "Menerbitkan dan memurnikan model fungsi eksponen y = Caˣ termasuk faedah kompaun.",
+            "Membandingkan model linear, kuadratik dan eksponen untuk memilih model paling munasabah.",
+            "Menyelesaikan masalah KBAT kehidupan sebenar seperti penyejukan bahan dan jambatan gantung."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Matematik Tingkatan Lima iaitu lapan perpuluhan satu bi mengikut buku teks muka surat dua ratus tiga puluh tujuh hingga dua ratus empat puluh lima. Hari ini kita belajar menerbitkan fungsi eksponen, memurnikan model faedah kompaun serta menilai model terbaik untuk soalan kei bat."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Perbandingan Model Linear, Kuadratik & Eksponen",
+          "diagramType": "t5-modelling-curves",
+          "diagramCaption": "Rajah 8.1B: Linear (kadar malar), Kuadratik (ada titik minimum atau maksimum), dan Eksponen y = Caˣ (kenaikan atau penurunan mendadak seperti faedah kompaun dan penyejukan).",
+          "formulaBox": "Eksponen: y = Caˣ (a > 0, a ≠ 1)   |   Faedah Kompaun: A(t) = P(1 + r/n)ⁿᵗ",
+          "diagramSpoken": "Perhatikan kad dua yang membandingkan tiga keluarga fungsi utama. Kotak biru ialah fungsi linear dengan kadar perubahan malar. Kotak hijau ialah fungsi kuadratik berbentuk parabola yang mempunyai nilai minimum atau maksimum. Kotak merah jambu ialah fungsi eksponen untuk kenaikan atau penurunan mendadak seperti faedah kompaun dan pertumbuhan bakteria.",
+          "conceptsSpoken": "Kad tiga menyusun empat panduan penilaian model. Pertama, fungsi eksponen mempunyai nilai awal si dan asas pertumbuhan atau susutan ei. Kedua, model faedah kompaun boleh dimurnikan apabila kekerapan pengkompaunan en bertambah. Ketiga, pilih model yang kekal logik melebihi julat data awal. Keempat, laporkan batasan model secara jujur.",
+          "concepts": [
+            {
+              "term": "Fungsi Eksponen (y = Caˣ)",
+              "desc": "Menggambarkan pertumbuhan atau penyusutan mendadak mengikut peratusan tetap, dengan C ialah nilai awal (apabila x = 0) dan a > 0, a ≠ 1."
+            },
+            {
+              "term": "Faedah Kompaun & Pemurnian",
+              "desc": "Model tahunan A(t) = P(1 + r)ᵗ dimurnikan apabila dikompaun n kali setahun menjadi A(t) = P(1 + r/n)ⁿᵗ."
+            },
+            {
+              "term": "Menilai Kewajaran Jangka Panjang",
+              "desc": "Model terbaik bukan sahaja hampir pada titik data awal, tetapi tidak menghasilkan nilai mustahil (seperti suhu negatif atau patah balik)."
+            },
+            {
+              "term": "Komunikasi & Batasan Model",
+              "desc": "Laporan dapatan mesti menyatakan kekuatan serta kelemahan model (cth. mengabaikan kecederaan pelari atau kos penyelenggaraan)."
+            }
+          ],
+          "spokenText": "Fahami perbezaan ketiga tiga jenis lengkung pada zon dua. Dalam peperiksaan, kamu kerap diminta menjelaskan mengapa dua model lain ditolak selain menyatakan model mana yang terbaik, jadi sentiasa uji tingkah laku model apabila pemboleh ubah menjadi besar."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 4 & Latih Ekstensif Q2: Kompaun & Penyejukan",
+          "examples": [
+            {
+              "title": "Contoh 4 (Buku Teks): Faedah Kompaun Encik Gomez (Tahunan vs n Kali)",
+              "problem": "Encik Gomez menyimpan RM20 000 dengan faedah 4% setahun tanpa pengeluaran. Terbitkan model eksponen A(t) selepas t tahun jika dikompaun (a) sekali setahun, (b) hitung jumlah simpanan selepas 2 tahun, dan (c) murnikan jika dikompaun 4 kali setahun.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Terbitkan model eksponen tahunan",
+                  "math": "P = 20 000, r = 0.04  ->  A(t) = 20 000(1 + 0.04)ᵗ = 20 000(1.04)ᵗ",
+                  "note": "Setiap tahun baki didarab dengan faktor pertumbuhan 1.04."
+                },
+                {
+                  "label": "Langkah 2 — Hitung baki pada tahun ke-2",
+                  "math": "A(2) = 20 000(1.04)² = 20 000(1.0816) = RM21 632.00",
+                  "note": "Pertumbuhan eksponen bukan linear."
+                },
+                {
+                  "label": "Langkah 3 — Murnikan untuk pengkompaunan suku tahunan (n = 4)",
+                  "math": "A(t) = 20 000(1 + 0.04 ÷ 4)⁴ᵗ = 20 000(1.01)⁴ᵗ",
+                  "note": "Kadar dibahagi n dan tempoh didarab n."
+                }
+              ],
+              "answer": "(a) A(t) = 20 000(1.04)ᵗ; (b) RM21 632.00; (c) A(t) = 20 000(1.01)⁴ᵗ.",
+              "spokenText": "Pada kad empat, kita kaji Contoh Empat tentang faedah kompaun Encik Gomez. Dengan prinsipal dua puluh ribu ringgit dan kadar empat peratus, model asas tahunannya ialah ei ti sama dengan dua puluh ribu darab satu perpuluhan sifar empat kuasa ti, memberi dua puluh satu ribu enam ratus tiga puluh dua ringgit pada tahun kedua. Apabila dimurnikan kepada empat kali setahun, kadar dibahagi empat dan kuasa didarab empat."
+            },
+            {
+              "title": "Latih Ekstensif Q2 (Buku Teks): Menilai Model Penyejukan Bahan",
+              "problem": "Sampel dipanaskan ke 200 °C lalu menyejuk: (0 s, 200 °C), (40 s, 140 °C), (80 s, 100 °C), (120 s, 75 °C). Dalam julat 0 ≤ t ≤ 250 s, mengapa model eksponen dipilih berbanding model linear dan model kuadratik?",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tolak model linear",
+                  "math": "Garis lurus terus menurun melepasi 0 °C menjadi suhu negatif",
+                  "note": "Mustahil bahan menyejuk di dalam suhu bilik turun ke bawah 0 °C."
+                },
+                {
+                  "label": "Langkah 2 — Tolak model kuadratik",
+                  "math": "Parabola menaik semula selepas mencapai titik minimum",
+                  "note": "Bahan tidak mungkin memanas semula secara spontan tanpa pemanas."
+                },
+                {
+                  "label": "Langkah 3 — Sahkan model eksponen",
+                  "math": "Lengkung eksponen turun mendadak lalu melandai menghampiri suhu bilik",
+                  "note": "Munasabah dan sepadan dengan hukum penyejukan sebenar."
+                }
+              ],
+              "answer": "Model eksponen terbaik; linear turun ke suhu negatif dan kuadratik naik semula.",
+              "spokenText": "Kad lima membincangkan soalan penilaian model penyejukan bahan panas dari dua ratus darjah celsius ke suhu bilik. Model linear ditolak kerana garis lurus akan menjunam ke suhu negatif di bawah sifar darjah. Model kuadratik juga ditolak kerana parabola akan naik semula selepas titik minimum. Maka, model eksponen paling tepat kerana ia melandai mendekati suhu bilik."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh dalam zon tiga. Kemampuan menerbitkan rumus eksponen daripada pola jadual serta memberi hujah saintifik untuk menolak model yang tidak masuk akal ialah kunci markah penuh dalam Bab Lapan."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 8.1B & KBAT",
+          "checks": [
+            {
+              "q": "Seorang pelari maraton berlari 32 km seminggu dan merancang menambah jarak lariannya sebanyak 10% pada setiap minggu berikutnya. Apakah model matematik jarak larian D(x) selepas x minggu? (Latih Kendiri 8.1b Q1)",
+              "options": [
+                "D(x) = 32 + 0.1x",
+                "D(x) = 32(1.1)ˣ",
+                "D(x) = 32(0.9)ˣ",
+                "D(x) = 32x² + 1.1"
+              ],
+              "answer": 1,
+              "explanation": "Pertambahan 10% setiap minggu memberi faktor darab (1 + 0.10) = 1.1, maka selepas x minggu, D(x) = 32(1.1)ˣ (fungsi eksponen).",
+              "spokenText": "Soalan pertama pada kad enam menguji pembinaan model eksponen daripada Latih Kendiri lapan perpuluhan satu bi. Seorang pelari bermula dengan jarak tiga puluh dua kilometer dan meningkat sepuluh peratus setiap minggu. Kenal pasti faktor pendarab satu tambah sifar perpuluhan satu untuk menentukan persamaan di eks selepas eks minggu."
+            },
+            {
+              "q": "Dalam soalan CABAR jambatan gantung (Latih Ekstensif Q4), kabel utama diwakili oleh model kuadratik y = (1/3000)x² + 5 dengan jarak terdekat kabel ke platform ialah 5 m. Mengapakah fungsi kuadratik paling sesuai?",
+              "options": [
+                "Ketinggian kabel berkurang secara tetap pada setiap meter",
+                "Kabel melengkung simetri dan mempunyai titik minimum pada x = 0 dengan tinggi 5 m",
+                "Kabel meningkat secara eksponen tanpa simetri",
+                "Jarak antara kabel menegak sentiasa berubah mengikut kuasa eksponen"
+              ],
+              "answer": 1,
+              "explanation": "Kabel jambatan gantung membentuk lengkung parabola simetri dengan nilai minimum y = 5 m di tengah jambatan (x = 0), menepati sifat fungsi kuadratik.",
+              "spokenText": "Soalan kei bat terakhir pada kad tujuh merujuk kes jambatan gantung daripada buku teks. Fikirkan mengapa kabel melengkung jambatan yang paling hampir dengan jalan raya di bahagian tengah tepat lima meter amat sepadan dengan sifat graf fungsi kuadratik."
+            }
+          ],
+          "spokenText": "Uji kefahaman terakhir kamu di zon empat sebelum menamatkan keseluruhan silibus Cikgu Ajar Matematik Tingkatan Lima!"
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 8! Sedia Untuk Ujian Topikal SPM",
+          "takeaways": [
+            "Fungsi eksponen y = Caˣ memodelkan pertumbuhan atau penyusutan berkadaran peratus tetap seperti faedah kompaun.",
+            "Penilaian model terbaik wajib menyemak tingkah laku graf pada jangka panjang agar kekal rasional.",
+            "Tahniah, anda telah menamatkan keseluruhan Bab 8 Pemodelan Matematik (8.1A & 8.1B)!"
+          ],
+          "examReminder": "Dalam soalan perbandingan model SPM, sentiasa nyatakan sebab spesifik mengapa kedua-dua model lain tidak sesuai dalam dunia sebenar.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Ujian Topikal Bab 8 (20 MCQ + 6 Kertas 2 TP1–TP6)",
+          "spokenText": "Tahniah! Kamu telah menamatkan Bab Lapan Pemodelan Matematik dan melengkapkan kesemua lapan bab Matematik Tingkatan Lima. Klik terus ke halaman Ujian Topikal Bab Lapan untuk menguji kecekapan dengan soalan objektif dan kertas dua es pi em."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+    <!-- 4A: Pengesahan Kunci Rahsia Admin -->
+    <div id="adminLoginShell" class="login-shell">
+      <section class="login-card" aria-labelledby="adminLoginHeading">
+        <div class="login-brand-header">
+          <div class="etutor-logo-lockup etutor-logo-lg">
+            <svg class="etutor-emblem-svg" width="66" height="52" aria-hidden="true">
+              <use href="#etutor-brand-emblem"></use>
+            </svg>
+            <div class="etutor-logo-text">
+              <div class="etutor-wordmark"><span class="wm-etutor">eTutor</span><span class="wm-dotmy">.my</span></div>
+              <div class="etutor-tagline">Panel Kawalan Pentadbir</div>
+            </div>
+          </div>
+        </div>
+
+        <div id="adminLoginHeading" class="ui-heading login-title">Akses Pentadbir</div>
+        <p class="login-subtitle">Masukkan Kunci Rahsia Admin (<code>ADMIN_PIN</code>) untuk mengurus akaun pelajar, baki token AI, bajet &amp; aduan.</p>
+
+        <div id="adminLoginError" class="alert-banner alert-danger" role="alert" hidden>
+          <span id="adminLoginErrorText"></span>
+        </div>
+
+        <form id="adminLoginForm" novalidate>
+          <div class="form-field">
+            <label for="adminKeyInput">Kunci Rahsia Admin</label>
+            <span id="adminKeyHint" class="field-hint">Masukkan kunci pentadbir yang dikonfigurasi pada pelayan.</span>
+            <input type="password" id="adminKeyInput" class="text-input tabular-nums" required minlength="4" autocomplete="current-password" aria-describedby="adminKeyHint" placeholder="Masukkan ADMIN_PIN">
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <button type="submit" id="adminLoginBtn" class="btn btn-primary" style="flex:1">Buka Panel Admin</button>
+            <a href="#" id="exitAdminToStudentLink" class="btn btn-outline">Skrin Pelajar</a>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <!-- 4B: Pusat Kawalan Operasi eTutor.my -->
+    <div id="adminDashboardShell" hidden>
+      <header class="portal-topbar">
+        <div class="topbar-inner">
+          <div class="topbar-brand etutor-logo-lockup">
+            <svg class="etutor-emblem-svg" width="48" height="38" aria-hidden="true">
+              <use href="#etutor-brand-emblem"></use>
+            </svg>
+            <div class="etutor-logo-text">
+              <div class="etutor-wordmark" style="font-size:1.22rem"><span class="wm-etutor">eTutor</span><span class="wm-dotmy">.my</span></div>
+              <div class="topbar-brand-sub">Pusat Kawalan Langganan Token, Bajet AI &amp; Operasi Portal</div>
+            </div>
+          </div>
+
+          <div class="topbar-user-area" style="flex-wrap:wrap;gap:6px">
+            <button type="button" id="admForceSyncCatalogBtn" class="btn btn-outline btn-sm">Segar Semula Katalog</button>
+            <button type="button" id="admExportCsvBtn" class="btn btn-outline btn-sm">Eksport CSV</button>
+            <button type="button" id="adminRefreshBtn" class="btn btn-outline btn-sm">Segarkan</button>
+            <button type="button" id="adminLogoutBtn" class="btn btn-ghost btn-sm">Log Keluar</button>
+          </div>
+        </div>
+      </header>
+
+      <div class="dashboard-main">
+        <!-- 1. Pengaktifan & Kredit Pelan Token Terus ke Akaun Pelajar -->
+        <section class="bento-card" aria-labelledby="adminVoucherHeading">
+          <div id="adminVoucherHeading" class="ui-heading section-title" style="margin-bottom:4px">Aktifkan &amp; Kredit Pelan Token Pelajar (Terus ke Akaun)</div>
+          <p class="section-subtitle" style="margin-bottom:12px">Selepas bayaran disahkan, terus aktifkan pelan &amp; kreditkan Token Top-up Kekal ke akaun pelajar tanpa perlu kod baucar.</p>
+          <form id="adminVoucherForm" style="display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end">
+            <div style="flex:1 1 230px">
+              <label for="admDirectStudentInput" style="font-size:0.82rem;font-weight:600;display:block;margin-bottom:4px">E-mel / ID Pelajar *</label>
+              <input type="text" id="admDirectStudentInput" name="studentIdentifier" class="text-input" required autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="cth: pelajar@gmail.com">
+            </div>
+            <div style="flex:1 1 220px">
+              <label for="admVoucherPackSelect" style="font-size:0.82rem;font-weight:600;display:block;margin-bottom:4px">Pilih Pek Langganan Token AI</label>
+              <select id="admVoucherPackSelect" name="packCode" class="select-input" style="inline-size:100%">
+                <option value="PEK_FOKUS_160">Pek Fokus — +220 Token AI (RM 15)</option>
+                <option value="PEK_CUBA_45">Pek Cuba — +65 Token AI (RM 5)</option>
+                <option value="PEK_PECUTAN_500">Pek Pecutan SPM — +700 Token AI (RM 39)</option>
+              </select>
+            </div>
+            <div style="flex:1 1 190px">
+              <label for="admVoucherNoteInput" style="font-size:0.82rem;font-weight:600;display:block;margin-bottom:4px">Nama / Rujukan Bayaran (Pilihan)</label>
+              <input type="text" id="admVoucherNoteInput" name="buyerNote" class="text-input" placeholder="cth: Ahmad / Resit FPX">
+            </div>
+            <button type="submit" id="admGenerateVoucherBtn" class="btn btn-primary">Terus Aktifkan &amp; Kredit Token</button>
+          </form>
+          <div id="admGeneratedVoucherBox" hidden style="margin-top:12px;padding:12px;border-radius:10px;background:var(--surface-subtle);border:1px solid var(--border-strong);display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
+            <div>
+              <div style="font-size:0.78rem;color:var(--text-secondary)">Pelan Diaktifkan Terus (<span id="admVoucherPackLabel"></span>):</div>
+              <div id="admGeneratedVoucherCode" class="tabular-nums" style="font-size:0.98rem;font-weight:800;color:var(--brand-primary)"></div>
+            </div>
+            <button type="button" id="admCopyVoucherWaBtn" class="btn btn-emerald btn-sm">Salin Mesej Pengesahan WhatsApp</button>
+          </div>
+        </section>
+
+        <!-- 2. Ringkasan Ekosistem & Kutipan -->
+        <section aria-labelledby="adminStatsHeading">
+          <div class="section-header">
+            <div id="adminStatsHeading" class="ui-heading section-title">Ringkasan Ekosistem &amp; Kutipan</div>
+          </div>
+          <div class="admin-kpi-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+            <div class="kpi-tile">
+              <span class="kpi-label">Pelajar Berdaftar</span>
+              <span id="admTotalUsers" class="kpi-value tabular-nums">0</span>
+              <span class="adm-kpi-sub">Aktif: <strong id="admActiveUsers" style="color:var(--grade-emerald)">0</strong></span>
+            </div>
+            <div class="kpi-tile">
+              <span class="kpi-label">Baki Token Top-up</span>
+              <span id="admTotalTopupTokens" class="kpi-value tabular-nums" style="color:var(--brand-primary)">0</span>
+              <span class="adm-kpi-sub">Jumlah kekal pelajar</span>
+            </div>
+            <div class="kpi-tile">
+              <span class="kpi-label">Kutipan Bulan Ini</span>
+              <span id="admMonthRevenueVal" class="kpi-value tabular-nums" style="color:var(--grade-emerald)">RM 0</span>
+              <span id="admTodayPlansSub" class="adm-kpi-sub">Hari ini: 0 pelan (RM 0)</span>
+            </div>
+            <div class="kpi-tile">
+              <span class="kpi-label">Bajet Harian Cikgu AI</span>
+              <span id="admAiBudgetVal" class="kpi-value tabular-nums" style="color:var(--brand-navy);font-size:clamp(1.15rem,1.7vw,1.45rem)">RM 0.00 / 2.00</span>
+              <span id="admVisionUsedSub" class="adm-kpi-sub">Snap &amp; Check: 0 / 100</span>
+            </div>
+            <div class="kpi-tile">
+              <span class="kpi-label">Aduan Terbuka</span>
+              <span id="admOpenIssuesCount" class="kpi-value tabular-nums" style="color:var(--status-danger)">0</span>
+              <span class="adm-kpi-sub">Laporan isu baharu</span>
+            </div>
+            <div class="kpi-tile">
+              <span class="kpi-label">Kuiz Dihantar</span>
+              <span id="admTotalScores" class="kpi-value tabular-nums" style="color:var(--brand-primary)">0</span>
+              <span class="adm-kpi-sub">Rekod markah portal</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. Kawalan Pelarasan Token (+/-) & Had Bajet Harian AI -->
+        <section class="adm-ops-grid" aria-label="Kawalan Pelarasan Token dan Bajet AI">
+          <div class="bento-card">
+            <div class="ui-heading section-title" style="margin-bottom:4px">Pelarasan Manual / Tolak Token (+/-)</div>
+            <p class="section-subtitle" style="margin-bottom:12px">Gunakan nilai negatif (cth: <code>-45</code>) untuk kes tersalah kredit/refund atau nilai positif untuk pampasan.</p>
+            <form id="adminAdjustTokensForm" style="display:flex;flex-direction:column;gap:10px">
+              <div>
+                <label for="admAdjustStudentInput" style="font-size:0.8rem;font-weight:600;display:block;margin-bottom:4px">E-mel / ID Pelajar *</label>
+                <input type="text" id="admAdjustStudentInput" class="text-input" required autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Klik butang Pilih pada jadual atau taip e-mel">
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <div style="flex:0 0 120px">
+                  <label for="admAdjustDeltaInput" style="font-size:0.8rem;font-weight:600;display:block;margin-bottom:4px">Jumlah (+/-) *</label>
+                  <input type="number" id="admAdjustDeltaInput" class="text-input tabular-nums" required min="-5000" max="5000" placeholder="-45">
+                </div>
+                <div style="flex:1 1 160px">
+                  <label for="admAdjustReasonInput" style="font-size:0.8rem;font-weight:600;display:block;margin-bottom:4px">Nota / Sebab Pelarasan *</label>
+                  <input type="text" id="admAdjustReasonInput" class="text-input" required placeholder="cth: Tersalah kredit berganda">
+                </div>
+              </div>
+              <button type="submit" id="admAdjustSubmitBtn" class="btn btn-outline">Laksanakan Pelarasan Token</button>
+            </form>
+          </div>
+
+          <div class="bento-card">
+            <div class="ui-heading section-title" style="margin-bottom:4px">Kawalan Had Bajet Harian Cikgu AI</div>
+            <p class="section-subtitle" style="margin-bottom:12px">Naikkan had kos harian apabila trafik peperiksaan SPM meningkat atau hadkan kos laluan asas.</p>
+            <form id="adminAiBudgetForm" style="display:flex;flex-direction:column;gap:10px">
+              <div style="display:flex;gap:10px;flex-wrap:wrap">
+                <div style="flex:1 1 130px">
+                  <label for="admBudgetCapInput" style="font-size:0.8rem;font-weight:600;display:block;margin-bottom:4px">Had Kos Harian (RM)</label>
+                  <input type="number" id="admBudgetCapInput" class="text-input tabular-nums" required min="0.5" max="500" step="0.5" value="2.00">
+                </div>
+                <div style="flex:1 1 140px">
+                  <label for="admVisionCapInput" style="font-size:0.8rem;font-weight:600;display:block;margin-bottom:4px">Had Snap &amp; Check / Hari</label>
+                  <input type="number" id="admVisionCapInput" class="text-input tabular-nums" required min="0" max="5000" step="10" value="100">
+                </div>
+              </div>
+              <button type="submit" id="admSaveBudgetBtn" class="btn btn-primary">Simpan Had Bajet Harian</button>
+            </form>
+          </div>
+        </section>
+
+        <!-- 3B. Tetapan Gerbang Pembayaran Automatik ToyyibPay (FPX & DuitNow QR) -->
+        <section id="adminPaymentConfigSection" class="bento-card" aria-labelledby="adminPayCfgHeading">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px">
+            <div>
+              <div id="adminPayCfgHeading" class="ui-heading section-title" style="margin:0">Tetapan Gerbang Pembayaran ToyyibPay (FPX &amp; DuitNow QR)</div>
+              <p class="section-subtitle" style="margin:2px 0 0">Token Top-up Kekal akan dikreditkan automatik ke akaun pelajar sejurus bayaran FPX berjaya.</p>
+            </div>
+            <span id="admPayStatusBadge" class="status-badge badge-progress">BELUM DIKONFIGURASI</span>
+          </div>
+          <form id="adminPaymentConfigForm" style="display:flex;flex-direction:column;gap:10px">
+            <div style="display:flex;gap:16px;flex-wrap:wrap">
+              <label style="display:inline-flex;align-items:center;gap:8px;font-size:0.84rem;font-weight:600;cursor:pointer">
+                <input type="checkbox" id="admPayEnabledInput">
+                <span>Aktifkan Pembayaran Automatik ToyyibPay (FPX &amp; DuitNow QR)</span>
+              </label>
+              <label style="display:inline-flex;align-items:center;gap:8px;font-size:0.84rem;font-weight:600;cursor:pointer">
+                <input type="checkbox" id="admPaySandboxInput">
+                <span>Mod Ujian Sandbox (dev.toyyibpay.com)</span>
+              </label>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <div style="flex:1 1 200px">
+                <label for="admPayCategoryInput" style="font-size:0.8rem;font-weight:600;display:block;margin-bottom:4px">Category Code ToyyibPay</label>
+                <input type="text" id="admPayCategoryInput" class="text-input tabular-nums" autocorrect="off" autocapitalize="none" spellcheck="false" placeholder="Kosongkan untuk jana automatik, atau masukkan Category Code sedia ada">
+              </div>
+              <div style="flex:1 1 240px">
+                <label for="admPaySecretInput" style="font-size:0.8rem;font-weight:600;display:block;margin-bottom:4px">User Secret Key ToyyibPay</label>
+                <input type="password" id="admPaySecretInput" class="text-input" autocomplete="new-password" placeholder="Masukkan Secret Key baharu (biarkan kosong untuk kekalkan sedia ada)">
+              </div>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <button type="submit" id="admSavePaymentConfigBtn" class="btn btn-primary">Simpan Tetapan ToyyibPay</button>
+              <button type="button" id="admCopyWebhookUrlBtn" class="btn btn-outline">Salin URL Webhook Callback</button>
+            </div>
+          </form>
+        </section>
+
+        <!-- 4. Senarai Akaun Pelajar & Dompet Token -->
+        <section class="leaderboard-card" aria-labelledby="adminUsersHeading">
+          <div class="section-header">
+            <div>
+              <div id="adminUsersHeading" class="ui-heading section-title">Senarai Akaun Pelajar &amp; Dompet Token AI</div>
+              <p class="section-subtitle">Pilih akaun untuk isi borang, kredit pantas (+45 / +160 / +500), WhatsApp terus, atau sekat/aktifkan akaun.</p>
+            </div>
+            <div class="leaderboard-controls">
+              <label for="adminSearchInput" class="sr-only">Cari pelajar</label>
+              <input type="search" id="adminSearchInput" class="search-input" style="min-inline-size:230px;padding-inline-start:14px" placeholder="Cari nama, e-mel atau kod rujukan...">
+              <label for="adminStatusFilter" class="sr-only">Tapis akaun pelajar</label>
+              <select id="adminStatusFilter" class="select-control">
+                <option value="ALL">Semua Pelajar</option>
+                <option value="TOPUP">Ada Token Top-up</option>
+                <option value="AKTIF">Aktif Sahaja</option>
+                <option value="SEKAT">Disekat Sahaja</option>
+              </select>
+            </div>
+          </div>
+
+          <div tabindex="0" role="region" aria-labelledby="adminUsersHeading" class="table-wrapper">
+            <table class="lb-table admin-users-table">
+              <thead><tr><th scope="col">Pelajar &amp; E-mel</th><th scope="col">Dompet Token</th><th scope="col">Rujukan &amp; Set</th><th scope="col">Status &amp; Akses</th><th scope="col">Tindakan</th></tr></thead>
+              <tbody id="adminUsersTableBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 4B. Rekod Pembayaran ToyyibPay Terkini -->
+        <section class="leaderboard-card" aria-labelledby="adminPaymentsHeading">
+          <div class="section-header"><div><div id="adminPaymentsHeading" class="ui-heading section-title">Rekod Pembayaran ToyyibPay Terkini</div><p class="section-subtitle">Transaksi FPX / DuitNow QR dan status pengkreditan automatik Token Top-up Kekal.</p></div></div>
+          <div tabindex="0" role="region" aria-labelledby="adminPaymentsHeading" class="table-wrapper">
+            <table class="lb-table">
+              <thead><tr><th scope="col">Masa &amp; Rujukan</th><th scope="col">Pembeli</th><th scope="col">Pek &amp; Jumlah</th><th scope="col">Kod Bil / Invois</th><th scope="col">Status</th></tr></thead>
+              <tbody id="adminPaymentsTableBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 4C. Audit Kualiti Semakan AI & Jawapan Pelajar Terkini -->
+        <section class="leaderboard-card" aria-labelledby="adminAiAuditHeading">
+          <div class="section-header">
+            <div>
+              <div id="adminAiAuditHeading" class="ui-heading section-title">Audit Semakan AI &amp; Jawapan Pelajar Terkini</div>
+              <p id="admAiQualitySummary" class="section-subtitle">Memantau kualiti markah, ulasan Cikgu AI, kepantasan respons &amp; status failover secara langsung.</p>
+            </div>
+          </div>
+          <div tabindex="0" role="region" aria-labelledby="adminAiAuditHeading" class="table-wrapper">
+            <table class="lb-table">
+              <thead><tr><th scope="col">Masa &amp; Pelajar</th><th scope="col">Subjek &amp; Mod</th><th scope="col">Enjin &amp; Masa</th><th scope="col">Markah AI</th><th scope="col">Jawapan &amp; Ulasan Cikgu AI</th></tr></thead>
+              <tbody id="adminAiAuditTableBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 5. Peti Masuk Aduan & Laporan Isu Pelajar -->
+        <section class="leaderboard-card" aria-labelledby="adminIssuesHeading">
+          <div class="section-header"><div><div id="adminIssuesHeading" class="ui-heading section-title">Peti Masuk Aduan &amp; Laporan Isu Pelajar</div><p class="section-subtitle">Semak aduan teknikal atau kesilapan soalan daripada pelajar dan tandakan selesai selepas tindakan.</p></div></div>
+          <div tabindex="0" role="region" aria-labelledby="adminIssuesHeading" class="table-wrapper">
+            <table class="lb-table admin-issues-table">
+              <thead><tr><th scope="col">Masa &amp; Status</th><th scope="col">Kategori</th><th scope="col">Butiran &amp; Halaman</th><th scope="col">Pengadu</th><th scope="col">Tindakan</th></tr></thead>
+              <tbody id="adminIssuesTableBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 6. Log Aktiviti Admin & Sistem Terkini -->
+        <section class="leaderboard-card" aria-labelledby="adminLogsHeading">
+          <div class="section-header"><div><div id="adminLogsHeading" class="ui-heading section-title">Log Aktiviti Admin &amp; Sistem Terkini</div><p class="section-subtitle">Memaparkan pengaktifan pelan terus, pembayaran ToyyibPay, pelarasan token, bajet AI &amp; status akaun.</p></div></div>
+          <div tabindex="0" role="region" aria-labelledby="adminLogsHeading" class="table-wrapper">
+            <table class="lb-table admin-logs-table">
+              <thead><tr><th scope="col">Masa</th><th scope="col">ID Pengguna</th><th scope="col">Peristiwa</th><th scope="col">Sumber</th><th scope="col">Butiran</th></tr></thead>
+              <tbody id="adminLogsTableBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 7. Zon Berhati-hati: Kawalan Mod Operasi Portal -->
+        <section class="bento-card adm-mode-switch-card adm-danger-zone" aria-labelledby="adminPortalModeHeading">
+          <div style="max-inline-size:68ch">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px"><div id="adminPortalModeHeading" class="ui-heading section-title" style="margin:0">Mod Operasi Portal Semasa (Zon Penting)</div><span id="admPortalModeBadge" class="status-badge badge-done">Mod Terbuka Aktif</span></div>
+            <p id="admPortalModeDesc" class="section-subtitle" style="margin:0">Menukar mod akan terus menjejaskan akses log masuk pelajar di halaman utama. Sila pastikan tindakan sebelum menukar mod.</p>
+          </div>
+          <div><button type="button" id="admToggleOpenModeBtn" class="btn btn-primary">Tukar ke Mod Log Masuk Wajib</button></div>
+        </section>
+      </div>
+    </div>

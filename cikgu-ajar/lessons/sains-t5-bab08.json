@@ -1,0 +1,858 @@
+{
+  "chapterId": "sains-t5-bab08",
+  "form": 5,
+  "subject": "Sains",
+  "subjectCode": "55",
+  "bab": 8,
+  "title": "Daya dan Tekanan",
+  "pages": "m.s. 220–239",
+  "spRange": "SP 8.1.1 – 8.1.4",
+  "summary": "Kuasai Prinsip Pascal dalam sistem bendalir tertutup dan pengiraan formula hidraulik F1/A1 = F2/A2, operasi tiga injap jek hidraulik, brek cakera/gelendong dan kerusi rawatan gigi, serta Kesan Venturi (Aktiviti 8.2), Prinsip Bernoulli, sayap aerofoil, penunu Bunsen, dron dan keselamatan rel LRT mengikut buku teks KSSM Sains Tingkatan 5.",
+  "practiceUrl": "../kssm/tingkatan-5/sains/bab-8/",
+  "lessons": [
+    {
+      "id": "sn5-8-1",
+      "code": "8.1–8.2",
+      "title": "Prinsip Pascal, Formula Hidraulik & Aplikasi Sistem Hidraulik (Jek, Brek, Kerusi Gigi)",
+      "shortTitle": "Prinsip Pascal & Sistem Hidraulik",
+      "pages": "m.s. 220–226",
+      "sp": "SP 8.1.1 – 8.1.2",
+      "durationMin": 6,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bagaimana Mekanik Mengangkat Kereta Satu Tan Dengan Tolakan Tuas Kecil?",
+          "diagramType": "s5-b08-prinsip-pascal-botol",
+          "diagramCaption": "Rajah 8.1: Aktiviti 8.1 Peralatan Pascal menyebarkan tekanan seragam ke semua arah dan formula sistem hidraulik F1/A1 = F2/A2.",
+          "hook": "Pepejal hanya memindahkan daya mengikut arah tolakan, tetapi bendalir dalam sistem tertutup mampu menyebarkan tekanan ke semua arah dan menggandakan daya berpuluh-puluh kali ganda!",
+          "objectives": [
+            "Menghuraikan konsep tekanan dalam bendalir bagi suatu sistem tertutup (Prinsip Pascal).",
+            "Menyelesaikan pengiraan penggandaan daya dan luas omboh menggunakan rumus hidraulik F1/A1 = F2/A2.",
+            "Menjelaskan operasi jek hidraulik, sistem brek hidraulik serta kerusi rawatan gigi."
+          ],
+          "spokenText": "Selamat datang ke kelas Sains tingkatan lima bab lapan iaitu Daya dan Tekanan. Pernahkah kamu melihat mekanik bengkel mengangkat sebuah kereta berat hanya dengan menekan satu tuas jek hidraulik yang ringan, atau doktor gigi menaikkan kerusi pesakit dengan pedal kaki kecil? Semua keajaiban kejuruteraan itu menggunakan prinsip Pascal dalam sistem bendalir tertutup. Mari pelajari formula dan aplikasinya.",
+          "image": {
+            "src": "images/sains/sn5-8-1-c1.webp",
+            "alt": "Bagaimana Mekanik Mengangkat Kereta Satu Tan Dengan Tolakan Tuas Kecil?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn5-8-1.mp4",
+            "poster": "images/sains/sn5-8-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Prinsip Pascal & Aktiviti 8.1",
+          "title": "Penyebaran Tekanan Seragam dalam Sistem Tertutup (Rajah 8.1 & 8.4)",
+          "facts": [
+            {
+              "lead": "Definisi Rasmi Prinsip Pascal:",
+              "text": "Penyebaran tekanan yang dikenakan pada sesuatu bendalir (cecair atau gas) dalam satu sistem tertutup adalah secara seragam pada keseluruhan bendalir tersebut dan ke semua arah."
+            },
+            {
+              "lead": "Aktiviti 8.1 (Peralatan Pascal):",
+              "text": "Apabila omboh pada kelalang bulat berliang halus berisi penuh air ditolak masuk, air terpancut keluar daripada semua lubang secara seragam ke semua arah dengan kelajuan sekata."
+            },
+            {
+              "lead": "Botol Bertutup vs Pepejal:",
+              "text": "Ketika botol air bertutup berlubang tiga dipicit (Rajah 8.1), jarak tambahan pancutan air daripada semua lubang adalah SAMA; sebaliknya pepejal tidak mematuhi Prinsip Pascal kerana zarahnya terikat kaku."
+            }
+          ],
+          "mnemonic": "Dua frasa wajib SPM untuk Prinsip Pascal: 'secara seragam pada keseluruhan bendalir' dan 'ke semua arah dalam sistem tertutup'!",
+          "spokenText": "Prinsip Pascal hanya terpakai kepada bendalir iaitu cecair atau gas di dalam satu sistem tertutup yang menghalang jirim keluar atau masuk. Apabila kita menolak omboh pada peralatan Pascal dalam aktiviti lapan perpuluhan satu, air terpancut keluar daripada semua lubang halus dengan laju yang seragam ke semua arah. Sebaliknya, pepejal tidak dapat berbuat demikian kerana zarahnya terikat tegar."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Formula Hidraulik",
+          "title": "Menggandakan Daya Input Kecil Menjadi Daya Output Besar",
+          "chain": [
+            {
+              "step": "Daya Input Pada Omboh Kecil",
+              "text": "Daya input kecil F1 dikenakan ke atas omboh kecil berluas keratan rentas A1, menjana tekanan bendalir P1 = F1 / A1."
+            },
+            {
+              "step": "Pemindahan Tekanan Seragam",
+              "text": "Mengikut Prinsip Pascal, tekanan dipindahkan tanpa berkurang melalui minyak hidraulik bebas gelembung udara sehingga P2 = P1."
+            },
+            {
+              "step": "Daya Output Pada Omboh Besar",
+              "text": "Pada omboh besar berluas A2, terhasil daya output F2 = P2 x A2; contoh buku teks m.s. 224: F1 = 10 N, A1 = 2 cm2, A2 = 100 cm2 -> F2 = 500 N (gandaan 50x)."
+            }
+          ],
+          "analogy": "Oleh sebab isi padu cecair tersesar sama (A1 h1 = A2 h2), omboh kecil bergerak turun jauh lebih panjang berbanding kenaikan pendek pada omboh besar!",
+          "spokenText": "Rahsia penggandaan daya sistem hidraulik terletak pada perkaitan tekanan yang sama di kedua dua omboh. Apabila daya input kecil menekan omboh pertama yang sempit, tekanan seragam itu disebarkan ke omboh kedua yang jauh lebih luas lalu menghasilkan daya output berlipat kali ganda. Ingat juga bahawa omboh kecil perlu ditekan turun lebih jauh berbanding kenaikan pendek omboh besar."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Operasi Jek Hidraulik",
+          "title": "Sistem Jek Hidraulik & Kawalan Tiga Injap (Rajah 8.5–8.8)",
+          "diagramType": "s5-b08-jek-hidraulik",
+          "diagramCaption": "Rajah 8.2: Kawalan injap sehala A, injap sehala B dan injap pelepas semasa menaikkan, mengekalkan serta menurunkan beban pada jek hidraulik.",
+          "clauses": [
+            {
+              "clause": "Fasa 1 — Tuas Ditolak ke Bawah (Naikkan Beban):",
+              "text": "Injap pelepas dan injap sehala A TERTUTUP, manakala injap sehala B TERBUKA supaya minyak hidraulik menolak omboh besar dan kereta naik ke atas."
+            },
+            {
+              "clause": "Fasa 2 — Tuas Ditarik ke Atas (Kekalkan Beban):",
+              "text": "Injap pelepas dan injap B TERTUTUP (menahan kereta agar kekal tinggi), manakala injap A TERBUKA untuk menyedut minyak dari takungan masuk ke bawah omboh kecil."
+            },
+            {
+              "clause": "Fasa 3 — Membuka Injap Pelepas (Turunkan Beban):",
+              "text": "Apabila injap pelepas dibuka, minyak hidraulik di bawah omboh besar mengalir kembali ke dalam takungan lalu beban kereta turun perlahan ke paras asal."
+            }
+          ],
+          "spokenText": "Di dalam sebuah jek hidraulik terdapat takungan minyak, tuas, dua injap sehala dan satu injap pelepas. Apabila tuas ditolak ke bawah, injap sehala pertama tertutup dan injap sehala kedua terbuka untuk menolak omboh besar naik ke atas. Apabila tuas ditarik semula ke atas, injap kedua tertutup supaya beban kereta tidak jatuh sementara minyak baharu disedut masuk. Untuk menurunkan kereta, injap pelepas dibuka.",
+          "image": {
+            "src": "images/sains/sn5-8-1-c4.webp",
+            "alt": "Sistem Jek Hidraulik & Kawalan Tiga Injap (Rajah 8.5–8.8)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham Satu",
+          "title": "Pengiraan Sistem Hidraulik & Anjakan Omboh",
+          "q": "Satu daya input F1 = 20 N dikenakan pada omboh kecil berluas A1 = 4 cm2 yang disambung ke omboh besar berluas A2 = 120 cm2. Berapakah daya output F2 dan bagaimana anjakan omboh?",
+          "options": [
+            "F2 = 600 N; omboh besar naik lebih jauh daripada jarak turun omboh kecil",
+            "F2 = 600 N; omboh kecil turun lebih jauh manakala omboh besar naik lebih pendek",
+            "F2 = 240 N; kedua-dua omboh bergerak pada jarak anjakan sama",
+            "F2 = 30 N; tekanan pada omboh besar berkurang 30 kali ganda"
+          ],
+          "answer": 1,
+          "explanation": "Menggunakan F1/A1 = F2/A2 -> F2 = (20 x 120) / 4 = 600 N. Kerana isi padu bendalir tersesar sama (A1 h1 = A2 h2), omboh kecil bergerak turun lebih jauh berbanding kenaikan pendek omboh besar.",
+          "spokenText": "Cuba hitung soalan pengiraan prinsip Pascal ini. Daya input dua puluh newton menekan omboh kecil seluas empat sentimeter persegi untuk menolak omboh besar seluas seratus dua puluh sentimeter persegi. Berapakah daya output dan bagaimanakah jarak pergerakannya?"
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Pemilihan Bendalir",
+          "title": "Mengapakah Minyak Hidraulik Digunakan Menggantikan Air?",
+          "facts": [
+            {
+              "lead": "Takat Didih Tinggi & Pelinciran:",
+              "text": "Minyak hidraulik tidak boleh dimampatkan, mempunyai takat didih tinggi agar tidak mudah mengewap apabila panas dan melincirkan pergerakan omboh."
+            },
+            {
+              "lead": "Mencegah Pengaratan Logam:",
+              "text": "Berbanding air yang menyebabkan komponen besi dan keluli di dalam silinder hidraulik berkarat, minyak hidraulik melindungi permukaan logam daripada kakisan."
+            },
+            {
+              "lead": "Pantang Larang Gelembung Udara:",
+              "text": "Sistem hidraulik wajib bebas daripada gelembung udara kerana gas boleh dimampatkan lalu menyerap sebahagian daya input dan mengurangkan daya output."
+            }
+          ],
+          "mnemonic": "Tiga sebab pilih minyak hidraulik: Takat didih tinggi, melincirkan omboh dan mengelakkan pengaratan!",
+          "spokenText": "Walaupun air dan minyak hidraulik kedua duanya cecair yang tidak boleh dimampatkan, bengkel automotif sentiasa menggunakan minyak hidraulik. Minyak ini mempunyai takat didih yang tinggi supaya tidak mudah mendidih, bertindak sebagai pelincir licin dan menghalang pengaratan silinder logam. Selain itu, paip sistem mestilah bebas daripada gelembung udara kerana udara mudah dimampatkan.",
+          "image": {
+            "src": "images/sains/sn5-8-1-c6.webp",
+            "alt": "Mengapakah Minyak Hidraulik Digunakan Menggantikan Air?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Aplikasi Kenderaan & Klinik",
+          "title": "Sistem Brek Hidraulik, Brek Angin & Kerusi Rawatan Gigi",
+          "diagramType": "s5-b08-brek-kerusi-gigi",
+          "diagramCaption": "Rajah 8.3: Sistem brek cakera roda hadapan, brek gelendong roda belakang (Rajah 8.9) serta aplikasi Prinsip Pascal pada kerusi rawatan gigi dan kren.",
+          "columns": [
+            "Brek Cakera & Gelendong",
+            "Brek Angin & Kerusi Gigi"
+          ],
+          "rows": [
+            {
+              "aspect": "Medium & Mekanisme",
+              "left": "Pedal menolak silinder utama menekan minyak brek melalui paip logam ke keempat-empat roda serentak.",
+              "right": "Bas dan lori berat guna brek angin (gas termampat ialah bendalir sistem tertutup); kerusi gigi guna minyak hidraulik di tapaknya."
+            },
+            {
+              "aspect": "Komponen Geseran / Daya",
+              "left": "Roda depan (brek cakera): pad brek mengapit piring keluli; roda belakang (brek gelendong): kasut brek menekan pelapik pada gelendong.",
+              "right": "Brek angin menjana daya geseran lebih besar untuk kenderaan berat; kerusi rawatan gigi melaras tinggi dan sudut secara licin dengan pedal kecil."
+            },
+            {
+              "aspect": "Aplikasi Kejuruteraan Lain",
+              "left": "Menghentikan putaran roda dengan sekata supaya kereta tidak terbabas sebelah.",
+              "right": "Kren hidraulik (Aktiviti 8.4), ekskavator, kerusi gunting rambut serta kawalan gear pendaratan pesawat."
+            }
+          ],
+          "analogy": "Buletin Sains m.s. 221: Kedua-dua brek minyak kereta (cecair) dan brek angin lori/bas (gas) mengaplikasikan Prinsip Pascal!",
+          "spokenText": "Selain jek hidraulik, prinsip Pascal digunakan secara meluas dalam sistem brek kereta, bas dan kerusi rawatan gigi. Apabila pedal brek kereta ditekan, tekanan disebarkan serentak kepada brek cakera roda hadapan dan brek gelendong roda belakang. Kenderaan berat seperti lori tangki pula menggunakan brek angin yang turut mematuhi prinsip Pascal kerana gas juga ialah bendalir, manakala doktor gigi melaras kerusi dengan pedal kaki kecil."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 8 · Urutan Operasi Brek",
+          "title": "Rantaian Langkah Apabila Pemandu Menekan Pedal Brek (Rajah 8.9)",
+          "chain": [
+            {
+              "step": "1. Silinder Utama",
+              "text": "Kaki pemandu menekan pedal brek yang menolak omboh silinder utama mengenakan tekanan ke atas minyak brek."
+            },
+            {
+              "step": "2. Paip Logam ke Roda",
+              "text": "Tekanan dipindahkan secara seragam ke semua silinder brek di roda depan (cakera) dan roda belakang (gelendong)."
+            },
+            {
+              "step": "3. Geseran Memberhentikan Roda",
+              "text": "Pad brek mengapit piring keluli manakala kasut brek menolak pelapik ke gelendong brek menghasilkan daya geseran yang memperlahankan kereta."
+            }
+          ],
+          "mnemonic": "Beza istilah Rajah 8.9: Cakera = Pad + Piring keluli | Gelendong = Kasut + Pelapik + Gelendong.",
+          "spokenText": "Mari susun langkah operasi sistem brek hidraulik mengikut rajah lapan perpuluhan sembilan supaya kamu mudah meraih markah penuh. Pada awalnya, penekanan pedal brek menolak omboh silinder utama ke atas minyak brek. Tekanan kemudian dipindahkan secara seragam melalui paip logam ke silinder brek di setiap roda. Akhirnya, pad brek mengapit piring keluli di hadapan dan kasut brek menekan gelendong di belakang.",
+          "image": {
+            "src": "images/sains/sn5-8-1-c8.webp",
+            "alt": "Rantaian Langkah Apabila Pemandu Menekan Pedal Brek (Rajah 8.9)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham Dua",
+          "title": "Menguji Keadaan Injap Jek Hidraulik",
+          "q": "Selepas menukar tayar kereta, seorang mekanik ingin MENURUNKAN kereta kembali ke lantai menggunakan jek hidraulik. Injap manakah yang mesti dibuka?",
+          "options": [
+            "Injap sehala A dibuka sementara injap B ditutup",
+            "Injap pelepas dibuka supaya minyak kembali ke takungan",
+            "Kedua-dua injap sehala A dan B dibuka serentak",
+            "Semua injap ditutup rapat dan tuas dipam ke bawah"
+          ],
+          "answer": 1,
+          "explanation": "Untuk menurunkan beban pada jek hidraulik (Rajah 8.8), injap pelepas dibuka supaya minyak hidraulik di bawah omboh besar mengalir balik ke dalam takungan.",
+          "spokenText": "Soalan bengkel kereta! Selepas selesai menukar tayar, seorang mekanik mahu menurunkan kereta semula ke lantai dengan selamat menggunakan jek hidraulik. Injap manakah yang mesti dibuka dan ke manakah minyak mengalir?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2 SPM",
+          "title": "Menjawab Soalan Pengiraan & Modifikasi Lif Hidraulik",
+          "marks": "Bahagian B · Struktur (4 Markah)",
+          "question": "Sebuah lif hidraulik mempunyai omboh kecil berluas 5 cm2 dan omboh besar berluas 200 cm2 untuk mengangkat kereta seberat 8 000 N. (a) Hitung daya input minimum F1. [2 markah] (b) Nyatakan dua cara menambah daya output tanpa mengubah F1. [2 markah]",
+          "steps": [
+            {
+              "code": "F",
+              "label": "(a) Rumus & Gantian:",
+              "text": "F1 / A1 = F2 / A2 -> F1 / 5 = 8 000 / 200."
+            },
+            {
+              "code": "C",
+              "label": "(a) Nilai Daya Input:",
+              "text": "F1 = (8 000 x 5) / 200 = 200 N (tekanan seragam = 40 N cm-2)."
+            },
+            {
+              "code": "H",
+              "label": "(b) Cara Pertama:",
+              "text": "Membesarkan luas keratan rentas omboh besar A2."
+            },
+            {
+              "code": "I",
+              "label": "(b) Cara Kedua:",
+              "text": "Mengecilkan luas keratan rentas omboh kecil A1 (dan pastikan tiada gelembung udara)."
+            }
+          ],
+          "tip": "Unit A1 dan A2 tidak wajib ditukar kepada m2 selagi kedua-duanya menggunakan unit sama (cm2 dan cm2) dalam nisbah F1/A1 = F2/A2.",
+          "spokenText": "Lihat cara menjawab soalan pengiraan serta modifikasi sistem hidraulik dalam kertas dua. Untuk bahagian pengiraan, tulis rumus asas dan gantikan terus nilai luas dalam unit yang sepadan, iaitu lima sentimeter persegi dan dua ratus sentimeter persegi, untuk mendapat daya input dua ratus newton. Untuk menambah daya output tanpa menukar daya input, cadangkan membesarkan omboh kedua atau mengecilkan omboh pertama."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Aplikasi Prinsip Pascal Dalam Kehidupan",
+          "q": "Antara peralatan berikut, kumpulan manakah yang KESEMUANYA beroperasi berasaskan Prinsip Pascal?",
+          "options": [
+            "Jek hidraulik, penunu Bunsen dan brek cakera",
+            "Kerusi rawatan gigi, brek angin lori dan kren hidraulik",
+            "Sayap aerofoil pesawat, pemancut racun dan jek hidraulik",
+            "Tiub Venturi, bilah kipas dron dan kerusi gunting rambut"
+          ],
+          "answer": 1,
+          "explanation": "Kerusi rawatan gigi, brek angin lori (gas termampat dalam sistem tertutup) dan kren hidraulik semuanya beroperasi berdasarkan Prinsip Pascal. Penunu Bunsen, aerofoil, pemancut racun, Tiub Venturi dan dron menggunakan Prinsip Bernoulli.",
+          "spokenText": "Uji kecekapan kamu mengelaskan peralatan mengikut prinsip fizik bab lapan. Antara pilihan berikut, kumpulan peralatan manakah yang kesemuanya beroperasi menggunakan prinsip Pascal dalam sistem tertutup?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran",
+          "title": "Rumusan 8.1–8.2: Prinsip Pascal & Aplikasi Hidraulik",
+          "takeaways": [
+            "Prinsip Pascal menyatakan tekanan pada bendalir dalam sistem tertutup disebarkan secara seragam pada keseluruhan bendalir ke semua arah.",
+            "Formula hidraulik F1/A1 = F2/A2 menggandakan daya input kecil menjadi daya output besar dengan menggunakan minyak hidraulik bebas gelembung udara.",
+            "Aplikasi utama termasuk jek hidraulik (3 injap), brek hidraulik (cakera & gelendong), brek angin, kerusi rawatan gigi dan kren hidraulik."
+          ],
+          "mnemonic": "Pascal = Tertutup & Seragam | Naik: B buka | Kekal: A buka, B tutup | Turun: Pelepas buka!",
+          "examReminder": "Fokus Peperiksaan: Hafal jadual keadaan injap jek hidraulik dan pastikan pengiraan F1/A1 = F2/A2 menyertakan unit tepat.",
+          "nextLessonId": "sn5-8-2",
+          "nextLessonLabel": "Sambung 8.3–8.4: Prinsip Bernoulli, Tiub Venturi, Aerofoil & Dron",
+          "spokenText": "Syabas kerana telah menguasai prinsip Pascal, pengiraan formula hidraulik serta operasinya pada jek hidraulik, sistem brek kenderaan dan kerusi rawatan gigi. Ingat bahawa bendalir mesti bebas daripada gelembung udara agar penggandaan daya kekal maksimum. Pada pelajaran seterusnya, kita akan mengkaji bendalir yang sedang mengalir melalui tiub Venturi dan prinsip Bernoulli.",
+          "image": {
+            "src": "images/sains/sn5-8-1-c12.webp",
+            "alt": "Rumusan 8.1–8.2: Prinsip Pascal & Aplikasi Hidraulik",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sn5-8-2",
+      "code": "8.3–8.4",
+      "title": "Prinsip Bernoulli, Tiub Venturi & Aplikasi Aerofoil, Penunu Bunsen serta Dron",
+      "shortTitle": "Prinsip Bernoulli, Venturi & Aerofoil",
+      "pages": "m.s. 227–231",
+      "sp": "SP 8.1.3 – 8.1.4",
+      "durationMin": 6,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bagaimana Sayap Kapal Terbang Beratus Tan Mampu Terapung di Udara?",
+          "diagramType": "s5-b08-tiub-venturi",
+          "diagramCaption": "Rajah 8.4: Tiub Venturi Aktiviti 8.2 menunjukkan halaju paling tinggi di bahagian sempit Y menurunkan tekanan sehingga aras air h(Y) paling rendah.",
+          "hook": "Berbeza dengan bendalir statik Prinsip Pascal, bendalir yang mengalir laju mencipta kawasan bertekanan rendah yang mampu mengangkat pesawat dan menyedut gas pembakaran!",
+          "objectives": [
+            "Menghubungkaitkan halaju bendalir dengan tekanan menggunakan Tiub Venturi (Kesan Venturi, Aktiviti 8.2).",
+            "Menyatakan Prinsip Bernoulli dan menerangkan fenomena tiupan antara dua bola pingpong atau kertas.",
+            "Menjelaskan aplikasi Prinsip Bernoulli pada sayap aerofoil, penunu Bunsen, pemancut racun, dron dan sukan layar."
+          ],
+          "spokenText": "Selamat datang ke pelajaran kedua bab lapan Sains tingkatan lima. Selepas mengkaji tekanan dalam bendalir pegun, kini kita beralih kepada bendalir yang bergerak iaitu cecair dan gas yang sedang mengalir. Mengapakah kapal terbang gergasi boleh terangkat tinggi dan bagaimanakah udara disedut masuk ke dalam penunu Bunsen? Semuanya diterangkan oleh kesan Venturi dan prinsip Bernoulli.",
+          "image": {
+            "src": "images/sains/sn5-8-2-c1.webp",
+            "alt": "Bagaimana Sayap Kapal Terbang Beratus Tan Mampu Terapung di Udara?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn5-8-2.mp4",
+            "poster": "images/sains/sn5-8-2-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Kesan Venturi & Aktiviti 8.2",
+          "title": "Bendalir Pegun vs Bendalir Mengalir dalam Tiub Venturi (Rajah 8.10–8.12)",
+          "facts": [
+            {
+              "lead": "Keadaan Klip Tertutup (Bendalir Pegun, Rajah 8.10):",
+              "text": "Apabila air tidak mengalir, tekanan bendalir di titik lebar kiri (X), sempit tengah (Y) dan lebar kanan (Z) adalah SAMA, maka ketinggian aras turus air ketiga-tiganya mendatar sama tinggi."
+            },
+            {
+              "lead": "Keadaan Klip Dibuka (Kesan Venturi, Aktiviti 8.2):",
+              "text": "Semasa air mengalir berterusan ke singki, air memecut paling laju melalui bahagian sempit Y; halaju tinggi mengurangkan tekanan di Y sehingga aras air di Y jatuh PALING RENDAH: h(X) > h(Z) > h(Y)."
+            },
+            {
+              "lead": "Mengapa X Sedikit Lebih Tinggi Daripada Z:",
+              "text": "Walaupun X dan Z mempunyai keratan rentas lebar sama, aras h(Z) sedikit lebih rendah daripada h(X) kerana berlaku sedikit kehilangan tekanan oleh daya geseran sepanjang aliran paip."
+            }
+          ],
+          "mnemonic": "Hukum Songsang Bendalir Mengalir: Ruang SEMPIT -> Halaju NAIK -> Tekanan TURUN (Turus air paling PENDEK)!",
+          "spokenText": "Dalam aktiviti lapan perpuluhan dua menggunakan tiub Venturi, terdapat tiga tiub tegak di atas bahagian lebar kiri, bahagian sempit tengah dan bahagian lebar kanan. Apabila klip ditutup dan air pegun, ketiga tiga aras air sama tinggi. Sebaik sahaja klip dibuka dan air mengalir, air memecut paling laju di bahagian sempit tengah sehingga tekanannya menjunam rendah dan paras turus air di tengah jatuh paling pendek."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Prinsip Bernoulli",
+          "title": "Membongkar Mekanisme Tiupan Antara Dua Bola Pingpong & Kertas",
+          "chain": [
+            {
+              "step": "Aliran Udara Berhalaju Tinggi",
+              "text": "Apabila udara ditiup kuat melalui penyedut minuman di antara dua bola pingpong atau dua helai kertas tergantung, halaju udara di celah tengah meningkat mendadak."
+            },
+            {
+              "step": "Penurunan Tekanan Setempat",
+              "text": "Mengikut Prinsip Bernoulli, bendalir yang bergerak dengan halaju tinggi mewujudkan kawasan tekanan udara lebih rendah di ruang tengah."
+            },
+            {
+              "step": "Tolakan Tekanan Atmosfera Luar",
+              "text": "Tekanan atmosfera di luar sebelah kiri dan kanan yang lebih tinggi menolak kedua-dua bola pingpong atau kertas bergerak MERAPATI satu sama lain."
+            }
+          ],
+          "analogy": "Jangan tertipu dengan tekaan biasa! Meniup di antara dua kertas menyebabkan keduanya BERSATU rapat, manakala meniup di atas sehelai kertas melengkung mengangkatnya NAIK!",
+          "spokenText": "Gas seperti udara juga ialah bendalir yang mematuhi prinsip Bernoulli. Jika kamu menggantung dua biji bola pingpong secara berdekatan lalu meniup kuat di antara keduanya, kedua dua bola itu tidak terpisah jauh, sebaliknya ditolak merapat! Ini berlaku kerana halaju udara yang tinggi di celah tengah menurunkan tekanan udara di situ, manakala tekanan atmosfera luar yang lebih tinggi menolak kedua dua bola ke dalam."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 4 · Sayap Aerofoil & Dron",
+          "title": "Bentuk Aerofoil, Sudut Serang, Helikopter & Dron (Rajah 8.13)",
+          "diagramType": "s5-b08-aerofoil-sayap",
+          "diagramCaption": "Rajah 8.5: Keratan rentas aerofoil sayap pesawat dan sudut serang yang menjana daya angkat bersih ke atas mengikut Prinsip Bernoulli.",
+          "facts": [
+            {
+              "lead": "Mekanisme Aerofoil Sayap Pesawat:",
+              "text": "Permukaan atas sayap lebih melengkung menyebabkan udara mengalir dengan HALAJU TINGGI lalu mencipta TEKANAN RENDAH; permukaan bawah yang lebih rata dilalui udara berHALAJU RENDAH dengan TEKANAN TINGGI, menghasilkan DAYA ANGKAT ke atas."
+            },
+            {
+              "lead": "Peranan Sudut Serang & Risiko Pegun (Stall):",
+              "text": "Sudut serang sayap yang condong menambah daya angkat, tetapi jika terlalu curam (> 15 darjah), aliran udara di atas sayap menjadi bergelora sehingga daya angkat merosot."
+            },
+            {
+              "lead": "Helikopter, Dron & Sukan Layar (Aktiviti 8.3):",
+              "text": "Bilah rotor helikopter serta kipas dron juga berbentuk aerofoil bersudut serang untuk daya angkat menegak, manakala layar melengkung bot layar menjana daya tujahan hadapan."
+            }
+          ],
+          "mnemonic": "Dua faktor daya angkat kapal terbang SPM: (1) Bentuk aerofoil sayap dan (2) Sudut serang!",
+          "spokenText": "Bagaimanakah bentuk keratan rentas sayap kapal terbang yang dipanggil aerofoil menghasilkan daya angkat? Bahagian atas sayap lebih melengkung supaya udara merentasinya dengan halaju tinggi dan mencipta kawasan tekanan rendah. Bahagian bawah sayap pula dilalui udara lebih perlahan dengan tekanan lebih tinggi lalu menolak sayap ke atas. Prinsip aerofoil serta sudut serang ini turut digunakan pada bilah helikopter, kipas dron dan layar bot.",
+          "image": {
+            "src": "images/sains/sn5-8-2-c4.webp",
+            "alt": "Bentuk Aerofoil, Sudut Serang, Helikopter & Dron (Rajah 8.13)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham Satu",
+          "title": "Menganalisis Bacaan Tiub Venturi",
+          "q": "Air mengalir mendatar dari bahagian lebar P melalui bahagian sempit Q lalu keluar ke bahagian lebar R pada sebuah Tiub Venturi. Manakah susunan tinggi turus air h yang BETUL?",
+          "options": [
+            "h(Q) paling tinggi kerana air termampat di bahagian sempit",
+            "h(P) = h(Q) = h(R) kerana Prinsip Pascal menyebarkan tekanan seragam",
+            "h(P) > h(R) > h(Q) kerana halaju paling tinggi di Q menurunkan tekanan paling rendah",
+            "h(R) paling rendah kerana semua air keluar ke singki"
+          ],
+          "answer": 2,
+          "explanation": "Di bahagian sempit Q, halaju pengaliran air adalah paling tinggi menyebabkan tekanan bendalir paling rendah (h(Q) terendah). Paras h(P) sedikit lebih tinggi daripada h(R) akibat geseran aliran.",
+          "spokenText": "Uji pemahaman kamu tentang tiub Venturi apabila air mengalir berterusan. Air bergerak dari bahagian lebar pertama melalui penyempitan tengah lalu keluar ke bahagian lebar hujung. Di bahagian manakah turus air paling rendah?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Alat Makmal & Harian",
+          "title": "Penunu Bunsen, Pemancut Racun Serangga & Karburetor Enjin",
+          "diagramType": "s5-b08-penunu-bunsen-racun",
+          "diagramCaption": "Rajah 8.6: Mekanisme sedutan udara pada Penunu Bunsen dan eksperimen dua bola pingpong mengikut Prinsip Bernoulli.",
+          "clauses": [
+            {
+              "clause": "Penunu Bunsen (Rajah 8.13):",
+              "text": "Gas bahan api memancut keluar daripada jet sempit dengan halaju tinggi, mewujudkan kawasan tekanan rendah di pangkal laras yang menyedut udara luar bertekanan atmosfera tinggi melalui lubang udara untuk nyalaan biru panas."
+            },
+            {
+              "clause": "Pemancut Racun Serangga:",
+              "text": "Tolakan omboh menghasilkan pancutan udara laju merentasi hujung tiub tegak (tekanan rendah); tekanan atmosfera di atas cecair racun menolak racun naik ke atas dan terpecah menjadi semburan halus."
+            },
+            {
+              "clause": "Karburetor Kenderaan:",
+              "text": "Udara yang disedut melalui leher sempit Venturi bertekanan rendah menarik masuk wap petrol daripada ruang pelampung untuk membentuk campuran bahan api-udara."
+            }
+          ],
+          "spokenText": "Prinsip Bernoulli juga membolehkan penunu Bunsen di makmal membakar dengan nyalaan biru yang panas. Gas bahan api memancut laju keluar dari jet sempit di pangkal laras lalu menurunkan tekanan udara di sekitar lubang udara. Tekanan atmosfera di luar yang lebih tinggi menolak oksigen masuk bercampur gas. Mekanisme sedutan tekanan rendah yang sama menggerakkan pemancut racun serangga serta karburetor enjin.",
+          "image": {
+            "src": "images/sains/sn5-8-2-c6.webp",
+            "alt": "Penunu Bunsen, Pemancut Racun Serangga & Karburetor Enjin",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Dua Prinsip",
+          "title": "Membezakan Prinsip Pascal dengan Prinsip Bernoulli",
+          "columns": [
+            "Prinsip Pascal",
+            "Prinsip Bernoulli"
+          ],
+          "rows": [
+            {
+              "aspect": "Keadaan Bendalir",
+              "left": "Bendalir statik / terkurung dalam sistem tertutup (tiada jirim masuk atau keluar).",
+              "right": "Bendalir yang sedang mengalir atau bergerak (cecair atau gas melalui ruang berbeza lebar)."
+            },
+            {
+              "aspect": "Hubungan Tekanan",
+              "left": "Tekanan yang dikenakan dipindahkan secara seragam ke semua arah (P1 = P2).",
+              "right": "Semakin tinggi halaju bendalir, semakin rendah tekanannya di kawasan tersebut."
+            },
+            {
+              "aspect": "Contoh Aplikasi Utama",
+              "left": "Jek hidraulik, brek hidraulik/angin, kerusi rawatan gigi dan kren hidraulik.",
+              "right": "Tiub Venturi, sayap aerofoil pesawat, dron, penunu Bunsen, pemancut racun dan garisan kuning LRT."
+            }
+          ],
+          "analogy": "Ingat kunci pantas: Pascal = Bendalir TERTUTUP menggandakan daya | Bernoulli = Bendalir MENGALIR laju menurunkan tekanan!",
+          "spokenText": "Untuk mengelakkan kesilapan dalam peperiksaan, pastikan kamu dapat membezakan prinsip Pascal dengan prinsip Bernoulli. Prinsip Pascal melibatkan bendalir dalam sistem tertutup yang menyebarkan tekanan secara seragam ke semua arah untuk menggandakan daya seperti jek dan brek kereta. Sebaliknya, prinsip Bernoulli melibatkan bendalir yang sedang mengalir, di mana halaju lebih tinggi mencipta tekanan lebih rendah seperti sayap pesawat."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 8 · Kesan Sudut Serang",
+          "title": "Mengapa Sudut Serang Terlalu Curam Meruntuhkan Daya Angkat?",
+          "chain": [
+            {
+              "step": "Sudut Serang Sederhana",
+              "text": "Mencondongkan sedikit bahagian depan sayap aerofoil menentang angin meningkatkan perbezaan halaju dan daya angkat semasa pesawat berlepas."
+            },
+            {
+              "step": "Sudut Terlalu Curam (> 15 Darjah)",
+              "text": "Jika juruterbang mendongakkan sayap terlalu curam, aliran udara licin terpisah daripada permukaan atas sayap lalu membentuk pusaran bergelora (turbulen)."
+            },
+            {
+              "step": "Keadaan Pegun (Stall)",
+              "text": "Tekanan di atas sayap meningkat semula menyebabkan kehilangan daya angkat secara mendadak yang berbahaya."
+            }
+          ],
+          "mnemonic": "Aerofoil + Sudut Serang sederhana = Daya Angkat maksimum | Sudut terlampau curam = Gelora & hilang daya angkat!",
+          "spokenText": "Mengapakah juruterbang tidak boleh mendongakkan hidung kapal terbang terlalu curam ketika berlepas? Walaupun sudut serang yang sederhana menambahkan daya angkat, sudut yang terlalu curam melebihi lima belas darjah memisahkan aliran udara daripada permukaan atas sayap menjadi gelora. Akibatnya, tekanan rendah di bahagian atas hilang dan pesawat mengalami kehilangan daya angkat yang mendadak.",
+          "image": {
+            "src": "images/sains/sn5-8-2-c8.webp",
+            "alt": "Mengapa Sudut Serang Terlalu Curam Meruntuhkan Daya Angkat?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham Dua",
+          "title": "Menguji Mekanisme Penunu Bunsen & Pemancut",
+          "q": "Apabila lubang udara pada Penunu Bunsen dibuka, udara luar masuk ke dalam laras dan menghasilkan nyalaan biru. Mengapakah udara luar ditarik masuk?",
+          "options": [
+            "Jet gas yang mengalir laju menghasilkan tekanan rendah di pangkal laras berbanding tekanan atmosfera luar",
+            "Jet gas memampatkan udara mengikut Prinsip Pascal ke semua arah",
+            "Haba api menukarkan gas menjadi cecair yang menyedut oksigen",
+            "Lubang udara memanaskan jet gas supaya bergerak lebih perlahan"
+          ],
+          "answer": 0,
+          "explanation": "Pancutan gas bahan api yang berhalaju tinggi keluar dari jet menurunkan tekanan udara di sekitar pangkal laras. Tekanan atmosfera luar yang lebih tinggi menolak udara (oksigen) masuk melalui lubang udara.",
+          "spokenText": "Uji pemahaman kamu mengenai penunu Bunsen di makmal. Apabila lubang udara dibuka, udara luar masuk bercampur dengan gas untuk menghasilkan nyalaan biru yang panas. Apakah mekanisme yang menarik udara luar masuk ke dalam laras?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2 SPM",
+          "title": "Menjawab Soalan Penghasilan Daya Angkat Sayap Aerofoil",
+          "marks": "Bahagian B · Struktur (4 Markah)",
+          "question": "Rajah menunjukkan keratan rentas sayap kapal terbang berbentuk aerofoil. Terangkan bagaimana bentuk sayap ini menghasilkan daya angkat ke atas apabila kapal terbang memecut laju. [4 markah]",
+          "steps": [
+            {
+              "code": "F",
+              "label": "Aliran Udara Atas:",
+              "text": "Permukaan atas sayap lebih melengkung menyebabkan udara mengalir pada halaju yang lebih tinggi."
+            },
+            {
+              "code": "H",
+              "label": "Tekanan di Atas:",
+              "text": "Mengikut Prinsip Bernoulli, halaju udara tinggi menghasilkan kawasan tekanan udara yang rendah di atas sayap."
+            },
+            {
+              "code": "C",
+              "label": "Aliran & Tekanan Bawah:",
+              "text": "Udara di bawah sayap mengalir lebih perlahan lalu menghasilkan tekanan udara yang lebih tinggi."
+            },
+            {
+              "code": "I",
+              "label": "Daya Angkat Bersih:",
+              "text": "Perbezaan tekanan bersama sudut serang sayap menolak sayap ke atas menghasilkan daya angkat."
+            }
+          ],
+          "tip": "Sentiasa tulis kedua-dua perbandingan (atas laju -> tekanan rendah; bawah perlahan -> tekanan tinggi) serta nama Prinsip Bernoulli untuk markah penuh.",
+          "spokenText": "Mari lihat teknik menjawab soalan daya angkat sayap aerofoil untuk empat markah penuh dalam kertas dua. Pertama, nyatakan udara di atas sayap yang melengkung bergerak lebih laju. Kedua, halaju tinggi itu menghasilkan tekanan rendah mengikut prinsip Bernoulli. Ketiga, udara di bawah sayap lebih perlahan dengan tekanan tinggi, dan keempat, perbezaan tekanan ini menolak sayap ke atas menghasilkan daya angkat."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan Aplikasi",
+          "title": "Pemboleh Ubah Eksperimen Aktiviti 8.2",
+          "q": "Dalam eksperimen Tiub Venturi Aktiviti 8.2 untuk mengkaji kesan saiz keratan rentas terhadap tekanan bendalir, apakah pemboleh ubah bergerak balasnya?",
+          "options": [
+            "Luas keratan rentas tiub Venturi",
+            "Ketinggian aras turus air di dalam tiub tegak X, Y dan Z",
+            "Kadar pengaliran air daripada pili paip",
+            "Isi padu botol air yang digunakan"
+          ],
+          "answer": 1,
+          "explanation": "Pemboleh ubah dimanipulasi ialah luas keratan rentas tiub (lebar vs sempit), pemboleh ubah dimalarkan ialah kadar aliran air, dan pemboleh ubah bergerak balas ialah ketinggian aras air dalam tiub tegak (yang mewakili tekanan bendalir).",
+          "spokenText": "Soalan amali kemahiran proses sains! Dalam eksperimen tiub Venturi aktiviti lapan perpuluhan dua untuk mengkaji hubungan luas keratan rentas dengan tekanan bendalir, apakah pemboleh ubah bergerak balas yang diperhatikan?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran",
+          "title": "Rumusan 8.3–8.4: Tiub Venturi, Prinsip Bernoulli & Aerofoil",
+          "takeaways": [
+            "Dalam Tiub Venturi (Aktiviti 8.2), air mengalir paling laju di bahagian sempit Y sehingga tekanannya paling rendah dan paras turus airnya paling rendah: h(X) > h(Z) > h(Y).",
+            "Prinsip Bernoulli menyatakan bendalir yang bergerak dengan halaju tinggi mewujudkan tekanan lebih rendah pada kawasan tersebut.",
+            "Aplikasi Prinsip Bernoulli merangkumi sayap aerofoil pesawat, bilah helikopter dan dron, layar bot, penunu Bunsen, pemancut racun dan karburetor."
+          ],
+          "mnemonic": "Bernoulli: Halaju TINGGI = Tekanan RENDAH | Venturi: X > Z > Y | Aerofoil: Atas laju, bawah perlahan!",
+          "examReminder": "Fokus Peperiksaan: Kuasai penerangan perbandingan tekanan dua sisi bagi semua eksperimen tiupan serta sayap aerofoil.",
+          "nextLessonId": "sn5-8-3",
+          "nextLessonLabel": "Sambung 8.5: Keselamatan Aplikasi Tekanan Bendalir & Penyelesaian Masalah SPM",
+          "spokenText": "Tahniah kerana berjaya menguasai prinsip Bernoulli, eksperimen tiub Venturi serta aplikasinya pada sayap aerofoil pesawat, dron dan penunu Bunsen. Sentiasa ingat bahawa bendalir yang bergerak lebih laju mewujudkan tekanan yang lebih rendah. Pada pelajaran penutup bab lapan nanti, kita akan mengkaji aspek keselamatan di stesen kereta api, lautan dan sistem hidraulik.",
+          "image": {
+            "src": "images/sains/sn5-8-2-c12.webp",
+            "alt": "Rumusan 8.3–8.4: Tiub Venturi, Prinsip Bernoulli & Aerofoil",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sn5-8-3",
+      "code": "8.5",
+      "title": "Keselamatan Aplikasi Tekanan Bendalir & Penyelesaian Masalah SPM",
+      "shortTitle": "Keselamatan & Penyelesaian Masalah SPM",
+      "pages": "m.s. 231–239",
+      "sp": "SP 8.1.4",
+      "durationMin": 6,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapakah Kita Dilarang Melepasi Garisan Kuning di Platform Stesen LRT?",
+          "diagramType": "s5-b08-keselamatan-lrt-kapal",
+          "diagramCaption": "Rajah 8.7: Keselamatan garisan kuning di stesen LRT serta risiko pelanggaran dua kapal laut atau kenderaan laju terlalu rapat (P1 < P0).",
+          "hook": "Bendalir bergerak laju tidak hanya mengangkat kapal terbang; ia juga boleh menarik penumpang ke arah tren ekspres atau mengheret dua kapal laut bertembung jika bergerak terlalu rapat!",
+          "objectives": [
+            "Menghuraikan sebab keselamatan di sebalik garisan kuning stesen kereta api dan larangan memandu atau berlayar rapat pada kelajuan tinggi.",
+            "Menilai kesan kerosakan sistem hidraulik akibat gelembung udara dalam paip brek dan kebocoran hidraulik pesawat terbang.",
+            "Menyelesaikan soalan KBAT Kertas 1 dan Kertas 2 SPM yang menggabungkan Prinsip Pascal dan Prinsip Bernoulli."
+          ],
+          "spokenText": "Selamat datang ke pelajaran penutup bab lapan Sains tingkatan lima. Pernahkah kamu mendengar pengumuman keselamatan di stesen kereta api supaya berdiri di belakang garisan kuning? Dan tahukah kamu dua buah kapal laut yang berlayar laju bersebelahan boleh tertarik hingga berlanggar? Hari ini kita akan mengkaji isu keselamatan tekanan bendalir serta teknik menyelesaikan soalan kemahiran berfikir aras tinggi.",
+          "image": {
+            "src": "images/sains/sn5-8-3-c1.webp",
+            "alt": "Mengapakah Kita Dilarang Melepasi Garisan Kuning di Platform Stesen LRT?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn5-8-3.mp4",
+            "poster": "images/sains/sn5-8-3-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Keselamatan Rel & Lebuh Raya",
+          "title": "Garisan Kuning LRT & Pelanggaran Sisi Dua Kenderaan (Praktis Sumatif 8)",
+          "facts": [
+            {
+              "lead": "Garisan Kuning Platform Stesen Rel (Rajah 8.13):",
+              "text": "Kereta api atau LRT yang melintas laju memacu udara di celah antara tren dengan badan penumpang pada halaju tinggi (tekanan rendah P1), manakala tekanan atmosfera di belakang penumpang (P0) lebih tinggi dan boleh menolaknya ke landasan."
+            },
+            {
+              "lead": "Dua Kenderaan Laju Berdekatan (Praktis Sumatif 8 S1):",
+              "text": "Apabila dua kenderaan atau kapal laut bergerak laju terlalu rapat, bendalir mengalir melalui ruang sempit di antara keduanya dengan halaju tinggi lalu tekanan P1 berkurang."
+            },
+            {
+              "lead": "Daya Tolakan Tekanan Luar (P0 > P1):",
+              "text": "Tekanan luar P0 di bahagian sisi luar kedua-dua kenderaan atau kapal yang lebih tinggi daripada P1 menolak kedua-duanya mendekati satu sama lain sehingga berisiko berlanggar."
+            }
+          ],
+          "mnemonic": "Praktis Sumatif 8 S1: Ruang sempit = halaju tinggi -> P1 rendah (Bernoulli) -> P0 luar lebih tinggi menolak keduanya merapat!",
+          "spokenText": "Bahaya berdiri melepasi garisan kuning di stesen kereta api berpunca terus daripada prinsip Bernoulli. Apabila tren melintas laju, udara di antara kereta api dengan penumpang bergerak sangat pantas lalu tekanannya jatuh rendah. Tekanan atmosfera tenang di belakang penumpang yang lebih tinggi boleh menolaknya ke arah tren. Fenomena sama menyebabkan dua buah kereta lumba atau dua kapal laut laju yang rapat tertarik hingga berlanggar."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Bahaya Lautan",
+          "title": "Mengapa Dua Kapal Laut Besar Dilarang Berlayar Rapat Semasa Laju?",
+          "chain": [
+            {
+              "step": "1. Penyempitan Laluan Air",
+              "text": "Apabila dua kapal besar berlayar laju secara selari pada jarak rapat, air laut terpaksa melalui celah sempit di antara kedua-dua lambung kapal."
+            },
+            {
+              "step": "2. Halaju Naik & Tekanan Jatuh",
+              "text": "Halaju air di celah sempit meningkat tinggi lalu mewujudkan kawasan tekanan rendah (P1) mengikut Kesan Venturi dan Prinsip Bernoulli."
+            },
+            {
+              "step": "3. Lambung Kapal Tertarik Bertembung",
+              "text": "Tekanan air laut di sebelah luar (P0) jauh lebih tinggi berbanding P1 lalu menolak kedua-dua kapal berlanggar di tengah laut."
+            }
+          ],
+          "analogy": "Dua kapal laut di air berfungsi persis seperti dua biji bola pingpong yang ditiup di tengahnya — bendalir laju di celah sempit menyebabkan keduanya saling tertarik!",
+          "spokenText": "Air laut ialah bendalir berketumpatan tinggi, maka kesan prinsip Bernoulli di lautan adalah amat kuat. Apabila dua buah kapal besar bergerak laju secara rapat, air terpaksa mengalir lebih pantas melalui saluran sempit di antara kedua dua lambung kapal itu. Ini menurunkan tekanan air di tengah berbanding tekanan tinggi dari luar, lalu menolak kedua dua kapal saling mendekati hingga berlanggar."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Keselamatan Hidraulik",
+          "title": "Bahaya Gelembung Udara Dalam Brek & Kebocoran Hidraulik Pesawat",
+          "diagramType": "s5-b08-gelembung-brek-pesawat",
+          "diagramCaption": "Rajah 8.8: Kesan gelembung udara termampat dalam saluran brek hidraulik dan kepentingan sistem hidraulik pesawat (m.s. 220).",
+          "clauses": [
+            {
+              "clause": "Gelembung Udara Dalam Paip Brek:",
+              "text": "Berbeza dengan minyak brek tak boleh mampat, udara boleh dimampatkan; daya tolakan pedal terserap untuk memampatkan gelembung udara lalu tekanan ke pad dan kasut brek berkurang."
+            },
+            {
+              "clause": "Gejala Bengkel & Penyelesaian:",
+              "text": "Pedal brek terasa lembut seperti span dan jarak berhenti menjadi panjang; mekanik wajib melakukan penjujuhan brek (bleeding) untuk membuang semua gelembung udara."
+            },
+            {
+              "clause": "Kebocoran Hidraulik Kapal Terbang (m.s. 220):",
+              "text": "Jika sistem hidraulik pesawat rosak atau bocor, kepak sayap (flaps), kemudi ekor, gear pendaratan dan brek roda gagal dikawal atau diturunkan ketika mendarat."
+            }
+          ],
+          "spokenText": "Keselamatan sistem hidraulik bergantung sepenuhnya pada keadaan tertutup dan ketiadaan gelembung udara. Jika gelembung udara terperangkap di dalam tiub brek kereta, sebahagian daya tolakan pedal hilang untuk memampatkan udara itu sehingga brek gagal mencengkam kuat. Dalam kapal terbang pula, kebocoran paip hidraulik menyukarkan juruterbang menggerakkan kepak sayap, kemudi dan menurunkan gear pendaratan dengan selamat.",
+          "image": {
+            "src": "images/sains/sn5-8-3-c4.webp",
+            "alt": "Bahaya Gelembung Udara Dalam Brek & Kebocoran Hidraulik Pesawat",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham Satu",
+          "title": "Menganalisis Kemalangan Brek & Kenderaan Laju",
+          "q": "Seorang pemandu mendapati pedal brek keretanya terasa lembut dan kereta sukar berhenti. Mekanik mendapati paip brek masih penuh tetapi ada gelembung udara. Mengapakah ini berlaku?",
+          "options": [
+            "Minyak brek telah membeku menjadi pepejal di dalam silinder utama",
+            "Udara boleh dimampatkan, maka sebahagian daya pedal hilang untuk memampatkan gelembung udara dan tidak sampai ke pad brek",
+            "Gelembung udara meningkatkan geseran di antara piring keluli dengan pad brek",
+            "Tekanan minyak brek tersebar keluar mengikut Prinsip Bernoulli"
+          ],
+          "answer": 1,
+          "explanation": "Gas udara mudah dimampat berbanding minyak brek yang tak boleh dimampatkan. Sebahagian daya daripada pedal brek diserap untuk memampatkan gelembung udara lalu mengurangkan tekanan pemindahan ke roda.",
+          "spokenText": "Fikirkan kes keselamatan bengkel ini. Mengapakah kewujudan gelembung udara yang terperangkap di dalam paip minyak brek kereta menyebabkan pedal brek terasa lembut dan gagal memberhentikan kereta dengan cepat?"
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Pengiraan & Nisbah Bersepadu",
+          "title": "Strategi Pantas Pengiraan Hidraulik & Analisis Venturi Ekstrem",
+          "facts": [
+            {
+              "lead": "Kes Kerusi Rawatan Gigi (F1/A1 = F2/A2):",
+              "text": "Jika daya input F1 = 80 N pada omboh kecil A1 = 4 cm2 menampung beban F2 = 1 200 N, maka luas minimum omboh besar A2 = (1 200 x 4) / 80 = 60 cm2."
+            },
+            {
+              "lead": "Kesan Penyempitan Melampau Venturi:",
+              "text": "Semakin sempit keratan rentas Q dan semakin tinggi kadar aliran air, semakin melonjak halaju v2 di Q sehingga paras turus air h2 jatuh mendadak jauh di bawah h1 dan h3."
+            },
+            {
+              "lead": "Siasatan Kesalahan Umum SPM:",
+              "text": "Sentiasa semak sama ada soalan menanyakan sistem tertutup beromboh (Pascal — guna minyak bebas gelembung) atau aliran bendalir laju (Bernoulli — halaju naik, tekanan turun)."
+            }
+          ],
+          "mnemonic": "Semak unit sebelum mengira! Dalam F1/A1 = F2/A2, pastikan F dalam N dan kedua-dua luas A1 dan A2 dalam unit yang sama.",
+          "spokenText": "Dalam peperiksaan kei es es em, soalan bahagian kedua dan ketiga kerap menggabungkan pengiraan sistem hidraulik dengan analisis kualitatif. Untuk pengiraan luas atau daya omboh hidraulik, sentiasa susun data dengan jelas dan pastikan kedua dua luas menggunakan unit yang sama sebelum mendarab silang. Bagi soalan tiub Venturi pula, ingat bahawa semakin sempit ruang dan semakin laju aliran, semakin rendah aras turus airnya.",
+          "image": {
+            "src": "images/sains/sn5-8-3-c6.webp",
+            "alt": "Strategi Pantas Pengiraan Hidraulik & Analisis Venturi Ekstrem",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Matriks Penyelesaian Masalah",
+          "title": "Langkah Mengatasi Masalah Keselamatan Sistem Bendalir",
+          "columns": [
+            "Masalah Keselamatan",
+            "Punca Saintifik & Penyelesaian Kejuruteraan"
+          ],
+          "rows": [
+            {
+              "aspect": "Pedal Brek Lembut (Span)",
+              "left": "Gelembung udara terperangkap dalam minyak brek.",
+              "right": "Jujuhkan (bleed) sistem brek dan guna minyak hidraulik tulen tanpa udara."
+            },
+            {
+              "aspect": "Tren Laju di Platform LRT",
+              "left": "Udara di hadapan penumpang laju menyebabkan tekanan jatuh rendah (P1 < P0).",
+              "right": "Lukis garisan kuning keselamatan jauh dari tepi platform serta pasang pintu skrin platform."
+            },
+            {
+              "aspect": "Sayap Pesawat Mengalami Pegun",
+              "left": "Sudut serang melebihi had (> 15 darjah) memisahkan aliran udara menjadi gelora.",
+              "right": "Kurangkan sudut serang dan pastikan bentuk aerofoil serta sistem hidraulik kepak sayap diselenggara."
+            }
+          ],
+          "analogy": "Pintu skrin automatik di stesen MRT moden ialah penyelesaian kejuruteraan paling berkesan bagi menghapuskan risiko sedutan Prinsip Bernoulli di tepi landasan!",
+          "spokenText": "Jurutera menggunakan ilmu tekanan bendalir untuk mereka bentuk ciri keselamatan moden. Di stesen rel laju, garisan kuning dan pintu penghadang kaca menghalang penumpang daripada kawasan tekanan rendah ketika tren melintas. Dalam bidang penerbangan pula, juruterbang menjaga sudut serang sayap aerofoil agar tidak bergelora serta menjalankan pemeriksaan paip hidraulik secara berkala."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 8 · Keselamatan Bumbung Rumah",
+          "title": "Mengapakah Bumbung Rumah Mudah Terangkat Semasa Ribut Taufan?",
+          "chain": [
+            {
+              "step": "1. Angin Ribut Kencang di Atas",
+              "text": "Semasa ribut, angin bertiup sangat laju merentasi permukaan luar bumbung rumah lalu mewujudkan kawasan tekanan udara rendah di atas bumbung."
+            },
+            {
+              "step": "2. Udara Tenang di Dalam Rumah",
+              "text": "Udara di dalam rumah di bawah siling kekal tenang pada halaju sifar, maka tekanan udaranya kekal tinggi sama seperti tekanan atmosfera biasa."
+            },
+            {
+              "step": "3. Daya Tolakan ke Atas",
+              "text": "Perbezaan tekanan yang besar antara tekanan tinggi di dalam dengan tekanan rendah di luar menolak bumbung terangkat ke atas!"
+            }
+          ],
+          "mnemonic": "Bumbung ribut = Sayap Aerofoil gergasi! Angin atas laju (tekanan rendah) vs udara dalam rumah tenang (tekanan tinggi).",
+          "spokenText": "Pernahkah kamu melihat rakaman bumbung rumah terangkat ke udara semasa angin ribut kencang? Situasi ini juga merupakan kesan prinsip Bernoulli. Angin ribut yang bergerak sangat laju di atas permukaan bumbung menurunkan tekanan udara di luar dengan ketara. Pada masa yang sama, udara yang tenang di dalam rumah mengekalkan tekanan lebih tinggi lalu menolak bumbung tersebut terangkat ke atas.",
+          "image": {
+            "src": "images/sains/sn5-8-3-c8.webp",
+            "alt": "Mengapakah Bumbung Rumah Mudah Terangkat Semasa Ribut Taufan?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham Dua",
+          "title": "Menilai Risiko Dua Kenderaan Laju",
+          "q": "Dua buah kenderaan bergerak pada kelajuan tinggi yang sama secara sangat rapat. Jika P1 ialah tekanan udara di celah sempit antara kenderaan dan P0 ialah tekanan di luar, apakah yang berlaku?",
+          "options": [
+            "P1 > P0; kedua-dua kenderaan tertolak menjauhi satu sama lain",
+            "P1 < P0; tekanan luar P0 menolak kedua-dua kenderaan merapat hingga berisiko berlanggar",
+            "P1 = P0; tiada sebarang daya bertindak pada kedua-dua kenderaan",
+            "P1 < P0; kedua-dua kenderaan terangkat ke udara seperti sayap aerofoil"
+          ],
+          "answer": 1,
+          "explanation": "Mengikut skema Praktis Sumatif 8 Soalan 1, udara melalui celah sempit dengan halaju tinggi menyebabkan tekanan P1 berkurang (Prinsip Bernoulli). Tekanan luar P0 yang lebih tinggi daripada P1 menolak kedua-dua kenderaan merapat sehingga berlanggar.",
+          "spokenText": "Selesaikan soalan aplikasi daripada praktis sumatif lapan ini. Dua buah kenderaan bergerak amat laju secara rapat di lebuh raya. Bagaimanakah perbandingan tekanan udara di antara kenderaan itu dengan tekanan di luar serta kesannya?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2 SPM",
+          "title": "Menjawab Soalan KBAT Kerosakan Hidraulik & Keselamatan Tren",
+          "marks": "Bahagian B / C · KBAT (4 Markah)",
+          "question": "(a) Nyatakan dua masalah jika sistem hidraulik pesawat terbang rosak semasa mendarat. [2 markah] (b) Terangkan mengapa penumpang di stesen LRT dilarang berdiri melepasi garisan kuning ketika tren laju melintas. [2 markah]",
+          "steps": [
+            {
+              "code": "F",
+              "label": "(a) Kawalan Penerbangan:",
+              "text": "Kepak sayap (flaps) dan kemudi sukar digerakkan untuk memperlahankan serta mengimbangi pesawat."
+            },
+            {
+              "code": "C",
+              "label": "(a) Sistem Pendaratan:",
+              "text": "Gear pendaratan gagal diturunkan dan brek roda tidak dapat diaktifkan ketika mendarat."
+            },
+            {
+              "code": "H",
+              "label": "(b) Prinsip Bernoulli:",
+              "text": "Kereta api laju memacu udara di hadapan penumpang pada halaju tinggi menghasilkan kawasan tekanan rendah."
+            },
+            {
+              "code": "I",
+              "label": "(b) Daya Tolakan Luar:",
+              "text": "Tekanan atmosfera lebih tinggi di belakang penumpang menolaknya ke arah tren yang sedang bergerak."
+            }
+          ],
+          "tip": "Soalan KBAT keselamatan sering menggabungkan dua prinsip dalam satu soalan: asingkan bahagian hidraulik (Pascal) dan bahagian aliran laju (Bernoulli) dengan jelas.",
+          "spokenText": "Lihat bagaimana soalan kei bat kertas dua menggabungkan kedua dua prinsip bab lapan dalam satu soalan. Bagi bahagian kerosakan hidraulik pesawat, nyatakan kepak sayap sukar dikawal serta gear pendaratan dan brek roda gagal berfungsi. Bagi bahagian keselamatan tren, nyatakan udara laju di hadapan penumpang mewujudkan tekanan rendah supaya tekanan atmosfera lebih tinggi di belakang menolaknya ke arah tren."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT Penutup",
+          "title": "Pengiraan Luas Omboh Besar Kerusi Gigi",
+          "q": "Sebuah kerusi rawatan gigi hidraulik menggunakan daya input 80 N pada omboh kecil seluas 4 cm2 untuk menampung beban berdaya 1 200 N. Berapakah luas minimum omboh besar A2?",
+          "options": [
+            "15 cm2",
+            "60 cm2",
+            "240 cm2",
+            "300 cm2"
+          ],
+          "answer": 1,
+          "explanation": "Menggunakan F1 / A1 = F2 / A2: 80 / 4 = 1 200 / A2 -> 20 = 1 200 / A2 -> A2 = 1 200 / 20 = 60 cm2.",
+          "spokenText": "Uji kemahiran pengiraan penutup bab lapan! Sebuah kerusi rawatan gigi menggunakan daya input lapan puluh newton pada omboh kecil seluas empat sentimeter persegi untuk menampung beban seribu dua ratus newton. Berapakah luas omboh besar?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Bab 8",
+          "title": "Rumusan 8.5: Keselamatan & Sintesis Daya dan Tekanan",
+          "takeaways": [
+            "Sistem hidraulik (Prinsip Pascal) mestilah bebas kebocoran dan gelembung udara supaya penggandaan daya F1/A1 = F2/A2 cekap untuk brek, jek, kerusi gigi dan pesawat.",
+            "Aliran laju di ruang sempit (Prinsip Bernoulli) mencipta tekanan rendah P1 yang menyebabkan tekanan luar P0 menolak penumpang ke arah tren laju atau merapatkan dua kapal/kenderaan.",
+            "Menjaga sudut serang sayap pesawat dan membuang gelembung udara daripada paip brek menjamin keselamatan kejuruteraan harian."
+          ],
+          "mnemonic": "Bab 8 Lengkap: Pascal (sistem tertutup, F1/A1 = F2/A2) + Bernoulli (halaju naik, tekanan turun, keselamatan P1 < P0)!",
+          "examReminder": "Fokus Peperiksaan: Teruskan ke latih tubi Kertas 1 dan Kertas 2 Bab 8 untuk menguji kefahaman pengiraan serta soalan KBAT keselamatan.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Latih Tubi KSSM Bab 8: Daya dan Tekanan",
+          "spokenText": "Tahniah kerana telah menamatkan keseluruhan bab lapan Daya dan Tekanan tingkatan lima! Kamu kini menguasai prinsip Pascal, pengiraan sistem hidraulik, tiub Venturi, prinsip Bernoulli pada sayap aerofoil serta langkah keselamatan di jalan raya, lautan dan sistem brek. Teruskan mengukuhkan penguasaan kamu melalui soalan latih tubi kertas satu dan kertas dua di halaman nota kei es es em.",
+          "image": {
+            "src": "images/sains/sn5-8-3-c12.webp",
+            "alt": "Rumusan 8.5: Keselamatan & Sintesis Daya dan Tekanan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

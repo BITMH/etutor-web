@@ -1,0 +1,583 @@
+{
+  "chapterId": "matematik-t5-bab02",
+  "form": 5,
+  "subject": "Matematik",
+  "bab": 2,
+  "title": "Matriks",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 5 (m.s. 36–71)",
+  "practiceUrl": "../kssm/tingkatan-5/matematik/bab-2/",
+  "lessons": [
+    {
+      "id": "t5-2-1a",
+      "code": "2.1A",
+      "title": "Pengenalan Matriks, Peringkat m × n & Matriks Sama",
+      "shortTitle": "Peringkat & Matriks Sama",
+      "pages": "m.s. 36–41",
+      "sp": "SP 2.1.1 – 2.1.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Data Jadual Dipadatkan Menjadi Matriks?",
+          "hook": "Rekod jualan kedai, pungutan pingat sukan dan jadual hamparan elektronik boleh dipadatkan tanpa menulis tajuk berulang menggunakan matriks, iaitu susunan nombor mengikut baris dan lajur di dalam tanda kurung.",
+          "objectives": [
+            "Mewakilkan maklumat situasi sebenar dalam bentuk matriks serta mengenal pasti matriks baris, lajur, segi empat sama dan segi empat tepat.",
+            "Menentukan peringkat matriks m × n (baris × lajur) serta mengenal pasti unsur tertentu aᵢⱼ.",
+            "Menentukan sama ada dua matriks adalah sama dan menghitung nilai pemboleh ubah menggunakan syarat kesamaan matriks."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Lima, Bab Dua, Matriks. Hari ini kita belajar dua perpuluhan satu ei mengikut buku teks muka surat tiga puluh enam hingga empat puluh satu. Mari kita kuasai cara membaca peringkat matriks, kedudukan unsur serta syarat dua matriks yang sama."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Peringkat (Baris × Lajur), Unsur aᵢⱼ & Syarat Matriks Sama",
+          "diagramType": "t5-matrix-order",
+          "diagramCaption": "Rajah 2.1A: Matriks dengan 2 baris mengufuk dan 3 lajur mencancang berperingkat 2 × 3. Unsur a₂₂ = 9 merujuk baris ke-2, lajur ke-2. Dua matriks sama jika peringkat dan semua unsur sepadannya sama.",
+          "formulaBox": "Peringkat = m Baris × n Lajur   |   Unsur aᵢⱼ = Baris ke-i, Lajur ke-j   |   M = N ⇔ Peringkat sama & Unsur sepadan sama",
+          "diagramSpoken": "Perhatikan rajah matriks pada kad dua. Matriks di sebelah kiri mempunyai dua baris mengufuk dan tiga lajur mencancang, maka peringkatnya ialah dua darab tiga. Unsur pada baris kedua dan lajur kedua ditandakan dengan angka sembilan. Di sebelah kanan dicatatkan syarat matriks sama.",
+          "conceptsSpoken": "Kad tiga merangkumkan empat peraturan asas matriks. Pertama, bilangan baris mengufuk sentiasa disebut dahulu sebelum bilangan lajur mencancang. Kedua, tatatanda unsur dibaca mengikut nombor baris dan lajur. Ketiga, empat bentuk matriks dibezakan mengikut saiz baris dan lajur. Keempat, dua matriks hanya sama apabila peringkat dan semua unsur sepadannya bernilai sama.",
+          "concepts": [
+            {
+              "term": "Peringkat m × n (Baris × Lajur)",
+              "desc": "Sentiasa bilang baris mengufuk (m) dahulu, diikuti lajur mencancang (n). Matriks 2 baris dan 3 lajur berperingkat 2 × 3."
+            },
+            {
+              "term": "Tatatanda Unsur aᵢⱼ",
+              "desc": "Huruf kecil dengan indeks baris i dan lajur j; contohnya a₂₃ ialah unsur pada baris ke-2, lajur ke-3."
+            },
+            {
+              "term": "4 Bentuk Matriks",
+              "desc": "Matriks baris (1 × n), matriks lajur (m × 1), matriks segi empat sama (n × n), dan segi empat tepat (m × n, m ≠ n)."
+            },
+            {
+              "term": "Syarat Matriks Sama (M = N)",
+              "desc": "Peringkat kedua-dua matriks mesti sama DAN setiap unsur sepadan bernilai sama (cth. 0.25 = 1/4)."
+            }
+          ],
+          "spokenText": "Teliti rajah dan empat konsep di zon dua. Ingat peraturan nombor satu dalam bab matriks iaitu baris dahulu barulah lajur. Jangan keliru antara matriks baris satu darab dua dengan matriks lajur dua darab satu kerana peringkatnya berbeza dan tidak mungkin sama."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks m.s. 38–40: Peringkat, Unsur & Matriks Sama",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 38–39): Peringkat Matriks & Nilai Unsur",
+              "problem": "Diberi matriks A = [[2, -5, 8], [4, 9, 1]]. Nyatakan peringkat matriks A, unsur a₁₃ dan hitung nilai a₂₂ + a₁₂.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bilang baris mengufuk & lajur mencancang",
+                  "math": "2 baris, 3 lajur  =>  Peringkat matriks A ialah 2 × 3",
+                  "note": "Sentiasa tulis baris × lajur, bukan 3 × 2."
+                },
+                {
+                  "label": "Langkah 2 — Baca unsur mengikut indeks (baris, lajur)",
+                  "math": "a₁₃ = 8 (baris 1, lajur 3)  |  a₂₂ = 9, a₁₂ = -5  =>  a₂₂ + a₁₂ = 9 + (-5) = 4",
+                  "note": "Jaga tanda negatif pada unsur -5."
+                }
+              ],
+              "answer": "Peringkat 2 × 3; a₁₃ = 8; a₂₂ + a₁₂ = 4.",
+              "spokenText": "Pada kad empat, kita membaca peringkat dan unsur matriks ei. Matriks ei mempunyai dua baris dan tiga lajur, jadi peringkatnya dua dengan tiga. Unsur baris pertama lajur ketiga ialah lapan, manakala unsur baris kedua lajur kedua sembilan ditambah negatif lima memberi empat."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 40): Mencari Pemboleh Ubah Matriks Sama",
+              "problem": "Diberi P = [[2x, 7], [-4, 9 - 2z]] dan Q = [[12, y + 3], [-4, z]] dengan keadaan P = Q. Tentukan nilai x, y dan z.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bandingkan unsur baris 1 untuk x dan y",
+                  "math": "2x = 12 => x = 6   |   y + 3 = 7 => y = 4",
+                  "note": "Kedudukan (1, 1) dan (1, 2) sepadan terus."
+                },
+                {
+                  "label": "Langkah 2 — Bandingkan unsur baris 2 lajur 2 untuk z",
+                  "math": "9 - 2z = z  =>  9 = 3z  =>  z = 3",
+                  "note": "Semak: 9 - 2(3) = 3 sepadan dengan z = 3."
+                }
+              ],
+              "answer": "x = 6, y = 4 dan z = 3.",
+              "spokenText": "Kad lima menunjukkan cara menyelesaikan pemboleh ubah apabila matriks pi sama dengan matriks kiu. Samakan unsur pada kedudukan yang sepadan iaitu dua eks bersamaan dua belas memberi eks enam, wai tambah tiga bersamaan tujuh memberi wai empat, dan sembilan tolak dua zed bersamaan zed memberi zed tiga."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh kerja di papan putih zon tiga. Apabila membandingkan dua matriks yang sama, pastikan setiap persamaan dibina daripada kedudukan baris dan lajur yang betul betul sepadan."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 2.1A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Diberi [[4a, 6], [3b - 1, c + 5]] = [[20, 6], [b + 7, -2a]]. Hitung nilai a + b + c.",
+              "options": [
+                "-6",
+                "4",
+                "14",
+                "-1"
+              ],
+              "answer": 0,
+              "explanation": "4a = 20 => a = 5; 3b - 1 = b + 7 => 2b = 8 => b = 4; c + 5 = -2(5) = -10 => c = -15. Maka a + b + c = 5 + 4 - 15 = -6.",
+              "spokenText": "Soalan pertama pada kad enam menguji persamaan matriks sama dengan tiga pemboleh ubah. Cari nilai ei daripada kedudukan baris pertama lajur pertama dahulu, kemudian selesaikan bi dan si sebelum menjumlahkan ketiga tiganya."
+            },
+            {
+              "q": "Antara pasangan matriks berikut, yang manakah merupakan matriks yang SAMA?",
+              "options": [
+                "[5  -9] dan [[5], [-9]]",
+                "[[0.25, -4]] dan [[1/4, -4]]",
+                "[[2, 3], [4, 5]] dan [[2, 4], [3, 5]]",
+                "[[1, 0]] dan [[1, 0, 0]]"
+              ],
+              "answer": 1,
+              "explanation": "[[0.25, -4]] dan [[1/4, -4]] kedua-duanya berperingkat 1 × 2 dan nilai unsur sepadannya sama (0.25 = 1/4).",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, periksa peringkat dan nilai setiap unsur sepadan termasuk pecahan yang setara dengan perpuluhan untuk mengenal pasti pasangan matriks yang sama."
+            }
+          ],
+          "spokenText": "Cuba jawab dua soalan semak faham di zon empat ini. Sentiasa semak peringkat matriks terlebih dahulu sebelum membandingkan nilai unsur sepadannya."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 2.1A & Jambatan ke Operasi Asas",
+          "takeaways": [
+            "Peringkat matriks sentiasa ditulis dalam tertib (bilangan baris × bilangan lajur), dan unsur aᵢⱼ merujuk baris i, lajur j.",
+            "Matriks baris (1 × n), matriks lajur (m × 1), segi empat sama (n × n) dan segi empat tepat (m × n) ialah empat bentuk utama.",
+            "Dua matriks M = N hanya jika peringkatnya sama dan semua unsur sepadannya bernilai sama."
+          ],
+          "examReminder": "Dalam peperiksaan, jangan menulis matriks tanpa tanda kurung [ ] atau ( ), dan jangan letakkan garis pemisah atau koma berlebihan di dalam matriks.",
+          "nextLessonId": "t5-2-2a",
+          "nextLessonLabel": "Sambung Kelas 2.2A: Tambah, Tolak & Pendaraban Skalar",
+          "spokenText": "Syabas, kamu telah menguasai asas peringkat matriks dan syarat matriks sama dalam dua perpuluhan satu ei. Ingat aturan baris dahulu barulah lajur. Klik ke Kelas dua perpuluhan dua ei untuk belajar cara menambah, menolak dan mendarab matriks dengan skalar."
+        }
+      }
+    },
+    {
+      "id": "t5-2-2a",
+      "code": "2.2A",
+      "title": "Penambahan, Penolakan & Pendaraban Skalar Matriks",
+      "shortTitle": "Tambah, Tolak & Skalar",
+      "pages": "m.s. 42–49",
+      "sp": "SP 2.2.1 – 2.2.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Menggabungkan Jualan & Stok Beberapa Cawangan Serentak",
+          "hook": "Apabila sebuah kedai mahu mengira jumlah jualan Mac dan April, atau mengira stok akhir dengan menambah stok diterima lalu menolak buku rosak, semua nombor dalam jadual dikira serentak melalui operasi asas matriks.",
+          "objectives": [
+            "Menentukan syarat kesahihan penambahan dan penolakan matriks serta melakukan operasi pada unsur sepadan.",
+            "Melakukan pendaraban skalar nA dengan mendarabkan setiap unsur matriks dengan nombor skalar n.",
+            "Mengenal pasti peranan matriks sifar O dan hukum aritmetik (Tukar Tertib, Agihan dan Sekutuan) bagi tambah dan tolak."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas dua perpuluhan dua ei mengikut buku teks muka surat empat puluh dua hingga empat puluh sembilan. Hari ini kita belajar syarat menambah dan menolak matriks, pendaraban skalar serta hukum operasi aritmetik bagi matriks."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Syarat Peringkat Sama, Skalar kA & Hukum Aritmetik",
+          "diagramType": "t5-matrix-add-scalar",
+          "diagramCaption": "Rajah 2.2A: Penambahan dan penolakan hanya sah jika kedua-dua matriks mempunyai peringkat yang sama. Pendaraban skalar k mendarabkan setiap unsur di dalam matriks dengan nombor k.",
+          "formulaBox": "A ± B (Peringkat sama)   |   kA = [[ka, kb], [kc, kd]]   |   A + O = A   |   h(A ± B) = hA ± hB",
+          "diagramSpoken": "Perhatikan dua panel pada kad dua. Panel kiri menunjukkan penambahan atau penolakan matriks yang memadankan setiap unsur sepadan dan hanya sah apabila peringkat sama. Panel kanan menunjukkan pendaraban skalar kei yang mendarabkan setiap unsur di dalam matriks dengan nombor kei.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan operasi asas. Pertama, penambahan dan penolakan wajib berkongsi peringkat yang sama. Kedua, pendaraban skalar mendarab semua unsur termasuk pecahan dan nombor negatif. Ketiga, matriks sifar mengekalkan nilai matriks asal apabila ditambah atau ditolak. Keempat, penolakan mematuhi hukum agihan tetapi tidak mematuhi hukum tukar tertib dan sekutuan.",
+          "concepts": [
+            {
+              "term": "Syarat Tambah & Tolak",
+              "desc": "Operasi A + B dan A - B hanya wujud jika kedua-dua matriks mempunyai bilangan baris dan lajur yang sama tepat."
+            },
+            {
+              "term": "Pendaraban Skalar (nA)",
+              "desc": "Setiap unsur dalam matriks A didarab dengan skalar n (integer, pecahan atau perpuluhan), cth. 5X + 2Y."
+            },
+            {
+              "term": "Matriks Sifar (O)",
+              "desc": "Matriks yang kesemua unsurnya bernilai 0; memenuhi sifat A + O = A dan A - O = A."
+            },
+            {
+              "term": "Hukum Operasi Aritmetik",
+              "desc": "Penambahan patuh Tukar Tertib, Agihan & Sekutuan. Penolakan hanya patuh Hukum Agihan: h(A - B) = hA - hB (A - B ≠ B - A)."
+            }
+          ],
+          "spokenText": "Teliti rajah dan konsep di zon dua. Kesilapan yang paling kerap berlaku dalam penolakan matriks ialah lupa mengagihkan tanda negatif pada unsur negatif, seperti enam tolak negatif tujuh yang sepatutnya menjadi tiga belas. Sentiasa semak peringkat kedua dua matriks sebelum mula mengira."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks m.s. 44–48: Cari Matriks F & Persamaan Skalar",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 44–45): Mencari Matriks Tidak Diketahui F",
+              "problem": "Diberi F + [[3, -4], [6, 1]] = [[8, 2], [-1, 5]]. Hitung matriks F.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Alihkan matriks ke sebelah kanan",
+                  "math": "F = [[8, 2], [-1, 5]] - [[3, -4], [6, 1]]",
+                  "note": "Tanda '+' di kiri menjadi '-' di kanan."
+                },
+                {
+                  "label": "Langkah 2 — Tolak setiap unsur sepadan dengan cermat",
+                  "math": "F = [[8 - 3, 2 - (-4)], [-1 - 6, 5 - 1]] = [[5, 6], [-7, 4]]",
+                  "note": "Perhatikan 2 - (-4) = 2 + 4 = 6."
+                }
+              ],
+              "answer": "F = [[5, 6], [-7, 4]].",
+              "spokenText": "Pada kad empat, kita mencari matriks ef dengan mengalihkan matriks tambah di sebelah kiri ke sebelah kanan sebagai operasi tolak. Berhati hati pada baris pertama lajur kedua iaitu dua tolak negatif empat bersamaan enam, memberi jawapan matriks lima enam negatif tujuh empat."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 47–48): Persamaan Pendaraban Skalar 3R + A = B",
+              "problem": "Diberi 3R + [[7, -2], [4, 5]] = [[1, 10], [-2, 14]]. Tentukan matriks R.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Asingkan sebutan 3R dengan penolakan",
+                  "math": "3R = [[1, 10], [-2, 14]] - [[7, -2], [4, 5]] = [[-6, 12], [-6, 9]]",
+                  "note": "Semak setiap tanda: 10 - (-2) = 12 dan -2 - 4 = -6."
+                },
+                {
+                  "label": "Langkah 2 — Darabkan dengan skalar 1/3",
+                  "math": "R = (1/3)[[-6, 12], [-6, 9]] = [[-2, 4], [-2, 3]]",
+                  "note": "Bahagikan setiap unsur matriks dengan 3."
+                }
+              ],
+              "answer": "R = [[-2, 4], [-2, 3]].",
+              "spokenText": "Kad lima menyelesaikan persamaan skalar tiga ar tambah matriks tujuh negatif dua empat lima sama dengan satu sepuluh negatif dua empat belas. Tolak matriks ke kanan dahulu untuk mendapat negatif enam dua belas negatif enam sembilan, lalu darabkan satu per tiga pada setiap unsur untuk memperoleh matriks ar."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh kerja di papan putih zon tiga. Apabila menyelesaikan persamaan seperti tiga ar tambah ei sama dengan bi, asingkan tiga ar terlebih dahulu sebelum membahagikan setiap unsur dengan skalar tiga."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 2.2A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Diberi 0.5[[8, -6], [12, 4k]] - 2[[m, -2], [3, 5]] = [[-2, 1], [0, -2]]. Hitung nilai m + k.",
+              "options": [
+                "7",
+                "5",
+                "1",
+                "-1"
+              ],
+              "answer": 0,
+              "explanation": "Baris 1 lajur 1: 0.5(8) - 2m = -2 => 4 - 2m = -2 => m = 3. Baris 2 lajur 2: 0.5(4k) - 2(5) = -2 => 2k - 10 = -2 => k = 4. Maka m + k = 3 + 4 = 7.",
+              "spokenText": "Soalan pertama pada kad enam menggabungkan skalar perpuluhan dan integer. Bina persamaan daripada kedudukan baris satu lajur satu untuk mendapat em, dan baris dua lajur dua untuk mendapat kei, lalu jumlahkan kedua duanya."
+            },
+            {
+              "q": "Antara pernyataan hukum operasi matriks berikut (bagi matriks A, B, C yang sama peringkat), yang manakah BENAR?",
+              "options": [
+                "A - B = B - A",
+                "(A - B) - C = A - (B - C)",
+                "h(A - B) = hA - hB",
+                "Matriks (2 × 3) boleh ditambah dengan matriks (3 × 2)"
+              ],
+              "answer": 2,
+              "explanation": "Penolakan matriks mematuhi Hukum Kalis Agihan skalar iaitu h(A - B) = hA - hB, namun tidak mematuhi Hukum Kalis Tukar Tertib dan Sekutuan.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, semak kesahihan hukum aritmetik bagi penambahan dan penolakan matriks. Kenal pasti hukum mana yang dipatuhi oleh operasi penolakan dengan skalar hec."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan semak faham di zon empat ini dengan teliti. Semak setiap tanda negatif dan peringkat matriks sebelum membuat pilihan."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 2.2A & Jambatan ke Pendaraban Matriks",
+          "takeaways": [
+            "Penambahan dan penolakan hanya sah jika kedua-dua matriks berperingkat sama.",
+            "Pendaraban skalar nA mendarabkan setiap unsur matriks A dengan nombor n.",
+            "Penambahan mematuhi Tukar Tertib, Sekutuan & Agihan, manakala penolakan hanya mematuhi Hukum Agihan."
+          ],
+          "examReminder": "Sentiasa tulis langkah perantaraan semasa menolak unsur negatif supaya kesilapan tanda seperti -2 - (-5) = -7 dapat dielakkan.",
+          "nextLessonId": "t5-2-2b",
+          "nextLessonLabel": "Sambung Kelas 2.2B: Pendaraban & Matriks Identiti I",
+          "spokenText": "Bagus, kamu sudah menguasai penambahan, penolakan dan pendaraban skalar dalam dua perpuluhan dua ei. Seterusnya, klik ke Kelas dua perpuluhan dua bi untuk mempelajari algoritma pendaraban dua matriks serta ciri matriks identiti."
+        }
+      }
+    },
+    {
+      "id": "t5-2-2b",
+      "code": "2.2B",
+      "title": "Pendaraban Dua Matriks & Matriks Identiti I",
+      "shortTitle": "Pendaraban & Matriks Identiti",
+      "pages": "m.s. 50–58",
+      "sp": "SP 2.2.3 – 2.2.4",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengira Komisen & Jumlah Pelaburan Dengan Baris × Lajur",
+          "hook": "Berbeza daripada tambah dan tolak, dua matriks tidak perlu sama peringkat untuk didarab — asalkan bilangan lajur matriks pertama menyamai bilangan baris matriks kedua! Kaedah ini mengira jumlah harga, komisen dan markah berwajaran serentak.",
+          "objectives": [
+            "Menentukan keserasian pendaraban dua matriks (m × n)(n × p) = (m × p) serta sifat tidak kalis tukar tertib (AB ≠ BA).",
+            "Melakukan pendaraban dua matriks melalui kaedah hasil tambah darab baris ke-i dengan lajur ke-j termasuk kuasa matriks L² = LL.",
+            "Mengenal pasti ciri matriks identiti I (segi empat sama dengan 1 di pepenjuru utama dan 0 selainnya) serta sifat AI = IA = A."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas dua perpuluhan dua bi mengikut buku teks muka surat lima puluh hingga lima puluh lapan. Hari ini kita belajar syarat pendaraban dua matriks, teknik baris darab lajur, perangkap kuasa matriks serta ciri matriks identiti."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Syarat (m × n)(n × p), Baris × Lajur & Matriks Identiti I",
+          "diagramType": "t5-matrix-multiply",
+          "diagramCaption": "Rajah 2.2B: Pendaraban matriks (m × n) darab (n × p) hanya sah jika lajur pertama = baris kedua (n = n), menghasilkan peringkat luaran m × p. Matriks Identiti I₂ = [[1, 0], [0, 1]] memenuhi AI = IA = A.",
+          "formulaBox": "A(m×n) × B(n×p) = AB(m×p)   |   L² = L × L   |   I₂ = [[1, 0], [0, 1]]   |   AI = IA = A   |   AB ≠ BA",
+          "diagramSpoken": "Perhatikan rajah pada kad dua. Jika matriks pertama berperingkat em darab en dan matriks kedua berperingkat en darab pi, kedua dua nombor di tengah adalah sama iaitu en, maka pendaraban wujud dengan peringkat hasil em darab pi. Di bahagian bawah dipaparkan matriks identiti dua darab dua.",
+          "conceptsSpoken": "Kad tiga menekankan empat fakta penting pendaraban matriks. Pertama, bilangan lajur matriks kiri mesti sama dengan bilangan baris matriks kanan. Kedua, setiap unsur terhasil daripada hasil tambah darab baris dan lajur. Ketiga, kuasa dua matriks bermaksud mendarab matriks dengan dirinya sendiri. Keempat, matriks identiti ialah segi empat sama dengan satu di pepenjuru kiri atas ke kanan bawah.",
+          "concepts": [
+            {
+              "term": "Ujian Keserasian (m × n)(n × p)",
+              "desc": "Nombor tengah (lajur A = baris B = n) wajib sama untuk wujudnya AB; nombor luar memberi peringkat hasil m × p. Secara am AB ≠ BA."
+            },
+            {
+              "term": "Algoritma Baris × Lajur",
+              "desc": "Unsur cᵢⱼ ialah hasil tambah darab unsur sepadan baris ke-i matriks A dengan lajur ke-j matriks B."
+            },
+            {
+              "term": "Perangkap Kuasa Matriks (L²)",
+              "desc": "L² bermaksud L × L menggunakan kaedah Baris × Lajur, BUKAN mengkuasaduakan setiap unsur secara berasingan!"
+            },
+            {
+              "term": "Ciri Matriks Identiti (I)",
+              "desc": "Segi empat sama (n × n) dengan unsur 1 pada pepenjuru utama (kiri atas ke kanan bawah) dan 0 selainnya; AI = IA = A dan I² = I."
+            }
+          ],
+          "spokenText": "Teliti rajah dan empat konsep di zon dua. Perangkap paling utama dalam bab ini ialah apabila pelajar mengkuasaduakan setiap nombor di dalam matriks untuk mencari el kuasa dua. Ingat bahawa el kuasa dua wajib dikira melalui pendaraban el darab el, manakala ei darab bi tidak semestinya sama dengan bi darab ei."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks m.s. 52–57: Pendaraban Berbeza Peringkat & Pemboleh Ubah",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 53): Bandingkan FG (2×1)(1×2) vs GF (1×2)(2×1)",
+              "problem": "Diberi F = [[5], [4]] dan G = [3  -2]. Hitung hasil darab FG dan GF.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kira FG berperingkat (2 × 1)(1 × 2) = 2 × 2",
+                  "math": "FG = [[5(3), 5(-2)], [4(3), 4(-2)]] = [[15, -10], [12, -8]]",
+                  "note": "Setiap baris F didarab dengan setiap lajur G menghasilkan matriks 2 × 2."
+                },
+                {
+                  "label": "Langkah 2 — Kira GF berperingkat (1 × 2)(2 × 1) = 1 × 1",
+                  "math": "GF = [3(5) + (-2)(4)] = [15 - 8] = [7]",
+                  "note": "Jelas terbukti FG ≠ GF daripada peringkat mahupun nilai."
+                }
+              ],
+              "answer": "FG = [[15, -10], [12, -8]] (2 × 2) dan GF = [7] (1 × 1).",
+              "spokenText": "Pada kad empat, lihat bagaimana susunan pendaraban mengubah saiz matriks hasil. Matriks ef dua darab satu didarab matriks ji satu darab dua menghasilkan matriks dua darab dua iaitu lima belas negatif sepuluh dua belas negatif lapan. Sebaliknya, ji darab ef menghasilkan matriks satu darab satu bernilai tujuh."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 55): Persamaan Pendaraban 2 × 2 & Sifat Identiti",
+              "problem": "Diberi [[4, r], [2, -3]] [[3, s], [5, 2]] = [[2, 8], [-9, 0]]. Hitung nilai r + s. Juga permudahkan 4IT - I².",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Gunakan Baris 1 × Lajur 1 untuk r",
+                  "math": "4(3) + r(5) = 2  =>  12 + 5r = 2  =>  5r = -10  =>  r = -2",
+                  "note": "Semak Baris 1 × Lajur 2 apabila s dicari."
+                },
+                {
+                  "label": "Langkah 2 — Gunakan Baris 2 × Lajur 2 untuk s & permudah identiti",
+                  "math": "2(s) + (-3)(2) = 0  =>  2s = 6  =>  s = 3  =>  r + s = -2 + 3 = 1   |   4IT - I² = 4T - I",
+                  "note": "Semak B1×L2: 4(3) + (-2)(2) = 8 (tepat); IT = T dan I² = I."
+                }
+              ],
+              "answer": "r = -2, s = 3, r + s = 1; 4IT - I² = 4T - I.",
+              "spokenText": "Kad lima menyelesaikan persamaan pendaraban dua darab dua. Hasil darab baris pertama dengan lajur pertama memberi dua belas tambah lima ar sama dengan dua, iaitu ar negatif dua. Hasil darab baris kedua dengan lajur kedua pula memberi es tiga, maka ar tambah es bersamaan satu. Bagi ungkapan identiti pula, ai darab ti kekal ti dan ai kuasa dua kekal ai."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh kerja di papan putih zon tiga. Sentiasa tulis kurungan semasa melakukan hasil tambah darab baris kali lajur supaya nombor negatif tidak tertukar tanda."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 2.2B Dalam Kelas",
+          "checks": [
+            {
+              "q": "Diberi matriks P berperingkat 2 × 3, Q berperingkat 3 × 1 dan R berperingkat 2 × 2. Pendaraban manakah yang SAH beserta peringkat hasilnya?",
+              "options": [
+                "QP berperingkat 1 × 2",
+                "PR berperingkat 2 × 2",
+                "PQ berperingkat 2 × 1",
+                "QR berperingkat 3 × 2"
+              ],
+              "answer": 2,
+              "explanation": "Hanya PQ memenuhi syarat lajur pertama = baris kedua: (2 × 3)(3 × 1) menghasilkan peringkat luaran 2 × 1.",
+              "spokenText": "Soalan pertama pada kad enam menguji syarat keserasian peringkat pendaraban. Semak pasangan mana yang mempunyai bilangan lajur matriks pertama sama dengan bilangan baris matriks kedua."
+            },
+            {
+              "q": "Diberi L = [[2, -1], [3, 4]]. Hitung nilai L².",
+              "options": [
+                "[[4, 1], [9, 16]]",
+                "[[1, -6], [18, 13]]",
+                "[[7, -6], [18, 19]]",
+                "[[1, 2], [12, 13]]"
+              ],
+              "answer": 1,
+              "explanation": "L² = [[2, -1], [3, 4]][[2, -1], [3, 4]] = [[4 - 3, -2 - 4], [6 + 12, -3 + 16]] = [[1, -6], [18, 13]].",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, elakkan perangkap mengkuasaduakan setiap nombor. Darabkan matriks el dengan matriks el menggunakan kaedah baris kali lajur dengan cermat."
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan di zon empat ini untuk mengesahkan ketepatan pendaraban matriks kamu sebelum melangkah ke matriks songsang."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 2.2B & Jambatan ke Matriks Songsang",
+          "takeaways": [
+            "Pendaraban AB hanya wujud jika bilangan lajur A = bilangan baris B: (m × n)(n × p) = (m × p), dan secara am AB ≠ BA.",
+            "L² bermaksud pendaraban matriks L × L (baris × lajur), bukan mengkuasaduakan setiap unsur.",
+            "Matriks identiti I adalah segi empat sama dengan unsur 1 pada pepenjuru utama dan 0 selainnya; AI = IA = A."
+          ],
+          "examReminder": "Dalam soalan Kertas 1, hanya menyemak peringkat hasil darab m × p sering terus menyingkirkan dua atau tiga pilihan jawapan pengganggu.",
+          "nextLessonId": "t5-2-2c",
+          "nextLessonLabel": "Sambung Kelas 2.2C: Matriks Songsang & Persamaan Serentak",
+          "spokenText": "Tahniah, kamu telah menguasai pendaraban dua matriks dan ciri matriks identiti dalam dua perpuluhan dua bi. Seterusnya, klik ke Kelas terakhir Bab Dua iaitu dua perpuluhan dua si untuk menguasai matriks songsang serta penyelesaian persamaan linear serentak."
+        }
+      }
+    },
+    {
+      "id": "t5-2-2c",
+      "code": "2.2C",
+      "title": "Matriks Songsang & Persamaan Linear Serentak",
+      "shortTitle": "Matriks Songsang & Serentak",
+      "pages": "m.s. 59–71",
+      "sp": "SP 2.2.5 – 2.2.6",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Membongkar Kod Kriptografi & Soalan Emas Kertas 2 SPM!",
+          "hook": "Dalam sejarah kriptografi dan matematik moden, matriks kunci menyulitkan mesej manakala matriks songsangannya menyahulit semula mesej asal. Di Kertas 2 SPM pula, kaedah matriks menyelesaikan persamaan serentak bernilai hingga 6 markah penuh!",
+          "objectives": [
+            "Menerangkan maksud matriks songsang (AA⁻¹ = A⁻¹A = I) dan menentukan songsangan bagi matriks 2 × 2 menggunakan rumus penentu ad - bc.",
+            "Mengenal pasti syarat ketidakwujudan matriks songsang apabila penentu ad - bc = 0.",
+            "Menyelesaikan dua persamaan linear serentak AX = B menggunakan kaedah matriks X = A⁻¹B dalam masalah Kertas 2."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Bab Dua, dua perpuluhan dua si mengikut buku teks muka surat lima puluh sembilan hingga tujuh puluh satu. Hari ini kita belajar rumus matriks songsang dua darab dua, syarat penentu sifar serta kaedah matriks untuk menyelesaikan persamaan linear serentak."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Rumus Songsangan A⁻¹, Penentu ad - bc & Kaedah AX = B",
+          "diagramType": "t5-matrix-inverse",
+          "diagramCaption": "Rajah 2.2C: Bagi A = [[a, b], [c, d]], songsangannya ialah A⁻¹ = [1/(ad - bc)][[d, -b], [-c, a]] dengan syarat penentu ad - bc ≠ 0. Untuk AX = B, selesaikan X = A⁻¹B dengan A⁻¹ wajib di sebelah kiri B.",
+          "formulaBox": "A⁻¹ = [1 / (ad - bc)] [[d, -b], [-c, a]]  (ad - bc ≠ 0)   |   AX = B  ⇒  X = A⁻¹B",
+          "diagramSpoken": "Perhatikan dua kotak rumus pada kad dua. Kotak kiri menunjukkan rumus matriks songsang dua darab dua iaitu satu per ei di tolak bi si, diikuti pertukaran tempat antara ei dengan di serta penukaran tanda pada bi dan si, dengan syarat penentu tidak sifar. Kotak kanan menunjukkan penyelesaian persamaan serentak dengan meletakkan matriks songsang di sebelah kiri matriks bi.",
+          "conceptsSpoken": "Kad tiga merumuskan empat langkah emas subtopik ini. Pertama, dua matriks ialah songsangan jika hasil darabnya memberi matriks identiti. Kedua, apabila penentu sama dengan sifar, songsangan tidak wujud dan sistem tiada penyelesaian unik. Ketiga, susun persamaan kepada bentuk piawai sebelum membentuk matriks. Keempat, sentiasa tulis jawapan nilai eks dan wai secara berasingan pada baris akhir.",
+          "concepts": [
+            {
+              "term": "Takrif Songsangan (AA⁻¹ = I)",
+              "desc": "Jika AB = BA = I (Matriks Identiti), maka B ialah matriks songsang bagi A, ditulis A⁻¹."
+            },
+            {
+              "term": "Penentu Sifar (ad - bc = 0)",
+              "desc": "Jika ad - bc = 0, pembahagian 1/0 tidak tertakrif; maka A⁻¹ tidak wujud dan persamaan serentak tiada penyelesaian unik."
+            },
+            {
+              "term": "Susun Bentuk Piawai ax + by = p",
+              "desc": "Susun kedua-dua persamaan dengan lajur x dahulu, lajur y kedua dan pemalar di sebelah kanan tanda '=' (seragamkan unit)."
+            },
+            {
+              "term": "Tertib X = A⁻¹B & Jawapan Akhir",
+              "desc": "Wajib darab A⁻¹ di sebelah KIRI B (bukan BA⁻¹). Pada baris terakhir, wajib nyatakan x = ... dan y = ... secara berasingan."
+            }
+          ],
+          "spokenText": "Teliti rajah rumus dan empat konsep di zon dua. Ingat tiga kesilapan maut Kertas Dua iaitu lupa menyusun persamaan kepada lajur eks dan wai yang sekata, mendarab bi di kiri songsangan ei, serta berhenti pada jawapan matriks tanpa menulis nilai eks dan wai secara berasingan."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks m.s. 62–68: Penentu Sifar & Persamaan Serentak",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 62–63): Mencari Nilai k Bila Tiada Songsangan",
+              "problem": "Diberi matriks M = [[3k, -4], [6, -2]] tidak mempunyai matriks songsang. Hitung nilai k.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Gunakan syarat penentu ad - bc = 0",
+                  "math": "(3k)(-2) - (-4)(6) = 0",
+                  "note": "Matriks 2 × 2 tiada songsangan hanya apabila penentunya bernilai sifar."
+                },
+                {
+                  "label": "Langkah 2 — Selesaikan persamaan linear untuk k",
+                  "math": "-6k + 24 = 0  =>  6k = 24  =>  k = 4",
+                  "note": "Semak: jika k = 4, (12)(-2) - (-4)(6) = -24 + 24 = 0."
+                }
+              ],
+              "answer": "k = 4.",
+              "spokenText": "Pada kad empat, kita selesaikan masalah apabila matriks em tidak mempunyai songsangan. Syarat mutlaknya ialah penentu ei di tolak bi si sama dengan sifar. Gantikan tiga kei darab negatif dua tolak negatif empat darab enam bersamaan sifar, memberi negatif enam kei tambah dua puluh empat sama dengan sifar iaitu kei empat."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 65–66): Kaedah Matriks Untuk Persamaan Tidak Tersusun",
+              "problem": "Selesaikan persamaan serentak berikut dengan kaedah matriks: 3y - 2x = 7 dan 4x + 5y - 19 = 0.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Susun bentuk piawai & bina AX = B",
+                  "math": "-2x + 3y = 7 dan 4x + 5y = 19  =>  [[-2, 3], [4, 5]][[x], [y]] = [[7], [19]]",
+                  "note": "Pastikan lajur x (-2, 4) dan lajur y (3, 5) selaras."
+                },
+                {
+                  "label": "Langkah 2 — Kira X = A⁻¹B & nyatakan x, y berasingan",
+                  "math": "det = (-2)(5) - (3)(4) = -22  =>  [[x], [y]] = (1/-22)[[5, -3], [-4, -2]][[7], [19]] = (1/-22)[[-22], [-66]] = [[1], [3]]",
+                  "note": "Tulis baris akhir wajib: x = 1, y = 3."
+                }
+              ],
+              "answer": "x = 1 dan y = 3.",
+              "spokenText": "Kad lima menunjukkan langkah penuh Kertas Dua apabila persamaan diberi dalam susunan berselerak. Susun persamaan pertama menjadi negatif dua eks tambah tiga wai sama dengan tujuh, dan persamaan kedua menjadi empat eks tambah lima wai sama dengan sembilan belas. Penentunya negatif dua puluh dua, menghasilkan jawapan akhir eks bersamaan satu dan wai bersamaan tiga."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh kerja di papan putih zon tiga. Sentiasa periksa susunan pemboleh ubah sebelum menulis matriks pekali ei, dan tulis nilai eks serta wai secara berasingan di akhir pengiraan."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 2.2C & Gaya SPM",
+          "checks": [
+            {
+              "q": "Diberi (1/h)[[3, -6], [-1, k]] [[4, 6], [1, 3]] = [[1, 0], [0, 1]]. Hitung nilai h - k.",
+              "options": [
+                "2",
+                "10",
+                "-2",
+                "4"
+              ],
+              "answer": 0,
+              "explanation": "Matriks kiri ialah songsangan bagi [[4, 6], [1, 3]]. Penentu h = 4(3) - 6(1) = 6, dan unsur a ↔ d memberi k = 4. Maka h - k = 6 - 4 = 2.",
+              "spokenText": "Soalan pertama pada kad enam menguji hubungan matriks songsang dengan matriks identiti. Gunakan rumus songsangan bagi matriks empat enam satu tiga untuk memperoleh nilai hec dan kei, kemudian hitung hec tolak kei."
+            },
+            {
+              "q": "Diberi persamaan linear serentak px + 6y = 11 dan qx - 3y = 2 tidak mempunyai penyelesaian. Ungkapkan p dalam sebutan q.",
+              "options": [
+                "p = -2q",
+                "p = 2q",
+                "p = -0.5q",
+                "p = 18q"
+              ],
+              "answer": 0,
+              "explanation": "Tiada penyelesaian bermaksud penentu ad - bc = 0: p(-3) - 6(q) = 0 => -3p = 6q => p = -2q.",
+              "spokenText": "Soalan kedua pada kad tujuh menguji kaitan penentu sifar dengan sistem yang tiada penyelesaian. Bentukkan penentu daripada pekali pi enam kiu negatif tiga dan samakan dengan sifar untuk mengungkapkan pi dalam sebutan kiu."
+            }
+          ],
+          "spokenText": "Uji kemahiran kamu pada kedua dua soalan zon empat ini sebelum meneruskan latihan topikal Bab Dua."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 2! Sedia Untuk Latihan Topikal Matriks",
+          "takeaways": [
+            "A⁻¹ = [1/(ad - bc)] [[d, -b], [-c, a]] hanya wujud apabila penentu ad - bc ≠ 0.",
+            "Jika matriks tiada songsangan atau sistem tiada penyelesaian, gunakan terus persamaan ad - bc = 0.",
+            "Untuk kaedah matriks AX = B: susun ax + by = p, darab kiri X = A⁻¹B, dan nyatakan x serta y berasingan!"
+          ],
+          "examReminder": "Dalam Kertas 2 SPM, jangan gunakan kaedah penghapusan atau penggantian apabila soalan mengarahkan 'menggunakan kaedah matriks' — tulis AX = B dan X = A⁻¹B untuk markah kaedah penuh.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Latihan Topikal Bab 2: Matriks",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua empat kelas dalam Bab Dua Matriks daripada peringkat matriks hingga penyelesaian persamaan serentak. Klik ke halaman latihan topikal di bawah untuk menguji ketepatan pengiraan kamu bersama Cikgu ei ai."
+        }
+      }
+    }
+  ]
+}

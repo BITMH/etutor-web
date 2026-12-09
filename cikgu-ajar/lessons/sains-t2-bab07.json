@@ -1,0 +1,857 @@
+{
+  "chapterId": "sains-t2-bab07",
+  "form": 2,
+  "subject": "Sains",
+  "subjectCode": "55",
+  "bab": 7,
+  "title": "Keelektrikan dan Kemagnetan",
+  "pages": "m.s. 140–167",
+  "spRange": "SP 7.1.1 – 7.3.3",
+  "practiceUrl": "../flashcard/",
+  "lessons": [
+    {
+      "id": "sn2-7-1",
+      "code": "7.1",
+      "shortTitle": "Keelektrikan & Hukum Ohm",
+      "title": "Keelektrikan, Elektrostatik, Arus, Voltan, Rintangan & Hukum Ohm",
+      "pages": "m.s. 142–151",
+      "sp": "SP 7.1.1 – 7.1.6",
+      "durationMin": 8,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Rambut Tertarik ke Belon Selepas Digosok?",
+          "diagramType": "s2-b07-sumber-tenaga",
+          "diagramCaption": "Rajah 7.1: Sumber tenaga boleh baharu dan tidak boleh baharu yang menjana tenaga elektrik untuk kegunaan harian.",
+          "hook": "Setiap hari kita menggunakan tenaga elektrik daripada pelbagai sumber tenaga, namun tahukah kamu elektrik pegun boleh terhasil hanya dengan menggosok pembaris plastik pada rambut?",
+          "objectives": [
+            "Menghuraikan bentuk tenaga serta membezakan sumber tenaga boleh baharu dan tidak boleh baharu.",
+            "Menjelaskan kewujudan cas elektrostatik, prinsip daya tarikan atau tolakan cas serta pengesanan dengan elektroskop.",
+            "Menghubungkan arus elektrik, voltan dan rintangan melalui Hukum Ohm (V = I R)."
+          ],
+          "spokenText": "Selamat datang ke kelas Sains tingkatan dua bab tujuh mengenai Keelektrikan dan Kemagnetan. Pernahkah kamu berasa renjatan kecil ketika menyentuh tombol pintu logam atau melihat rambut melekat pada belon selepas digosok? Fenomena itu berpunca daripada cas elektrostatik. Dalam pelajaran ini, cikgu akan bimbing kamu memahami sumber tenaga, cas elektrik, arus, voltan, rintangan dan Hukum Ohm.",
+          "video": {
+            "src": "video/sains/sn2-7-1.mp4",
+            "poster": "images/sains/sn2-7-1-poster.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Konsep Cas Elektrostatik",
+          "title": "Proton, Elektron & Interaksi Cas Elektrostatik",
+          "diagramType": "s2-b07-cas-elektrostatik",
+          "diagramCaption": "Rajah 7.2: Cas yang sama saling menolak, cas berlainan saling menarik, dan daun emas elektroskop mencapah apabila bercas.",
+          "facts": [
+            {
+              "lead": "Cas Elektrik dalam Atom:",
+              "text": "Setiap objek mengandungi proton (cas positif) dan elektron (cas negatif). Objek neutral mempunyai bilangan proton dan elektron yang sama."
+            },
+            {
+              "lead": "Penghasilan Elektrostatik:",
+              "text": "Apabila dua bahan berlainan digosok, hanya elektron berpindah. Bahan yang menerima elektron bercas negatif, manakala yang kehilangan elektron bercas positif."
+            },
+            {
+              "lead": "Elektroskop Daun Emas:",
+              "text": "Digunakan untuk mengesan kehadiran cas; daun emas mencapah apabila kedua-dua kerajang menerima cas yang sama lalu menolak."
+            }
+          ],
+          "mnemonic": "Tip Ingat Elektrostatik: Hanya ELEKTRON yang bergerak semasa geseran; proton kekal terikat di dalam nukleus.",
+          "spokenText": "Perhatikan rajah interaksi cas pada papan putih. Semua jirim terdiri daripada atom yang membawa cas positif pada proton dan cas negatif pada elektron. Apabila dua objek digosok bersama, hanya elektron yang ringan berpindah dari satu permukaan ke permukaan lain. Ingat petua mudah ini, cas yang sama jenis akan saling menolak manakala cas yang berlainan jenis akan saling menarik antara satu sama lain."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Fenomena Harian",
+          "title": "Bagaimana Kilat Terjadi & Rantai Lori Tangki Berfungsi?",
+          "chain": [
+            {
+              "step": "Punca",
+              "text": "Geseran antara titisan air dengan udara di dalam awan ribut menghasilkan pemisahan cas negatif di dasar awan dan cas positif di permukaan bumi."
+            },
+            {
+              "step": "Proses",
+              "text": "Apabila pengumpulan cas menjadi terlalu besar, elektron melompat pantas melalui udara ke bumi atau awan lain sebagai nyahcas elektrik."
+            },
+            {
+              "step": "Kesan",
+              "text": "Kilat terhasil bersama dentuman guruh; konduktor kilat pada bangunan tinggi serta rantai logam lori tangki petrol menyalurkan cas ke bumi dengan selamat."
+            }
+          ],
+          "analogy": "Rantai logam di belakang lori tangki minyak bertindak seperti paip kecemasan yang mengalirkan lebihan cas geseran terus ke tanah sebelum percikan api berlaku.",
+          "spokenText": "Bagaimanakah kilat terbentuk di langit dan mengapa lori tangki petrol memasang rantai logam yang menyentuh jalan raya? Apabila awan bergerak laju, geseran dengan udara memisahkan cas elektrik dalam jumlah besar sehingga elektron melompat ke bumi sebagai kilat. Lori tangki pula mengalami geseran dengan udara semasa dipandu. Rantai logam membumikan cas itu terus ke tanah bagi mengelakkan letupan."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Pengukuran & Hukum Ohm",
+          "title": "Hubungan Arus (I), Voltan (V) dan Rintangan (R)",
+          "diagramType": "s2-b07-arus-voltan-ohm",
+          "diagramCaption": "Rajah 7.3: Segi tiga Hukum Ohm (V = I x R), graf garis lurus V melawan I serta kedudukan ammeter dan voltmeter.",
+          "clauses": [
+            {
+              "clause": "Arus Elektrik (I) — Ampere (A):",
+              "text": "Kadar pengaliran cas elektrik dalam konduktor. Diukur menggunakan ammeter yang disambung secara bersiri dalam litar."
+            },
+            {
+              "clause": "Voltan (V) — Volt (V):",
+              "text": "Beza keupayaan atau tenaga elektrik yang diperlukan untuk menggerakkan cas antara dua titik. Diukur dengan voltmeter secara selari."
+            },
+            {
+              "clause": "Rintangan (R) — Ohm (Ω):",
+              "text": "Keupayaan konduktor menghalang pengaliran arus. Mengikut Hukum Ohm, arus berkadar terus dengan voltan pada suhu malar (V = I R)."
+            }
+          ],
+          "analogy": "Bayangkan air dalam paip: voltan ialah tekanan pam air, arus ialah kelajuan air mengalir, dan rintangan ialah batu atau penyempitan paip yang menghalang aliran.",
+          "spokenText": "Sekarang kita fahami tiga kuantiti elektrik yang paling penting dalam peperiksaan iaitu arus, voltan dan rintangan. Arus ialah kadar aliran cas dalam unit ampere dan diukur dengan ammeter secara bersiri. Voltan ialah daya tolakan elektrik dalam unit volt yang diukur menggunakan voltmeter secara selari. Mengikut Hukum Ohm, voltan adalah bersamaan hasil darab arus dengan rintangan.",
+          "image": {
+            "src": "images/sains/sn2-7-1-c4.webp",
+            "alt": "Hubungan Arus (I), Voltan (V) dan Rintangan (R)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mengesan & Memahami Cas Elektrostatik",
+          "q": "Apakah yang berlaku apabila rod politena yang bercas negatif didekatkan dengan rod asetat yang bercas positif?",
+          "options": [
+            "Kedua-dua rod akan saling menolak kerana bercas elektrostatik",
+            "Kedua-dua rod akan saling menarik kerana mempunyai cas yang berlainan",
+            "Proton dari rod asetat berpindah pantas ke rod politena",
+            "Tiada sebarang tindak balas berlaku kerana kedua-duanya penebat"
+          ],
+          "answer": 1,
+          "explanation": "Cas elektrik yang berlainan jenis (positif dan negatif) sentiasa menarik antara satu sama lain, manakala cas sama jenis saling menolak.",
+          "spokenText": "Mari uji kefahaman awal kamu. Apakah yang akan berlaku apabila rod politena yang bercas negatif didekatkan kepada rod asetat yang bercas positif? Pilih jawapan yang betul."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Pengiraan Hukum Ohm",
+          "title": "Mengira Nilai V, I dan R Menggunakan Rumus Hukum Ohm",
+          "facts": [
+            {
+              "lead": "Mencari Voltan (V = I × R):",
+              "text": "Jika arus 2 A mengalir melalui perintang 6 Ω, maka voltan merentasi perintang itu ialah 2 × 6 = 12 V."
+            },
+            {
+              "lead": "Mencari Arus (I = V ÷ R):",
+              "text": "Jika bateri 9 V dibekalkan kepada mentol berintangan 3 Ω, arus yang mengalir ialah 9 ÷ 3 = 3 A."
+            },
+            {
+              "lead": "Kesan Penambahan Rintangan:",
+              "text": "Apabila voltan dikekalkan tetap, peningkatan rintangan dalam litar akan mengurangkan magnitud arus yang mengalir."
+            }
+          ],
+          "mnemonic": "Tutup huruf pada segi tiga V-I-R: Tutup V dapat I × R · Tutup I dapat V ÷ R · Tutup R dapat V ÷ I.",
+          "spokenText": "Mari berlatih menggunakan segi tiga Hukum Ohm untuk pengiraan mudah. Jika kamu ingin mencari nilai voltan, darabkan arus dengan rintangan. Jika kamu hendak mencari nilai arus pula, bahagikan nilai voltan dengan rintangan. Perhatikan bahawa apabila voltan dikekalkan malar, semakin tinggi rintangan sesuatu dawai atau perintang, semakin kecil arus elektrik yang dapat mengalir melaluinya.",
+          "image": {
+            "src": "images/sains/sn2-7-1-c6.webp",
+            "alt": "Mengira Nilai V, I dan R Menggunakan Rumus Hukum Ohm",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Alat Ukur",
+          "title": "Perbandingan Ammeter dengan Voltmeter dalam Litar",
+          "columns": [
+            "Ammeter",
+            "Voltmeter"
+          ],
+          "rows": [
+            {
+              "aspect": "Kuantiti Diukur",
+              "left": "Arus elektrik (I)",
+              "right": "Voltan atau beza keupayaan (V)"
+            },
+            {
+              "aspect": "Unit SI",
+              "left": "Ampere (A)",
+              "right": "Volt (V)"
+            },
+            {
+              "aspect": "Cara Sambungan",
+              "left": "Secara bersiri dengan komponen",
+              "right": "Secara selari merentasi komponen"
+            },
+            {
+              "aspect": "Rintangan Dalaman",
+              "left": "Sangat rendah agar tidak menghalang arus",
+              "right": "Sangat tinggi agar arus tidak masuk ke meter"
+            }
+          ],
+          "analogy": "Ammeter umpama kaunter tol di tengah lebuh raya yang dilalui semua kenderaan (bersiri), manakala voltmeter umpama kamera pengukur beza ketinggian di tepi jalan (selari).",
+          "spokenText": "Pelajar sering keliru cara menyambungkan ammeter dengan voltmeter dalam rajah litar. Lihat jadual perbandingan ini. Ammeter menyukat arus dalam unit ampere dan wajib disambung secara bersiri supaya seluruh arus mengalir melaluinya. Sebaliknya, voltmeter menyukat voltan dalam unit volt dan mesti disambung secara selari merentasi komponen seperti mentol atau sel kering."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Keselamatan & Sumber Tenaga",
+          "title": "Faktor Rintangan Dawai & Pengurusan Sumber Tenaga",
+          "facts": [
+            {
+              "lead": "Faktor Mempengaruhi Rintangan Dawai:",
+              "text": "Dawai yang lebih panjang dan lebih halus mempunyai rintangan lebih tinggi; suhu tinggi juga meningkatkan rintangan logam."
+            },
+            {
+              "lead": "Kepentingan Sumber Boleh Baharu:",
+              "text": "Tenaga suria, hidro dan angin mengurangkan kebergantungan kepada bahan api fosil yang semakin terhad serta memelihara alam sekitar."
+            }
+          ],
+          "analogy": "Berjalan di lorong yang sempit dan panjang jauh lebih memenatkan berbanding berjalan di laluan yang lebar dan pendek — begitulah cara rintangan dawai bertindak.",
+          "spokenText": "Tahukah kamu bahawa panjang dan ketebalan wayar turut mempengaruhi nilai rintangan elektrik? Wayar yang lebih panjang dan halus memberikan halangan yang lebih besar terhadap pergerakan elektron berbanding wayar yang pendek dan tebal. Di Malaysia juga, kita giat membangunkan tenaga boleh baharu seperti panel suria dan empangan hidroelektrik demi kelestarian sumber tenaga masa hadapan.",
+          "image": {
+            "src": "images/sains/sn2-7-1-c8.webp",
+            "alt": "Faktor Rintangan Dawai & Pengurusan Sumber Tenaga",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Pengiraan & Sambungan Litar",
+          "q": "Sebuah perintang 5 Ω disambungkan merentasi bekalan voltan 15 V. Berapakah bacaan ammeter dalam litar itu?",
+          "options": [
+            "0.33 A",
+            "3.0 A",
+            "20.0 A",
+            "75.0 A"
+          ],
+          "answer": 1,
+          "explanation": "Mengikut Hukum Ohm, I = V ÷ R = 15 V ÷ 5 Ω = 3.0 A.",
+          "spokenText": "Sekarang cuba kira soalan Hukum Ohm ini. Sebuah perintang lima ohm disambungkan merentasi bekalan voltan lima belas volt. Berapakah bacaan ammeter dalam litar itu? Pilih jawapan kamu."
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Eksperimen Hukum Ohm",
+          "marks": "Soalan Struktur Kertas 2 (4 Markah)",
+          "question": "Dalam satu eksperimen, seorang murid menambah bilangan sel kering secara berperingkat dan merekodkan bacaan ammeter serta voltmeter. Nyatakan hubungan antara voltan dengan arus dan cadangkan satu langkah keselamatan. [4 markah]",
+          "steps": [
+            {
+              "code": "F",
+              "label": "Pemboleh Ubah Dimalarkan:",
+              "text": "Suhu dawai konduktor atau jenis dawai mesti dikekalkan malar sepanjang eksperimen."
+            },
+            {
+              "code": "H",
+              "label": "Hubungan (Hukum Ohm):",
+              "text": "Arus elektrik berkadar terus dengan voltan; apabila voltan bertambah, bacaan arus turut bertambah secara seragam."
+            },
+            {
+              "code": "C",
+              "label": "Maksud Kecerunan Graf:",
+              "text": "Kecerunan graf voltan melawan arus mewakili nilai rintangan konduktor tersebut."
+            },
+            {
+              "code": "K",
+              "label": "Langkah Keselamatan:",
+              "text": "Matikan suis serta-merta selepas bacaan diambil supaya dawai tidak menjadi terlalu panas lalu mengubah rintangannya."
+            }
+          ],
+          "tip": "Sentiasa nyatakan frasa 'berkadar terus' (bukan sekadar 'bertambah') apabila graf garis lurus melalui asalan (0,0)!",
+          "spokenText": "Dalam soalan kertas dua berkaitan eksperimen Hukum Ohm, ramai pelajar sekadar menulis arus bertambah apabila voltan bertambah. Untuk mendapat markah penuh, gunakan istilah tepat iaitu berkadar terus kerana graf voltan melawan arus ialah garis lurus melalui asalan. Jangan lupa menyatakan langkah berjaga jaga iaitu mematikan suis selepas mengambil bacaan supaya suhu dawai kekal malar."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Aplikasi Keselamatan Elektrostatik",
+          "q": "Mengapakah sebuah lori tangki petrol dipasang dengan rantai logam yang menyentuh permukaan jalan raya semasa bergerak?",
+          "options": [
+            "Untuk mengurangkan rintangan udara di bahagian belakang lori",
+            "Untuk membumikan cas elektrostatik hasil geseran supaya tidak mencetuskan percikan api",
+            "Untuk menambah daya geseran supaya tayar lori lebih mencengkam",
+            "Untuk mengecas bateri lori secara automatik semasa perjalanan jauh"
+          ],
+          "answer": 1,
+          "explanation": "Geseran badan lori dengan udara menghasilkan cas elektrostatik; rantai logam mengalirkan cas itu terus ke bumi bagi mengelakkan percikan api dan kebakaran petrol.",
+          "spokenText": "Cuba soalan kemahiran berfikir aras tinggi ini pula. Mengapakah lori tangki petrol memasang rantai logam yang menyentuh permukaan jalan raya semasa bergerak? Pilih jawapan terbaik kamu."
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan 7.1",
+          "title": "Rumusan Keelektrikan & Hukum Ohm",
+          "takeaways": [
+            "Cas sama menolak, cas berlainan menarik; geseran hanya memindahkan elektron dan dikesan dengan elektroskop.",
+            "Hukum Ohm: V = I R (Arus I dalam A diukur bersiri oleh ammeter; Voltan V dalam V diukur selari oleh voltmeter; Rintangan R dalam Ω)."
+          ],
+          "mnemonic": "Formula Mudah: V = I × R  |  Ammeter = Siri  |  Voltmeter = Selari.",
+          "examReminder": "Fokus Peperiksaan: Sentiasa semak arah sambungan ammeter (bersiri) dan voltmeter (selari) serta pastikan suhu malar dalam eksperimen Hukum Ohm.",
+          "nextLessonId": "sn2-7-2",
+          "nextLessonLabel": "Teruskan ke 7.2 · Litar Bersiri vs Litar Selari",
+          "spokenText": "Tahniah, kamu telah selesai menguasai subtopik tujuh perpuluhan satu. Ingat tiga perkara utama iaitu cas elektrostatik berpunca daripada pemindahan elektron, ammeter disambung bersiri manakala voltmeter disambung selari, dan Hukum Ohm menghubungkan voltan sebagai hasil darab arus dengan rintangan. Selepas ini kita akan teroka perbezaan litar bersiri dengan litar selari.",
+          "image": {
+            "src": "images/sains/sn2-7-1-c12.webp",
+            "alt": "Rumusan Keelektrikan & Hukum Ohm",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sn2-7-2",
+      "code": "7.2",
+      "shortTitle": "Litar Bersiri & Litar Selari",
+      "title": "Pengaliran Arus Elektrik dalam Litar Bersiri dan Litar Selari",
+      "pages": "m.s. 152–157",
+      "sp": "SP 7.2.1 – 7.2.3",
+      "durationMin": 8,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Lampu Bilik Tidak Padam Bila Lampu Dapur Rosak?",
+          "diagramType": "s2-b07-simbol-komponen",
+          "diagramCaption": "Rajah 7.4: Simbol komponen elektrik piawai yang digunakan untuk melukis rajah litar skematik.",
+          "hook": "Jika lampu bilik tidur kamu terbakar, ruang tamu masih kekal terang. Rahsia reka bentuk pendawaian rumah ini terletak pada pilihan antara litar bersiri dengan litar selari.",
+          "objectives": [
+            "Mengenal pasti komponen litar elektrik berserta simbol piawainya.",
+            "Membandingkan pengaliran arus, voltan dan rintangan berkesan dalam litar bersiri dan litar selari.",
+            "Menyelesaikan masalah pengiraan mudah arus, voltan dan rintangan bagi kedua-dua jenis litar."
+          ],
+          "spokenText": "Selamat kembali ke subtopik tujuh perpuluhan dua mengenai Litar Bersiri dan Litar Selari. Cuba perhatikan sistem lampu di rumah kamu. Mengapakah apabila sebiji lampu di bilik air terbakar, lampu di ruang tamu masih kekal menyala seperti biasa? Jawapannya bergantung pada susunan laluan arus elektrik. Hari ini cikgu akan tunjukkan simbol litar dan perbezaan antara litar bersiri dengan litar selari.",
+          "image": {
+            "src": "images/sains/sn2-7-2-c1.webp",
+            "alt": "Mengapa Lampu Bilik Tidak Padam Bila Lampu Dapur Rosak?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn2-7-2.mp4",
+            "poster": "images/sains/sn2-7-2-c1.webp"
+          }
+        },
+        {
+          "type": "document",
+          "tag": "Kad 2 · Litar Bersiri",
+          "title": "Ciri dan Rumus Litar Bersiri",
+          "diagramType": "s2-b07-litar-bersiri",
+          "diagramCaption": "Rajah 7.5: Litar bersiri mempunyai satu laluan arus tunggal dengan jumlah rintangan R = R1 + R2.",
+          "clauses": [
+            {
+              "clause": "Satu Laluan Tunggal:",
+              "text": "Semua komponen elektrik disambung hujung ke hujung dalam satu gelung tunggal. Jika satu suis dibuka atau satu mentol rosak, keseluruhan litar terputus."
+            },
+            {
+              "clause": "Arus Sama (I = I1 = I2):",
+              "text": "Magnitud arus yang mengalir melalui setiap komponen dalam litar bersiri adalah sama di mana-mana titik."
+            },
+            {
+              "clause": "Voltan & Rintangan:",
+              "text": "Voltan dibahagi antara komponen (V = V1 + V2) dan rintangan berkesan bertambah (R = R1 + R2), menyebabkan mentol semakin malap apabila ditambah."
+            }
+          ],
+          "analogy": "Litar bersiri ibarat satu jalan raya satu lorong tanpa simpang: jika berlaku satu kemalangan di hadapan, semua kereta di belakang terpaksa berhenti serta-merta.",
+          "spokenText": "Teliti rajah litar bersiri di papan putih. Dalam litar bersiri, semua mentol disusun sebaris dalam satu laluan tunggal tanpa sebarang simpang. Oleh itu, arus elektrik yang melalui setiap mentol adalah sama nilainya. Namun begitu, voltan daripada bateri terpaksa dikongsi dan jumlah rintangan semakin bertambah. Akibatnya, jika satu mentol terbakar, semua mentol lain turut padam."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Kesan Penambahan Mentol",
+          "title": "Mengapa Mentol Bersiri Makin Malap Apabila Ditambah?",
+          "chain": [
+            {
+              "step": "Punca",
+              "text": "Penambahan mentol kedua atau ketiga secara bersiri menambah jumlah laluan rintangan (R = R1 + R2 + R3)."
+            },
+            {
+              "step": "Proses",
+              "text": "Mengikut Hukum Ohm pada voltan bateri tetap, jumlah rintangan berkesan yang lebih besar menyebabkan jumlah arus dalam litar menurun."
+            },
+            {
+              "step": "Kesan",
+              "text": "Voltan merentasi setiap mentol turut berkurangan kerana terpaksa dikongsi, lalu semua mentol menyala dengan lebih malap."
+            }
+          ],
+          "mnemonic": "Ingat Bersiri = 'Sama Arus, Kongsi Voltan, Tambah Rintangan'.",
+          "spokenText": "Pernahkah kamu tertanya tanya mengapa kecerahan mentol berkurang apabila kita menyambung lebih banyak mentol secara bersiri? Puncanya ialah rintangan keseluruhan litar meningkat apabila rintangan setiap mentol dijumlahkan. Dengan voltan bateri yang sama, arus elektrik yang mengalir menjadi semakin kecil dan voltan terpaksa dikongsi, menyebabkan nyalaan mentol menjadi lebih malap."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Litar Selari",
+          "title": "Ciri dan Rumus Litar Selari",
+          "diagramType": "s2-b07-litar-selari",
+          "diagramCaption": "Rajah 7.6: Litar selari mempunyai cabang laluan berasingan dengan voltan sama merentasi setiap cabang.",
+          "clauses": [
+            {
+              "clause": "Laluan Bercabang:",
+              "text": "Setiap komponen mempunyai cabang litarnya sendiri. Setiap perkakas elektrik boleh dikawal secara berasingan dengan suis masing-masing."
+            },
+            {
+              "clause": "Arus Terbahagi (I = I1 + I2):",
+              "text": "Jumlah arus dari bateri adalah hasil tambah arus yang mengalir melalui setiap cabang."
+            },
+            {
+              "clause": "Voltan Sama & Rintangan Berkurang:",
+              "text": "Setiap cabang menerima voltan penuh yang sama (V = V1 = V2), manakala rintangan berkesan berkurang mengikut rumus 1/R = 1/R1 + 1/R2."
+            }
+          ],
+          "analogy": "Litar selari seperti beberapa lorong tol yang dibuka serentak di lebuh raya: lebih banyak laluan dibuka, lebih rendah kesesakan (rintangan berkesan lebih kecil) dan satu lorong rosak tidak menutup lorong lain.",
+          "spokenText": "Sekarang lihat pula litar selari yang mempunyai dua atau lebih cabang laluan arus. Dalam litar selari, setiap mentol menerima voltan penuh yang sama daripada bateri, jadi kecerahannya kekal terang walaupun mentol lain ditambah. Jumlah arus dari bateri terbahagi ke setiap cabang, manakala jumlah rintangan berkesan sebenarnya menjadi lebih kecil daripada rintangan terkecil.",
+          "image": {
+            "src": "images/sains/sn2-7-2-c4.webp",
+            "alt": "Ciri dan Rumus Litar Selari",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Sifat Litar Bersiri & Selari",
+          "q": "Dalam litar selari dengan dua mentol serupa yang disambung ke bateri 6 V, berapakah voltan merentasi setiap mentol?",
+          "options": [
+            "3 V bagi setiap mentol kerana voltan dikongsi dua",
+            "6 V bagi setiap mentol kerana voltan dalam setiap cabang adalah sama",
+            "12 V bagi setiap mentol kerana voltan digandakan",
+            "0 V jika salah satu mentol pada cabang lain terbakar"
+          ],
+          "answer": 1,
+          "explanation": "Dalam litar selari, voltan merentasi setiap cabang adalah sama dengan voltan punca bekalan (V = V1 = V2 = 6 V).",
+          "spokenText": "Mari semak kefahaman kamu tentang litar selari. Jika dua mentol serupa disambung secara selari kepada bateri enam volt, berapakah voltan merentasi setiap mentol? Pilih jawapan kamu."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Pengiraan Rintangan Berkesan",
+          "title": "Mengira Rintangan Berkesan bagi Bersiri dan Selari",
+          "facts": [
+            {
+              "lead": "Contoh Litar Bersiri:",
+              "text": "Dua perintang 4 Ω dan 6 Ω disambung bersiri memberi jumlah rintangan R = 4 + 6 = 10 Ω. Dengan bateri 20 V, arus I = 20 ÷ 10 = 2 A."
+            },
+            {
+              "lead": "Contoh Litar Selari:",
+              "text": "Dua perintang 6 Ω dan 3 Ω disambung selari: 1/R = 1/6 + 1/3 = 3/6 = 1/2, maka R berkesan = 2 Ω (lebih kecil daripada 3 Ω!)."
+            },
+            {
+              "lead": "Keselamatan Pendawaian:",
+              "text": "Memasang terlalu banyak perkakas secara selari pada satu soket menurunkan rintangan keseluruhan, menaikkan arus dan berisiko menyebabkan beban lampau serta kebakaran."
+            }
+          ],
+          "mnemonic": "Tip Semak Jawapan Selari: Rintangan berkesan litar selari MESTI lebih kecil daripada nilai perintang yang paling kecil!",
+          "spokenText": "Mari lihat perbezaan pengiraan rintangan berkesan. Bagi litar bersiri, kamu hanya perlu menambah semua nilai rintangan secara terus. Sebaliknya bagi litar selari, jumlahkan pecahan satu per rintangan dan ingat untuk menyongsangkan jawapan akhir bagi mendapat nilai rintangan berkesan. Satu petua penting, nilai rintangan berkesan litar selari sentiasa lebih kecil daripada mana mana perintang dalam cabang itu.",
+          "image": {
+            "src": "images/sains/sn2-7-2-c6.webp",
+            "alt": "Mengira Rintangan Berkesan bagi Bersiri dan Selari",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Lengkap",
+          "title": "Jadual Perbandingan Litar Bersiri vs Litar Selari",
+          "columns": [
+            "Litar Bersiri",
+            "Litar Selari"
+          ],
+          "rows": [
+            {
+              "aspect": "Laluan Arus",
+              "left": "Satu laluan sahaja",
+              "right": "Lebih daripada satu laluan (bercabang)"
+            },
+            {
+              "aspect": "Arus (I)",
+              "left": "Sama di semua bahagian (I = I1 = I2)",
+              "right": "Terbahagi mengikut cabang (I = I1 + I2)"
+            },
+            {
+              "aspect": "Voltan (V)",
+              "left": "Terbahagi antara komponen (V = V1 + V2)",
+              "right": "Sama pada setiap cabang (V = V1 = V2)"
+            },
+            {
+              "aspect": "Kelebihan / Kelemahan",
+              "left": "Satu suis kawal semua; satu rosak semua padam",
+              "right": "Kawal berasingan; satu rosak yang lain kekal nyala"
+            }
+          ],
+          "analogy": "Lampu hiasan hari raya jenis lama selalunya bersiri (satu rosak, satu jalur padam), manakala lampu dan soket di rumah disambung selari.",
+          "spokenText": "Jadual perbandingan ini merangkumkan segala perbezaan penting untuk peperiksaan. Dalam litar bersiri, arus sama dan voltan terbahagi manakala dalam litar selari, voltan sama dan arus terbahagi. Oleh sebab setiap cabang litar selari boleh dikawal dengan suis berasingan serta menerima voltan penuh yang stabil, ia dipilih untuk pendawaian rumah."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Aplikasi Rumah & Kecekapan",
+          "title": "Mengapa Pendawaian Rumah Menggunakan Litar Selari?",
+          "facts": [
+            {
+              "lead": "Kawalan Berasingan:",
+              "text": "Kipas siling, lampu dan televisyen boleh dihidupkan atau dimatikan secara berasingan tanpa menjejaskan peralatan elektrik di bilik lain."
+            },
+            {
+              "lead": "Kecerahan Sekata:",
+              "text": "Setiap perkakas menerima bekalan voltan penuh 240 V yang seragam, membolehkan peralatan berfungsi pada tahap optimum."
+            },
+            {
+              "lead": "Kelemahan Litar Selari:",
+              "text": "Penambahan banyak peralatan selari meningkatkan jumlah arus keseluruhan, justeru memerlukan wayar lebih tebal, fius serta pemutus litar (MCB) sebagai pelindung."
+            }
+          ],
+          "analogy": "Fius dalam litar rumah berfungsi seperti pengawal pintu keselamatan yang memutuskan aliran jika terlalu ramai 'penumpang' arus masuk serentak.",
+          "spokenText": "Walaupun litar selari sangat sesuai untuk pendawaian rumah kerana setiap alat mendapat voltan yang penuh dan boleh dikawal secara berasingan, kita tetap perlu berwaspada. Apabila terlalu banyak peralatan elektrik dipasang secara serentak pada satu soket, rintangan berkesan menurun dengan mendadak dan arus keseluruhan menjadi sangat besar. Oleh itu, fius keselamatan amat penting bagi mengelakkan litar pintas.",
+          "image": {
+            "src": "images/sains/sn2-7-2-c8.webp",
+            "alt": "Mengapa Pendawaian Rumah Menggunakan Litar Selari?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Mengira Rintangan Berkesan Selari",
+          "q": "Dua perintang bernilai 4 Ω setiap satu disambung secara selari. Berapakah jumlah rintangan berkesan bagi gabungan tersebut?",
+          "options": [
+            "8 Ω",
+            "4 Ω",
+            "2 Ω",
+            "0.5 Ω"
+          ],
+          "answer": 2,
+          "explanation": "1/R = 1/4 + 1/4 = 2/4 = 1/2. Songsangkan pecahan tersebut untuk memperoleh R = 2 Ω.",
+          "spokenText": "Soalan semak faham kedua menguji kemahiran mengira litar selari. Dua perintang bernilai empat ohm setiap satu disambung secara selari. Berapakah jumlah rintangan berkesan bagi gabungan itu? Pilih jawapan kamu."
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menilai Kesesuaian Pendawaian Rumah",
+          "marks": "Soalan KBAT Kertas 2 (4 Markah)",
+          "question": "Puan Aina ingin memasang tiga buah lampu taman supaya semuanya menyala sama terang dan boleh dikawal secara berasingan. Nyatakan jenis litar yang sesuai dan beri tiga sebab. [4 markah]",
+          "steps": [
+            {
+              "code": "F",
+              "label": "Cadangan Litar:",
+              "text": "Gunakan litar selari untuk menyambungkan ketiga-tiga lampu taman tersebut."
+            },
+            {
+              "code": "H",
+              "label": "Sebab 1 (Voltan & Kecerahan):",
+              "text": "Setiap lampu menerima voltan penuh yang sama daripada punca kuasa, maka semua lampu menyala sama terang."
+            },
+            {
+              "code": "H",
+              "label": "Sebab 2 (Kawalan Suis):",
+              "text": "Suis berasingan boleh dipasang pada setiap cabang untuk menghidupkan atau mematikan lampu secara individu."
+            },
+            {
+              "code": "H",
+              "label": "Sebab 3 (Ketahanan Kerosakan):",
+              "text": "Jika satu mentol terbakar, dua lampu yang lain tetap boleh menyala kerana arus masih melalui cabang masing-masing."
+            }
+          ],
+          "tip": "Dalam soalan pilihan litar, pastikan kamu kaitkan jawapan dengan kata kunci: 'voltan sama', 'suis berasingan' dan 'lampu lain tetap menyala'.",
+          "spokenText": "Apabila menjawab soalan esei tentang pemilihan litar untuk rumah atau taman, mulakan terus dengan menyatakan litar selari sebagai pilihan terbaik. Kemudian, nyatakan tiga hujah sokongan yang tepat iaitu setiap lampu mendapat voltan penuh agar sama terang, boleh dipasang suis berasingan, dan jika satu lampu rosak, lampu lain tetap menyala dengan normal."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Kesan Penambahan Beban pada Litar Selari",
+          "q": "Apakah yang berlaku pada bacaan ammeter utama berhampiran bateri apabila satu lagi cabang mentol ditambah secara selari ke dalam litar?",
+          "options": [
+            "Bacaan ammeter utama berkurang kerana rintangan bertambah",
+            "Bacaan ammeter utama bertambah kerana rintangan berkesan berkurang dan arus lebih banyak mengalir",
+            "Bacaan ammeter utama menjadi sifar kerana voltan terbahagi",
+            "Bacaan ammeter utama kekal sama seperti sebelum cabang ditambah"
+          ],
+          "answer": 1,
+          "explanation": "Menambah cabang selari mengurangkan rintangan berkesan litar, lalu menyebabkan jumlah arus utama dari bateri meningkat.",
+          "spokenText": "Cuba soalan kemahiran berfikir aras tinggi ini. Apakah yang berlaku kepada bacaan ammeter utama berhampiran bateri apabila satu lagi cabang mentol ditambah secara selari ke dalam litar? Pilih jawapan terbaik."
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan 7.2",
+          "title": "Rumusan Litar Bersiri vs Litar Selari",
+          "takeaways": [
+            "Litar bersiri: satu laluan, I sama, V terbahagi, R = R1 + R2 (satu rosak, semua padam).",
+            "Litar selari: bercabang, V sama, I terbahagi, 1/R = 1/R1 + 1/R2 (rintangan berkesan lebih kecil, sesuai untuk rumah)."
+          ],
+          "mnemonic": "Tip Hafal Pantas: BERSIRI = Arus Sama (I), SELARI = Voltan Sama (V).",
+          "examReminder": "Tip Peperiksaan: Jangan lupa menyongsangkan nilai 1/R selepas menjumlahkan pecahan dalam pengiraan litar selari!",
+          "nextLessonId": "sn2-7-3",
+          "nextLessonLabel": "Teruskan ke 7.3 · Kemagnetan & Elektromagnet",
+          "spokenText": "Syabas, kamu kini mahir membezakan litar bersiri dengan litar selari. Ingat formula ringkas ini, dalam litar bersiri arus adalah sama tetapi voltan terbahagi, manakala dalam litar selari voltan adalah sama tetapi arus terbahagi ke setiap cabang. Jangan lupa menyongsangkan hasil tambah pecahan apabila mengira rintangan selari. Seterusnya kita akan belajar tentang kemagnetan dan elektromagnet.",
+          "image": {
+            "src": "images/sains/sn2-7-2-c12.webp",
+            "alt": "Rumusan Litar Bersiri vs Litar Selari",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sn2-7-3",
+      "code": "7.3",
+      "shortTitle": "Kemagnetan & Elektromagnet",
+      "title": "Kemagnetan, Medan Magnet dan Elektromagnet",
+      "pages": "m.s. 158–165",
+      "sp": "SP 7.3.1 – 7.3.3",
+      "durationMin": 8,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bagaimana Kren Besar Mengangkat Kereta Besi dan Melepaskannya?",
+          "diagramType": "s2-b07-medan-magnet",
+          "diagramCaption": "Rajah 7.7: Garisan medan magnet di sekeliling magnet bar sentiasa keluar dari kutub utara (U) menuju ke kutub selatan (S).",
+          "hook": "Di tapak pelupusan besi buruk, kren gergasi mampu menarik beribu-ribu kilogram logam lalu menjatuhkannya hanya dengan satu klik suis — itulah kuasa elektromagnet!",
+          "objectives": [
+            "Menerangkan sifat magnet serta melukis corak dan arah garisan medan magnet menggunakan kompas dan serbuk besi.",
+            "Menghuraikan penghasilan elektromagnet dan menentukan arah medan magnet dengan petua genggaman tangan kanan.",
+            "Mengenal pasti faktor kekuatan elektromagnet serta aplikasinya dalam kehidupan harian."
+          ],
+          "spokenText": "Selamat datang ke pelajaran terakhir bab tujuh mengenai Kemagnetan dan Elektromagnet. Pernahkah kamu melihat kren di kilang besi buruk yang boleh melekatkan kereta lama lalu melepaskannya di tempat lain dengan menekan satu suis sahaja? Rahsianya ialah magnet sementara yang dikawal oleh arus elektrik. Mari kita pelajari sifat medan magnet dan cara kerja elektromagnet hari ini.",
+          "video": {
+            "src": "video/sains/sn2-7-3.mp4",
+            "poster": "images/sains/sn2-7-3-poster.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Sifat & Medan Magnet",
+          "title": "Garisan Medan Magnet & Peraturan Kutub",
+          "facts": [
+            {
+              "lead": "Kutub Magnet:",
+              "text": "Setiap magnet mempunyai kutub utara (U) dan kutub selatan (S). Kutub sama jenis menolak, kutub berlainan jenis menarik."
+            },
+            {
+              "lead": "Arah Medan Magnet:",
+              "text": "Garisan medan magnet sentiasa bergerak keluar dari kutub utara (U) menuju ke kutub selatan (S) dan boleh dipetakan dengan kompas."
+            },
+            {
+              "lead": "Ciri Garisan Medan:",
+              "text": "Garisan medan magnet tidak pernah bersilang atau bertemu, dan susunan yang lebih rapat di kutub menunjukkan medan magnet paling kuat."
+            }
+          ],
+          "mnemonic": "Tip Ingat Arah Medan: 'U ke S' (Utara keluar ke Selatan masuk), sama seperti jarum kompas menunjuk dari U ke S.",
+          "spokenText": "Setiap magnet memiliki dua kutub iaitu kutub utara dan kutub selatan. Seperti cas elektrik, kutub magnet yang sama jenis akan saling menolak manakala kutub yang berlainan jenis akan saling menarik. Di sekeliling magnet wujud medan magnet yang boleh dilihat menggunakan taburan serbuk besi. Sentiasa ingat bahawa arah anak panah garisan medan magnet bergerak dari kutub utara ke kutub selatan dan tidak pernah bersilang."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Kesan Magnet Arus",
+          "title": "Bagaimana Arus Elektrik Menghasilkan Elektromagnet?",
+          "diagramType": "s2-b07-elektromagnet",
+          "diagramCaption": "Rajah 7.8: Elektromagnet terhasil apabila arus elektrik mengalir melalui gegelung dawai berteras besi lembut.",
+          "chain": [
+            {
+              "step": "Punca",
+              "text": "Apabila arus elektrik mengalir melalui dawai lurus atau gegelung solenoid, satu medan magnet terbentuk di sekeliling konduktor tersebut."
+            },
+            {
+              "step": "Proses",
+              "text": "Memasukkan teras besi lembut ke dalam solenoid menumpukan garisan medan magnet dan memagnetkan teras besi tersebut dengan kuat."
+            },
+            {
+              "step": "Kesan",
+              "text": "Elektromagnet bersifat sementara: ia menarik bahan magnet apabila suis ditutup dan kehilangan kemagnetan serta-merta apabila arus dimatikan."
+            }
+          ],
+          "analogy": "Elektromagnet ibarat magnet 'berkunci suis' — besi lembut menjadi magnet hanya selagi arus elektrik mengalir melaluinya.",
+          "spokenText": "Mengapakah teras besi lembut dipilih untuk membuat elektromagnet berbanding keluli? Besi lembut sangat mudah dimagnetkan apabila arus mengalir, dan ia juga hilang kemagnetannya serta merta sebaik sahaja suis dimatikan. Sifat magnet sementara ini membolehkan kren elektromagnet mengangkat timbunan besi apabila suis dihidupkan dan menjatuhkannya semula apabila suis dimatikan."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Petua Tangan Kanan",
+          "title": "Menentukan Arah Medan Magnet & Kutub Solenoid",
+          "clauses": [
+            {
+              "clause": "Dawai Lurus (Petua Genggaman Tangan Kanan):",
+              "text": "Ibu jari tangan kanan menunjuk ke arah pengaliran arus elektrik, manakala empat jari yang digenggam menunjukkan arah garisan medan magnet membulat."
+            },
+            {
+              "clause": "Solenoid (Gegelung Dawai):",
+              "text": "Genggam solenoid dengan jari kanan mengikut arah aliran arus pada lilitan; ibu jari akan menunjuk ke arah kutub utara (U) elektromagnet."
+            },
+            {
+              "clause": "Kesan Terbalikkan Arus:",
+              "text": "Jika terminal bateri diterbalikkan, arah arus bertukar lalu kutub utara dan selatan elektromagnet turut bertukar tempat."
+            }
+          ],
+          "mnemonic": "Gunakan TANGAN KANAN sahaja! Ibu jari pada dawai lurus = Arus; Ibu jari pada solenoid = Kutub Utara.",
+          "spokenText": "Bagaimana saintis menentukan arah medan magnet yang terhasil daripada dawai berarus? Kita gunakan petua genggaman tangan kanan. Bagi dawai lurus, acukan ibu jari tangan kanan mengikut arah arus elektrik dan lengkungan jari lain menunjukkan arah medan magnet. Bagi gegelung solenoid pula, arah lilitan jari mengikut arus akan meletakkan ibu jari terus ke kutub utara magnet.",
+          "image": {
+            "src": "images/sains/sn2-7-3-c4.webp",
+            "alt": "Menentukan Arah Medan Magnet & Kutub Solenoid",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Sifat Garisan Medan Magnet",
+          "q": "Pernyataan manakah yang BENAR tentang garisan medan magnet di sekeliling magnet bar?",
+          "options": [
+            "Garisan medan magnet bermula dari kutub selatan dan berakhir di kutub utara",
+            "Garisan medan magnet saling bersilang di bahagian tengah magnet",
+            "Garisan medan magnet paling rapat di bahagian kutub kerana medannya paling kuat",
+            "Serbuk besi hanya tertarik ke bahagian tengah magnet bar sahaja"
+          ],
+          "answer": 2,
+          "explanation": "Garisan medan magnet bergerak dari kutub utara ke kutub selatan, tidak pernah bersilang, dan paling rapat di kutub di mana daya magnet paling kuat.",
+          "spokenText": "Mari uji pemahaman kamu tentang medan magnet. Antara pernyataan berikut, yang manakah benar mengenai ciri garisan medan magnet di sekeliling magnet bar? Pilih jawapan kamu."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Faktor Kekuatan Elektromagnet",
+          "title": "Tiga Faktor Utama Menguatkan Elektromagnet",
+          "facts": [
+            {
+              "lead": "1. Bilangan Lilitan Gegelung:",
+              "text": "Semakin banyak bilangan lilitan dawai pada solenoid, semakin kuat medan magnet yang terhasil dan lebih banyak klip kertas dapat ditarik."
+            },
+            {
+              "lead": "2. Magnitud Arus Elektrik:",
+              "text": "Menambah bilangan sel kering atau meningkatkan arus elektrik menguatkan medan magnet elektromagnet secara langsung."
+            },
+            {
+              "lead": "3. Kehadiran Teras Besi Lembut:",
+              "text": "Teras besi lembut menumpukan garisan medan magnet jauh lebih kuat berbanding gegelung berteras udara kosong."
+            }
+          ],
+          "analogy": "Menguatkan elektromagnet sama seperti membina pasukan tarik tali: menambah arus dan lilitan dawai ibarat menambah lebih ramai pemain yang kuat.",
+          "spokenText": "Jika kita ingin membina elektromagnet yang mampu menarik lebih banyak klip kertas atau beban besi, terdapat tiga cara utama. Pertama, tambahkan bilangan lilitan dawai kuprum pada teras. Kedua, besarkan magnitud arus elektrik dengan menambah voltan bateri. Ketiga, pastikan kita menggunakan teras besi lembut di dalam gegelung solenoid supaya garisan medan magnet lebih tertumpu.",
+          "image": {
+            "src": "images/sains/sn2-7-3-c6.webp",
+            "alt": "Tiga Faktor Utama Menguatkan Elektromagnet",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Magnet Kekal vs Elektromagnet",
+          "title": "Perbandingan Magnet Kekal dengan Elektromagnet",
+          "columns": [
+            "Magnet Kekal (Keluli)",
+            "Elektromagnet (Besi Lembut)"
+          ],
+          "rows": [
+            {
+              "aspect": "Sifat Kemagnetan",
+              "left": "Kekal selama-lamanya tanpa elektrik",
+              "right": "Sementara, bergantung kepada arus elektrik"
+            },
+            {
+              "aspect": "Kekuatan Medan",
+              "left": "Tetap dan sukar diubah",
+              "right": "Boleh dikawal dengan ubah arus atau lilitan"
+            },
+            {
+              "aspect": "Kutub Magnet",
+              "left": "Kutub U dan S kekal tetap",
+              "right": "Boleh diterbalikkan dengan songsangkan arus"
+            },
+            {
+              "aspect": "Contoh Kegunaan",
+              "left": "Kompas, pintu peti sejuk",
+              "right": "Loceng elektrik, kren besi, geganti"
+            }
+          ],
+          "analogy": "Magnet kekal umpama lampu suluh yang sentiasa menyala tanpa suis, manakala elektromagnet umpama lampu berdimmer yang boleh dikawal kecerahannya dan dimatikan bila-bila masa.",
+          "spokenText": "Lihat perbezaan antara magnet kekal dengan elektromagnet dalam jadual ini. Magnet kekal biasanya diperbuat daripada keluli dan kekal bermagnet tanpa memerlukan elektrik, namun kekuatannya tetap. Sebaliknya, elektromagnet menggunakan teras besi lembut yang hanya bermagnet apabila arus mengalir, membolehkan kekuatan serta kedudukan kutubnya diubah mengikut keperluan."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Aplikasi Loceng Elektrik",
+          "title": "Cara Kerja Loceng Elektrik & Geganti",
+          "diagramType": "s2-b07-loceng-elektrik",
+          "diagramCaption": "Rajah 7.9: Kitaran automatik loceng elektrik menghasilkan bunyi berterusan apabila suis ditekan.",
+          "facts": [
+            {
+              "lead": "Langkah 1 & 2 (Tarikan):",
+              "text": "Apabila suis ditekan, arus mengalir melalui gegelung lalu elektromagnet menarik angker besi lembut dan tukul memukul gong."
+            },
+            {
+              "lead": "Langkah 3 & 4 (Putus & Ulang):",
+              "text": "Pergerakan angker memutuskan sentuhan di skru sesentuh; elektromagnet hilang kuasa, spring menarik angker balik dan kitaran berulang pantas."
+            },
+            {
+              "lead": "Aplikasi Moden Lain:",
+              "text": "Elektromagnet juga memacu geganti dalam suis kereta, pembesar suara audio, kad magnetik serta kereta api laju Maglev."
+            }
+          ],
+          "analogy": "Loceng elektrik bekerja seperti permainan tarik dan lepas yang sangat laju puluhan kali sesaat selagi jari kamu menekan suis.",
+          "spokenText": "Mari lihat bagaimana loceng elektrik berdering secara automatik selagi suis ditekan. Apabila arus mengalir, elektromagnet menarik angker menyebabkan tukul mengetuk gong. Pada saat yang sama, sentuhan di skru terbuka lalu arus terputus. Elektromagnet hilang kuasa, spring menolak angker kembali menyentuh skru, dan proses ini berulang dengan pantas.",
+          "image": {
+            "src": "images/sains/sn2-7-3-c8.webp",
+            "alt": "Cara Kerja Loceng Elektrik & Geganti",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Faktor Kekuatan Elektromagnet",
+          "q": "Antara tindakan berikut, yang manakah akan MENGURANGKAN kekuatan sebuah elektromagnet?",
+          "options": [
+            "Menambah bilangan lilitan dawai bertebat di sekeliling teras",
+            "Menambah bilangan sel kering dalam litar secara bersiri",
+            "Mengeluarkan teras besi lembut daripada bahagian dalam solenoid",
+            "Menggantikan dawai halus dengan dawai kuprum lebih tebal untuk arus lebih besar"
+          ],
+          "answer": 2,
+          "explanation": "Mengeluarkan teras besi lembut melemahkan penumpuan medan magnet dalam solenoid berbanding apabila teras besi lembut digunakan.",
+          "spokenText": "Uji pemahaman kamu tentang kekuatan elektromagnet. Antara tindakan berikut, yang manakah akan mengurangkan kekuatan sebuah elektromagnet di makmal? Pilih jawapan kamu."
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Eksperimen Elektromagnet",
+          "marks": "Soalan Struktur Kertas 2 (4 Markah)",
+          "question": "Seorang murid melilitkan 20 lilitan dawai pada paku besi dan merekodkan bilangan pin yang tertarik apabila arus ialah 1 A dan 2 A. Nyatakan hipotesis dan terangkan pemilihan bahan teras. [4 markah]",
+          "steps": [
+            {
+              "code": "F",
+              "label": "Hipotesis:",
+              "text": "Semakin besar magnitud arus elektrik yang mengalir, semakin kuat elektromagnet yang terhasil (lebih banyak pin ditarik)."
+            },
+            {
+              "code": "C",
+              "label": "Pemboleh Ubah Dimalarkan:",
+              "text": "Bilangan lilitan gegelung dawai dan jenis teras dikekalkan tetap sepanjang penyiasatan."
+            },
+            {
+              "code": "H",
+              "label": "Pemilihan Besi Lembut:",
+              "text": "Paku besi lembut mudah dimagnetkan apabila arus mengalir dan hilang kemagnetan serta-merta apabila arus dimatikan."
+            },
+            {
+              "code": "I",
+              "label": "Kesan Jika Guna Keluli:",
+              "text": "Jika keluli digunakan, paku kekal bermagnet walaupun suis dibuka kerana keluli sukar kehilangan kemagnetan."
+            }
+          ],
+          "tip": "Sentiasa nyatakan pemboleh ubah bergerak balas secara boleh diukur seperti 'bilangan pin yang tertarik' dalam jawapan eksperimen!",
+          "spokenText": "Dalam soalan kertas dua eksperimen elektromagnet, pastikan hipotesis kamu menghubungkan pemboleh ubah dimanipulasi dengan bergerak balas dengan jelas. Contohnya, semakin besar arus elektrik, semakin banyak bilangan pin yang tertarik. Jika ditanya mengapa besi lembut digunakan dan bukan keluli, nyatakan besi lembut mudah dimagnetkan serta mudah dinyahmagnetkan apabila suis dibuka."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menyelesaikan Masalah Kren Elektromagnet",
+          "q": "Sebuah kren elektromagnet di kilang kitar semula gagal menjatuhkan kepingan besi buruk selepas suis arus dimatikan. Apakah kesilapan paling mungkin pada teras kren itu?",
+          "options": [
+            "Teras diperbuat daripada keluli yang mengekalkan kemagnetan kekal",
+            "Bilangan lilitan dawai pada gegelung teras adalah terlalu banyak",
+            "Arah aliran arus dari bateri telah disambung secara terbalik",
+            "Teras diperbuat daripada kuprum yang mempunyai rintangan rendah"
+          ],
+          "answer": 0,
+          "explanation": "Keluli menjadi magnet kekal dan sukar kehilangan sifat kemagnetan apabila arus dihentikan, berbeza dengan besi lembut yang hilang kemagnetan serta-merta.",
+          "spokenText": "Soalan kemahiran berfikir aras tinggi penutup bab tujuh. Sebuah kren elektromagnet gagal melepaskan besi buruk selepas suis elektrik dimatikan. Apakah kesilapan paling mungkin pada bahan teras kren itu? Pilih jawapan terbaik."
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Bab 7",
+          "title": "Tamat Bab 7 · Keelektrikan dan Kemagnetan",
+          "takeaways": [
+            "Medan magnet bergerak dari kutub U ke S, tidak bersilang, dan ditentukan oleh petua genggaman tangan kanan pada dawai berarus atau solenoid.",
+            "Elektromagnet dikuatkan oleh pertambahan arus, bilangan lilitan serta teras besi lembut; digunakan dalam loceng elektrik dan kren besi."
+          ],
+          "mnemonic": "3 Faktor Elektromagnet Kuat: A-L-B (Arus tinggi · Lilitan banyak · Besi lembut).",
+          "examReminder": "Tip Peperiksaan: Kuasai pengiraan Hukum Ohm (V=IR), rumus litar bersiri vs selari, serta peranan besi lembut dalam elektromagnet.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Teruskan ke Latih Tubi Sains T2 Bab 7",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan seluruh pembelajaran Sains tingkatan dua bab tujuh tentang Keelektrikan dan Kemagnetan. Daripada cas elektrostatik, Hukum Ohm, litar bersiri dan selari hinggalah ke elektromagnet, semuanya telah kamu pelajari. Ingat tiga faktor kekuatan elektromagnet iaitu arus tinggi, lilitan banyak dan teras besi lembut. Teruskan ke latih tubi untuk menguji kemahiran kamu.",
+          "image": {
+            "src": "images/sains/sn2-7-3-c12.webp",
+            "alt": "Tamat Bab 7 · Keelektrikan dan Kemagnetan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

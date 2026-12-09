@@ -1,0 +1,449 @@
+{
+  "chapterId": "matematik-t3-bab09",
+  "form": 3,
+  "subject": "Matematik",
+  "subjectCode": "1449",
+  "bab": 9,
+  "title": "Garis Lurus",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 3",
+  "pages": "Subtopik 9.1",
+  "spRange": "SP 9.1.1 – 9.1.4",
+  "summary": "Kuasai persamaan garis lurus y = mx + c, penukaran bentuk persamaan, syarat garis selari serta penentuan titik persilangan dua garis lurus.",
+  "practiceUrl": "../flashcard/",
+  "lessons": [
+    {
+      "id": "m3-9-1",
+      "code": "9.1A",
+      "title": "Persamaan Garis Lurus y = mx + c, Kecerunan & Pintasan",
+      "shortTitle": "y = mx + c & Kecerunan",
+      "pages": "Subtopik 9.1",
+      "sp": "SP 9.1.1 – 9.1.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengapa Semua Garis Lurus Boleh Ditulis Sebagai y = mx + c?",
+          "hook": "Daripada graf tambang teksi bermeter hingga kadar pengecasan kereta elektrik, sebarang hubungan kadar tetap membentuk satu garis lurus pada satah Cartes. Mari kuasai maksud kecerunan m, pintasan-y c, serta cara menukar antara tiga bentuk persamaan garis lurus.",
+          "objectives": [
+            "Menghubungkan persamaan y = mx + c dengan kecerunan m dan pintasan-y c pada graf garis lurus.",
+            "Menukar persamaan garis lurus antara bentuk ax + by = c, x/a + y/b = 1 dan y = mx + c.",
+            "Menentukan persamaan garis lurus daripada dua titik atau daripada kecerunan dan satu titik."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Tiga, Bab Sembilan iaitu Garis Lurus. Dalam pelajaran sembilan perpuluhan satu ei hari ini, kita mengkaji persamaan garis lurus wai sama dengan em eks tambah si, belajar menentukan kecerunan dan pintasan paksi, serta menukar persamaan ke pelbagai bentuk piawai."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Kecerunan, Pintasan & Tiga Bentuk Persamaan Garis Lurus",
+          "diagramType": "m3-garis-kecerunan",
+          "diagramCaption": "Rajah 9.1A: Garis lurus y = mx + c memotong paksi-y pada c dan paksi-x pada a dengan kecerunan m = -(pintasan-y)/(pintasan-x).",
+          "formulaBox": "y = mx + c   |   m = (y2 - y1)/(x2 - x1) = -(pintasan-y)/(pintasan-x)   |   x/a + y/b = 1",
+          "diagramSpoken": "Perhatikan graf pada kad dua. Garis lurus biru memotong paksi menegak wai pada titik merah berkoordinat sifar koma si iaitu pintasan wai, dan memotong paksi mengufuk eks pada titik hijau berkoordinat ei koma sifar iaitu pintasan eks. Di sebelah kanan tertera rumus kecerunan em daripada dua titik dan daripada kedua dua pintasan paksi serta rumus bentuk pintasan.",
+          "conceptsSpoken": "Kad tiga menyusun empat teras persamaan garis lurus. Pertama, dalam bentuk wai sama dengan em eks tambah si, pekali em ialah kecerunan dan si ialah pintasan wai. Kedua, bentuk piawai ditukar dengan menjadikan wai perkara rumus. Ketiga, dalam bentuk pintasan, penyebut eks dan wai ialah pintasan masing masing. Keempat, garis mengufuk berkecerunan sifar manakala garis mencancang tidak tertakrif.",
+          "concepts": [
+            {
+              "term": "Bentuk Kecerunan-Pintasan (y = mx + c)",
+              "desc": "m ialah kecerunan garis lurus dan c ialah pintasan-y (nilai y apabila x = 0). Garis menaik ke kanan jika m > 0 dan menurun jika m < 0."
+            },
+            {
+              "term": "Menukar Bentuk ax + by = c & x/a + y/b = 1",
+              "desc": "Jadikan y sebagai perkara rumus untuk memperoleh y = mx + c, atau bahagikan dengan pemalar supaya sebelah kanan bernilai 1 untuk bentuk pintasan."
+            },
+            {
+              "term": "Rumus Kecerunan m",
+              "desc": "m = (y₂ - y₁) / (x₂ - x₁) apabila diberi dua titik, atau m = -(pintasan-y) / (pintasan-x) apabila diberi pintasan paksi."
+            },
+            {
+              "term": "Garis Mengufuk & Garis Mencancang",
+              "desc": "Garis mengufuk (selari paksi-x) berbentuk y = k dengan kecerunan m = 0; garis mencancang (selari paksi-y) berbentuk x = h dengan kecerunan tidak tertakrif."
+            }
+          ],
+          "spokenText": "Fahami perkaitan antara ketiga tiga bentuk persamaan pada zon dua. Jangan lupa tanda negatif di hadapan nisbah pintasan wai per pintasan eks apabila mengira kecerunan daripada pintasan paksi."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Menukar Bentuk Persamaan & Membina Persamaan Garis",
+          "examples": [
+            {
+              "title": "Contoh 1: Menukar 3x + 2y = 12 Kepada y = mx + c dan Bentuk Pintasan",
+              "problem": "Diberi persamaan garis lurus 3x + 2y = 12. Tukarkan kepada bentuk (a) y = mx + c dan (b) x/a + y/b = 1, kemudian nyatakan kecerunan, pintasan-y dan pintasan-x.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tukar ke bentuk y = mx + c",
+                  "math": "2y = -3x + 12  ->  y = -(3/2)x + 6",
+                  "note": "Bahagikan setiap sebutan dengan 2; maka m = -3/2 dan pintasan-y = 6."
+                },
+                {
+                  "label": "Langkah 2 — Tukar ke bentuk x/a + y/b = 1",
+                  "math": "3x/12 + 2y/12 = 12/12  ->  x/4 + y/6 = 1",
+                  "note": "Bahagikan semua sebutan dengan 12 supaya sebelah kanan menjadi 1."
+                },
+                {
+                  "label": "Langkah 3 — Semak pintasan-x dan kecerunan",
+                  "math": "pintasan-x = 4, pintasan-y = 6  |  Semak m = -(6/4) = -3/2",
+                  "note": "Kedua-dua cara memberi kecerunan yang sama iaitu -3/2."
+                }
+              ],
+              "answer": "(a) y = -(3/2)x + 6; (b) x/4 + y/6 = 1; m = -3/2, pintasan-y = 6, pintasan-x = 4.",
+              "spokenText": "Pada kad empat, kita tukarkan persamaan tiga eks tambah dua wai sama dengan dua belas. Dengan membahagikan setiap sebutan dengan dua selepas memindahkan tiga eks, kita memperoleh wai sama dengan negatif tiga per dua eks tambah enam. Seterusnya, membahagikan persamaan asal dengan dua belas memberi bentuk pintasan eks per empat tambah wai per enam sama dengan satu."
+            },
+            {
+              "title": "Contoh 2: Persamaan Garis Melalui Titik (-2, 5) dan (4, -7)",
+              "problem": "Cari persamaan garis lurus yang melalui titik (-2, 5) dan (4, -7) dalam bentuk y = mx + c.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung kecerunan m",
+                  "math": "m = (-7 - 5) / (4 - (-2)) = -12 / 6 = -2",
+                  "note": "Pastikan tertib penolakan koordinat konsisten pada pengangka dan penyebut."
+                },
+                {
+                  "label": "Langkah 2 — Gantikan satu titik untuk mencari c",
+                  "math": "Ganti (4, -7) ke y = -2x + c: -7 = -2(4) + c  ->  -7 = -8 + c  ->  c = 1",
+                  "note": "Semak dengan (-2, 5): -2(-2) + 1 = 4 + 1 = 5 (tepat!)."
+                }
+              ],
+              "answer": "Persamaan garis lurus ialah y = -2x + 1.",
+              "spokenText": "Kad lima membimbing cara mencari persamaan garis lurus daripada dua titik iaitu negatif dua koma lima dan empat koma negatif tujuh. Tolakkan koordinat wai dibahagi perbezaan koordinat eks memberi kecerunan em sama dengan negatif dua. Apabila titik empat koma negatif tujuh digantikan ke dalam persamaan, nilai si ialah satu, menghasilkan wai sama dengan negatif dua eks tambah satu."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh di zon tiga. Kemahiran menukar bentuk persamaan dan mengira kecerunan tanpa kesilapan tanda negatif adalah asas penting untuk pelajaran garis selari dan persilangan nanti."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 9.1A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Apakah kecerunan dan pintasan-y bagi garis lurus yang mempunyai persamaan 4x - 2y = 10?",
+              "options": [
+                "m = 2, pintasan-y = -5",
+                "m = -2, pintasan-y = 5",
+                "m = 4, pintasan-y = 10",
+                "m = 2, pintasan-y = 5"
+              ],
+              "answer": 0,
+              "explanation": "Susun semula 4x - 2y = 10 kepada 2y = 4x - 10, kemudian bahagi 2: y = 2x - 5. Maka kecerunan m = 2 dan pintasan-y = -5.",
+              "spokenText": "Soalan pertama pada kad enam menguji kemahiran menyusun semula persamaan empat eks tolak dua wai sama dengan sepuluh. Berhati hati dengan tanda negatif di hadapan dua wai sebelum membahagikan kedua dua belah persamaan untuk mengenal pasti kecerunan em dan pintasan wai."
+            },
+            {
+              "q": "Sebuah garis lurus melalui titik (0, 8) dan (4, 0). Apakah persamaan garis lurus itu dalam bentuk pintasan?",
+              "options": [
+                "x/8 + y/4 = 1",
+                "x/4 + y/8 = -1",
+                "x/4 + y/8 = 1",
+                "x/2 + y/4 = 1"
+              ],
+              "answer": 2,
+              "explanation": "Titik (4, 0) memberi pintasan-x = 4 dan titik (0, 8) memberi pintasan-y = 8. Maka dalam bentuk pintasan x/a + y/b = 1, persamaannya ialah x/4 + y/8 = 1.",
+              "spokenText": "Pada kad tujuh, lihat koordinat sifar koma lapan dan empat koma sifar yang berada tepat di atas paksi wai dan paksi eks. Kenal pasti nilai pintasan eks dan pintasan wai masing masing untuk menulis persamaan dalam bentuk pintasan."
+            }
+          ],
+          "spokenText": "Sekarang jawab kedua dua soalan semakan dalam zon empat ini untuk memastikan kamu benar benar cekap menentukan nilai kecerunan, pintasan paksi dan menulis ketiga tiga bentuk persamaan garis lurus."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 9.1A & Jambatan Ke Garis Selari",
+          "takeaways": [
+            "Tukarkan ax + by = c kepada y = mx + c dengan menjadikan y perkara rumus sebelum membaca m dan c.",
+            "Dalam bentuk x/a + y/b = 1, a ialah pintasan-x, b ialah pintasan-y, dan m = -b/a.",
+            "Garis mengufuk y = k mempunyai kecerunan 0; garis mencancang x = h mempunyai kecerunan tidak tertakrif."
+          ],
+          "examReminder": "Jangan terus membaca pekali x sebagai kecerunan daripada bentuk ax + by = c; wajib bahagikan dengan pekali y dahulu!",
+          "nextLessonId": "m3-9-2",
+          "nextLessonLabel": "Sambung Kelas 9.1B: Garis Selari & Menentukan Titik Pada Garis",
+          "spokenText": "Bagus! Kamu sudah menguasai asas persamaan garis lurus dalam sembilan perpuluhan satu ei. Dalam kelas sembilan perpuluhan satu bi selepas ini, kita akan belajar sifat dua garis selari serta cara menyemak sama ada sesuatu titik terletak di atas garis lurus."
+        }
+      }
+    },
+    {
+      "id": "m3-9-2",
+      "code": "9.1B",
+      "title": "Garis Lurus Selari & Menentukan Titik Pada Garis",
+      "shortTitle": "Garis Selari & Titik Pada Garis",
+      "pages": "Subtopik 9.1",
+      "sp": "SP 9.1.2 – 9.1.3",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengapa Dua Garis Selari Mempunyai Kecerunan yang Sama?",
+          "hook": "Dua lorong lurus di lebuh raya PLUS atau dua baris tempat letak kereta yang selari mempunyai kecondongan yang sama tepat dan tidak akan pernah bersilang. Bagaimanakah kita membuktikan dua garis adalah selari serta menyemak sama ada suatu titik koordinat berada tepat di atas jalan itu?",
+          "objectives": [
+            "Mengenal pasti bahawa dua garis lurus yang selari mempunyai kecerunan yang sama (m₁ = m₂).",
+            "Mencari persamaan garis lurus yang selari dengan satu garis diberi dan melalui suatu titik.",
+            "Menentukan sama ada suatu titik terletak pada suatu garis lurus atau mencari koordinat anu."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas sembilan perpuluhan satu bi Matematik Tingkatan Tiga. Hari ini kita belajar syarat dua garis lurus yang selari iaitu berkecerunan sama, mencari persamaan garis selari yang baharu, serta menguji sama ada sesuatu titik koordinat terletak tepat pada suatu garis lurus."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Syarat Garis Selari (m₁ = m₂) & Ujian Titik Pada Garis",
+          "diagramType": "m3-garis-selari",
+          "diagramCaption": "Rajah 9.1B: Dua garis selari mempunyai kecerunan sama (m₁ = m₂), dan titik (h, k) terletak pada garis jika penggantiannya memuaskan persamaan.",
+          "formulaBox": "Selari <=> m₁ = m₂   |   Titik (h, k) pada garis <=> Nilai kiri = Nilai kanan selepas diganti",
+          "diagramSpoken": "Lihat rajah pada kad dua. Dua garis lurus berwarna biru dan hijau condong pada sudut yang sama kerana kecerunan em satu sama dengan em dua. Untuk membina persamaan garis hijau apabila melalui titik merah berkoordinat ec koma kei, kita salin kecerunan garis biru lalu gantikan ec dan kei untuk mencari pintasan wai yang baharu.",
+          "conceptsSpoken": "Kad tiga merumuskan empat prinsip pelajaran ini. Pertama, dua garis lurus adalah selari jika kecerunannya sama. Kedua, garis selari baharu berkongsi kecerunan sama tetapi pintasan wai berbeza. Ketiga, untuk menguji titik pada garis, gantikan koordinat dan semak kesamaan kiri dan kanan. Keempat, dua garis mencancang atau dua garis mengufuk juga selari sesama sendiri.",
+          "concepts": [
+            {
+              "term": "Syarat Garis Selari (m₁ = m₂)",
+              "desc": "Dua garis lurus tidak mencancang adalah selari jika dan hanya jika kedua-duanya mempunyai nilai kecerunan yang sama tepat."
+            },
+            {
+              "term": "Membina Persamaan Garis Selari",
+              "desc": "1. Tukar persamaan diberi ke bentuk y = mx + c untuk dapatkan m; 2. Guna m sama bersama koordinat titik (h, k) untuk mencari c baharu."
+            },
+            {
+              "term": "Menentukan Titik Pada Garis Lurus",
+              "desc": "Gantikan x = h dan y = k ke dalam persamaan. Jika nilai sebelah kiri (LHS) = nilai sebelah kanan (RHS), titik itu terletak pada garis."
+            },
+            {
+              "term": "Mencari Nilai Anu Pada Garis",
+              "desc": "Jika soalan menyatakan titik (k, 7) terletak pada garis, nilai kiri dan kanan pasti sama, maka selesaikan persamaan linear untuk mencari k."
+            }
+          ],
+          "spokenText": "Fahami kedua dua prosedur pada zon dua ini dengan teliti. Pastikan persamaan garis rujukan sentiasa ditukar kepada bentuk kecerunan pintasan dahulu sebelum kamu membandingkan nilai kecerunannya atau menggantikan koordinat titik."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Membina Garis Selari & Menguji Kedudukan Titik",
+          "examples": [
+            {
+              "title": "Contoh 1: Persamaan Garis Lurus Selari Melalui Titik (3, 4)",
+              "problem": "Garis lurus PQ adalah selari dengan garis lurus 2x - y = 5 dan melalui titik (3, 4). Cari persamaan garis lurus PQ dalam bentuk y = mx + c.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari kecerunan garis 2x - y = 5",
+                  "math": "y = 2x - 5  ->  m₁ = 2  ->  Oleh sebab selari, m₂ = 2",
+                  "note": "Tukarkan kepada y = mx + c supaya kecerunan dapat dibaca terus."
+                },
+                {
+                  "label": "Langkah 2 — Gantikan m = 2 dan titik (3, 4)",
+                  "math": "4 = 2(3) + c  ->  4 = 6 + c  ->  c = -2",
+                  "note": "Semak: 2(3) - 2 = 4 (betul!)."
+                }
+              ],
+              "answer": "Persamaan garis lurus PQ ialah y = 2x - 2.",
+              "spokenText": "Pada kad empat, kita cari persamaan garis pi kiu yang selari dengan dua eks tolak wai sama dengan lima dan melalui titik tiga koma empat. Susun semula persamaan itu menjadi wai sama dengan dua eks tolak lima untuk memperoleh kecerunan dua. Menggunakan kecerunan dua dan titik tiga koma empat, nilai si ialah negatif dua, lalu membentuk wai sama dengan dua eks tolak dua."
+            },
+            {
+              "title": "Contoh 2: Menentukan Sama Ada Titik Terletak Pada Garis Lurus",
+              "problem": "Tentukan sama ada titik A(4, 1) dan titik B(-2, -10) terletak pada garis lurus 3x - 2y = 10.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Uji titik A(4, 1)",
+                  "math": "LHS = 3(4) - 2(1) = 12 - 2 = 10 = RHS",
+                  "note": "Nilai kiri sama dengan nilai kanan (10), maka A(4, 1) terletak pada garis."
+                },
+                {
+                  "label": "Langkah 2 — Uji titik B(-2, -10)",
+                  "math": "LHS = 3(-2) - 2(-10) = -6 + 20 = 14 ≠ 10",
+                  "note": "Oleh sebab 14 ≠ 10, titik B(-2, -10) tidak terletak pada garis."
+                }
+              ],
+              "answer": "Titik A(4, 1) terletak pada garis lurus; titik B(-2, -10) tidak terletak pada garis.",
+              "spokenText": "Kad lima menunjukkan cara menguji titik ei empat koma satu dan titik bi negatif dua koma negatif sepuluh pada garis tiga eks tolak dua wai sama dengan sepuluh. Penggantian titik ei memberi hasil sepuluh, sama dengan sebelah kanan, bermakna ei berada di atas garis. Sebaliknya titik bi memberi empat belas, maka bi tidak terletak pada garis itu."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh kerja di zon tiga. Untuk ujian titik pada garis, buat penggantian secara berasingan di sebelah kiri dan sebelah kanan supaya kamu tidak membuat kesilapan tanda aritmetik."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 9.1B Dalam Kelas",
+          "checks": [
+            {
+              "q": "Antara persamaan berikut, yang manakah mewakili garis lurus yang selari dengan 3y = 6x + 9?",
+              "options": [
+                "y = 6x + 3",
+                "y - 2x = 7",
+                "y = -2x + 3",
+                "2y = x + 6"
+              ],
+              "answer": 1,
+              "explanation": "Daripada 3y = 6x + 9, bahagikan dengan 3 mendapat y = 2x + 3 (m = 2). Persamaan y - 2x = 7 juga bersamaan y = 2x + 7 yang mempunyai m = 2.",
+              "spokenText": "Soalan pertama pada kad enam menguji kecekapan mengecam garis selari. Tukarkan persamaan rujukan tiga wai sama dengan enam eks tambah sembilan kepada bentuk kecerunan pintasan dahulu untuk mendapatkan nilai em, kemudian cari pilihan jawapan yang mempunyai kecerunan yang sama."
+            },
+            {
+              "q": "Titik (k, 7) terletak pada garis lurus 2x + y = 13. Apakah nilai k?",
+              "options": [
+                "10",
+                "6",
+                "-3",
+                "3"
+              ],
+              "answer": 3,
+              "explanation": "Oleh sebab (k, 7) terletak pada garis, gantikan x = k dan y = 7: 2k + 7 = 13 -> 2k = 6 -> k = 3.",
+              "spokenText": "Pada kad tujuh, koordinat kei koma tujuh disahkan berada di atas garis lurus dua eks tambah wai sama dengan tiga belas. Gantikan eks dengan kei dan wai dengan tujuh untuk menyelesaikan nilai kei."
+            }
+          ],
+          "spokenText": "Sekarang lengkapkan kedua dua soalan semakan dalam zon empat ini untuk menguji kemahiran kamu mengenal pasti garis selari dan mencari nilai anu bagi titik pada garis sebelum meneruskan ke pelajaran terakhir Bab Sembilan."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 9.1B & Jambatan Ke Titik Persilangan",
+          "takeaways": [
+            "Dua garis lurus selari sentiasa mempunyai kecerunan sama (m₁ = m₂).",
+            "Guna kecerunan sama dan ganti titik baharu untuk mencari pintasan-y c bagi garis selari baharu.",
+            "Suatu titik (h, k) berada pada garis lurus jika dan hanya jika LHS = RHS selepas diganti."
+          ],
+          "examReminder": "Dua garis yang sama kecerunan DAN sama pintasan-y sebenarnya ialah garis yang bertindih (sama), bukan dua garis selari berasingan.",
+          "nextLessonId": "m3-9-3",
+          "nextLessonLabel": "Sambung Kelas 9.1C: Titik Persilangan Dua Garis Lurus & Aplikasi",
+          "spokenText": "Syabas! Kamu telah menguasai garis selari dan ujian titik pada garis dalam sembilan perpuluhan satu bi. Dalam kelas terakhir sembilan perpuluhan satu si selepas ini, kita akan mencari titik persilangan dua garis yang tidak selari serta menyelesaikan masalah aplikasi dunia sebenar."
+        }
+      }
+    },
+    {
+      "id": "m3-9-3",
+      "code": "9.1C",
+      "title": "Titik Persilangan Dua Garis Lurus & Aplikasi",
+      "shortTitle": "Titik Persilangan & Aplikasi",
+      "pages": "Subtopik 9.1",
+      "sp": "SP 9.1.4",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bilakah Dua Pelan Data Telco Berharga Sama?",
+          "hook": "Bayangkan Pelan A mengenakan caj bulanan RM10 ditambah RM2 bagi setiap GB data, manakala Pelan B tiada caj bulanan tetapi mengenakan RM4 bagi setiap GB. Bilakah kedua-dua pelan memberi jumlah bil yang sama? Jawapannya terletak pada titik persilangan dua garis lurus tersebut!",
+          "objectives": [
+            "Menentukan titik persilangan bagi dua garis lurus menggunakan kaedah graf, penggantian dan penghapusan.",
+            "Menyemak penyelesaian titik persilangan melalui penggantian semula ke kedua-dua persamaan.",
+            "Menyelesaikan masalah aplikasi harian yang melibatkan garis lurus dan titik persilangan."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Matematik Tingkatan Tiga, iaitu sembilan perpuluhan satu si mengenai titik persilangan dua garis lurus. Hari ini kita belajar tiga kaedah menentukan koordinat persilangan iaitu kaedah graf, penggantian dan penghapusan, serta aplikasinya dalam membandingkan pelan kos kehidupan sebenar."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Tiga Kaedah Mencari Titik Persilangan Dua Garis",
+          "diagramType": "m3-garis-persilangan",
+          "diagramCaption": "Rajah 9.1C: Titik persilangan P(x, y) memuaskan kedua-dua persamaan garis lurus secara serentak dan boleh dicari melalui graf, penggantian atau penghapusan.",
+          "formulaBox": "m₁ ≠ m₂ => Ada 1 titik persilangan   |   Kaedah: Graf, Penggantian, atau Penghapusan",
+          "diagramSpoken": "Perhatikan rajah pada kad dua. Dua garis biru dan hijau yang berbeza kecerunannya bersilang tepat pada titik merah pi berkoordinat eks koma wai. Di sebelah kanan tersenarai tiga kaedah utama: kaedah graf untuk membaca koordinat terus pada satah Cartes, kaedah penggantian yang menyamakan nilai wai, dan kaedah penghapusan untuk menghapuskan satu pemboleh ubah.",
+          "conceptsSpoken": "Kad tiga merumuskan empat prinsip persilangan dua garis lurus. Pertama, dua garis dengan kecerunan berbeza pasti bersilang pada tepat satu titik. Kedua, kaedah penggantian pantas apabila wai sudah menjadi perkara rumus. Ketiga, kaedah penghapusan sesuai untuk bentuk piawai. Keempat, dalam masalah kos dan hasil, titik persilangan ialah titik pulang modal.",
+          "concepts": [
+            {
+              "term": "Syarat Bersilang (m₁ ≠ m₂)",
+              "desc": "Sebarang dua garis lurus dengan kecerunan berbeza akan bersilang pada tepat satu titik unik P(x, y)."
+            },
+            {
+              "term": "Kaedah Graf & Kaedah Penggantian",
+              "desc": "Pada graf, baca koordinat tempat dua garis bertemu. Secara algebra, gantikan y = m₁x + c₁ ke dalam persamaan kedua untuk mencari x dan y."
+            },
+            {
+              "term": "Kaedah Penghapusan",
+              "desc": "Samakan pekali bagi x atau y, kemudian tambah atau tolak kedua-dua persamaan serentak bagi menghapuskan satu pemboleh ubah."
+            },
+            {
+              "term": "Aplikasi Dunia Sebenar",
+              "desc": "Titik persilangan mewakili saat nilai dua pelan tambang, kos atau hasil jualan menjadi sama sebelum salah satu lebih menjimatkan."
+            }
+          ],
+          "spokenText": "Pilih kaedah yang paling ringkas mengikut bentuk persamaan dalam soalan pada zon dua. Sentiasa tulis jawapan titik persilangan dalam format pasangan koordinat bertertib berserta tanda kurung."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Menghitung Titik Persilangan & Aplikasi Pelan Data",
+          "examples": [
+            {
+              "title": "Contoh 1: Titik Persilangan Menggunakan Kaedah Penggantian",
+              "problem": "Cari koordinat titik persilangan bagi garis lurus y = 2x - 1 dan x + y = 8.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Gantikan y = 2x - 1 ke dalam persamaan kedua",
+                  "math": "x + (2x - 1) = 8  ->  3x - 1 = 8  ->  3x = 9  ->  x = 3",
+                  "note": "Kaedah penggantian cepat kerana y sudah menjadi perkara rumus."
+                },
+                {
+                  "label": "Langkah 2 — Cari nilai y dan semak",
+                  "math": "y = 2(3) - 1 = 5  |  Semak persamaan 2: 3 + 5 = 8 (tepat!)",
+                  "note": "Kedua-dua persamaan dipuaskan oleh (3, 5)."
+                }
+              ],
+              "answer": "Titik persilangan ialah (3, 5).",
+              "spokenText": "Pada kad empat, kita cari titik persilangan bagi garis wai sama dengan dua eks tolak satu dan eks tambah wai sama dengan lapan. Dengan menggantikan wai ke persamaan kedua, kita memperoleh tiga eks sama dengan sembilan, memberi nilai eks sama dengan tiga. Apabila diganti semula, nilai wai ialah lima, maka titik persilangannya ialah tiga koma lima."
+            },
+            {
+              "title": "Contoh 2: Membandingkan Pelan Data Mudah Alih (Aplikasi)",
+              "problem": "Pelan A mengenakan caj tetap RM10 ditambah RM2 bagi setiap GB data (y = 2x + 10), manakala Pelan B mengenakan RM4 bagi setiap GB tanpa caj tetap (y = 4x). Cari bilangan GB x apabila kos kedua-dua pelan sama dan nyatakan titik persilangannya.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Samakan kedua-dua persamaan kos",
+                  "math": "4x = 2x + 10  ->  4x - 2x = 10  ->  2x = 10  ->  x = 5 GB",
+                  "note": "Pada penggunaan 5 GB, kedua-dua pelan memberi jumlah bil yang sama."
+                },
+                {
+                  "label": "Langkah 2 — Hitung jumlah kos y dan tafsirkan",
+                  "math": "y = 4(5) = RM20  |  Semak Pelan A: 2(5) + 10 = RM20",
+                  "note": "Jika guna kurang daripada 5 GB, Pelan B lebih murah; jika lebih daripada 5 GB, Pelan A lebih jimat."
+                }
+              ],
+              "answer": "Bilangan data = 5 GB dengan kos RM20; titik persilangan ialah (5, 20).",
+              "spokenText": "Kad lima menyelesaikan masalah perbandingan dua pelan data telefon bimbit. Menyamakan empat eks dengan dua eks tambah sepuluh memberi eks sama dengan lima gi bi dan kos wai sama dengan dua puluh ringgit. Titik persilangan lima koma dua puluh bermaksud pada lima gi bi kedua dua pelan berharga sama, dan melebihi lima gi bi pelan ei menjadi lebih murah."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh pada zon tiga ini dengan cermat. Langkah semakan akhir dengan memasukkan semula koordinat ke dalam kedua dua persamaan akan menjamin jawapan kamu bebas daripada sebarang kesilapan tanda algebra."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 9.1C & KBAT",
+          "checks": [
+            {
+              "q": "Apakah koordinat titik persilangan bagi dua garis lurus 2x + y = 11 dan x - y = 1?",
+              "options": [
+                "(3, 5)",
+                "(4, 3)",
+                "(5, 1)",
+                "(3, 2)"
+              ],
+              "answer": 1,
+              "explanation": "Dengan kaedah penghapusan, tambahkan kedua-dua persamaan: (2x + y) + (x - y) = 11 + 1 -> 3x = 12 -> x = 4. Ganti ke x - y = 1: 4 - y = 1 -> y = 3. Titik persilangan ialah (4, 3).",
+              "spokenText": "Soalan pertama pada kad enam memberi dua persamaan dalam bentuk piawai iaitu dua eks tambah wai sama dengan sebelas dan eks tolak wai sama dengan satu. Gunakan kaedah penghapusan dengan menambah kedua dua persamaan itu untuk menghapuskan wai secara pantas."
+            },
+            {
+              "q": "Kos penghantaran menggunakan van ialah y = 3x + 20 manakala menggunakan motosikal ialah y = 5x bagi x bungkusan. Pada bilangan bungkusan berapakah kos kedua-duanya sama?",
+              "options": [
+                "10 bungkusan (RM50)",
+                "5 bungkusan (RM25)",
+                "20 bungkusan (RM100)",
+                "4 bungkusan (RM20)"
+              ],
+              "answer": 0,
+              "explanation": "Samakan 5x = 3x + 20 -> 2x = 20 -> x = 10 bungkusan, dan kos y = 5(10) = RM50.",
+              "spokenText": "Soalan terakhir pada kad tujuh menguji aplikasi kos penghantaran bungkusan. Samakan persamaan kos van tiga eks tambah dua puluh dengan kos motosikal lima eks untuk menentukan bilangan bungkusan dan jumlah kos apabila kedua duanya berharga sama."
+            }
+          ],
+          "spokenText": "Sekarang selesaikan kedua dua soalan penutup dalam zon empat ini menggunakan kaedah penghapusan dan penyamaan fungsi kos untuk membuktikan kamu benar benar menguasai tajuk Garis Lurus!"
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 9! Sedia Untuk Latihan Topikal",
+          "takeaways": [
+            "Dua garis lurus yang berbeza kecerunannya (m₁ ≠ m₂) bersilang pada tepat satu titik P(x, y).",
+            "Gunakan kaedah graf, penggantian atau penghapusan, lalu semak jawapan dalam kedua-dua persamaan.",
+            "Tahniah, anda telah menamatkan Bab 9 Garis Lurus (9.1A, 9.1B & 9.1C)!"
+          ],
+          "examReminder": "Dalam soalan kertas peperiksaan, sentiasa tulis koordinat titik persilangan dalam kurungan (x, y) dan bukan sekadar membiarkan jawapan sebagai x = ... dan y = ... secara berasingan.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Tamat Bab 9 — Teruskan Latihan Flashcard!",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan Bab Sembilan Garis Lurus dan melengkapkan ketiga tiga bab akhir Tingkatan Tiga. Teruskan mengulang kaji menggunakan kad imbas supaya segala rumus kecerunan, garis selari dan titik persilangan kekal segar dalam ingatan."
+        }
+      }
+    }
+  ]
+}

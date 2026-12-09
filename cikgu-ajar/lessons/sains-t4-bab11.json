@@ -1,0 +1,836 @@
+{
+  "chapterId": "sains-t4-bab11",
+  "form": 4,
+  "subject": "Sains",
+  "subjectCode": "55",
+  "bab": 11,
+  "title": "Daya dan Gerakan",
+  "pages": "m.s. 226–263",
+  "spRange": "SP 11.1.1 – 11.4.3",
+  "summary": "Kuasai konsep gerakan linear (jarak, sesaran, laju, halaju dan pecutan), tafsiran pita detik 50 Hz serta graf s-t dan v-t, pecutan graviti g = 10 m s^-2 dan jatuh bebas dalam vakum, jisim dan inersia melalui Neraca Inersia serta Hukum Gerakan Newton Pertama mengikut buku teks KSSM Sains Tingkatan 4.",
+  "practiceUrl": "../kssm/tingkatan-4/sains/bab-11/",
+  "lessons": [
+    {
+      "id": "sn4-11-1",
+      "code": "11.1–11.2",
+      "title": "Gerakan Linear (Jarak, Sesaran, Laju, Halaju, Pecutan), Pita Detik 50 Hz & Graf s-t/v-t",
+      "shortTitle": "Gerakan Linear, Pita Detik & Graf",
+      "pages": "m.s. 226–247",
+      "sp": "SP 11.1.1 – 11.2.1",
+      "durationMin": 7,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bagaimanakah Kita Mengukur Pergerakan Tren Laju ETS dan Troli Makmal?",
+          "diagramType": "s4-b11-jarak-sesaran",
+          "diagramCaption": "Rajah 11.1: Perbezaan jarak dengan sesaran serta pengiraan sela masa carta pita detik 50 Hz.",
+          "hook": "Tren elektrik ETS meluncur di landasan lurus pada kelajuan 160 km j^-1, manakala di makmal sains kita menganalisis gerakan linear menggunakan jangka masa detik 50 Hz dan graf gerakan!",
+          "objectives": [
+            "Membezakan jarak dengan sesaran serta laju dengan halaju dan pecutan dalam gerakan linear.",
+            "Mengira halaju dan pecutan daripada jalur carta pita detik berfrekuensi 50 Hz.",
+            "Mentafsir kecerunan graf sesaran-masa (s-t) dan kecerunan serta luas di bawah graf halaju-masa (v-t)."
+          ],
+          "spokenText": "Selamat datang ke bab sebelas Sains tingkatan empat, Daya dan Gerakan. Apabila sebuah tren elektrik bergerak di atas landasan yang lurus, pergerakan itu dikenali sebagai gerakan linear. Dalam pelajaran pertama ini, kita akan membezakan jarak dengan sesaran, mengira laju, halaju dan pecutan, membaca carta pita detik lima puluh hertz serta mentafsir graf gerakan linear.",
+          "image": {
+            "src": "images/sains/sn4-11-1-c1.webp",
+            "alt": "Bagaimanakah Kita Mengukur Pergerakan Tren Laju ETS dan Troli Makmal?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn4-11-1.mp4",
+            "poster": "images/sains/sn4-11-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Skalar vs Vektor Gerakan",
+          "title": "Jarak, Sesaran, Laju, Halaju dan Tanda Arah Gerakan",
+          "facts": [
+            {
+              "lead": "Jarak vs Sesaran (Unit S.I. meter, m):",
+              "text": "Jarak ialah jumlah panjang keseluruhan lintasan tanpa mengira arah (diukur dengan roda pengukur jarak), manakala sesaran ialah jarak lintasan terpendek menyambungkan titik mula dan titik akhir pada satu arah tertentu."
+            },
+            {
+              "lead": "Laju & Laju Purata:",
+              "text": "Laju = Jarak / Masa dan Laju Purata = Jumlah Jarak / Jumlah Masa dalam unit meter per saat (m s^-1)."
+            },
+            {
+              "lead": "Halaju, Tanda Arah & Pecutan:",
+              "text": "Halaju = Sesaran / Masa (tanda positif atau negatif mewakili arah bertentangan); Pecutan a = (v - u) / t (m s^-2), manakala nyahpecutan berlaku apabila halaju semakin berkurang."
+            }
+          ],
+          "analogy": "Jika anda berjalan mengelilingi padang lalu kembali ke tempat asal, jaraknya ratusan meter tetapi sesaran anda ialah sifar!",
+          "spokenText": "Dalam gerakan linear, jarak ialah panjang keseluruhan laluan tanpa mengira arah, manakala sesaran ialah laluan lurus terpendek ke satu arah tertentu. Laju ialah kadar perubahan jarak, sementara halaju ialah kadar perubahan sesaran dengan tanda positif atau negatif menunjukkan arah bertentangan. Pecutan pula mengukur kadar perubahan halaju dalam unit meter per saat kuasa dua."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Analisis Pita Detik 50 Hz",
+          "title": "Mengubah Titik Pita Detik Menjadi Nilai Halaju dan Pecutan",
+          "chain": [
+            {
+              "step": "Sela Satu Detik",
+              "text": "Jangka masa detik 12 V a.u. bergetar 50 Hz (50 getaran sesaat), maka 1 detik = 1/50 = 0.02 s dan 1 jalur 10 detik = 0.2 s."
+            },
+            {
+              "step": "Pola Jarak Titik (Jadual 11.1)",
+              "text": "Jarak titik seragam = halaju malar; jarak titik bertambah seragam = pecutan seragam; jarak berkurang seragam = nyahpecutan seragam."
+            },
+            {
+              "step": "Perangkap Selang Masa",
+              "text": "Untuk carta 5 jalur (jalur 1 hingga jalur 5), selang masa t = (5 - 1) x 0.2 s = 0.8 s (bukan 1.0 s) sebelum mengira a = (v - u) / t."
+            }
+          ],
+          "mnemonic": "Ingat perangkap pita detik SPM: Selang masa dari jalur 1 ke jalur N ialah (N - 1) x 0.2 s!",
+          "spokenText": "Di makmal sekolah, jangka masa detik bergetar pada frekuensi lima puluh hertz iaitu lima puluh titik sesaat. Ini bermakna satu detik mengambil masa sifar perpuluhan sifar dua saat, manakala satu jalur sepuluh detik ialah sifar perpuluhan dua saat. Apabila mengira pecutan daripada carta lima jalur, sentiasa guna selang masa sifar perpuluhan lapan saat dan bukan satu saat."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 4 · Contoh Pengiraan Buku Teks",
+          "title": "Menyelesaikan Contoh Syafiq, Kereta Patah Balik & Pita 5 Jalur",
+          "facts": [
+            {
+              "lead": "Contoh Syafiq (100 m utara + 150 m timur + 100 m selatan):",
+              "text": "Jarak = 100 + 150 + 100 = 350 m; gerakan ke utara dan selatan saling membatalkan maka sesaran = 150 m ke arah timur."
+            },
+            {
+              "lead": "Kereta Patah Balik (800 m dalam 65 s, patah balik 350 m dalam 30 s):",
+              "text": "Sesaran bersih = 800 - 350 = 450 m; jumlah masa = 65 + 30 = 95 s; maka halaju purata = 450 / 95 = 4.74 m s^-1."
+            },
+            {
+              "lead": "Carta Pita 5 Jalur (Jalur 1 = 2.0 cm, Jalur 5 = 10.0 cm):",
+              "text": "u = 2.0 / 0.2 = 10 cm s^-1; v = 10.0 / 0.2 = 50 cm s^-1; maka a = (50 - 10) / 0.8 = 50 cm s^-2."
+            }
+          ],
+          "spokenText": "Mari lihat contoh pengiraan penting daripada buku teks. Jika seorang pelari bergerak seratus meter ke utara, seratus lima puluh meter ke timur dan seratus meter ke selatan, jumlah jaraknya ialah tiga ratus lima puluh meter tetapi sesarannya hanya seratus lima puluh meter ke timur. Bagi kereta yang berpatah balik pula, sesaran bersih diperoleh dengan menolak jarak patah balik sebelum dibahagi dengan jumlah masa.",
+          "image": {
+            "src": "images/sains/sn4-11-1-c4.webp",
+            "alt": "Menyelesaikan Contoh Syafiq, Kereta Patah Balik & Pita 5 Jalur",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham Satu",
+          "title": "Mengira Halaju dan Pecutan daripada Carta Pita Detik",
+          "q": "Satu carta pita detik 50 Hz mempunyai 5 jalur berukuran 10 detik setiap satu. Jalur pertama panjangnya 2.0 cm dan jalur kelima panjangnya 10.0 cm. Berapakah halaju awal u, halaju akhir v dan pecutan troli tersebut?",
+          "options": [
+            "u = 10 cm s^-1, v = 50 cm s^-1, a = 40 cm s^-2",
+            "u = 10 cm s^-1, v = 50 cm s^-1, a = 50 cm s^-2",
+            "u = 20 cm s^-1, v = 100 cm s^-1, a = 100 cm s^-2",
+            "u = 2 cm s^-1, v = 10 cm s^-1, a = 10 cm s^-2"
+          ],
+          "answer": 1,
+          "explanation": "Masa satu jalur 10 detik = 0.2 s, maka u = 2.0 / 0.2 = 10 cm s^-1 dan v = 10.0 / 0.2 = 50 cm s^-1. Selang masa t = (5 - 1) x 0.2 = 0.8 s, jadi a = (50 - 10) / 0.8 = 50 cm s^-2.",
+          "spokenText": "Uji kemahiran pengiraan pita detik sekarang. Jika jalur pertama berukuran dua sentimeter dan jalur kelima sepuluh sentimeter bagi carta lima jalur sepuluh detik, berapakah pecutan troli tersebut?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Peraturan Graf Gerakan",
+          "title": "Tiga Hukum Emas Membaca Graf s-t dan Graf v-t",
+          "clauses": [
+            {
+              "clause": "1. Kecerunan Graf Sesaran-Masa (s-t):",
+              "text": "Kecerunan graf s-t = Halaju objek. Garis mendatar bermakna objek pegun/berehat (halaju sifar), manakala kecerunan negatif bermakna objek berpatah balik."
+            },
+            {
+              "clause": "2. Kecerunan Graf Halaju-Masa (v-t):",
+              "text": "Kecerunan graf v-t = Pecutan atau nyahpecutan. Garis mendatar pada v bukan sifar bermakna halaju malar dengan pecutan sifar."
+            },
+            {
+              "clause": "3. Luas Di Bawah Graf v-t:",
+              "text": "Luas segi tiga, segi empat tepat atau trapezium di bawah graf v-t mewakili jumlah sesaran atau jarak yang dilalui objek."
+            }
+          ],
+          "spokenText": "Membaca graf gerakan linear memerlukan ketelitian terhadap label paksi menegak. Pada graf sesaran melawan masa, kecerunan graf memberi nilai halaju, manakala garis mendatar menandakan objek berhenti rehat. Sebaliknya pada graf halaju melawan masa, kecerunan graf memberi nilai pecutan, garis mendatar bermaksud halaju malar, dan luas di bawah graf bersamaan jumlah sesaran.",
+          "image": {
+            "src": "images/sains/sn4-11-1-c6.webp",
+            "alt": "Tiga Hukum Emas Membaca Graf s-t dan Graf v-t",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Dua Jenis Graf",
+          "title": "Graf Sesaran-Masa (s-t) vs Graf Halaju-Masa (v-t)",
+          "diagramType": "s4-b11-graf-st-vt",
+          "diagramCaption": "Rajah 11.2: Perbandingan tafsiran kecerunan, garis mendatar dan luas di bawah graf bagi graf s-t dan v-t.",
+          "columns": [
+            "Graf Sesaran-Masa (s-t)",
+            "Graf Halaju-Masa (v-t)"
+          ],
+          "rows": [
+            {
+              "aspect": "Makna Kecerunan Graf",
+              "left": "Halaju objek: (s2 - s1) / (t2 - t1).",
+              "right": "Pecutan objek: (v - u) / t."
+            },
+            {
+              "aspect": "Garis Mendatar (Kecerunan = 0)",
+              "left": "Objek berhenti rehat / pegun (halaju = 0 m s^-1).",
+              "right": "Objek bergerak dengan halaju malar (pecutan = 0 m s^-2)."
+            },
+            {
+              "aspect": "Garis Menurun Lurus",
+              "left": "Objek berpatah balik ke arah titik mula (halaju negatif).",
+              "right": "Objek mengalami nyahpecutan seragam (halaju berkurang)."
+            },
+            {
+              "aspect": "Luas Di Bawah Graf",
+              "left": "Tiada maksud fizik dalam sukatan SPM.",
+              "right": "Jumlah sesaran atau jarak yang dilalui (m)."
+            }
+          ],
+          "mnemonic": "Perangkap graf SPM: Garis mendatar pada s-t = PEGUAN/PEGUN (v=0); Garis mendatar pada v-t = HALAJU MALAR (a=0)!",
+          "spokenText": "Pelajar sering terkeliru dengan maksud garis mendatar pada kedua dua graf. Pada graf sesaran melawan masa, garis mendatar bermakna sesaran tidak berubah iaitu objek berada dalam keadaan pegun. Namun pada graf halaju melawan masa, garis mendatar di atas paksi sifar bermakna objek masih terus bergerak pada halaju yang malar dengan nilai pecutan sifar."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Kiraan Luas Bawah Graf v-t",
+          "title": "Contoh Pengiraan Luas Trapezium dan Nyahpecutan Graf v-t",
+          "facts": [
+            {
+              "lead": "Nyahpecutan Bola (v turun 3 m s^-1 ke 0 dari t = 8 s ke 12 s):",
+              "text": "Kecerunan = (0 - 3) / (12 - 8) = -0.75 m s^-2 (tanda negatif menunjukkan nyahpecutan)."
+            },
+            {
+              "lead": "Sesaran Motosikal (Contoh halaman 247):",
+              "text": "Memecut dari 0 ke 15 m s^-1 dalam 6 s (luas segi tiga = 0.5 x 6 x 15 = 45 m), lalu halaju malar 15 m s^-1 selama 4 s (luas segi empat = 4 x 15 = 60 m). Jumlah sesaran = 45 + 60 = 105 m."
+            },
+            {
+              "lead": "Rumus Pantas Trapezium:",
+              "text": "Luas trapezium = 1/2 x (jumlah dua sisi selari) x tinggi memudahkan pengiraan gabungan tiga fasa gerakan."
+            }
+          ],
+          "spokenText": "Untuk mengira jumlah sesaran daripada graf halaju melawan masa, bahagikan kawasan di bawah garis graf kepada bentuk geometri asas seperti segi tiga dan segi empat tepat, atau terus gunakan rumus luas trapezium. Sebagai contoh, apabila sebuah motosikal memecut ke lima belas meter per saat dalam enam saat dan bergerak malar empat saat lagi, jumlah luas kedua dua bentuk memberi sesaran seratus lima meter.",
+          "image": {
+            "src": "images/sains/sn4-11-1-c8.webp",
+            "alt": "Contoh Pengiraan Luas Trapezium dan Nyahpecutan Graf v-t",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham Dua",
+          "title": "Mengira Kecerunan dan Luas Graf Halaju-Masa",
+          "q": "Sebuah kereta memecut seragam dari 0 ke 20 m s^-1 dalam 5 s, bergerak pada halaju malar 20 m s^-1 dari 5 s hingga 20 s, dan menyahpecut ke 0 pada 30 s. Berapakah pecutan awal dan jumlah sesarannya?",
+          "options": [
+            "Pecutan = 2 m s^-2; Jumlah sesaran = 600 m",
+            "Pecutan = 4 m s^-2; Jumlah sesaran = 450 m",
+            "Pecutan = 5 m s^-2; Jumlah sesaran = 300 m",
+            "Pecutan = 4 m s^-2; Jumlah sesaran = 225 m"
+          ],
+          "answer": 1,
+          "explanation": "Pecutan (0–5 s) = 20 / 5 = 4 m s^-2. Bentuk graf ialah trapezium dengan sisi selari 15 s (dari 5 ke 20 s) dan 30 s serta tinggi 20 m s^-1: Luas = 0.5 x (15 + 30) x 20 = 450 m.",
+          "spokenText": "Cuba selesaikan masalah graf halaju melawan masa ini. Sebuah kereta memecut dari sifar ke dua puluh meter per saat dalam lima saat, kekal malar lima belas saat dan berhenti pada saat ketiga puluh. Hitung pecutan awal dan jumlah sesarannya."
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Jawapan Peperiksaan",
+          "title": "Menjawab Soalan Penukaran Unit dan Graf Gerakan Kertas 2",
+          "marks": "Bahagian B · Pengiraan (4 Markah)",
+          "question": "Hilmi berjalan 8 m ke utara dan kemudian 8 m ke timur dalam masa 5 minit. Hitung (a) sesaran Hilmi dan (b) halaju puratanya dalam unit S.I. [4 markah]",
+          "steps": [
+            {
+              "code": "S",
+              "label": "Kira Sesaran (Teorem Pythagoras):",
+              "text": "Sesaran = punca kuasa dua (8^2 + 8^2) = punca kuasa dua (128) = 11.31 m ke arah timur laut."
+            },
+            {
+              "code": "T",
+              "label": "Tukar Unit Masa ke Saat:",
+              "text": "5 minit = 5 x 60 = 300 saat (wajib tukar untuk memperoleh unit S.I. m s^-1)."
+            },
+            {
+              "code": "H",
+              "label": "Kira Halaju Purata:",
+              "text": "Halaju = Sesaran / Masa = 11.31 m / 300 s = 0.038 m s^-1 ke arah timur laut."
+            }
+          ],
+          "tip": "Tiga markah kerap tercicir dalam soalan ini kerana lupa menukar minit kepada saat dan lupa menulis arah 'timur laut' pada jawapan sesaran/halaju!",
+          "spokenText": "Perhatikan langkah wajib menjawab soalan pengiraan gerakan linear dalam peperiksaan. Pertama, guna teorem Pythagoras untuk mencari jarak terpendek pepenjuru dan sertakan arah kompasnya. Kedua, sentiasa tukarkan masa dalam minit kepada saat dengan mendarab enam puluh. Ketiga, bahagikan sesaran dengan masa untuk memperoleh halaju dalam unit meter per saat."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan Aplikasi",
+          "title": "Menilai Kesan Kecuraman Landasan ke Atas Pita Detik",
+          "q": "Dalam Aktiviti 11.2, jika landasan troli dicondongkan dengan lebih curam berbanding sebelumnya, apakah perubahan yang berlaku pada jarak antara titik dan panjang jalur carta pita detik 50 Hz?",
+          "options": [
+            "Jarak antara titik semakin rapat dan panjang setiap jalur menjadi lebih pendek",
+            "Jarak antara titik bertambah jauh dan panjang setiap jalur carta pita detik menjadi lebih panjang",
+            "Frekuensi jangka masa detik berkurang daripada 50 Hz kepada 25 Hz",
+            "Semua jalur menjadi sama panjang kerana halaju sentiasa sifar"
+          ],
+          "answer": 1,
+          "explanation": "Landasan lebih curam meningkatkan pecutan dan halaju troli; dalam sela masa tetap 0.2 s (10 detik), troli bergerak lebih jauh maka setiap jalur carta pita detik menjadi lebih panjang.",
+          "spokenText": "Soalan aplikasi terakhir untuk pelajaran ini. Apabila landasan troli dicondongkan menjadi lebih curam, bagaimanakah perubahan jarak antara titik serta panjang setiap jalur sepuluh detik pada carta pita detik?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran",
+          "title": "Rumusan 11.1–11.2: Asas Gerakan Linear & Graf",
+          "takeaways": [
+            "Jarak dan laju ialah kuantiti tanpa arah; sesaran, halaju dan pecutan mesti menyatakan arah gerakan.",
+            "Pita detik 50 Hz mempunyai sela 0.02 s per detik dan 0.2 s per jalur 10 detik; selang masa 5 jalur ialah 0.8 s.",
+            "Kecerunan s-t = halaju; kecerunan v-t = pecutan; luas di bawah graf v-t = sesaran."
+          ],
+          "mnemonic": "Ingat peta graf: s-t kecerunan = v; v-t kecerunan = a; v-t luas = s!",
+          "examReminder": "Fokus Peperiksaan: Sentiasa periksa label paksi graf dan tukar minit kepada saat sebelum mengira.",
+          "nextLessonId": "sn4-11-2",
+          "nextLessonLabel": "Sambung 11.3–11.4: Pecutan Graviti, Jatuh Bebas & Inersia",
+          "spokenText": "Syabas kerana telah menguasai gerakan linear, pita detik dan tafsiran graf gerakan. Sentiasa berhati hati membezakan maksud garis mendatar pada graf sesaran masa berbanding graf halaju masa serta ingat selang masa sifar perpuluhan lapan saat bagi carta lima jalur. Pada pelajaran seterusnya, kita akan mengkaji pecutan graviti, jatuh bebas dalam vakum dan konsep inersia.",
+          "image": {
+            "src": "images/sains/sn4-11-1-c12.webp",
+            "alt": "Rumusan 11.1–11.2: Asas Gerakan Linear & Graf",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sn4-11-2",
+      "code": "11.3–11.4",
+      "title": "Pecutan Graviti, Jatuh Bebas, Jisim, Inersia & Hukum Gerakan Newton Pertama",
+      "shortTitle": "Graviti, Jatuh Bebas & Inersia",
+      "pages": "m.s. 248–257",
+      "sp": "SP 11.3.1 – 11.4.2",
+      "durationMin": 7,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapakah Bola Keluli dan Bulu Pelepah Mendarat Serentak di Dalam Tiub Vakum?",
+          "diagramType": "s4-b11-jatuh-bebas",
+          "diagramCaption": "Rajah 11.3: Perbandingan jatuhan bola keluli dan bulu pelepah dalam Tiub R (ada udara) berbanding Tiub S (vakum).",
+          "hook": "Di udara biasa bola keluli jatuh jauh lebih pantas daripada bulu pelepah, namun di dalam tiub vakum kedua-duanya mendarat tepat pada masa yang sama kerana jatuh bebas!",
+          "objectives": [
+            "Mentakrifkan jatuh bebas dan menerangkan eksperimen tiub vakum serta penentuan pecutan graviti g.",
+            "Membandingkan bentuk graf s-t dan v-t antara gerakan jatuh bebas dengan gerakan melawan graviti.",
+            "Menghubungkan jisim dengan inersia melalui Neraca Inersia serta menyatakan Hukum Gerakan Newton Pertama."
+          ],
+          "spokenText": "Selamat datang ke pelajaran kedua bab sebelas. Pernahkah kamu terfikir mengapa sehelai bulu pelepah melayang perlahan di udara berbanding sebiji bola keluli, tetapi jatuh serentak di dalam tiub vakum? Rahsianya terletak pada ketiadaan rintangan udara apabila hanya daya graviti bertindak. Hari ini kita akan mendalami jatuh bebas, pecutan graviti, inersia serta Hukum Gerakan Newton Pertama.",
+          "image": {
+            "src": "images/sains/sn4-11-2-c1.webp",
+            "alt": "Mengapakah Bola Keluli dan Bulu Pelepah Mendarat Serentak di Dalam Tiub Vakum?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn4-11-2.mp4",
+            "poster": "images/sains/sn4-11-2-c1.webp"
+          }
+        },
+        {
+          "type": "timeline",
+          "tag": "Kad 2 · Sejarah & Eksperimen Graviti",
+          "title": "Dari Menara Pisa Galileo hingga Eksperimen Apollo 15 di Bulan",
+          "events": [
+            {
+              "year": "1589–1592",
+              "label": "Galileo Galilei di Pisa",
+              "detail": "Membuktikan bahawa objek berbeza jisim jatuh pada pecutan yang sama apabila kesan rintangan udara diabaikan."
+            },
+            {
+              "year": "1971",
+              "label": "Eksperimen Tukul & Bulu Apollo 15",
+              "detail": "Angkasawan menjatuhkan tukul dan bulu burung di permukaan Bulan yang tiada atmosfera dan kedua-duanya mendarat serentak."
+            },
+            {
+              "year": "Makmal KSSM",
+              "label": "Eksperimen 11.1 & 11.2",
+              "detail": "Pita detik menegak dengan pemberat 50–250 g menentukan g = 10 m s^-2 (nilai makmal sedikit rendah kerana geseran pita dan rintangan udara)."
+            }
+          ],
+          "analogy": "Daya graviti menarik semua objek dengan pecutan sama 10 m s^-2; hanya rintangan udara yang mengganggu benda ringan berpermukaan luas!",
+          "spokenText": "Sejak zaman Galileo Galilei lagi, ahli sains membuktikan bahawa objek berbeza jisim jatuh dengan pecutan graviti yang sama jika tiada rintangan udara. Malah, angkasawan di Bulan membuktikannya apabila tukul dan bulu burung mendarat serentak. Di makmal sekolah pula, kita menggunakan pemberat berlainan jisim pada pita detik menegak bagi mengukur nilai pecutan graviti bumi sekitar sepuluh meter per saat kuasa dua."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Graf Jatuh Bebas vs Lontaran Ke Atas",
+          "title": "Bagaimana Bentuk Graf Berubah Semasa Jatuh Bebas dan Antigraviti?",
+          "chain": [
+            {
+              "step": "Jatuh Bebas (Dari Pegun)",
+              "text": "Halaju v = 0 pada mula, kemudian graf v-t menaik lurus dengan kecerunan seragam g = 10 m s^-2; graf s-t melengkung semakin curam."
+            },
+            {
+              "step": "Lontaran Menegak Ke Atas",
+              "text": "Objek menyahpecut seragam melawan graviti (kecerunan v-t negatif) sehingga mencapai halaju sifar (v = 0) seketika pada puncak tertinggi."
+            },
+            {
+              "step": "Kembali Menurun",
+              "text": "Pada puncak maksimum kecerunan lengkung s-t = 0 (landai), kemudian objek memecut semula ke bawah pada kadar g = 10 m s^-2."
+            }
+          ],
+          "mnemonic": "Lontar ke atas: di puncak tertinggi halaju berhenti seketika (v = 0), tetapi pecutan graviti tetap 10 m s^-2 ke bawah!",
+          "spokenText": "Perhatikan perbezaan graf gerakan objek yang jatuh bebas berbanding objek yang dilontar menegak ke atas melawan graviti. Ketika jatuh bebas dari keadaan pegun, halaju bertambah secara seragam dan lengkung sesaran masa menjadi semakin curam. Sebaliknya apabila dilontar ke atas, halaju berkurang secara seragam hingga mencapai sifar seketika di puncak maksimum sebelum jatuh semula ke bawah."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 4 · Projek STEM Payung Terjun",
+          "title": "Menggunakan Rintangan Udara untuk Menyelamatkan Bekalan Banjir",
+          "facts": [
+            {
+              "lead": "Bukan Jatuh Bebas di Atmosfera:",
+              "text": "Sehelai kertas rata dan penerjun udara yang membuka payung terjun bukan dalam keadaan jatuh bebas kerana mengalami rintangan udara yang ketara."
+            },
+            {
+              "lead": "Reka Bentuk Kanopi Payung Terjun (Aktiviti 11.5):",
+              "text": "Menggunakan kanopi luas permukaan besar, bahan fabrik ringan dan tali banyak serta panjang untuk memerangkap udara dan memaksimumkan rintangan udara."
+            },
+            {
+              "lead": "Tujuan Keselamatan:",
+              "text": "Rintangan udara tinggi mengurangkan halaju pendaratan kotak bantuan makanan dan ubat supaya tiba dengan selamat tanpa pecah."
+            }
+          ],
+          "spokenText": "Walaupun rintangan udara menghalang jatuh bebas sempurna, manusia memanfaatkannya dalam projek payung terjun bantuan banjir. Apabila kotak makanan atau ubat perlu digugurkan dari udara, payung terjun direka dengan kanopi berluas permukaan besar, fabrik ringan dan tali yang panjang. Ciri ini memaksimumkan rintangan udara bagi memperlahankan kelajuan pendaratan supaya bekalan selamat digunakan.",
+          "image": {
+            "src": "images/sains/sn4-11-2-c4.webp",
+            "alt": "Menggunakan Rintangan Udara untuk Menyelamatkan Bekalan Banjir",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham Satu",
+          "title": "Memahami Eksperimen 11.1 dan Tiub Vakum",
+          "q": "Dalam Eksperimen 11.1 menggunakan pita detik menegak, jisim pemberat ditambah daripada 50 g kepada 250 g. Apakah kesannya terhadap nilai pecutan graviti g, dan mengapakah nilai eksperimen lazimnya sedikit kurang daripada 10 m s^-2?",
+          "options": [
+            "Nilai g bertambah lima kali ganda; kerana pemberat lebih berat",
+            "Nilai g kekal hampir sama tanpa mengira jisim; sedikit rendah akibat geseran pita detik dan rintangan udara",
+            "Nilai g berkurang kepada sifar apabila jisim melebihi 200 g",
+            "Nilai g hanya wujud di dalam tiub vakum dan hilang di udara"
+          ],
+          "answer": 1,
+          "explanation": "Pecutan graviti g tidak bergantung kepada jisim objek (kekal ~10 m s^-2 untuk 50–250 g). Nilai terukur di makmal sedikit kurang daripada 10 m s^-2 akibat geseran antara pita detik dengan jangka masa detik serta rintangan udara.",
+          "spokenText": "Mari uji kefahaman tentang pecutan graviti di makmal. Jika jisim pemberat ditambah daripada lima puluh gram kepada dua ratus lima puluh gram, apakah yang terjadi kepada nilai pecutan graviti yang diperoleh?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Jisim, Inersia & Hukum Newton",
+          "title": "Hukum Gerakan Newton Pertama dan Eksperimen Neraca Inersia",
+          "diagramType": "s4-b11-neraca-inersia",
+          "diagramCaption": "Rajah 11.4: Susunan Eksperimen 11.3 Neraca Inersia bilah gergaji serta pernyataan Hukum Gerakan Newton Pertama.",
+          "clauses": [
+            {
+              "clause": "Definisi Jisim vs Inersia:",
+              "text": "Jisim ialah kuantiti jirim (unit kg), manakala inersia ialah sifat semula jadi objek menentang sebarang perubahan keadaan asalnya sama ada pegun atau sedang bergerak (tiada unit kerana bukan kuantiti fizik)."
+            },
+            {
+              "clause": "Hukum Gerakan Newton Pertama:",
+              "text": "Sesuatu objek kekal dalam keadaan asalnya, sama ada pegun atau sedang bergerak dengan laju malar dalam garis lurus, jika tiada daya luar bertindak terhadapnya."
+            },
+            {
+              "clause": "Eksperimen 11.3 (Neraca Inersia NASA):",
+              "text": "PM = jisim plastisin (30–70 g); PB = tempoh ayunan T = t / 10 ayunan; PMal = panjang bilah gergaji berayun. Semakin besar jisim, semakin lama tempoh T (semakin besar inersia). Ayunan mengufuk tidak dipengaruhi graviti di angkasa."
+            }
+          ],
+          "spokenText": "Sekarang mari fahami konsep inersia dan Hukum Gerakan Newton Pertama. Inersia ialah sifat semula jadi objek yang menentang perubahan keadaan asalnya sama ada pegun atau sedang bergerak lurus. Dalam eksperimen neraca inersia, semakin besar jisim plastisin pada hujung bilah gergaji, semakin lama tempoh ayunannya. Menariknya, ayunan mengufuk ini tidak dipengaruhi oleh daya graviti di angkasa lepas.",
+          "image": {
+            "src": "images/sains/sn4-11-2-c6.webp",
+            "alt": "Hukum Gerakan Newton Pertama dan Eksperimen Neraca Inersia",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Jisim vs Saiz & Situasi Inersia",
+          "title": "Inersia Objek Pegun vs Inersia Objek Bergerak",
+          "columns": [
+            "Inersia Mengekalkan Keadaan Pegun",
+            "Inersia Mengekalkan Keadaan Bergerak"
+          ],
+          "rows": [
+            {
+              "aspect": "Aktiviti Kadbod & Syiling",
+              "left": "Kadbod disentap pantas; duit syiling kekal pegun lalu jatuh terus ke dalam gelas air.",
+              "right": "Penumpang terhumban ke hadapan apabila bas yang sedang laju berhenti mengejut."
+            },
+            {
+              "aspect": "Troli Pasar Raya",
+              "left": "Troli penuh barang berjisim besar sukar ditolak mula bergerak dari keadaan rehat.",
+              "right": "Troli penuh sukar diberhentikan apabila sedang bergerak laju."
+            },
+            {
+              "aspect": "Kenderaan Membelok",
+              "left": "Penumpang terhumban ke belakang ketika kereta memecut ke hadapan dari lampu merah.",
+              "right": "Badan condong ke kanan apabila kereta yang laju membelok tajam ke arah kiri."
+            }
+          ],
+          "analogy": "Inersia bersikap 'degil': yang diam mahu terus diam, yang bergerak lurus mahu terus bergerak lurus!",
+          "spokenText": "Inersia sentiasa menentang perubahan daripada keadaan asal objek. Apabila kadbod di atas gelas disentap laju, duit syiling mahu kekal pegun di tempatnya lalu jatuh terus ke dalam air. Sebaliknya, apabila bas yang sedang bergerak berhenti secara mendadak, badan penumpang mengekalkan gerakan ke hadapan lalu terhumban. Justeru, kedua dua situasi mematuhi Hukum Gerakan Newton Pertama."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Misteri Bongkah & Angkasawan NASA",
+          "title": "Mengapa Saiz Besar Tidak Menjamin Inersia Lebih Besar?",
+          "facts": [
+            {
+              "lead": "Inersia Bergantung pada Jisim Sahaja:",
+              "text": "Jika bongkah kayu P bersaiz besar dan bongkah kayu Q bersaiz kecil tetapi kedua-duanya berjisim 2.0 kg, maka inersia P dan Q adalah SAMA BESAR."
+            },
+            {
+              "lead": "Mengukur Jisim di Stesen Angkasa (0 g):",
+              "text": "Penimbang biasa tidak berfungsi di ruang sifar graviti kerana angkasawan terapung; pihak NASA menggunakan Neraca Inersia berayun mengufuk kerana tempoh T bergantung pada jisim dan kekenyalan, bukan graviti."
+            },
+            {
+              "lead": "Langkah Kawalan Eksperimen 11.3:",
+              "text": "Panjang bilah gergaji yang berayun dan bentuk plastisin mesti dimalarkan supaya perubahan tempoh ayunan hanya disebabkan oleh jisim."
+            }
+          ],
+          "spokenText": "Satu perangkap peperiksaan yang kerap memerangkap murid ialah menyangka objek bersaiz lebih besar sentiasa mempunyai inersia lebih besar. Hakikatnya, inersia bergantung semata mata kepada jisim dan bukan isipadu atau bentuk. Selain itu, neraca inersia membolehkan angkasawan mengukur jisim di angkasa tanpa graviti kerana getaran mengufuk bilah tidak bergantung pada tarikan graviti.",
+          "image": {
+            "src": "images/sains/sn4-11-2-c8.webp",
+            "alt": "Mengapa Saiz Besar Tidak Menjamin Inersia Lebih Besar?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham Dua",
+          "title": "Menentukan Inersia Bongkah P dan Q serta Kesan Angkasa",
+          "q": "Bongkah kayu P mempunyai isi padu lebih besar daripada bongkah Q, tetapi kedua-duanya mempunyai jisim tepat 2.0 kg. Manakah pernyataan yang benar tentang inersia dan ujian Neraca Inersia?",
+          "options": [
+            "Bongkah P mempunyai inersia lebih besar kerana isi padunya lebih besar",
+            "Bongkah P dan Q mempunyai inersia yang sama besar; tempoh ayunan Neraca Inersia tidak berubah di angkasa lepas",
+            "Bongkah Q mempunyai inersia lebih besar kerana ketumpatannya tinggi",
+            "Tempoh ayunan Neraca Inersia menjadi sifar di angkasa lepas kerana tiada graviti"
+          ],
+          "answer": 1,
+          "explanation": "Inersia hanya bergantung pada jisim (2.0 kg = sama besar). Neraca inersia berayun secara mengufuk bergantung pada kekenyalan bilah dan jisim, maka tempohnya tidak dipengaruhi daya graviti.",
+          "spokenText": "Uji kefahaman kamu tentang hubungan jisim dan inersia. Jika bongkah kayu pertama lebih besar tetapi mempunyai jisim tepat dua kilogram sama seperti bongkah kecil kedua, bagaimanakah perbandingan inersia kedua duanya?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Jawapan Peperiksaan",
+          "title": "Menjawab Soalan Eksperimen Tiub Vakum & Neraca Inersia Kertas 2",
+          "marks": "Bahagian C · Reka Bentuk & Penjelasan (4 Markah)",
+          "question": "Dalam Eksperimen 11.2, sebiji duit syiling dan sehelai bulu pelepah dijatuhkan serentak di dalam Tiub R (berudara) dan Tiub S (vakum). Bandingkan pemerhatiannya serta terangkan sebabnya. [4 markah]",
+          "steps": [
+            {
+              "code": "P1",
+              "label": "Pemerhatian Tiub R (Berudara):",
+              "text": "Duit syiling mendarat ke dasar tiub lebih cepat berbanding bulu pelepah kerana wujud rintangan udara yang melambatkan bulu pelepah."
+            },
+            {
+              "code": "P2",
+              "label": "Pemerhatian Tiub S (Vakum):",
+              "text": "Duit syiling dan bulu pelepah jatuh bebas dan mendarat di dasar tiub secara serentak."
+            },
+            {
+              "code": "S",
+              "label": "Penjelasan Saintifik:",
+              "text": "Dalam ruang vakum tiada rintangan udara; hanya daya graviti bertindak maka semua objek jatuh dengan pecutan graviti yang sama (g = 10 m s^-2) tanpa mengira jisim."
+            }
+          ],
+          "tip": "Untuk definisi jatuh bebas, wajib sertakan frasa 'di bawah tindakan daya graviti SAHAJA tanpa rintangan udara' bagi memperoleh markah penuh!",
+          "spokenText": "Lihat cara menjawab soalan perbandingan tiub berudara dan tiub vakum untuk markah penuh. Pertama, nyatakan syiling sampai dahulu di dalam tiub berudara kerana rintangan udara melambatkan bulu pelepah. Kedua, nyatakan kedua duanya mendarat serentak di dalam tiub vakum. Ketiga, jelaskan bahawa dalam vakum hanya daya graviti bertindak pada pecutan sama tanpa mengira jisim."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan Aplikasi",
+          "title": "Mengenal Pasti Halaju dan Pecutan Bola Dilontar Ke Atas",
+          "q": "Sebiji bola dilontar menegak ke atas sehingga mencapai ketinggian maksimum sebelum jatuh semula ke lantai. Apakah keadaan halaju dan kecerunan graf s-t tepat pada puncak tertinggi?",
+          "options": [
+            "Halaju ialah maksimum dan pecutan graviti lenyap kepada sifar",
+            "Halaju ialah 0 m s^-1 seketika (kecerunan graf s-t = 0), kemudian memecut ke bawah pada g = 10 m s^-2",
+            "Bola terus naik ke atas selama-lamanya mengikut Hukum Newton Pertama",
+            "Graf v-t membentuk garisan mendatar di atas sifar sepanjang penerbangan"
+          ],
+          "answer": 1,
+          "explanation": "Ketika naik melawan graviti, bola menyahpecut hingga berhenti seketika (v = 0 m s^-1 dan kecerunan graf s-t = 0) pada puncak maksimum sebelum daya graviti memecutkannya semula ke bawah.",
+          "spokenText": "Soalan aplikasi terakhir untuk pelajaran ini. Apabila sebiji bola dilontar tegak ke atas sehingga mencapai puncak paling tinggi sebelum jatuh semula, apakah nilai halaju bola tepat pada puncak tersebut?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran",
+          "title": "Rumusan 11.3–11.4: Graviti, Jatuh Bebas & Asas Inersia",
+          "takeaways": [
+            "Jatuh bebas hanya berlaku dalam vakum di bawah tindakan daya graviti sahaja dengan pecutan g = 10 m s^-2 tanpa mengira jisim.",
+            "Inersia ialah sifat menentang perubahan keadaan asal pegun atau bergerak lurus (Hukum Gerakan Newton Pertama).",
+            "Semakin besar jisim, semakin besar inersia dan semakin lama tempoh ayunan T = t / 10 dalam Eksperimen Neraca Inersia."
+          ],
+          "mnemonic": "Ingat kunci Eksperimen 11.3: Panjang bilah dimalarkan | Tempoh T = t / 10 | Bebas graviti sebab ayunan mengufuk.",
+          "examReminder": "Fokus Peperiksaan: Bezakan graf jatuh bebas dengan lontaran ke atas serta ingat inersia tiada unit dan tidak dipengaruhi isi padu.",
+          "nextLessonId": "sn4-11-3",
+          "nextLessonLabel": "Sambung 11.5–11.6: Kesan Inersia & Penyelesaian Masalah SPM",
+          "spokenText": "Tahniah kerana berjaya menguasai konsep pecutan graviti, jatuh bebas serta hubungan antara jisim dengan inersia. Ingat bahawa semua objek jatuh serentak dalam vakum tanpa mengira jisim, manakala neraca inersia mengukur jisim melalui ayunan mengufuk. Pada pelajaran penutup bab sebelas nanti, kita akan mengkaji aplikasi harian inersia dan bengkel penyelesaian masalah peperiksaan.",
+          "image": {
+            "src": "images/sains/sn4-11-2-c12.webp",
+            "alt": "Rumusan 11.3–11.4: Graviti, Jatuh Bebas & Asas Inersia",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sn4-11-3",
+      "code": "11.5–11.6",
+      "title": "Kesan Positif dan Negatif Inersia & Penyelesaian Masalah Gerakan Linear SPM",
+      "shortTitle": "Aplikasi Inersia & Masalah SPM",
+      "pages": "m.s. 258–263",
+      "sp": "SP 11.4.3 & Sintesis 11.1–11.4",
+      "durationMin": 6,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapakah Lori Tangki Minyak Dibina Berpetak-petak dan Kereta Ada Beg Udara?",
+          "diagramType": "s4-b11-aplikasi-inersia",
+          "diagramCaption": "Rajah 11.5: Kesan positif inersia dalam kehidupan harian serta ciri keselamatan kejuruteraan mengatasi kesan negatif inersia.",
+          "hook": "Inersia bukan sekadar teori di makmal: kita menggunakannya untuk mengetatkan kepala tukul dan mengeluarkan sos cili, sambil membina ciri keselamatan kenderaan bagi menyelamatkan nyawa!",
+          "objectives": [
+            "Menghuraikan cara memanfaatkan kesan positif inersia pada kepala tukul, payung basah dan botol sos cili.",
+            "Menjelaskan fungsi tali pinggang keledar, beg udara, tempat sandar kepala, lori berpetak dan landasan panjang pesawat.",
+            "Menyelesaikan masalah pengiraan gabungan gerakan linear dan graf v-t berformat SPM."
+          ],
+          "spokenText": "Selamat datang ke pelajaran penutup bab sebelas. Tahukah kamu bahawa sifat inersia boleh menjadi kawan yang memudahkan kerja harian dan juga punca bahaya besar di jalan raya? Hari ini kita akan mengkaji bagaimana kepala tukul diketatkan menggunakan inersia, bagaimana alat keselamatan kenderaan melindungi nyawa serta menguasai strategi penyelesaian masalah gerakan linear.",
+          "image": {
+            "src": "images/sains/sn4-11-3-c1.webp",
+            "alt": "Mengapakah Lori Tangki Minyak Dibina Berpetak-petak dan Kereta Ada Beg Udara?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn4-11-3.mp4",
+            "poster": "images/sains/sn4-11-3-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Kesan Positif Inersia Harian",
+          "title": "Tiga Cara Manusia Memanfaatkan Inersia dalam Kehidupan",
+          "facts": [
+            {
+              "lead": "Mengetatkan Kepala Tukul Longgar:",
+              "text": "Apabila pemegang tukul dihentakkan ke permukaan keras, pemegang berhenti serta-merta tetapi kepala tukul terus bergerak ke bawah akibat inersia sehingga terpasang ketat."
+            },
+            {
+              "lead": "Mengeringkan Payung Basah (Rajah 11.30):",
+              "text": "Payung basah diputar laju lalu dihentikan mengejut; inersia mengekalkan pergerakan titisan air hujan sehingga terpelanting keluar daripada fabrik."
+            },
+            {
+              "lead": "Mengeluarkan Sos Cili Pekat daripada Botol:",
+              "text": "Botol sos digoncang ke bawah dan dihentikan tiba-tiba; inersia mengekalkan gerakan sos ke bawah supaya mengalir keluar dari mulut botol."
+            }
+          ],
+          "mnemonic": "Ingat tiga aplikasi positif inersia dengan TU-PA-SO: Tukul, Payung basah, Sos cili!",
+          "spokenText": "Manusia memanfaatkan sifat inersia objek yang sedang bergerak dalam tiga tugas harian. Pertama, apabila pemegang tukul dihentak pada lantai keras, pemegang terhenti namun kepala tukul terus bergerak ke bawah lalu mengetat. Kedua, memutarkan payung basah menyebabkan titisan air terpelanting keluar. Ketiga, menghentikan hentakan botol sos secara mengejut menolak sos cili keluar dari mulut botol."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Bahaya Pelanggaran Dari Belakang",
+          "title": "Mengapa Tempat Sandar Kepala Mencegah Kecederaan Leher (Whiplash)?",
+          "chain": [
+            {
+              "step": "Perlanggaran Dari Belakang",
+              "text": "Kereta yang sedang berhenti di lampu merah dilanggar kuat dari belakang sehingga kerusi menolak badan penumpang ke hadapan dengan pantas."
+            },
+            {
+              "step": "Tindak Balas Inersia Kepala",
+              "text": "Kepala penumpang cenderung mengekalkan keadaan asal pegun seketika lalu kelihatan tersentak kuat ke arah belakang berbanding badan."
+            },
+            {
+              "step": "Perlindungan Sandar Kepala",
+              "text": "Tempat sandar kepala menahan kepala daripada tersentak jauh ke belakang sekali gus mengelakkan kecederaan serius pada tulang leher."
+            }
+          ],
+          "analogy": "Tali pinggang dan beg udara menahan kita daripada meluru ke HADAPAN semasa brek kecemasan; tempat sandar kepala pula menyelamatkan leher daripada tersentak ke BELAKANG!",
+          "spokenText": "Fahami perbezaan fungsi peranti keselamatan di dalam kereta. Apabila kereta berhenti mengejut, tali pinggang keledar dan beg udara menahan badan serta kepala daripada terhumban ke hadapan. Sebaliknya, apabila kereta yang berhenti dilanggar kuat dari belakang, kerusi menolak badan ke hadapan tetapi kepala yang pegun tersentak ke belakang. Di sinilah tempat sandar kepala melindungi leher daripada cedera."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 4 · Kejuruteraan Pengangkutan Berat",
+          "title": "Lori Tangki Berpetak, Jarak Membrek Lori dan Landasan Pesawat",
+          "facts": [
+            {
+              "lead": "Tangki Minyak Berpetak-petak (Baffles):",
+              "text": "Membahagikan muatan cecair kepada petak-petak kecil berasingan supaya jisim cecair di setiap petak kecil, mengurangkan hentaman inersia cecair ke dinding tangki semasa membrek atau memecut."
+            },
+            {
+              "lead": "Jarak Membrek Lori Bermuatan Penuh:",
+              "text": "Lori balak dan lori tangki mempunyai jisim dan inersia amat besar, maka memerlukan jarak berhenti jauh lebih panjang dan dilarang mengekori kereta terlalu rapat."
+            },
+            {
+              "lead": "Landasan Lapangan Terbang Panjang:",
+              "text": "Kapal terbang komersial berjisim ratusan tan mempunyai inersia amat tinggi sehingga memerlukan landasan panjang untuk berlepas dan berhenti dengan selamat."
+            }
+          ],
+          "spokenText": "Dalam kejuruteraan pengangkutan berat, kesan negatif inersia dikawal melalui reka bentuk khas. Lori tangki minyak dibina dengan petak berasingan supaya jisim cecair terbahagi kecil dan tidak menghentam dinding hadapan tangki semasa membrek kecemasan. Begitu juga lori bermuatan berat memerlukan jarak membrek jauh lebih panjang, manakala kapal terbang memerlukan landasan yang panjang.",
+          "image": {
+            "src": "images/sains/sn4-11-3-c4.webp",
+            "alt": "Lori Tangki Berpetak, Jarak Membrek Lori dan Landasan Pesawat",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham Satu",
+          "title": "Menghuraikan Prinsip Keselamatan Lori Tangki dan Sandar Kepala",
+          "q": "Mengapakah tangki sebuah lori minyak dibahagikan kepada beberapa petak kecil berasingan di bahagian dalamnya?",
+          "options": [
+            "Untuk membolehkan cecair bertukar menjadi pepejal apabila lori membrek",
+            "Untuk mengurangkan jisim cecair di setiap petak supaya kesan hentaman inersia ketika membrek atau memecut berkurang",
+            "Untuk menyingkirkan daya geseran antara tayar lori dengan permukaan jalan",
+            "Untuk memastikan lori melambung ke atas jika dilanggar dari belakang"
+          ],
+          "answer": 1,
+          "explanation": "Jika tangki hanya satu ruang besar, jisim cecair yang besar membawa inersia tinggi lalu menghentam dinding hadapan tangki ketika membrek dan boleh menerbalikkan lori. Petak berasingan mengecilkan kesan inersia setiap bahagian.",
+          "spokenText": "Uji pemahaman aplikasi keselamatan kejuruteraan inersia. Mengapakah bahagian dalam tangki lori pengangkut minyak dibina mempunyai petak petak kecil yang berasingan dan bukan satu ruang besar sahaja?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Peta Rumus & Strategi Pengiraan",
+          "title": "Rujukan Lengkap Rumus Gerakan Linear dan Strategi Kertas 2",
+          "diagramType": "s4-b11-peta-rumus-gerakan",
+          "diagramCaption": "Rajah 11.6: Himpunan rumus penting Bab 11 daripada laju, halaju dan pecutan hingga graf v-t serta tempoh ayunan neraca inersia.",
+          "clauses": [
+            {
+              "clause": "Langkah 1 — Kenal Pasti Pemboleh Ubah & Unit:",
+              "text": "Catat u (0 jika dari pegun), v, a, t (tukar minit ke saat) dan jarak/sesaran serta arah gerakan (+ atau -)."
+            },
+            {
+              "clause": "Langkah 2 — Pilih Rumus atau Bacaan Graf Tepat:",
+              "text": "Pita detik 50 Hz: u = x1 / 0.2 s, v = x5 / 0.2 s, t = 0.8 s. Graf v-t: kecerunan = pecutan, luas = sesaran."
+            },
+            {
+              "clause": "Langkah 3 — Semak Kata Kunci Teori:",
+              "text": "Jatuh bebas = daya graviti sahaja tanpa rintangan udara; Inersia = jisim sahaja tanpa bergantung kepada isi padu atau bentuk."
+            }
+          ],
+          "spokenText": "Sebelum menduduki peperiksaan, pastikan peta rumus bab sebelas tersusun kemas di minda kamu. Mulakan setiap soalan pengiraan dengan menyenaraikan maklumat diberi serta menukarkan masa kepada saat. Seterusnya pilih sama ada menggunakan rumus pecutan, selang masa carta pita detik ataupun luas di bawah graf halaju masa, dan sentiasa nyatakan arah bagi jawapan sesaran serta halaju.",
+          "image": {
+            "src": "images/sains/sn4-11-3-c6.webp",
+            "alt": "Rujukan Lengkap Rumus Gerakan Linear dan Strategi Kertas 2",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Kesan Positif vs Langkah Keselamatan",
+          "title": "Memanfaatkan Inersia vs Mengatasi Kesan Negatif Inersia",
+          "columns": [
+            "Kesan Positif Inersia (Dimanfaatkan)",
+            "Kesan Negatif Inersia (Diatasi)"
+          ],
+          "rows": [
+            {
+              "aspect": "Contoh Situasi",
+              "left": "Mengetatkan kepala tukul, mengeringkan payung basah, mengeluarkan sos cili daripada botol.",
+              "right": "Pemandu terhumban ketika perlanggaran, kecederaan leher, lori tangki terbalik ketika membrek."
+            },
+            {
+              "aspect": "Mekanisme Fizik",
+              "left": "Pemegang atau bekas berhenti mengejut manakala bahan berat di dalamnya terus bergerak akibat inersia.",
+              "right": "Memasang daya penghalang terkawal (tali pinggang, beg udara, sandar kepala) atau memecahkan jisim cecair."
+            }
+          ],
+          "analogy": "Dalam setiap huraian inersia SPM, wajib sebut bahagian mana yang berhenti dahulu dan bahagian mana yang terus mengekalkan gerakan asalnya!",
+          "spokenText": "Soalan esei kerap meminta calon membandingkan situasi memanfaatkan inersia dengan langkah mengurangkan kesan buruknya. Gunakan struktur ayat yang jelas: nyatakan komponen yang berhenti dahulu akibat daya luar seperti pemegang tukul atau badan kereta, diikuti komponen yang terus mengekalkan gerakan asal akibat inersia seperti kepala tukul atau badan penumpang."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Bengkel Sumatif Azmeer (No. 1)",
+          "title": "Menyelesaikan Masalah Perjalanan Bertukar Arah Azmeer",
+          "facts": [
+            {
+              "lead": "Situasi Praktis Sumatif 11 No. 1:",
+              "text": "Azmeer menunggang motosikal 24 km ke utara, kemudian 12 km ke barat, dan akhirnya 12 km ke selatan dalam jumlah masa 2 jam."
+            },
+            {
+              "lead": "Jarak & Laju Purata:",
+              "text": "Jumlah jarak = 24 + 12 + 12 = 48 km. Laju purata = 48 km / 2 jam = 24 km j^-1."
+            },
+            {
+              "lead": "Sesaran & Halaju Purata:",
+              "text": "Sesaran bersih utara = 24 - 12 = 12 km, ke barat = 12 km. Sesaran = punca(12^2 + 12^2) = 16.97 km arah barat laut. Halaju purata = 16.97 / 2 = 8.485 km j^-1 arah barat laut."
+            }
+          ],
+          "spokenText": "Mari teliti penyelesaian soalan sumatif paling mencabar dalam bab sebelas iaitu perjalanan motosikal Azmeer. Apabila dia bergerak dua puluh empat kilometer ke utara, dua belas kilometer ke barat dan dua belas kilometer ke selatan dalam dua jam, jumlah jaraknya ialah empat puluh lapan kilometer. Sesaran bersih utara ialah dua belas kilometer, menghasilkan sesaran serong ke arah barat laut menerusi teorem Pythagoras.",
+          "image": {
+            "src": "images/sains/sn4-11-3-c8.webp",
+            "alt": "Menyelesaikan Masalah Perjalanan Bertukar Arah Azmeer",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham Dua",
+          "title": "Mengira Jarak, Sesaran, Laju Purata dan Halaju Purata",
+          "q": "Berdasarkan perjalanan Azmeer (24 km utara, 12 km barat, 12 km selatan dalam masa 2 jam), apakah nilai jarak, sesaran, laju purata dan halaju puratanya?",
+          "options": [
+            "Jarak = 36 km; Sesaran = 12 km utara; Laju purata = 18 km j^-1; Halaju purata = 6 km j^-1",
+            "Jarak = 48 km; Sesaran = 16.97 km arah barat laut; Laju purata = 24 km j^-1; Halaju purata = 8.485 km j^-1",
+            "Jarak = 48 km; Sesaran = 24 km arah barat; Laju purata = 24 km j^-1; Halaju purata = 12 km j^-1",
+            "Jarak = 16.97 km; Sesaran = 48 km arah barat laut; Laju purata = 8.485 km j^-1; Halaju purata = 24 km j^-1"
+          ],
+          "answer": 1,
+          "explanation": "Jarak = 24 + 12 + 12 = 48 km (Laju = 48/2 = 24 km j^-1). Sesaran bersih utara = 24 - 12 = 12 km dan barat = 12 km -> Sesaran = punca(12^2 + 12^2) = 16.97 km barat laut (Halaju = 16.97/2 = 8.485 km j^-1).",
+          "spokenText": "Uji ketelitian pengiraan kamu sekarang. Bagi perjalanan dua puluh empat kilometer utara, dua belas kilometer barat dan dua belas kilometer selatan dalam tempoh dua jam, pasangan nilai jarak, sesaran, laju dan halaju manakah tepat?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Jawapan Peperiksaan",
+          "title": "Menjawab Soalan Esei Inersia Mengetatkan Kepala Tukul (Kertas 2)",
+          "marks": "Bahagian B · Penjelasan Konsep (3 Markah)",
+          "question": "Jelaskan bagaimana menghentakkan pemegang tukul pada permukaan keras dapat mengetatkan kepala tukul yang longgar menggunakan konsep inersia. [3 markah]",
+          "steps": [
+            {
+              "code": "K1",
+              "label": "Keadaan Awal Gerakan:",
+              "text": "Pemegang tukul dan kepala tukul pada mulanya bergerak ke bawah bersama-sama apabila dihayun."
+            },
+            {
+              "code": "K2",
+              "label": "Berhenti Pemegang:",
+              "text": "Apabila pemegang tukul terhentak pada permukaan keras, pergerakan pemegang terhenti secara serta-merta."
+            },
+            {
+              "code": "K3",
+              "label": "Tindakan Inersia Kepala Tukul:",
+              "text": "Kepala tukul mengekalkan keadaan asalnya yang sedang bergerak lalu terus bergerak ke bawah akibat inersia sehingga terpasang ketat pada pemegang."
+            }
+          ],
+          "tip": "Skema Cabar Minda No. 9: jangan tulis 'kepala tukul berat' sahaja — wajib sebut 'pemegang berhenti serta-merta' dan 'kepala tukul terus bergerak ke bawah akibat inersia'!",
+          "spokenText": "Perhatikan tiga ayat skema wajib bagi soalan menjelaskan cara mengetatkan kepala tukul yang longgar. Pertama, nyatakan pemegang dan kepala tukul bergerak ke bawah bersama. Kedua, apabila pemegang terhentak pada kayu atau lantai keras, ia berhenti serta merta. Ketiga, kepala tukul mengekalkan gerakan ke bawah akibat inersia lalu terpasang ketat pada pemegang."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan Aplikasi",
+          "title": "Mengaplikasi Konsep Inersia Terhadap Kenderaan Berat",
+          "q": "Mengapakah pemandu lori tangki bermuatan penuh dilarang mengekori kereta di hadapan terlalu rapat di lebuh raya walaupun kedua-dua kenderaan bergerak pada kelajuan sama?",
+          "options": [
+            "Kerana tayar lori yang banyak menyebabkan geseran jalan menjadi sifar",
+            "Kerana jisim lori bermuatan penuh jauh lebih besar, menyebabkan inersianya amat besar dan memerlukan jarak membrek yang lebih panjang",
+            "Kerana pecutan graviti ke atas lori adalah dua kali ganda lebih besar daripada kereta",
+            "Kerana beg udara pada lori akan menolak lori ke hadapan semasa membrek"
+          ],
+          "answer": 1,
+          "explanation": "Semakin besar jisim lori, semakin besar inersianya untuk mengekalkan keadaan asal sedang bergerak, maka daya brek dan jarak berhenti yang jauh lebih panjang diperlukan.",
+          "spokenText": "Soalan aplikasi penutup untuk bab sebelas. Mengapakah lori bermuatan berat dilarang memandu rapat di belakang kenderaan kecil walaupun kedua duanya bergerak pada kelajuan yang sama?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran",
+          "title": "Rumusan 11.5–11.6: Aplikasi Inersia & Penguasaan Bab 11",
+          "takeaways": [
+            "Kesan positif inersia dimanfaatkan untuk mengetatkan kepala tukul, mengeringkan payung basah dan mengeluarkan sos cili.",
+            "Ciri keselamatan seperti tali pinggang keledar, beg udara, tempat sandar kepala, lori berpetak dan landasan panjang mengurangkan bahaya inersia.",
+            "Penguasaan lengkap Bab 11 menggabungkan pengiraan linear, analisis pita detik 50 Hz, graf s-t/v-t, jatuh bebas vakum dan huraian inersia."
+          ],
+          "mnemonic": "Ingat beza arah keselamatan: Tali pinggang/Beg udara tahan ke depan; Sandar kepala tahan tersentak ke belakang!",
+          "examReminder": "Fokus Peperiksaan: Sentiasa lengkapkan unit S.I., nyatakan arah bagi vektor serta kaitkan jisim dengan saiz inersia dalam Kertas 2.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Uji Latih Tubi KSSM Sains T4 Bab 11",
+          "spokenText": "Tahniah kerana telah menamatkan keseluruhan bab sebelas Daya dan Gerakan. Pastikan kamu menguasai ketiga tiga elemen utama iaitu pengiraan gerakan linear dan graf, bukti jatuh bebas dalam ruang vakum serta penjelasan kesan positif dan keselamatan inersia. Seterusnya, uji kefahaman kamu dengan soalan latihan Kertas satu dan Kertas dua di halaman nota interaktif.",
+          "image": {
+            "src": "images/sains/sn4-11-3-c12.webp",
+            "alt": "Rumusan 11.5–11.6: Aplikasi Inersia & Penguasaan Bab 11",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

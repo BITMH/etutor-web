@@ -1,0 +1,855 @@
+{
+  "chapterId": "kimia-t5-bab01",
+  "form": 5,
+  "subject": "Kimia",
+  "subjectCode": "4541",
+  "bab": 1,
+  "title": "Keseimbangan Redoks",
+  "pages": "2-61",
+  "spRange": "SP 1.1.1 – 1.6.2",
+  "summary": "Kuasai empat takrifan pengoksidaan dan penurunan (O-H-E-N), pemindahan elektron pada suatu jarak dalam Tiub-U, pengiraan nombor pengoksidaan serta penamaan IUPAC, Siri Keupayaan Elektrod Piawai (E°), sel kimia dan notasi sel, tiga faktor pemilihan ion dalam elektrolisis larutan akueus, pengekstrakan logam (bauksit dan relau bagas), serta mekanisme pengaratan besi dan pencegahannya mengikut buku teks KSSM Kimia Tingkatan 5.",
+  "practiceUrl": "../nota-interaktif/kimia-t5-bab01/",
+  "lessons": [
+    {
+      "id": "km5-1-1",
+      "code": "1.1–1.2",
+      "title": "Pengoksidaan, Penurunan, Tiub-U & Keupayaan Elektrod Piawai (E°)",
+      "shortTitle": "Redoks, Tiub-U & Siri E°",
+      "pages": "m.s. 4–26",
+      "sp": "SP 1.1.1 – 1.2.2",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Kilauan Bunga Api dan Rahsia Tiub-U Tanpa Sentuhan Terus",
+          "diagramType": "k5-b01-takrifan-redoks",
+          "diagramCaption": "Rajah 1.1: Empat sudut takrifan tindak balas redoks menggunakan akronim O-H-E-N (Oksigen, Hidrogen, Elektron, Nombor pengoksidaan).",
+          "hook": "Pernahkah kamu tertanya-tanya bagaimana serbuk logam dalam bunga api terbakar terang, atau bagaimana larutan ferum(II) sulfat di lengan kiri Tiub-U boleh berubah warna walaupun dipisahkan daripada kalium manganat(VII) berasid di lengan kanan?",
+          "objectives": [
+            "Menghuraikan tindak balas redoks daripada empat sudut iaitu oksigen, hidrogen, elektron dan perubahan nombor pengoksidaan.",
+            "Menjelaskan pemindahan elektron pada suatu jarak dalam Tiub-U termasuk fungsi asid sulfurik cair dan setengah persamaan ion.",
+            "Menggunakan Siri Keupayaan Elektrod Piawai (E°) untuk meramal kekuatan agen pengoksidaan, agen penurunan dan kebolehjadian penyesaran."
+          ],
+          "spokenText": "Selamat datang ke kelas Kimia tingkatan lima bab satu mengenai Keseimbangan Redoks. Bayangkan larutan ferum dua sulfat di lengan kiri tiub yu bertukar warna walaupun tidak bercampur terus dengan larutan kalium manganat tujuh berasid di lengan kanan. Rahsianya ialah pemindahan elektron melalui wayar penyambung luar. Hari ini kita akan menguasai empat takrifan redoks, eksperimen tiub yu, nombor pengoksidaan, serta siri keupayaan elektrod piawai.",
+          "image": {
+            "src": "images/kimia/km5-1-1-c1.webp",
+            "alt": "Kilauan Bunga Api dan Rahsia Tiub-U Tanpa Sentuhan Terus",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/kimia/km5-1-1.mp4",
+            "poster": "images/kimia/km5-1-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Konsep Redoks & Nombor Pengoksidaan",
+          "title": "Empat Takrifan O-H-E-N, Nombor Pengoksidaan dan Penamaan IUPAC",
+          "facts": [
+            {
+              "lead": "Takrifan Pengoksidaan vs Penurunan:",
+              "text": "Pengoksidaan berlaku apabila bahan menerima oksigen, kehilangan hidrogen, kehilangan elektron atau nombor pengoksidaannya meningkat; penurunan ialah proses sebaliknya secara serentak."
+            },
+            {
+              "lead": "Pengecualian Nombor Pengoksidaan:",
+              "text": "Secara lazim oksigen ialah -2 dan hidrogen ialah +1, tetapi dalam peroksida (H₂O₂) nombor pengoksidaan O ialah -1 manakala dalam hidrida logam (NaH) nombor pengoksidaan H ialah -1."
+            },
+            {
+              "lead": "Penamaan IUPAC Unsur Peralihan:",
+              "text": "Angka Roman menunjukkan nombor pengoksidaan unsur dalam sebatian seperti Cu₂O (kuprum(I) oksida, Cu = +1), CuO (kuprum(II) oksida, Cu = +2), KMnO₄ (kalium manganat(VII)) dan K₂Cr₂O₇ (kalium dikromat(VI))."
+            }
+          ],
+          "mnemonic": "Ingat akronim O-H-E-N untuk Pengoksidaan: Tambah Oksigen, Hilang Hidrogen, Hilang Elektron, Naik nombor pengoksidaan.",
+          "spokenText": "Untuk menguasai konsep asas redoks, ingat empat huruf iaitu oksigen, hidrogen, elektron dan nombor pengoksidaan. Pengoksidaan bermaksud penambahan oksigen, kehilangan hidrogen, kehilangan elektron atau kenaikan nombor pengoksidaan. Bagi nombor pengoksidaan pula, awasi pengecualian peperiksaan seperti oksigen dalam hidrogen peroksida yang bernilai negatif satu dan hidrogen dalam natrium hidrida yang bernilai negatif satu. Angka roman dalam nama ayu pek pula menyatakan keadaan pengoksidaan sesuatu unsur peralihan.",
+          "image": {
+            "src": "images/kimia/km5-1-1-c2.webp",
+            "alt": "Empat Takrifan O-H-E-N, Nombor Pengoksidaan dan Penamaan IUPAC",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0 au)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Pertukaran Fe²⁺/Fe³⁺ & Penyesaran Halogen",
+          "title": "Mengapa Pelarut Organik CH₃CCl₃ Menjadi Penentu Ujian Halogen?",
+          "chain": [
+            {
+              "step": "Kedudukan Kumpulan 17",
+              "text": "Kereaktifan halogen menurun menuruni Kumpulan 17 (Cl₂ > Br₂ > I₂). Halogen di atas berupaya mengoksidakan ion halida di bawahnya."
+            },
+            {
+              "step": "Tindak Balas Penyesaran",
+              "text": "Air bromin (Br₂) menyesarkan iodin daripada larutan KI (Br₂ + 2I⁻ → 2Br⁻ + I₂), tetapi bromin gagal menyesarkan klorin daripada larutan KCl."
+            },
+            {
+              "step": "Pengesahan Lapisan Bawah",
+              "text": "Apabila 1,1,1-trikloroetana (CH₃CCl₃) atau diklorometana ditambah dan digoncang, iodin terlarut di lapisan bawah berwarna UNGU manakala bromin berwarna PERANG."
+            }
+          ],
+          "analogy": "Air bromin dan larutan iodin dalam air sama-sama kelihatan kuning-perang sehingga mengelirukan mata; pelarut organik CH₃CCl₃ bertindak seperti kanta pemisah warna yang menonjolkan warna ungu mutlak bagi iodin.",
+          "spokenText": "Dalam tindak balas penyesaran halogen, halogen yang lebih reaktif di bahagian atas kumpulan tujuh belas mampu mengoksidakan ion halida yang berada di bawahnya. Sebagai contoh, air bromin dapat menyesarkan iodin daripada larutan kalium iodida, namun tidak bertindak balas dengan kalium klorida. Untuk mengesahkan identiti halogen yang terbebas dengan tepat, pelarut organik seperti diklorometana ditambah supaya iodin membentuk lapisan bawah berwarna ungu manakala bromin kekal berwarna perang."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Aktiviti Makmal 1A",
+          "title": "Pemindahan Elektron pada Suatu Jarak dalam Tiub-U",
+          "diagramType": "k5-b01-tiub-u-redoks",
+          "diagramCaption": "Rajah 1.2: Susunan radas Tiub-U menunjukkan arah aliran elektron dari agen penurunan (lengan X) ke agen pengoksidaan (lengan Y) melalui wayar luar.",
+          "clauses": [
+            {
+              "clause": "Terminal Negatif (Lengan X — Agen Penurunan):",
+              "text": "Ion ferum(II) Fe²⁺ (hijau pucat) dioksidakan kepada Fe³⁺ (perang) atau ion iodida I⁻ (tak berwarna) dioksidakan kepada I₂ (perang), lalu membebaskan elektron ke elektrod karbon."
+            },
+            {
+              "clause": "Terminal Positif (Lengan Y — Agen Pengoksidaan):",
+              "text": "Elektron mengalir melalui wayar luar ke lengan Y dan diterima oleh MnO₄⁻ berasid (ungu → tak berwarna) atau Cr₂O₇²⁻ berasid (jingga → hijau)."
+            },
+            {
+              "clause": "Fungsi Asid Sulfurik Cair (H₂SO₄):",
+              "text": "Asid sulfurik cair di bahagian bawah Tiub-U membenarkan pengaliran ion antara kedua-dua larutan untuk melengkapkan litar elektrik tanpa mencampurkan bahan tindak balas secara langsung."
+            }
+          ],
+          "mnemonic": "Elektron hanya lalu WAYAR LUAR (agen penurunan → agen pengoksidaan); ION sahaja bergerak dalam larutan asid sulfurik.",
+          "spokenText": "Mari teliti susunan radas aktiviti makmal satu ei menggunakan tiub yu. Di lengan eks iaitu terminal negatif, agen penurunan seperti ion ferum dua atau ion iodida membebaskan elektron lalu teroksida dan menukar warna larutan menjadi perang. Elektron kemudian mengalir melalui wayar penyambung luar menuju ke lengan wai iaitu terminal positif untuk menurunkan ion manganat tujuh daripada ungu kepada tidak berwarna. Ingat fungsi asid sulfurik cair di tengah tiub yu adalah untuk membenarkan pengaliran ion bagi melengkapkan litar elektrik.",
+          "image": {
+            "src": "images/kimia/km5-1-1-c4.webp",
+            "alt": "Pemindahan Elektron pada Suatu Jarak dalam Tiub-U",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Menganalisis Pemerhatian Tiub-U & Persamaan Ion",
+          "q": "Dalam eksperimen Tiub-U, larutan FeSO₄(ak) diletakkan di lengan X dan larutan K₂Cr₂O₇ berasid di lengan Y. Apakah persamaan ion keseluruhan serta pemerhatian selepas 30 minit yang tepat?",
+          "options": [
+            "6Fe²⁺ + Cr₂O₇²⁻ + 14H⁺ → 6Fe³⁺ + 2Cr³⁺ + 7H₂O; lengan X hijau pucat bertukar perang, lengan Y jingga bertukar hijau",
+            "Fe²⁺ + Cr₂O₇²⁻ + 14H⁺ → Fe³⁺ + 2Cr³⁺ + 7H₂O; lengan X perang bertukar hijau, lengan Y ungu bertukar tak berwarna",
+            "6Fe³⁺ + Cr₂O₇²⁻ + 14H⁺ → 6Fe²⁺ + 2Cr³⁺ + 7H₂O; elektron mengalir daripada lengan Y ke lengan X melalui asid sulfurik",
+            "5Fe²⁺ + Cr₂O₇²⁻ + 8H⁺ → 5Fe³⁺ + Cr³⁺ + 4H₂O; kedua-dua lengan menjadi tidak berwarna"
+          ],
+          "answer": 0,
+          "explanation": "Setiap ion Cr₂O₇²⁻ menerima 6 elektron (Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O), maka pengoksidaan Fe²⁺ → Fe³⁺ + e⁻ mesti didarab dengan 6. Warna hijau Fe²⁺ bertukar perang (Fe³⁺) manakala jingga Cr₂O₇²⁻ bertukar hijau (Cr³⁺).",
+          "spokenText": "Cuba uji kefahaman kamu tentang tiub yu dan pengimbangan setengah persamaan. Apabila larutan ferum dua sulfat di lengan eks digandingkan dengan kalium dikromat enam berasid di lengan wai, pilih persamaan ion keseluruhan berserta pemerhatian yang betul."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Keadaan Piawai & Setengah Persamaan",
+          "title": "Syarat Keadaan Piawai SHE dan Pengimbangan Setengah Persamaan",
+          "clauses": [
+            {
+              "clause": "Elektrod Hidrogen Piawai (SHE, E° = 0.00 V):",
+              "text": "Diukur pada kepekatan ion H⁺ 1.0 mol dm⁻³, tekanan gas H₂ 1 atm (101 kPa), suhu 25 °C (298 K) menggunakan elektrod platinum bersalut platinum(IV) oksida (PtO₂) untuk meluaskan permukaan penjerapan gas."
+            },
+            {
+              "clause": "Kaedah Imbang Setengah Persamaan Beroksigen:",
+              "text": "Imbangkan atom utama dahulu, tambah H₂O untuk mengimbang atom O, tambah ion H⁺ untuk mengimbang atom H, dan akhirnya tambah elektron (e⁻) supaya jumlah cas kiri menyamai kanan."
+            },
+            {
+              "clause": "Kestabilan Larutan FeSO₄ Baru:",
+              "text": "Larutan FeSO₄ yang baru disediakan mesti digunakan kerana ion Fe²⁺ dalam larutan lama mudah teroksida oleh oksigen terlarut daripada udara membentuk ion Fe³⁺."
+            }
+          ],
+          "spokenText": "Dalam penentuan nilai keupayaan elektrod piawai, semua sel setengah dibandingkan dengan elektrod hidrogen piawai yang ditetapkan bernilai sifar volt. Keadaan piawai memerlukan larutan berkepekatan satu mol per desimeter padu, tekanan satu atmosfera pada suhu dua puluh lima darjah Celsius dengan elektrod platinum bersalut platinum empat oksida untuk meningkatkan luas permukaan penjerapan gas hidrogen. Pastikan juga larutan ferum dua sulfat sentiasa baru disediakan supaya ion ferum dua belum teroksida oleh oksigen udara.",
+          "image": {
+            "src": "images/kimia/km5-1-1-c6.webp",
+            "alt": "Syarat Keadaan Piawai SHE dan Pengimbangan Setengah Persamaan",
+            "credit": "Wikimedia Commons (CC BY 4.0)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Siri Keupayaan Elektrod Piawai",
+          "title": "Mentafsir Kekuatan Agen Melalui Nilai E° (Jadual 1.6)",
+          "diagramType": "k5-b01-siri-e0-she",
+          "diagramCaption": "Rajah 1.3: Perbandingan spesies sebelah kiri dan kanan dalam Siri E° untuk menentukan agen pengoksidaan dan agen penurunan terkuat.",
+          "columns": [
+            "Nilai E° Lebih Negatif (Contoh: Mg = -2.38 V, Zn = -0.76 V)",
+            "Nilai E° Lebih Positif (Contoh: Cl₂ = +1.36 V, MnO₄⁻ = +1.52 V)"
+          ],
+          "rows": [
+            {
+              "aspect": "Kecenderungan Elektron",
+              "left": "Spesies sebelah KANAN (atom logam/ion halida) lebih mudah melepaskan elektron.",
+              "right": "Spesies sebelah KIRI (ion logam/molekul halogen) lebih mudah menerima elektron."
+            },
+            {
+              "aspect": "Tindak Balas & Peranan",
+              "left": "Mengalami PENGOKSIDAAN dan bertindak sebagai AGEN PENURUNAN lebih kuat.",
+              "right": "Mengalami PENURUNAN dan bertindak sebagai AGEN PENGOKSIDAAN lebih kuat."
+            },
+            {
+              "aspect": "Ujian Kebolehjadian",
+              "left": "Contoh: Cu (+0.34 V) lebih negatif daripada Ag⁺ (+0.80 V), maka Cu menyesarkan Ag⁺.",
+              "right": "Contoh: Cr₂O₇²⁻ (+1.33 V) kurang positif daripada Cl₂ (+1.36 V), maka gagal mengoksidakan Cl⁻."
+            }
+          ],
+          "analogy": "Bayangkan nilai E° sebagai keupayaan menarik elektron dalam tarik tali: semakin positif nilai E°, semakin kuat spesies sebelah kiri merentap elektron daripada pasangan yang kurang positif.",
+          "spokenText": "Jadual ini meringkaskan cara membaca siri keupayaan elektrod piawai tanpa menghafal secara membabi buta. Spesies di sebelah kanan yang mempunyai nilai lebih negatif sangat mudah melepaskan elektron dan menjadi agen penurunan yang kuat, contohnya magnesium dan zink. Sebaliknya, spesies di sebelah kiri dengan nilai sangat positif mudah menerima elektron dan bertindak sebagai agen pengoksidaan kuat. Bandingkan nilai untuk meramal tindak balas, contohnya dikromat enam tidak dapat mengoksidakan ion klorida."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Lazim Redoks",
+          "title": "Jangan Terperangkap dengan Tindak Balas Bukan Redoks & Warna Iodin",
+          "facts": [
+            {
+              "lead": "Penguraian Ganda Dua Bukan Redoks:",
+              "text": "Tindak balas seperti AgNO₃ + NaCl → AgCl + NaNO₃ atau peneutralan asid-bes BUKAN redoks kerana tiada satu pun unsur berubah nombor pengoksidaan (Ag kekal +1, Cl kekal -1)."
+            },
+            {
+              "lead": "Kesilapan Kertas 2 Arah Elektron:",
+              "text": "Jangan sekali-kali menulis elektron bergerak melalui larutan asid sulfurik dalam Tiub-U; elektron sentiasa melalui wayar luar manakala ion bergerak melalui elektrolit."
+            }
+          ],
+          "mnemonic": "Tiada perubahan nombor pengoksidaan = BUKAN tindak balas redoks, walaupun mendakan terbentuk!",
+          "spokenText": "Mari elakkan dua perangkap lazim kertas satu dan kertas dua. Pertama, tindak balas pemendakan seperti pencampuran argentum nitrat dengan natrium klorida serta tindak balas peneutralan bukanlah tindak balas redoks kerana tiada unsur mengalami perubahan nombor pengoksidaan. Kedua, dalam huraian tiub yu, sentiasa nyatakan elektron mengalir melalui wayar penyambung luar dari terminal negatif ke terminal positif, bukan melalui larutan.",
+          "image": {
+            "src": "images/kimia/km5-1-1-c8.webp",
+            "alt": "Jangan Terperangkap dengan Tindak Balas Bukan Redoks & Warna Iodin",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Meramal Tindak Balas Spontan Menggunakan Siri E°",
+          "q": "Diberi nilai E°: Zn²⁺/Zn = -0.76 V, Cu²⁺/Cu = +0.34 V, Br₂/Br⁻ = +1.07 V, Cr₂O₇²⁻/Cr³⁺ = +1.33 V, Cl₂/Cl⁻ = +1.36 V, dan H₂O₂/H₂O = +1.77 V. Pasangan manakah bertindak balas secara spontan?",
+          "options": [
+            "Logam kuprum dicelup ke dalam larutan zink nitrat",
+            "Larutan kalium dikromat(VI) berasid dicampur larutan natrium klorida",
+            "Larutan hidrogen peroksida berasid dicampur larutan kalium bromida",
+            "Air bromin dicampur larutan kalium klorida"
+          ],
+          "answer": 2,
+          "explanation": "Hidrogen peroksida (+1.77 V) lebih positif daripada Br₂ (+1.07 V), maka H₂O₂ merupakan agen pengoksidaan lebih kuat yang mengoksidakan ion Br⁻ kepada Br₂. Pasangan lain gagal kerana agen pengoksidaan yang dicadangkan mempunyai E° lebih rendah.",
+          "spokenText": "Sekarang uji kebolehan kamu menggunakan nilai keupayaan elektrod piawai. Antara empat campuran bahan berikut, pasangan manakah yang akan bertindak balas secara spontan?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Pemulihan Lukisan Lama & Penyesaran E° (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Lukisan lama yang pudar akibat plumbum(II) sulfida hitam (PbS) dipulihkan dengan hidrogen peroksida: PbS(p) + 4H₂O₂(ak) → PbSO₄(p) + 4H₂O(ce). Terangkan mengapa tindak balas ini ialah redoks berdasarkan perubahan nombor pengoksidaan. [4 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Pengoksidaan Sulfur:",
+              "text": "Nombor pengoksidaan sulfur (S) meningkat daripada -2 dalam PbS kepada +6 dalam PbSO₄."
+            },
+            {
+              "code": "F2",
+              "label": "Agen Penurunan:",
+              "text": "Plumbum(II) sulfida (PbS) mengalami pengoksidaan dan bertindak sebagai agen penurunan."
+            },
+            {
+              "code": "F3",
+              "label": "Penurunan Oksigen:",
+              "text": "Nombor pengoksidaan oksigen (O) dalam H₂O₂ menurun daripada -1 kepada -2 dalam H₂O."
+            },
+            {
+              "code": "F4",
+              "label": "Agen Pengoksidaan:",
+              "text": "Hidrogen peroksida (H₂O₂) mengalami penurunan dan bertindak sebagai agen pengoksidaan."
+            }
+          ],
+          "tip": "Wajib nyatakan nilai nombor pengoksidaan SEBELUM dan SELEPAS bagi kedua-dua unsur berubah, serta kenal pasti jenis proses (pengoksidaan/penurunan).",
+          "spokenText": "Dalam soalan struktur kertas dua tentang perubahan nombor pengoksidaan, pastikan kamu menulis nilai sebelum dan selepas dengan tepat. Bagi pemulihan lukisan lama menggunakan hidrogen peroksida, nyatakan nombor pengoksidaan sulfur naik daripada negatif dua dalam plumbum dua sulfida kepada positif enam dalam plumbum dua sulfat, maka pengoksidaan berlaku. Pada masa sama, nombor pengoksidaan oksigen turun daripada negatif satu dalam hidrogen peroksida kepada negatif dua dalam air, maka penurunan berlaku serentak."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Ujian Pengesahan Penyesaran Halogen & Lapisan Organik",
+          "q": "Wap bromin (Br₂) dialirkan ke dalam larutan kalium iodida (KI) dan campuran digoncang dengan diklorometana (CH₂Cl₂). Apakah hasil yang terbentuk dan warna lapisan bawah diklorometana?",
+          "options": [
+            "Gas klorin terbentuk; lapisan bawah berwarna kuning kehijauan",
+            "Molekul iodin (I₂) terbentuk; lapisan bawah berwarna ungu",
+            "Ion bromida teroksida; lapisan bawah kekal tidak berwarna",
+            "Endapan kalium bromida terbentuk; lapisan bawah berwarna biru tua"
+          ],
+          "answer": 1,
+          "explanation": "Bromin berada di atas iodin dalam Kumpulan 17, maka Br₂ mengoksidakan ion iodida (2I⁻ → I₂ + 2e⁻) menghasilkan molekul iodin yang larut dalam lapisan bawah diklorometana menghasilkan warna UNGU.",
+          "spokenText": "Soalan kei bat ini menguji penyesaran halogen. Apabila wap bromin dialirkan ke dalam larutan kalium iodida lalu digoncang dengan diklorometana, apakah hasil dan warna lapisan bawah yang diperhatikan?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 1",
+          "title": "Rumusan: Takrifan Redoks, Tiub-U & Siri E°",
+          "takeaways": [
+            "Akronim O-H-E-N: Pengoksidaan = tambah O, hilang H, hilang e⁻, naik nombor pengoksidaan; Penurunan = sebaliknya.",
+            "Dalam Tiub-U, elektron mengalir melalui wayar luar daripada agen penurunan (terminal -) kepada agen pengoksidaan (terminal +), manakala H₂SO₄ melengkapkan litar melalui pengaliran ion.",
+            "Dalam Siri E°, nilai lebih negatif = agen penurunan kuat (mudah bebas e⁻); nilai lebih positif = agen pengoksidaan kuat (mudah terima e⁻)."
+          ],
+          "mnemonic": "O-H-E-N untuk redoks, CH₃CCl₃ pisahkan warna I₂ ungu vs Br₂ perang, dan E° tinggi menang tarik elektron.",
+          "examReminder": "Fokus SPM: Sentiasa semak pengecualian nombor pengoksidaan (O = -1 dalam H₂O₂, H = -1 dalam NaH) dan pastikan cas kiri sama dengan cas kanan ketika mengimbang setengah persamaan.",
+          "nextLessonId": "km5-1-2",
+          "nextLessonLabel": "Teruskan ke 1.3–1.4 · Sel Kimia & Sel Elektrolisis",
+          "spokenText": "Tahniah kerana selesai pelajaran pertama keseimbangan redoks. Kamu kini menguasai empat takrifan pengoksidaan dan penurunan, fungsi asid sulfurik dalam tiub yu, pengecualian nombor pengoksidaan serta penggunaan siri keupayaan elektrod piawai. Seterusnya kita akan meneroka sel kimia, penulisan notasi sel, dan tiga faktor pemilihan ion dalam sel elektrolisis.",
+          "image": {
+            "src": "images/kimia/km5-1-1-c12.webp",
+            "alt": "Rumusan: Takrifan Redoks, Tiub-U & Siri E°",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "km5-1-2",
+      "code": "1.3–1.4",
+      "title": "Sel Kimia, Notasi Sel & Sel Elektrolisis Larutan Akueus",
+      "shortTitle": "Sel Kimia & Elektrolisis",
+      "pages": "m.s. 27–47",
+      "sp": "SP 1.3.1 – 1.4.5",
+      "durationMin": 9,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Dua Sel Berbeza Haluan Tenaga: Menjana Elektrik atau Memacu Reaksi?",
+          "diagramType": "k5-b01-sel-daniell",
+          "diagramCaption": "Rajah 1.4: Sel Kimia Daniell (Zn / Cu) dengan titian garam, aliran elektron dari anod (-) ke katod (+), notasi sel piawai dan pengiraan E°_sel.",
+          "hook": "Sebuah telefon pintar menggunakan sel kimia untuk membekalkan arus elektrik secara spontan, manakala kilang penyaduran menyalurkan arus elektrik luar ke dalam larutan untuk menyalut sudu besi dengan argentum berkilat. Mengapa warna biru larutan CuSO₄ kekal malar dalam satu sel tetapi pudar dalam sel yang lain?",
+          "objectives": [
+            "Menentukan anod, katod, arah aliran elektron, notasi sel piawai dan nilai E°_sel bagi sel kimia.",
+            "Membezakan elektrolit daripada bukan elektrolit serta meramal hasil elektrolisis sebatian ion lebur.",
+            "Mengaplikasikan tiga faktor pemilihan ion (nilai E°, kepekatan halida, elektrod aktif) dalam elektrolisis larutan akueus termasuk penyaduran dan penulenan."
+          ],
+          "spokenText": "Selamat kembali ke pelajaran kedua bab satu. Hari ini kita akan membandingkan dua jenis sel penting iaitu sel kimia yang menukarkan tenaga kimia kepada tenaga elektrik secara spontan, dan sel elektrolisis yang menggunakan arus elektrik untuk menguraikan elektrolit. Kita juga akan menguasai cara menulis notasi sel piawai dan meramal hasil pada anod serta katod.",
+          "image": {
+            "src": "images/kimia/km5-1-2-c1.webp",
+            "alt": "Dua Sel Berbeza Haluan Tenaga: Menjana Elektrik atau Memacu Reaksi?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Sel Kimia & Notasi Sel Piawai",
+          "title": "Menulis Notasi Sel Lanjutan dan Menghitung Voltan E°_sel",
+          "facts": [
+            {
+              "lead": "Penentuan Anod, Katod & Rumus E°_sel:",
+              "text": "Logam dengan nilai E° lebih negatif bertindak sebagai anod (terminal negatif, pengoksidaan), manakala yang lebih positif menjadi katod (terminal positif, penurunan); E°_sel = E°_katod − E°_anod."
+            },
+            {
+              "lead": "Format Notasi Sel Piawai:",
+              "text": "Anod ditulis di sebelah KIRI dan Katod di sebelah KANAN dipisahkan oleh garisan berkembar titian garam (||), contoh: Mg(p) | Mg²⁺(ak) || Sn²⁺(ak) | Sn(p) dengan E°_sel = (-0.14) - (-2.38) = +2.24 V."
+            },
+            {
+              "lead": "Elektrod Lengai Platinum (Pt):",
+              "text": "Bagi sel setengah yang melibatkan spesies gas/cecair bukan logam atau dua ion terlarut (contoh I⁻/I₂ atau Fe²⁺/Fe³⁺), elektrod platinum (Pt) mesti ditulis di hujung notasi sel seperti Pt | Fe²⁺, Fe³⁺ || Ag⁺ | Ag(p)."
+            }
+          ],
+          "mnemonic": "Ingat susunan notasi sel ABC: Anod di kiri, Bridge (||) di tengah, Katod (Cathode) di kanan!",
+          "spokenText": "Dalam sel kimia, elektrod yang mempunyai nilai keupayaan elektrod piawai lebih negatif sentiasa menjadi anod atau terminal negatif kerana ia melepaskan elektron. Elektron mengalir dari anod ke katod, manakala arus elektrik ditakrifkan mengalir dari terminal positif ke negatif. Apabila menulis notasi sel, letakkan sel setengah anod di sebelah kiri dan katod di sebelah kanan, serta sertakan elektrod platinum jika melibatkan spesies bukan logam atau dua ion terlarut. Nilai voltan sel ialah keupayaan katod ditolak keupayaan anod.",
+          "image": {
+            "src": "images/kimia/km5-1-2-c2.webp",
+            "alt": "Menulis Notasi Sel Lanjutan dan Menghitung Voltan E°_sel",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Elektrolit vs Bukan Elektrolit",
+          "title": "Mengapa Pepejal Plumbum(II) Bromida Tidak Mengalirkan Elektrik?",
+          "chain": [
+            {
+              "step": "Keadaan Pepejal Ionik",
+              "text": "Dalam pepejal PbBr₂ atau NaCl, ion-ion terikat kuat dalam kekisi hablur dan hanya bergetar pada kedudukan tetap tanpa ion bebas bergerak."
+            },
+            {
+              "step": "Peleburan atau Pelarutan Akueus",
+              "text": "Apabila dileburkan atau dilarutkan dalam air, ion Pb²⁺ dan Br⁻ bebas bergerak untuk membawa cas elektrik ke anod dan katod (PbBr₂ → Pb di katod, wap perang Br₂ di anod)."
+            },
+            {
+              "step": "Sebatian Kovalen (Bukan Elektrolit)",
+              "text": "Glukosa, etanol, heksana dan leburan asetamida wujud sebagai molekul neutral tanpa sebarang ion bebas, maka mentol tidak menyala."
+            }
+          ],
+          "analogy": "Asid dan alkali hanya menjadi elektrolit apabila dilarutkan dalam air kerana kehadiran air mengionkan molekul asid kepada ion H⁺ bebas bergerak.",
+          "spokenText": "Ramai pelajar keliru mengapa pepejal garam tidak menyalakan mentol sedangkan leburannya menyalakan mentol. Dalam keadaan pepejal, ion terikat kuat dalam struktur kekisi dan tidak dapat bergerak bebas. Apabila sebatian ion dileburkan atau dilarutkan dalam air, ion positif dan negatif terbebas untuk bergerak ke elektrod. Sebaliknya, sebatian kovalen seperti etanol, glukosa, heksana dan asetamida wujud sebagai molekul neutral tanpa ion, menjadikannya bukan elektrolit."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Pemilihan Ion Akueus",
+          "title": "Tiga Faktor Penentu Hasil Elektrolisis Larutan Akueus",
+          "diagramType": "k5-b01-faktor-elektrolisis",
+          "diagramCaption": "Rajah 1.5: Kesan nilai E°, kepekatan ion halida (Cl⁻, Br⁻, I⁻) dan jenis elektrod aktif (Cu atau Ag) terhadap hasil pada anod dan katod.",
+          "clauses": [
+            {
+              "clause": "Faktor 1 — Nilai E° (Elektrod Lengai C/Pt & Larutan Cair):",
+              "text": "Di katod, kation dengan nilai E° lebih positif dipilih untuk diturunkan; di anod, anion dengan nilai E° kurang positif (lazimnya OH⁻ menghasilkan O₂) dipilih untuk dioksidakan."
+            },
+            {
+              "clause": "Faktor 2 — Kepekatan Ion Halida (1.0 mol dm⁻³ atau Pekat):",
+              "text": "Jika larutan mengandungi ion halida berkepekatan tinggi (Cl⁻, Br⁻, I⁻), ion halida itu dipilih di anod mengatasi OH⁻ (cth. HCl 1.0 M membebaskan Cl₂, tetapi apabila cair menjadi 0.0001 M ia membebaskan O₂)."
+            },
+            {
+              "clause": "Faktor 3 — Jenis Elektrod Aktif (Kuprum atau Argentum):",
+              "text": "Anod kuprum atau argentum TIDAK menyahcas anion, sebaliknya atom logam anod mengion melarut menjadi kation (Cu → Cu²⁺ + 2e⁻) menyebabkan anod menipis dan kepekatan biru CuSO₄ kekal malar."
+            }
+          ],
+          "mnemonic": "Semak ikut urutan terbalik: (1) Elektrod aktif? (2) Halida pekat di anod? (3) Jika tidak, guna Nilai E°!",
+          "spokenText": "Apabila menjalankan elektrolisis larutan akueus, terdapat ion hidrogen dan ion hidroksida daripada air yang bersaing dengan ion elektrolit. Pertama, periksa sama ada elektrod aktif seperti kuprum atau argentum digunakan kerana logam anod itu sendiri akan mengion melarut. Kedua, jika elektrod lengai karbon digunakan dan kepekatan ion halida tinggi seperti asid hidroklorik pekat, ion halida dipilih di anod menghasilkan gas klorin. Ketiga, jika larutan cair, nilai keupayaan elektrod piawai menentukan ion yang dipilih.",
+          "image": {
+            "src": "images/kimia/km5-1-2-c4.webp",
+            "alt": "Tiga Faktor Penentu Hasil Elektrolisis Larutan Akueus",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Meramal Hasil Elektrolisis Tiga Sel Akueus",
+          "q": "Tiga sel elektrolisis menggunakan elektrolit berbeza: Sel I (HCl 0.0001 M dengan elektrod karbon), Sel II (HCl 1.0 M dengan elektrod karbon), dan Sel III (CuSO₄ 1.0 M dengan elektrod kuprum). Apakah hasil pada ANOD bagi ketiga-tiga sel?",
+          "options": [
+            "Sel I: Gas O₂ | Sel II: Gas Cl₂ | Sel III: Ion Cu²⁺ (anod kuprum melarut & menipis)",
+            "Sel I: Gas Cl₂ | Sel II: Gas O₂ | Sel III: Gas H₂",
+            "Sel I: Gas H₂ | Sel II: Pepejal kuprum | Sel III: Gas O₂",
+            "Ketiga-tiga sel membebaskan gas oksigen di anod kerana anion hidroksida sentiasa menang"
+          ],
+          "answer": 0,
+          "explanation": "Dalam Sel I (cair + karbon), ion OH⁻ mempunyai E° kurang positif daripada Cl⁻ lalu menghasilkan gas O₂. Dalam Sel II (pekat + karbon), kepekatan Cl⁻ tinggi mengatasi OH⁻ lalu menghasilkan Cl₂. Dalam Sel III (elektrod aktif Cu), atom Cu anod mengion kepada Cu²⁺.",
+          "spokenText": "Uji pemahaman kamu tentang tiga faktor pemilihan ion ini. Bandingkan hasil yang terbentuk pada anod bagi sel satu dengan larutan cair, sel dua dengan larutan pekat, dan sel tiga menggunakan elektrod kuprum."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Aplikasi Penyaduran & Penulenan",
+          "title": "Syarat Kejayaan Penyaduran Logam dan Penulenan Kuprum Tak Tulen",
+          "clauses": [
+            {
+              "clause": "Susunan Katod (-) dan Anod (+):",
+              "text": "Objek yang hendak disadur (cth. kunci besi) atau logam tulen nipis sentiasa disambung ke terminal NEGATIF (katod), manakala logam penyadur (Ag/Cu) atau logam tak tulen di terminal POSITIF (anod)."
+            },
+            {
+              "clause": "Syarat Elektrolit & Arus:",
+              "text": "Elektrolit mesti mengandungi ion logam penyadur (cth. AgNO₃(ak) untuk saduran argentum) serta menggunakan arus elektrik kecil dan sekata supaya lapisan saduran licin dan melekat kemas."
+            },
+            {
+              "clause": "Enapcemar Anod dalam Penulenan Kuprum:",
+              "text": "Bendasing logam yang kurang elektropositif daripada kuprum (seperti Ag dan Au) tidak mengion di anod lalu gugur terkumpul di dasar bikar tepat di bawah anod."
+            }
+          ],
+          "spokenText": "Dalam industri, elektrolisis elektrod aktif digunakan untuk menyadur barang dan menulenkan logam. Pastikan objek yang hendak disadur seperti kunci besi atau sudu disambungkan ke katod iaitu terminal negatif bateri, manakala logam penyadur disambungkan ke anod iaitu terminal positif. Gunakan elektrolit yang mengandungi ion logam penyadur tersebut dengan arus yang kecil supaya salutan sekata. Dalam penulenan kuprum pula, bendasing kurang elektropositif tidak mengion lalu jatuh ke dasar di bawah anod.",
+          "image": {
+            "src": "images/kimia/km5-1-2-c6.webp",
+            "alt": "Syarat Kejayaan Penyaduran Logam dan Penulenan Kuprum Tak Tulen",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Sel Kimia vs Sel Elektrolisis",
+          "title": "Membandingkan Kekutuban dan Perubahan Warna dalam Kedua-dua Sel",
+          "diagramType": "k5-b01-kimia-vs-elektrolisis",
+          "diagramCaption": "Rajah 1.6: Perbandingan perubahan tenaga, kekutuban anod dan katod, serta persamaan mutlak arah aliran elektron antara sel kimia dan sel elektrolisis.",
+          "columns": [
+            "Sel Kimia (Sel Voltan / Galvani)",
+            "Sel Elektrolisis (Menggunakan Bateri)"
+          ],
+          "rows": [
+            {
+              "aspect": "Perubahan Tenaga",
+              "left": "Tenaga kimia → Tenaga elektrik (tindak balas spontan tanpa bateri).",
+              "right": "Tenaga elektrik → Tenaga kimia (dipacu oleh sumber kuasa luar)."
+            },
+            {
+              "aspect": "Kekutuban Anod & Katod",
+              "left": "Anod = Terminal NEGATIF (-); Katod = Terminal POSITIF (+).",
+              "right": "Anod = Terminal POSITIF (+ bateri); Katod = Terminal NEGATIF (- bateri)."
+            },
+            {
+              "aspect": "Warna CuSO₄ (Rajah 1.32)",
+              "left": "Sel Zn / Cu dalam CuSO₄: biru PUDAR kerana Cu²⁺ dinyahcas tetapi tiada Cu²⁺ diganti.",
+              "right": "Sel Cu / Cu aktif: warna biru KEKAL MALAR kerana kadar pengionan Cu anod = kadar nyahcas Cu²⁺ katod."
+            }
+          ],
+          "analogy": "Walaupun tanda (+) dan (-) bertukar antara dua sel, ingat peraturan emas: ANOD sentiasa mengalami pengoksidaan dan KATOD sentiasa mengalami penurunan!",
+          "spokenText": "Jadual pada kad tujuh ini membezakan sel kimia dengan sel elektrolisis yang kerap ditanya dalam peperiksaan. Dalam sel kimia, tenaga kimia ditukar kepada tenaga elektrik dengan anod bertanda negatif dan katod bertanda positif. Dalam sel elektrolisis pula, bateri menetapkan anod sebagai terminal positif dan katod sebagai terminal negatif. Walau bagaimanapun, dalam kedua dua sel, pengoksidaan tetap berlaku di anod dan elektron sentiasa mengalir dari anod ke katod."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Kertas 2",
+          "title": "Tiga Kesilapan Lazim Notasi Sel, Arah Arus dan Ujian Gas Anod",
+          "facts": [
+            {
+              "lead": "Ujian Pengesahan Gas O₂ vs H₂:",
+              "text": "Gas oksigen (O₂) menyalakan semula kayu uji berbara, manakala gas hidrogen (H₂) menghasilkan bunyi 'pop' apabila didekatkan dengan kayu uji menyala."
+            },
+            {
+              "lead": "Perubahan Larutan HCl Selepas 1 Jam:",
+              "text": "Elektrolisis HCl 1.0 M selama 1 jam mengurangkan kepekatan ion Cl⁻ sehingga larutan menjadi cair, menyebabkan gas di anod bertukar daripada Cl₂ kepada O₂!"
+            }
+          ],
+          "mnemonic": "Oksigen = kayu uji BERBARA menyala semula; Hidrogen = kayu uji MENYALA bunyi pop!",
+          "spokenText": "Elakkan tiga kesilapan kecil yang sering menghilangkan markah pelajar dalam kertas dua. Pertama, jangan tertukar ujian pengesahan gas: oksigen menyalakan semula kayu uji berbara, manakala hidrogen menghasilkan bunyi pop dengan kayu uji menyala. Kedua, jika elektrolisis asid hidroklorik dijalankan terlalu lama, ion klorida berkurang menjadikan larutan cair sehingga gas oksigen mula dibebaskan di anod. Ketiga, pastikan nilai keupayaan sel kimia sentiasa positif apabila anod dan katod disusun betul.",
+          "image": {
+            "src": "images/kimia/km5-1-2-c8.webp",
+            "alt": "Tiga Kesilapan Lazim Notasi Sel, Arah Arus dan Ujian Gas Anod",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Penulisan Notasi Sel dan Pengiraan E°_sel",
+          "q": "Diberi E° bagi Sn²⁺/Sn = -0.14 V dan Mg²⁺/Mg = -2.38 V. Manakah notasi sel serta bacaan E°_sel yang tepat?",
+          "options": [
+            "Mg(p) | Mg²⁺(ak) || Sn²⁺(ak) | Sn(p) dengan E°_sel = +2.24 V",
+            "Sn(p) | Sn²⁺(ak) || Mg²⁺(ak) | Mg(p) dengan E°_sel = +2.24 V",
+            "Mg(p) | Mg²⁺(ak) || Sn²⁺(ak) | Sn(p) dengan E°_sel = -2.52 V",
+            "Pt(p) | Mg²⁺(ak) || Sn²⁺(ak) | Pt(p) dengan E°_sel = +2.52 V"
+          ],
+          "answer": 0,
+          "explanation": "Mg (-2.38 V) lebih negatif daripada Sn (-0.14 V), maka Mg ialah anod (kiri) dan Sn ialah katod (kanan). E°_sel = E°_katod - E°_anod = (-0.14) - (-2.38) = +2.24 V.",
+          "spokenText": "Cuba tentukan notasi sel dan bacaan voltan piawai bagi pasangan magnesium dan stanum. Pilih gabungan notasi serta nilai keupayaan sel yang tepat."
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Perbandingan Warna Larutan CuSO₄ (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Set I mengelektrolisiskan larutan CuSO₄ menggunakan elektrod karbon, manakala Set II menggunakan elektrod kuprum. Nyatakan hasil di anod Set I dan terangkan perbezaan pemerhatian warna biru larutan antara kedua-dua set. [4 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Anod Set I:",
+              "text": "Gas oksigen (O₂) terbebas (menyalakan kayu uji berbara) kerana E° OH⁻ (+0.40 V) kurang positif daripada SO₄²⁻."
+            },
+            {
+              "code": "F2",
+              "label": "Pemerhatian Set I:",
+              "text": "Warna biru larutan CuSO₄ semakin PUDAR kerana kepekatan ion Cu²⁺ berkurang apabila dinyahcas di katod membentuk enapan perang kuprum."
+            },
+            {
+              "code": "F3",
+              "label": "Pemerhatian Set II:",
+              "text": "Warna biru larutan CuSO₄ KEKAL TIDAK BERUBAH (malar)."
+            },
+            {
+              "code": "F4",
+              "label": "Sebab Set II:",
+              "text": "Kadar pengionan atom Cu di anod menjadi Cu²⁺ adalah SAMA dengan kadar penyahcasan ion Cu²⁺ di katod, maka kepekatan Cu²⁺ kekal malar."
+            }
+          ],
+          "tip": "Untuk Set II, kata kunci wajib ialah perbandingan 'kadar pembentukan Cu²⁺ di anod SAMA DENGAN kadar penyahcasan Cu²⁺ di katod'.",
+          "spokenText": "Perhatikan skema markah penuh bagi perbandingan elektrod karbon dengan elektrod kuprum dalam larutan kuprum dua sulfat. Dalam set satu dengan elektrod karbon, gas oksigen terbebas di anod dan warna biru larutan semakin pudar kerana kepekatan ion kuprum dua berkurang. Sebaliknya, dalam set dua dengan elektrod kuprum aktif, warna biru kekal malar kerana kadar pengionan atom kuprum di anod sama dengan kadar penyahcasan ion kuprum dua di katod."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Membetulkan Susunan Radas Penyaduran Kunci Besi",
+          "q": "Salim cuba menyadur kunci besi dengan argentum menggunakan larutan NaCl(ak), kunci besi di terminal positif dan rod karbon di terminal negatif, tetapi gagal. Apakah pembetulan yang tepat?",
+          "options": [
+            "Gunakan larutan AgNO₃(ak); sambung kunci besi ke terminal negatif (katod) dan kepingan argentum ke terminal positif (anod)",
+            "Gunakan larutan NaCl(ak); sambung kunci besi ke terminal positif (anod) dan argentum ke terminal negatif (katod)",
+            "Gantikan NaCl dengan air suling tulen dan naikkan voltan kepada 24 V",
+            "Kekalkan kunci besi di terminal positif supaya ion argentum melekat lebih cepat"
+          ],
+          "answer": 0,
+          "explanation": "Untuk penyaduran argentum, elektrolit wajib mengandungi ion Ag⁺ (AgNO₃ akueus), objek disadur (kunci besi) diletakkan di katod (-), dan logam penyadur (argentum) di anod (+).",
+          "spokenText": "Soalan kei bat ini menguji kemahiran membaiki eksperimen penyaduran. Apakah perubahan yang perlu Salim lakukan supaya kunci besi berjaya disadur dengan lapisan argentum?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 2",
+          "title": "Rumusan: Sel Kimia, Notasi Sel & Sel Elektrolisis",
+          "takeaways": [
+            "Notasi sel piawai meletakkan anod (E° lebih negatif) di kiri dan katod di kanan dengan E°_sel = E°_katod - E°_anod.",
+            "Tiga faktor pemilihan ion dalam elektrolisis akueus: jenis elektrod (aktif vs lengai), kepekatan ion halida, dan nilai E°.",
+            "Dalam penyaduran dan penulenan, objek disadur/logam tulen ialah katod (-) manakala logam penyadur/tidak tulen ialah anod (+)."
+          ],
+          "mnemonic": "Anod sentiasa Oksida (A-O), Katod sentiasa Penurunan, elektron sentiasa Anod → Katod!",
+          "examReminder": "Fokus SPM: Jangan lupa tulis elektrod Pt dalam notasi sel untuk ion terlarut atau gas, dan ingat sebab warna biru CuSO₄ kekal malar apabila guna elektrod Cu/Cu.",
+          "nextLessonId": "km5-1-3",
+          "nextLessonLabel": "Teruskan ke 1.5–1.6 · Pengekstrakan Logam & Pengaratan",
+          "spokenText": "Bagus, kamu telah menamatkan pelajaran kedua tentang sel kimia dan sel elektrolisis. Sentiasa ingat bahawa pengoksidaan berlaku di anod dan penurunan berlaku di katod bagi kedua dua jenis sel, manakala tiga faktor pemilihan ion menentukan hasil elektrolisis larutan akueus. Dalam pelajaran ketiga nanti, kita akan mengkaji pengekstrakan logam daripada bijih serta mekanisme pengaratan besi.",
+          "image": {
+            "src": "images/kimia/km5-1-2-c12.webp",
+            "alt": "Rumusan: Sel Kimia, Notasi Sel & Sel Elektrolisis",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "km5-1-3",
+      "code": "1.5–1.6",
+      "title": "Pengekstrakan Logam daripada Bijihnya & Pengaratan Besi",
+      "shortTitle": "Pengekstrakan & Pengaratan",
+      "pages": "m.s. 48–61",
+      "sp": "SP 1.5.1 – 1.6.2",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Dari Relau Bagas 1600 °C hingga Tin Kemik yang Cepat Berkarat",
+          "diagramType": "k5-b01-siri-kereaktifan",
+          "diagramCaption": "Rajah 1.7: Kedudukan Karbon (C) sebagai garis pemisah kaedah pengekstrakan logam daripada bijihnya dalam Siri Kereaktifan Logam.",
+          "hook": "Mengapakah aluminium memerlukan arus elektrik raksasa untuk diekstrak daripada bauksit sedangkan besi boleh diekstrak menggunakan arang kok? Dan mengapa tin makanan bersadur timah yang kemik lebih cepat berkarat berbanding atap zink yang tercalar?",
+          "objectives": [
+            "Menentukan kaedah pengekstrakan logam daripada bijihnya berdasarkan kedudukan karbon dalam Siri Kereaktifan Logam.",
+            "Menghuraikan pengekstrakan aluminium (Al₂O₃ + kriolit), tiga zon tindak balas relau bagas (hematit + kok + CaCO₃) dan tindak balas termit.",
+            "Menjelaskan mekanisme elektrokimia pengaratan besi pada titisan air serta tiga kaedah pencegahan pengaratan termasuk logam korban."
+          ],
+          "spokenText": "Selamat datang ke pelajaran terakhir bab satu Kimia tingkatan lima. Pernahkah kamu perhatikan mengapa tin makanan bersadur timah yang kemik tidak digalakkan untuk dibeli? Jawapannya berkait rapat dengan siri elektrokimia dan pengaratan besi. Hari ini kita akan mengkaji cara logam diekstrak daripada bijihnya di dalam relau bagas dan sel elektrolisis bauksit, serta mekanisme pengaratan besi dan cara mencegahnya.",
+          "image": {
+            "src": "images/kimia/km5-1-3-c1.webp",
+            "alt": "Dari Relau Bagas 1600 °C hingga Tin Kemik yang Cepat Berkarat",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Pengekstrakan Aluminium & Tindak Balas Termit",
+          "title": "Elektrolisis Bauksit dengan Kriolit serta Pengimpalan Termit",
+          "facts": [
+            {
+              "lead": "Pengekstrakan Aluminium (Al₂O₃ + Kriolit):",
+              "text": "Logam lebih reaktif daripada karbon (K, Na, Ca, Mg, Al) diekstrak secara elektrolisis leburan. Kriolit (Na₃AlF₆) ditambah ke dalam alumina (Al₂O₃) untuk merendahkan takat lebur daripada 2045 °C kepada ~950 °C."
+            },
+            {
+              "lead": "Penggantian Anod Karbon Berterusan:",
+              "text": "Gas oksigen yang terbentuk di anod karbon panas bertindak balas dengan karbon membentuk gas CO₂ (C + O₂ → CO₂), menyebabkan anod karbon semakin menipis dan perlu diganti selalu."
+            },
+            {
+              "lead": "Tindak Balas Termit (Pengimpalan Rel):",
+              "text": "Campuran serbuk aluminium dan ferum(III) oksida bertindak balas sangat eksotermik (Fe₂O₃ + 2Al → Al₂O₃ + 2Fe) menghasilkan leburan besi untuk mengimpal landasan kereta api di lokasi terpencil."
+            }
+          ],
+          "mnemonic": "K-Na-Ca-Mg-Al atas Karbon = WAJIB Elektrolisis; Zn-Fe-Sn-Pb-Cu bawah Karbon = Penurunan oleh Karbon; Au & Ag = Unsur bebas.",
+          "spokenText": "Logam yang terletak di atas karbon dalam siri kereaktifan seperti aluminium sangat stabil sebatiannya lalu memerlukan elektrolisis leburan bauksit. Dalam sel elektrolisis ini, kriolit ditambah untuk merendahkan suhu peleburan aluminium oksida agar menjimatkan tenaga. Gas oksigen yang terhasil di anod akan bertindak balas dengan elektrod karbon panas menghasilkan karbon dioksida. Bagi tindak balas termit pula, aluminium menurunkan ferum tiga oksida secara sangat eksotermik menghasilkan leburan besi untuk mengimpal rel kereta api.",
+          "image": {
+            "src": "images/kimia/km5-1-3-c2.webp",
+            "alt": "Elektrolisis Bauksit dengan Kriolit serta Pengimpalan Termit",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Mekanisme Pengaratan Besi",
+          "title": "Bagaimana Titisan Air Menjadikan Besi Sel Kimia Mini?",
+          "chain": [
+            {
+              "step": "Anod (Pusat Titisan Air — O₂ Rendah)",
+              "text": "Atom besi kehilangan elektron dan mengion: Fe(p) → Fe²⁺(ak) + 2e⁻. Elektron mengalir melalui logam besi ke tepi titisan air."
+            },
+            {
+              "step": "Katod (Tepi Titisan Air — O₂ Tinggi)",
+              "text": "Molekul oksigen dan air menerima elektron membentuk ion hidroksida: O₂(g) + 2H₂O(ce) + 4e⁻ → 4OH⁻(ak)."
+            },
+            {
+              "step": "Pembentukan Karat Perang",
+              "text": "Ion Fe²⁺ bergabung dengan OH⁻ membentuk Fe(OH)₂ yang kemudiannya teroksida lanjut oleh oksigen dan air menjadi karat perang terhidrat Fe₂O₃·xH₂O."
+            }
+          ],
+          "analogy": "Air garam atau air hujan berasid bertindak sebagai elektrolit yang mempercepatkan pengaliran ion, sebab itu kereta di kawasan pantai dan perindustrian berkarat jauh lebih cepat.",
+          "spokenText": "Pengaratan besi sebenarnya ialah satu proses elektrokimia redoks yang memerlukan kehadiran air dan oksigen. Di bahagian tengah titisan air yang kurang oksigen, besi bertindak sebagai anod dan mengion menjadi ion ferum dua sambil membebaskan elektron. Elektron bergerak melalui logam ke tepi titisan air yang kaya dengan oksigen untuk membentuk ion hidroksida. Akhirnya ion ferum dua dan ion hidroksida bergabung lalu teroksida lanjut menjadi karat perang."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Relau Bagas 3 Zon",
+          "title": "Tindak Balas dalam Relau Bagas (Hematit, Kok & Batu Kapur)",
+          "diagramType": "k5-b01-relau-bagas",
+          "diagramCaption": "Rajah 1.8: Tiga zon suhu tindak balas dalam relau bagas bagi penurunan bijih hematit (Fe₂O₃) dan penyingkiran pasir (SiO₂) sebagai sanga.",
+          "clauses": [
+            {
+              "clause": "Zon 1 (1600 °C — Eksotermik) & Zon 2 (Endotermik):",
+              "text": "Di Zon 1, udara panas membakar arang kok (C + O₂ → CO₂) membebaskan haba tinggi; di Zon 2, CO₂ bertindak balas dengan kok panas (C + CO₂ → 2CO) menghasilkan agen penurunan gas karbon monoksida."
+            },
+            {
+              "clause": "Zon 3 (Penurunan Bijih Besi Hematit):",
+              "text": "Gas CO dan kok menurunkan Fe₂O₃ kepada leburan besi tulen: Fe₂O₃(p) + 3CO(g) → 2Fe(ce) + 3CO₂(g), yang mengalir turun ke dasar relau."
+            },
+            {
+              "clause": "Fungsi Batu Kapur (CaCO₃) Menyingkirkan Bendasing:",
+              "text": "CaCO₃ terurai kepada CaO + CO₂; kalsium oksida (bes) meneutralkan bendasing pasir SiO₂ (asid) membentuk sanga kalsium silikat CaSiO₃(ce) yang kurang tumpat dan terapung di atas leburan besi."
+            }
+          ],
+          "mnemonic": "Ingat 3 bahan masuk atas relau bagas: Bijih Hematit (Fe₂O₃) + Arang Kok (C) + Batu Kapur (CaCO₃).",
+          "spokenText": "Dalam relau bagas, campuran bijih hematit, arang kok dan batu kapur dimasukkan dari bahagian atas manakala udara panas ditiup dari bahagian bawah. Di zon pertama, pembakaran kok membebaskan haba tinggi secara eksotermik. Di zon kedua, karbon dioksida bertindak balas dengan kok menjadi gas karbon monoksida secara endotermik. Gas ini seterusnya menurunkan ferum tiga oksida kepada leburan besi. Batu kapur pula terurai menjadi kalsium oksida untuk menyingkirkan pasir sebagai sanga cecair.",
+          "image": {
+            "src": "images/kimia/km5-1-3-c4.webp",
+            "alt": "Tindak Balas dalam Relau Bagas (Hematit, Kok & Batu Kapur)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mengenal Pasti Kaedah Pengekstrakan dan Peranan Batu Kapur",
+          "q": "Apakah kaedah pengekstrakan aluminium daripada bauksit serta peranan batu kapur (CaCO₃) dalam relau bagas?",
+          "options": [
+            "Aluminium diekstrak secara penurunan oleh karbon; CaCO₃ membakar oksigen terus di Zon 3",
+            "Aluminium diekstrak secara elektrolisis leburan Al₂O₃ + kriolit; CaCO₃ terurai kepada CaO untuk menyingkirkan pasir SiO₂ sebagai sanga CaSiO₃",
+            "Aluminium wujud sebagai unsur bebas; CaCO₃ menurunkan suhu alumina kepada 950 °C",
+            "Aluminium diekstrak melalui tindak balas termit; CaCO₃ mengoksidakan besi menjadi hematit"
+          ],
+          "answer": 1,
+          "explanation": "Aluminium lebih reaktif daripada karbon maka wajib diekstrak melalui elektrolisis leburan alumina dicampur kriolit. Dalam relau bagas, CaCO₃ terurai menjadi CaO (bes) untuk meneutralkan SiO₂ (asid) menjadi sanga CaSiO₃.",
+          "spokenText": "Semak kefahaman kamu tentang pengekstrakan logam. Pilih padanan jawapan yang tepat bagi kaedah pengekstrakan aluminium daripada bauksit dan peranan batu kapur dalam relau bagas."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Tiga Kaedah Pencegahan Karat",
+          "title": "Perlindungan Permukaan, Logam Korban dan Pengaloian",
+          "clauses": [
+            {
+              "clause": "1. Perlindungan Permukaan (Cat, Minyak, Saduran):",
+              "text": "Menghalang besi bersentuhan terus dengan air dan oksigen; contohnya saduran timah (Sn) pada tin makanan dan saduran kromium pada bampar kenderaan."
+            },
+            {
+              "clause": "2. Perlindungan Logam Korban (Blok Mg/Zn & Galvanis):",
+              "text": "Menyambungkan blok logam lebih elektropositif (Mg atau Zn) pada badan kapal atau paip bawah tanah agar Mg/Zn terkakis mengorbankan elektron untuk melindungi besi."
+            },
+            {
+              "clause": "3. Pengaloian (Keluli Nirkarat):",
+              "text": "Besi dialoikan dengan karbon, kromium dan nikel membentuk keluli nirkarat yang tahan kakisan kerana lapisan oksida kromium nipis melindungi permukaan."
+            }
+          ],
+          "spokenText": "Terdapat tiga pendekatan utama untuk mencegah pengaratan besi. Pertama, perlindungan permukaan menggunakan cat, gris atau saduran logam untuk menyekat sentuhan besi dengan air dan oksigen. Kedua, kaedah logam korban iaitu menyambung logam lebih elektropositif seperti magnesium atau zink pada struktur kapal supaya logam itu terkakis dahulu menggantikan besi. Ketiga, pengaloian besi dengan kromium dan nikel membentuk keluli nirkarat yang tahan kakisan.",
+          "image": {
+            "src": "images/kimia/km5-1-3-c6.webp",
+            "alt": "Perlindungan Permukaan, Logam Korban dan Pengaloian",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Eksperimen 1E (Mg vs Cu pada Paku Besi)",
+          "title": "Mengapa Atap Galvanis Zink Tahan Calar Tetapi Tin Timah Kemik Berkarat?",
+          "diagramType": "k5-b01-pengaratan-besi",
+          "diagramCaption": "Rajah 1.9: Mekanisme pengaratan titisan air serta perbezaan kesan logam lebih elektropositif (Mg/Zn) berbanding kurang elektropositif (Cu/Sn) dalam Eksperimen 1E.",
+          "columns": [
+            "Paku Besi Dililit Mg atau Disadur Zn",
+            "Paku Besi Dililit Cu atau Tin Sadur Sn Kemik"
+          ],
+          "rows": [
+            {
+              "aspect": "Kedudukan Elektrokimia",
+              "left": "Mg / Zn LEBIH elektropositif daripada besi (Fe).",
+              "right": "Cu / Sn KURANG elektropositif daripada besi (Fe)."
+            },
+            {
+              "aspect": "Logam yang Terkakis",
+              "left": "Mg / Zn mengorbankan elektron (Mg → Mg²⁺ + 2e⁻); besi DILINDUNGI walaupun tercalar.",
+              "right": "Apabila tercalar/kemik, besi terdedah menjadi anod dan berkarat JAUH LEBIH CEPAT."
+            },
+            {
+              "aspect": "Pemerhatian Eksperimen 1E",
+              "left": "Warna MERAH JAMBU (fenolftalein kesan OH⁻), TIADA tompok biru tua.",
+              "right": "Tompok BIRU TUA sangat pekat (K₃Fe(CN)₆ kesan banyak ion Fe²⁺)."
+            }
+          ],
+          "analogy": "Magnesium dan zink umpama pengawal peribadi yang sanggup menadah serangan bagi melindungi besi; kuprum dan timah pula menolak besi ke hadapan apabila lapisan rosak.",
+          "spokenText": "Jadual ini menjelaskan eksperimen satu ii yang sangat kerap keluar dalam peperiksaan. Apabila paku besi dililit magnesium atau disadur zink, logam yang lebih elektropositif itu mengorbankan elektronnya dahulu, maka tiada tompok biru tua terbentuk dan hanya warna merah jambu kelihatan. Sebaliknya, apabila besi bersentuhan dengan kuprum atau tin sadur timah yang kemik, besi yang lebih elektropositif terpaksa mengion lebih pantas menghasilkan tompok biru tua pekat."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Fungsi Bahan Eksperimen 1E",
+          "title": "Mengapa Agar-Agar Panas, Fenolftalein dan K₃Fe(CN)₆ Digunakan?",
+          "facts": [
+            {
+              "lead": "Fungsi Agar-Agar Panas:",
+              "text": "Medium agar-agar yang memejal memerangkap warna merah jambu dan tompok biru tua secara setempat supaya pemerhatian jelas dan tidak bercampur akibat peresapan."
+            },
+            {
+              "lead": "Fungsi Dua Penunjuk:",
+              "text": "Kalium heksasianoferat(III) K₃Fe(CN)₆ mengesan kehadiran ion Fe²⁺ melalui pembentukan tompok BIRU TUA, manakala fenolftalein mengesan ion OH⁻ dengan warna MERAH JAMBU."
+            }
+          ],
+          "mnemonic": "K₃Fe(CN)₆ = kesan Fe²⁺ (Biru tua = Berkarat); Fenolftalein = kesan OH⁻ (Merah jambu = Besi selamat jika tiada biru!).",
+          "spokenText": "Dalam soalan amali kertas dua tentang eksperimen satu ii, pelajar sering ditanya fungsi tiga bahan kimia utama. Medium agar agar digunakan untuk memerangkap warna secara setempat supaya tidak meresap dan bercampur. Kalium heksasianoferat tiga mengesan kehadiran ion ferum dua dengan menghasilkan tompok biru tua, manakala fenolftalein mengesan ion hidroksida melalui warna merah jambu.",
+          "image": {
+            "src": "images/kimia/km5-1-3-c8.webp",
+            "alt": "Mengapa Agar-Agar Panas, Fenolftalein dan K₃Fe(CN)₆ Digunakan?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Meramal Pemerhatian Tabung Uji P (Mg) dan Tabung Uji S (Cu)",
+          "q": "Dalam Eksperimen 1E (agar-agar + K₃Fe(CN)₆ + fenolftalein), Tabung uji P mengandungi paku besi dililit pita magnesium manakala Tabung uji S mengandungi paku besi dililit dawai kuprum. Apakah pemerhatian yang tepat?",
+          "options": [
+            "Tabung P: warna merah jambu jelas tanpa tompok biru; Tabung S: tompok biru tua sangat pekat",
+            "Tabung P: tompok biru tua pekat; Tabung S: warna merah jambu sahaja",
+            "Kedua-dua tabung kekal tidak berwarna kerana agar-agar menyekat oksigen",
+            "Tabung P membentuk enapan perang kuprum; Tabung S membebaskan gas hidrogen"
+          ],
+          "answer": 0,
+          "explanation": "Mg lebih elektropositif daripada Fe lalu mengorbankan elektronnya menghasilkan ion OH⁻ (merah jambu) tanpa ion Fe²⁺. Cu kurang elektropositif daripada Fe lalu mempercepat pengoksidaan Fe kepada Fe²⁺ yang menghasilkan tompok biru tua pekat bersama K₃Fe(CN)₆.",
+          "spokenText": "Uji pemahaman kamu tentang eksperimen satu ii. Jika paku besi dililit magnesium dalam tabung pi dan dililit kuprum dalam tabung es, pemerhatian manakah yang akan terbentuk di dalam agar agar?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan KBAT Tin Makanan Kemik & Logam Korban (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Ali enggan membeli tin makanan bersadur timah (stanum, Sn) yang telah kemik. Jelaskan tindakan Ali dari aspek elektrokimia dan cadangkan cara melindungi paip besi bawah tanah tanpa mengecat. [4 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Kerosakan Lapisan:",
+              "text": "Tin yang kemik menyebabkan lapisan penyaduran stanum (Sn) retak lalu mendedahkan besi kepada air dan oksigen."
+            },
+            {
+              "code": "F2",
+              "label": "Keelektropositifan:",
+              "text": "Besi lebih elektropositif daripada stanum (Sn), maka besi menjadi anod dan mengion membentuk ion Fe²⁺ dengan jauh lebih cepat sehingga mencemarkan makanan."
+            },
+            {
+              "code": "F3",
+              "label": "Kaedah Logam Korban:",
+              "text": "Sambungkan paip besi bawah tanah kepada blok logam magnesium atau zink (logam korban) menggunakan dawai penyambung."
+            },
+            {
+              "code": "F4",
+              "label": "Mekanisme Perlindungan:",
+              "text": "Magnesium yang lebih elektropositif daripada besi akan terkakis mengorbankan elektron dahulu agar paip besi kekal dilindungi."
+            }
+          ],
+          "tip": "Sentiasa nyatakan perbandingan keelektropositifan secara eksplisit: 'Besi lebih elektropositif daripada stanum' dan 'Magnesium lebih elektropositif daripada besi'.",
+          "spokenText": "Dalam soalan kei bat mengenai tin makanan kemik, mulakan jawapan dengan menyatakan lapisan timah yang retak mendedahkan besi kepada air dan oksigen. Seterusnya tegaskan bahawa besi lebih elektropositif daripada timah menyebabkan besi berkarat lebih cepat lalu merosakkan makanan. Untuk melindungi paip besi bawah tanah, cadangkan kaedah logam korban dengan menyambungkan blok magnesium yang lebih elektropositif supaya ia terkakis menggantikan besi."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Pengoksidaan Tidak Terkawal pada Anod Sel Bauksit",
+          "q": "Dalam pengekstrakan aluminium daripada leburan alumina (Al₂O₃) dengan kriolit, mengapakah elektrod karbon di anod perlu sentiasa diganti dari semasa ke semasa?",
+          "options": [
+            "Elektrod karbon larut terus di dalam kriolit lebur untuk membentuk aloi aluminium",
+            "Gas oksigen yang terbentuk di anod bertindak balas dengan karbon panas menghasilkan gas karbon dioksida (CO₂)",
+            "Atom aluminium menempel di permukaan anod karbon sehingga menghalang arus elektrik",
+            "Karbon di anod menurunkan ion O²⁻ menjadi air pada suhu 950 °C"
+          ],
+          "answer": 1,
+          "explanation": "Di anod sel elektrolisis bauksit, ion O²⁻ dinyahcas membentuk gas O₂. Pada suhu tinggi (~950 °C), gas O₂ mengoksidakan anod karbon (C + O₂ → CO₂) sehingga anod terhakis dan perlu diganti berkala.",
+          "spokenText": "Soalan terakhir bab satu menguji pemahaman tentang sel elektrolisis bauksit. Mengapakah anod karbon perlu diganti secara berkala dalam proses pengekstrakan aluminium?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Bab 1",
+          "title": "Rumusan: Pengekstrakan Logam & Pengaratan Besi",
+          "takeaways": [
+            "Logam di atas Karbon (K–Al) diekstrak secara elektrolisis leburan (Al₂O₃ + kriolit); logam di bawah Karbon (Zn–Cu) diturunkan oleh karbon/CO dalam relau bagas 3 zon; Au & Ag wujud sebagai unsur bebas.",
+            "Dalam relau bagas, CaCO₃ terurai kepada CaO untuk meneutralkan pasir SiO₂ membentuk sanga CaSiO₃.",
+            "Pengaratan memerlukan air dan oksigen (Fe → Fe²⁺ + 2e⁻ di anod); Mg/Zn melindungi besi sebagai logam korban manakala Sn/Cu mempercepat karat apabila terdedah."
+          ],
+          "mnemonic": "Mg/Zn lindungi besi (Merah jambu); Cu/Sn percepat karat besi (Biru tua); Kriolit rendah suhu Al₂O₃!",
+          "examReminder": "Fokus SPM: Kuasai pengiraan nombor pengoksidaan, penulisan notasi sel, tiga faktor pemilihan ion elektrolisis, tindak balas relau bagas dan penjelasan Eksperimen 1E.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Uji Penguasaan dalam Nota Interaktif Bab 1",
+          "spokenText": "Tahniah kerana berjaya menamatkan kesemua tiga pelajaran dalam bab satu Keseimbangan Redoks. Kamu kini menguasai takrifan redoks, tiub yu, keupayaan elektrod piawai, sel kimia dan elektrolisis, pengekstrakan logam serta mekanisme pengaratan besi. Teruskan ke nota interaktif untuk menguji kecekapan kamu menjawab soalan latihan.",
+          "image": {
+            "src": "images/kimia/km5-1-3-c12.webp",
+            "alt": "Rumusan: Pengekstrakan Logam & Pengaratan Besi",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "chapterId": "matematik-t3-bab08",
+  "form": 3,
+  "subject": "Matematik",
+  "subjectCode": "1449",
+  "bab": 8,
+  "title": "Lokus dalam Dua Dimensi",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 3",
+  "pages": "Subtopik 8.1 – 8.2",
+  "spRange": "SP 8.1.1 – 8.2.3",
+  "summary": "Kuasai konsep lokus kehidupan sebenar, pembinaan lima jenis lokus asas dua dimensi serta menentukan persilangan dua lokus.",
+  "practiceUrl": "../flashcard/",
+  "lessons": [
+    {
+      "id": "m3-8-1",
+      "code": "8.1",
+      "title": "Mengenal Lokus dalam Situasi Kehidupan Sebenar",
+      "shortTitle": "Konsep Lokus",
+      "pages": "Subtopik 8.1",
+      "sp": "SP 8.1.1",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Apakah Jejak Laluan Jarum Jam, Buaian & Buah Kelapa Jatuh?",
+          "hook": "Perhatikan hujung jarum minit jam dinding di bilik darjah, gerakan buaian di taman permainan atau buah kelapa yang gugur tegak dari pokok. Setiap titik yang bergerak mengikut peraturan tertentu meninggalkan satu lintasan geometri yang dikenali sebagai lokus.",
+          "objectives": [
+            "Mendefinisikan maksud lokus sebagai surihan satu set titik yang memenuhi syarat tertentu.",
+            "Mengenal pasti bentuk lokus dua dimensi dan tiga dimensi daripada situasi harian.",
+            "Menghubungkan syarat pergerakan jarak dengan bentuk geometri lintasan."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Tiga, Bab Lapan iaitu Lokus dalam Dua Dimensi. Hari ini kita memulakan subtopik lapan perpuluhan satu mengenai konsep lokus. Mari kita teroka bagaimana pergerakan objek harian di sekeliling kita membentuk garis lurus, bulatan, lengkok serta permukaan tiga dimensi."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Definisi Lokus & Contoh Gerakan Harian",
+          "diagramType": "m3-lokus-konsep",
+          "diagramCaption": "Rajah 8.1: Hujung jarum jam membentuk bulatan, buah jatuh menegak membentuk garis lurus, dan buaian membentuk lengkok bulatan.",
+          "formulaBox": "Lokus = Surihan titik yang memenuhi syarat   |   Lilitan bulatan: C = 2πj   |   Luas bulatan: L = πj²",
+          "diagramSpoken": "Lihat tiga kad contoh harian pada rajah kad dua. Pertama, hujung jarum jam sentiasa berjarak tetap dari pusat jam lalu menghasilkan lokus berbentuk bulatan. Kedua, buah kelapa yang jatuh menegak ke tanah menghasilkan lokus berbentuk garis lurus. Ketiga, tempat duduk buaian yang berayun ke hadapan dan ke belakang menghasilkan lokus berbentuk lengkok bulatan.",
+          "conceptsSpoken": "Kad tiga menerangkan empat ciri asas lokus. Pertama, lokus ialah laluan atau set semua titik yang memenuhi syarat jarak atau kedudukan tertentu. Kedua, lokus dalam dua dimensi boleh berbentuk garis lurus, lengkok atau bulatan. Ketiga, lokus dalam tiga dimensi pula membentuk permukaan seperti sfera atau silinder. Keempat, syarat had sudut atau dinding mengubah bulatan penuh menjadi lengkok.",
+          "concepts": [
+            {
+              "term": "Definisi Lokus",
+              "desc": "Satu surihan atau himpunan semua titik yang kedudukannya mematuhi syarat atau peraturan tertentu."
+            },
+            {
+              "term": "Lokus Garis Lurus",
+              "desc": "Terhasil daripada gerakan sehala yang tetap arahnya seperti buah kelapa jatuh tegak atau lif yang naik turun."
+            },
+            {
+              "term": "Lokus Bulatan & Lengkok",
+              "desc": "Terhasil apabila titik bergerak pada jarak tetap dari satu titik pusat; jika ayunan terhad, ia membentuk lengkok bulatan."
+            },
+            {
+              "term": "Lokus 2D vs Lokus 3D",
+              "desc": "Gerakan pada satah rata menghasilkan lokus 2D (garis/bulatan), manakala gerakan bebas dalam ruang menghasilkan lokus 3D (sfera/silinder)."
+            }
+          ],
+          "spokenText": "Teliti perbezaan jenis lintasan pada zon dua. Sentiasa perhatikan sama ada objek bergerak bebas di seluruh ruang tiga dimensi atau terhad di atas satu permukaan satah rata dua dimensi."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Menghuraikan Lokus Harian & Mengira Panjang Lintasan",
+          "examples": [
+            {
+              "title": "Contoh 1: Mengenal Pasti Bentuk Lokus Situasi Harian",
+              "problem": "Huraikan bentuk lokus bagi titik yang dinyatakan: (a) titik pada hujung bilah pengelap cermin kereta yang bergerak, (b) titik pada tali lif yang bergerak naik turun secara tegak, dan (c) sebutir batu yang dilempar ke atas secara condong.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Analisis hujung pengelap cermin kereta",
+                  "math": "Berputar mengelilingi pangkal tetap pada sudut terhad -> Lengkok bulatan",
+                  "note": "Oleh sebab ia tidak berpusing 360° penuh, lintasan ialah lengkok bulatan."
+                },
+                {
+                  "label": "Langkah 2 — Analisis lif yang naik turun",
+                  "math": "Bergerak sepanjang laluan menegak tetap -> Garis lurus mencancang",
+                  "note": "Kedudukan mendatar tidak berubah sepanjang pergerakan."
+                },
+                {
+                  "label": "Langkah 3 — Analisis batu dilempar secara condong",
+                  "math": "Naik ke puncak lalu turun akibat graviti -> Lengkung parabola",
+                  "note": "Lokus tidak semestinya bulatan atau garis lurus jika syarat arah berubah."
+                }
+              ],
+              "answer": "(a) Lengkok bulatan, (b) Garis lurus mencancang, (c) Lengkung parabola.",
+              "spokenText": "Pada kad empat, kita kenal pasti lokus tiga situasi harian. Pertama, pengelap cermin kereta berpusing pada pangkal tetap tetapi sudutnya terhad, maka lokusnya ialah lengkok bulatan. Kedua, lif yang bergerak naik turun mengikut landasan tegak membentuk garis lurus mencancang. Ketiga, batu yang dibaling secara condong membentuk lengkung parabola."
+            },
+            {
+              "title": "Contoh 2: Tali Lembu Di Padang Rata (π = 22/7)",
+              "problem": "Seekor lembu diikat pada sebatang tiang kayu O di tengah padang rata menggunakan tali sepanjang 7 m. Huraikan lokus hujung tali yang tegang itu serta hitung lilitan lintasan maksimum dan luas kawasan ragutnya.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tentukan bentuk lokus 2D",
+                  "math": "Jarak sentiasa 7 m dari titik tetap O -> Bulatan berpusat O, jejari 7 m",
+                  "note": "Lembu bergerak di atas padang rata (dua dimensi)."
+                },
+                {
+                  "label": "Langkah 2 — Hitung panjang lilitan maksimum",
+                  "math": "Lilitan = 2 × (22/7) × 7 = 44 m",
+                  "note": "Ini ialah jarak satu pusingan penuh apabila tali sentiasa tegang."
+                },
+                {
+                  "label": "Langkah 3 — Hitung luas kawasan ragut maksimum",
+                  "math": "Luas = (22/7) × 7² = (22/7) × 49 = 154 m²",
+                  "note": "Kawasan di dalam bulatan berjejari 7 m."
+                }
+              ],
+              "answer": "Bulatan berpusat O berjejari 7 m; lilitan = 44 m; luas kawasan = 154 m².",
+              "spokenText": "Kad lima membincangkan lembu yang ditambat pada tiang ou dengan tali sepanjang tujuh meter di padang rata. Hujung tali yang sentiasa tegang melakar bulatan berpusat ou dan berjejari tujuh meter. Dengan menggunakan pai dua puluh dua per tujuh, lilitan lintasan ialah empat puluh empat meter dan luas kawasan ragut ialah seratus lima puluh empat meter persegi."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh kerja yang dibincangkan dalam zon tiga ini. Mengenal pasti pusat putaran atau arah pergerakan objek dengan tepat akan terus mendedahkan bentuk geometri lokus yang terhasil serta memudahkan pengiraan ukurannya."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 8.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Apakah bentuk lokus bagi satu titik pada hujung bilah kipas siling sepanjang 0.6 m yang sedang berputar lengkap di dalam bilik?",
+              "options": [
+                "Garis lurus",
+                "Sfera",
+                "Bulatan berjejari 0.6 m",
+                "Sepasang garis selari"
+              ],
+              "answer": 2,
+              "explanation": "Bilah kipas berputar lengkap 360° pada satah mendatar yang sama dengan jarak tetap 0.6 m dari paksi tengah, maka lokusnya ialah satu bulatan berjejari 0.6 m.",
+              "spokenText": "Soalan pertama pada kad enam menguji pemerhatian terhadap kipas siling yang berpusing lengkap di dalam kelas. Jika jarak dari pusat kipas ke hujung bilah sentiasa tetap pada sifar perpuluhan enam meter, fikirkan bentuk laluan yang dilukis oleh hujung bilah itu."
+            },
+            {
+              "q": "Situasi manakah yang menghasilkan lokus dalam tiga dimensi (3D)?",
+              "options": [
+                "Pelari memecut di atas lorong lurus balapan",
+                "Seekor lebah terbang bebas di udara pada jarak tetap 2 m dari sekuntum bunga",
+                "Titik pada jarum saat jam dinding yang berputar",
+                "Kereta bergerak lurus di atas jambatan rata"
+              ],
+              "answer": 1,
+              "explanation": "Lebah terbang bebas dalam ruang tiga dimensi (atas, bawah, kiri, kanan) pada jarak 2 m dari bunga, membentuk permukaan sfera (3D).",
+              "spokenText": "Pada kad tujuh, bezakan antara pergerakan pada permukaan rata dengan pergerakan bebas di ruang udara. Kenal pasti situasi yang menghasilkan lokus berbentuk permukaan sfera dalam ruang tiga dimensi."
+            }
+          ],
+          "spokenText": "Sekarang selesaikan kedua dua soalan semakan dalam zon empat ini untuk memastikan kamu dapat membezakan bentuk lokus harian dan ruang tiga dimensi sebelum kita melangkah kepada lima lokus geometri piawai."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 8.1 & Bersedia Untuk 4 Lokus Asas",
+          "takeaways": [
+            "Lokus ialah surihan titik yang bergerak mengikut syarat jarak atau kedudukan tertentu.",
+            "Putaran penuh pada satah rata membentuk bulatan; ayunan bersudut terhad membentuk lengkok.",
+            "Pergerakan bebas dalam ruang pada jarak tetap dari satu titik membentuk permukaan sfera (3D)."
+          ],
+          "examReminder": "Baca soalan dengan teliti sama ada objek bergerak di atas satah rata (2D) atau bebas di udara (3D), dan nyatakan ciri lokus seperti pusat dan jejari jika ada.",
+          "nextLessonId": "m3-8-2",
+          "nextLessonLabel": "Sambung Kelas 8.2A: Lokus Titik Tetap, Dua Titik, Garis & Garis Selari",
+          "spokenText": "Bagus! Kamu telah memahami asas lokus dalam subtopik lapan perpuluhan satu. Dalam pelajaran lapan perpuluhan dua ei selepas ini, kita akan mempelajari empat jenis lokus piawai dua dimensi yang wajib dikuasai menggunakan ciri geometri dan koordinat."
+        }
+      }
+    },
+    {
+      "id": "m3-8-2",
+      "code": "8.2A",
+      "title": "Lokus Satu Titik, Dua Titik, Satu Garis & Dua Garis Selari",
+      "shortTitle": "4 Jenis Lokus Asas",
+      "pages": "Subtopik 8.2",
+      "sp": "SP 8.2.1",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Empat Peraturan Geometri Utama Lokus dalam Dua Dimensi",
+          "hook": "Bagaimanakah juruukur menentukan zon keselamatan di sekeliling menara telekomunikasi, sempadan sama jarak antara dua sekolah, atau laluan tengah lebuh raya? Kesemuanya menggunakan empat jenis lokus asas dua dimensi yang ringkas tetapi sangat berkuasa.",
+          "objectives": [
+            "Menentukan lokus titik yang berjarak tetap dari satu titik tetap dan yang berjarak sama dari dua titik tetap.",
+            "Menentukan lokus titik yang berjarak tetap dari satu garis lurus dan yang berjarak sama dari dua garis selari.",
+            "Menyatakan persamaan lokus ringkas pada satah Cartes."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas lapan perpuluhan dua ei Matematik Tingkatan Tiga. Hari ini kita mempelajari empat jenis lokus asas dalam dua dimensi, iaitu jarak tetap daripada satu titik, jarak sama daripada dua titik, jarak tetap daripada satu garis lurus serta jarak sama di antara dua garis lurus yang selari."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Jadual 4 Jenis Lokus Asas Dua Dimensi",
+          "diagramType": "m3-lokus-asas",
+          "diagramCaption": "Rajah 8.2A: (1) Bulatan berjejari r, (2) Pembahagi dua sama serenjang bagi AB, (3) Sepasang garis selari berjarak d di kedua-dua belah garis, (4) Satu garis selari di tengah antara dua garis selari.",
+          "formulaBox": "1 titik -> Bulatan  |  2 titik -> Pembahagi serenjang  |  1 garis -> 2 garis selari  |  2 garis selari -> 1 garis tengah",
+          "diagramSpoken": "Perhatikan empat kotak berwarna pada kad dua. Kotak biru menunjukkan jarak tetap ar dari titik ou membentuk bulatan. Kotak hijau menunjukkan jarak sama dari titik ei dan bi membentuk pembahagi dua sama serenjang. Kotak kuning menunjukkan jarak tetap di dari satu garis membentuk sepasang garis selari di kiri dan kanan. Kotak ungu menunjukkan jarak sama antara dua garis selari membentuk satu garis tepat di tengah.",
+          "conceptsSpoken": "Kad tiga merumuskan keempat empat lokus dua dimensi itu. Pertama, titik berjarak tetap dari satu titik membentuk bulatan atau lengkok jika dibatasi oleh poligon. Kedua, titik berjarak sama dari dua titik tetap membentuk pembahagi dua sama serenjang. Ketiga, jarak tetap dari satu garis lurus membentuk dua garis selari di kedua dua sisi. Keempat, jarak sama dari dua garis selari membentuk satu garis tengah.",
+          "concepts": [
+            {
+              "term": "Jarak Tetap r Dari Satu Titik Tetap O",
+              "desc": "Lokus ialah bulatan berpusat O dan berjejari r (atau lengkok bulatan jika terhad di dalam kawasan poligon)."
+            },
+            {
+              "term": "Jarak Sama Dari Dua Titik Tetap A & B",
+              "desc": "Lokus ialah pembahagi dua sama serenjang bagi tembereng garis AB (melalui titik tengah AB pada sudut 90°)."
+            },
+            {
+              "term": "Jarak Tetap d Dari Satu Garis Lurus PQ",
+              "desc": "Lokus ialah sepasang garis lurus yang selari dengan PQ pada jarak d di kedua-dua belah garis PQ."
+            },
+            {
+              "term": "Jarak Sama Dari Dua Garis Selari MN & PQ",
+              "desc": "Lokus ialah satu garis lurus yang selari dengan MN dan PQ serta terletak tepat di tengah-tengah antara kedua-duanya."
+            }
+          ],
+          "spokenText": "Hafal dan fahami perbezaan antara satu garis lurus dengan dua garis selari pada zon dua. Ramai murid terlepas pandang satu lagi garis di sebelah bertentangan apabila soalan menyebut jarak tetap daripada satu garis lurus."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Membina Lokus Dalam Poligon & Satah Cartes",
+          "examples": [
+            {
+              "title": "Contoh 1: Lokus di Dalam Segi Empat Sama ABCD",
+              "problem": "ABCD ialah sebuah segi empat sama bersisi 8 cm. Di dalam ABCD, huraikan dengan lengkap (a) lokus X yang sentiasa berjarak 3 cm dari bucu A, dan (b) lokus Y yang sentiasa berjarak sama dari bucu B dan bucu D.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tentukan lokus X (jarak tetap 3 cm dari titik A)",
+                  "math": "Lengkok sukuan bulatan berpusat A dengan jejari 3 cm di dalam ABCD",
+                  "note": "Oleh sebab lokus terhad di dalam segi empat sama ABCD, hanya sukuan bulatan 90° dilukis."
+                },
+                {
+                  "label": "Langkah 2 — Tentukan lokus Y (sama jarak dari B dan D)",
+                  "math": "Pembahagi dua sama serenjang bagi pepenjuru BD = pepenjuru AC",
+                  "note": "Pepenjuru bagi segi empat sama bersilang secara serenjang dan membahagi dua sama."
+                }
+              ],
+              "answer": "(a) Lengkok sukuan bulatan berpusat A berjejari 3 cm; (b) Garis pepenjuru AC.",
+              "spokenText": "Pada kad empat, kita selesaikan kes di dalam segi empat sama ei bi si di bersisi lapan sentimeter. Lokus eks yang berjarak tiga sentimeter dari bucu ei hanyalah lengkok sukuan bulatan berpusat ei dan berjejari tiga sentimeter kerana ia berada di dalam segi empat sama. Lokus wai yang berjarak sama dari bucu bi dan di pula ialah garis pepenjuru ei si."
+            },
+            {
+              "title": "Contoh 2: Persamaan Lokus Pada Satah Cartes",
+              "problem": "Pada satah Cartes, dua tiang lampu terletak di P(2, 1) dan Q(8, 1). (a) Cari persamaan lokus titik R(x, y) yang sentiasa berjarak sama dari P dan Q. (b) Nyatakan persamaan lokus titik S yang berjarak 2 unit dari garis lurus y = 3.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari pembahagi dua sama serenjang bagi PQ",
+                  "math": "Titik tengah PQ = ((2+8)/2, (1+1)/2) = (5, 1); PQ mengufuk -> garis mencancang x = 5",
+                  "note": "Setiap titik pada garis x = 5 mempunyai jarak mendatar yang sama ke P dan Q."
+                },
+                {
+                  "label": "Langkah 2 — Cari sepasang garis selari berjarak 2 unit dari y = 3",
+                  "math": "y = 3 + 2 = 5  dan  y = 3 - 2 = 1",
+                  "note": "Sepasang garis mengufuk: y = 5 (di atas) dan y = 1 (di bawah)."
+                }
+              ],
+              "answer": "(a) Garis x = 5; (b) Sepasang garis lurus y = 5 dan y = 1.",
+              "spokenText": "Kad lima menunjukkan aplikasi satah Cartes bagi tiang lampu pada titik pi dua koma satu dan kiu lapan koma satu. Oleh sebab garis pi kiu mengufuk dengan titik tengah lima koma satu, pembahagi dua sama serenjangnya ialah garis mencancang eks sama dengan lima. Sementara itu, titik yang berjarak dua unit dari garis wai sama dengan tiga ialah sepasang garis wai sama dengan lima dan wai sama dengan satu."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh dalam zon tiga. Sama ada dalam bentuk poligon atau koordinat, kenal pasti dahulu sama ada syarat merujuk satu titik, dua titik, satu garis atau dua garis selari."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 8.2A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Dua garis lurus MN dan PQ adalah selari dan berjarak 10 cm antara satu sama lain. Huraikan lokus bagi titik bergerak yang sentiasa berjarak sama dari garis MN dan garis PQ.",
+              "options": [
+                "Satu garis lurus selari yang terletak 5 cm di tengah-tengah antara MN dan PQ",
+                "Sepasang garis lurus selari berjarak 10 cm di luar MN dan PQ",
+                "Pembahagi dua sama sudut antara MN dan PQ",
+                "Bulatan berjejari 5 cm di antara MN dan PQ"
+              ],
+              "answer": 0,
+              "explanation": "Lokus titik yang berjarak sama dari dua garis selari ialah satu garis lurus yang selari dengan kedua-duanya dan berada tepat di tengah (10 ÷ 2 = 5 cm dari setiap garis).",
+              "spokenText": "Soalan pertama pada kad enam menguji lokus di antara dua garis lurus yang selari. Bayangkan dua batang rel kereta api yang selari dan terpisah sejauh sepuluh sentimeter. Tentukan rupa lintasan bagi titik yang sentiasa berada tepat sama jarak dari kedua dua rel itu."
+            },
+            {
+              "q": "Apakah persamaan lokus bagi titik bergerak yang sentiasa berjarak sama dari titik A(1, 4) dan titik B(1, -2) pada satah Cartes?",
+              "options": [
+                "x = 1",
+                "x = 3",
+                "y = 2",
+                "y = 1"
+              ],
+              "answer": 3,
+              "explanation": "Titik A(1, 4) dan B(1, -2) terletak pada garis mencancang x = 1. Titik tengahnya ialah (1, (4 + (-2))/2) = (1, 1), maka pembahagi dua sama serenjangnya ialah garis mengufuk y = 1.",
+              "spokenText": "Pada kad tujuh, tentukan persamaan pembahagi dua sama serenjang bagi titik ei satu koma empat dan bi satu koma negatif dua. Cari dahulu titik tengah antara kedua dua koordinat itu, kemudian tentukan persamaan garis yang berserenjang dengannya."
+            }
+          ],
+          "spokenText": "Sekarang jawab kedua dua soalan aneka pilihan dalam zon empat ini untuk mengukuhkan pemahaman kamu terhadap keempat empat jenis lokus asas serta cara menulis persamaannya pada satah Cartes."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 8.2A & Bersedia Untuk Persilangan Lokus",
+          "takeaways": [
+            "1 titik tetap -> Bulatan; 2 titik tetap -> Pembahagi dua sama serenjang.",
+            "1 garis lurus -> Sepasang garis selari di kedua-dua belah; 2 garis selari -> 1 garis selari di tengah.",
+            "Jika syarat terhad di dalam poligon, lukis hanya bahagian lengkok atau tembereng yang berada di dalam poligon itu."
+          ],
+          "examReminder": "Apabila melukis lokus berjarak d daripada satu garis lurus pada satah terbuka, jangan lupa melukis kedua-dua garis selari di kiri dan kanan (atau atas dan bawah) garis asal tersebut.",
+          "nextLessonId": "m3-8-3",
+          "nextLessonLabel": "Sambung Kelas 8.2B: Pembahagi Sudut & Persilangan Dua Lokus",
+          "spokenText": "Syabas! Kamu telah menguasai empat lokus asas dalam lapan perpuluhan dua ei. Dalam kelas terakhir Bab Lapan iaitu lapan perpuluhan dua bi selepas ini, kita akan mempelajari lokus kelima iaitu pembahagi dua sama sudut serta cara mencari titik persilangan dua lokus."
+        }
+      }
+    },
+    {
+      "id": "m3-8-3",
+      "code": "8.2B",
+      "title": "Pembahagi Dua Sama Sudut & Persilangan Dua Lokus",
+      "shortTitle": "Pembahagi Sudut & Persilangan",
+      "pages": "Subtopik 8.2",
+      "sp": "SP 8.2.2 – 8.2.3",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Di Manakah Titik yang Memenuhi Dua Syarat Serentak?",
+          "hook": "Dalam peta pencarian harta karun atau penentuan tapak stesen radar antara dua jalan yang bersimpang, kita bukan sahaja membina satu lokus tetapi perlu mencari titik persilangan yang memenuhi kedua-dua syarat lokus secara serentak. Mari kuasai lokus kelima dan teknik mencari persilangannya.",
+          "objectives": [
+            "Menentukan lokus titik yang berjarak sama dari dua garis lurus yang bersilang (pembahagi sudut).",
+            "Membina lokus geometri menggunakan jangka lukis dan pembaris.",
+            "Menentukan titik persilangan dua lokus yang memenuhi syarat serentak dalam poligon."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas lapan perpuluhan dua bi, pelajaran penutup bagi Bab Lapan Matematik Tingkatan Tiga. Hari ini kita belajar lokus kelima iaitu pembahagi dua sama sudut bagi dua garis yang bersilang, serta cara menggabungkan dua lokus untuk mencari titik persilangan yang memenuhi kedua dua syarat serentak."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Pembahagi Dua Sama Sudut & Persilangan Lokus",
+          "diagramType": "m3-lokus-persilangan",
+          "diagramCaption": "Rajah 8.2B: Lokus X ialah pembahagi dua sama sudut bagi garis bersilang PQ dan QR; titik merah ialah persilangan antara Lokus X dengan lengkok Lokus Y.",
+          "formulaBox": "2 garis bersilang -> Pembahagi dua sama sudut   |   Persilangan Lokus = Titik memenuhi kedua-dua syarat",
+          "diagramSpoken": "Perhatikan rajah pada kad dua. Garis pi kiu dan kiu ar bersilang di bucu kiu. Garis putus putus biru iaitu Lokus eks membahagi sudut pi kiu ar kepada dua bahagian yang sama besar kerana setiap titik padanya berjarak sama dari kedua dua garis itu. Lengkok hijau Lokus wai memotong Lokus eks pada satu titik merah yang memenuhi kedua dua syarat serentak.",
+          "conceptsSpoken": "Kad tiga merumuskan empat panduan pembahagi sudut dan persilangan lokus. Pertama, titik berjarak sama dari dua garis bersilang membentuk pembahagi dua sama sudut. Kedua, dua garis penuh bersilang mempunyai dua pembahagi sudut yang berserenjang. Ketiga, persilangan lokus ditanda dengan jelas. Keempat, semak jejari berbanding sisi poligon agar bilangan titik silang tepat.",
+          "concepts": [
+            {
+              "term": "Lokus 5: Dua Garis Bersilang",
+              "desc": "Lokus titik yang berjarak sama dari dua garis bersilang ialah pembahagi dua sama sudut bagi sudut antara kedua-dua garis itu."
+            },
+            {
+              "term": "Binaan Jangka Lukis",
+              "desc": "Gunakan jangka lukis dari bucu sudut untuk menanda jarak sama pada kedua-dua lengan sudut, kemudian silangkan dua lengkok untuk memperoleh pembahagi sudut."
+            },
+            {
+              "term": "Persilangan Dua Lokus",
+              "desc": "Titik (atau kawasan) di mana Lokus 1 dan Lokus 2 bersilang; setiap titik persilangan memenuhi kedua-dua syarat lokus serentak."
+            },
+            {
+              "term": "Semakan Sempadan Poligon",
+              "desc": "Sentiasa semak panjang sisi atau tinggi poligon menggunakan Teorem Pythagoras untuk memastikan persilangan benar-benar berada di dalam bentuk."
+            }
+          ],
+          "spokenText": "Teliti bagaimana kedua dua lokus dilukis di atas rajah yang sama pada zon dua. Gunakan huruf label bagi setiap lokus dan tandakan titik persilangan dengan jelas supaya pemeriksa mudah melihat jawapan akhir kamu."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Menentukan Persilangan Dua Lokus Dalam Poligon",
+          "examples": [
+            {
+              "title": "Contoh 1: Persilangan Dalam Segi Empat Tepat PQRS",
+              "problem": "PQRS ialah segi empat tepat dengan PQ = 8 cm dan QR = 6 cm. Di dalam PQRS, Lokus X sentiasa berjarak sama dari sisi PQ dan QR, manakala Lokus Y sentiasa berjarak 4 cm dari bucu Q. Huraikan kedua-dua lokus dan nyatakan bilangan titik persilangannya.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kenal pasti Lokus X (sama jarak dari garis bersilang PQ & QR)",
+                  "math": "Pembahagi dua sama sudut ∠PQR (membentuk sudut 45° dengan PQ dan QR)",
+                  "note": "Garis ini bermula dari Q dan membelah sudut 90° menjadi 45° dan 45°."
+                },
+                {
+                  "label": "Langkah 2 — Kenal pasti Lokus Y (jarak 4 cm dari titik Q)",
+                  "math": "Lengkok sukuan bulatan berpusat Q dan berjejari 4 cm di dalam PQRS",
+                  "note": "Kerana 4 cm < 6 cm dan 4 cm < 8 cm, sukuan bulatan muat sepenuhnya di dalam PQRS."
+                },
+                {
+                  "label": "Langkah 3 — Tentukan bilangan titik persilangan",
+                  "math": "Garis 45° dari pusat Q memotong sukuan bulatan berjejari 4 cm pada 1 titik sahaja",
+                  "note": "Titik persilangan itu berada pada jarak 4 cm dari Q dan berjarak sama dari PQ dan QR."
+                }
+              ],
+              "answer": "Lokus X: pembahagi sudut ∠PQR; Lokus Y: sukuan bulatan berpusat Q berjejari 4 cm; 1 titik persilangan.",
+              "spokenText": "Pada kad empat, kita kaji segi empat tepat pi kiu ar es bersisi lapan dan enam sentimeter. Lokus eks yang berjarak sama dari sisi pi kiu dan kiu ar ialah garis pembahagi sudut empat puluh lima darjah dari bucu kiu. Lokus wai pula ialah lengkok sukuan bulatan berpusat kiu dengan jejari empat sentimeter. Kedua dua lokus ini bersilang tepat pada satu titik di dalam segi empat tepat itu."
+            },
+            {
+              "title": "Contoh 2: Semakan Ketinggian Dalam Segi Tiga Sama Kaki ABC",
+              "problem": "ABC ialah segi tiga sama kaki dengan tapak AC = 8 cm dan tinggi tegak dari B ke AC ialah 6 cm. Di dalam ABC, Lokus M berjarak sama dari bucu A dan C, manakala Lokus N berjarak 2 cm dari garis AC. Semak sama ada kedua-dua lokus bersilang dan nyatakan bilangan titik persilangannya.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tentukan Lokus M (sama jarak dari titik A dan C)",
+                  "math": "Pembahagi dua sama serenjang bagi AC (iaitu garis tinggi dari B ke titik tengah AC)",
+                  "note": "Panjang segmen ini di dalam segi tiga ialah 6 cm."
+                },
+                {
+                  "label": "Langkah 2 — Tentukan Lokus N (jarak 2 cm dari garis AC di dalam ABC)",
+                  "math": "Satu garis lurus selari dengan AC pada ketinggian 2 cm di dalam segi tiga",
+                  "note": "Garis selari satu lagi berada di luar tapak AC, jadi diabaikan kerana syarat 'di dalam ABC'."
+                },
+                {
+                  "label": "Langkah 3 — Semak persilangan berdasarkan tinggi 6 cm",
+                  "math": "Oleh sebab 2 cm < 6 cm, Lokus N wujud di dalam ABC dan memotong Lokus M pada 1 titik",
+                  "note": "Titik persilangan terletak 2 cm menegak di atas titik tengah AC."
+                }
+              ],
+              "answer": "Ya, Lokus M dan Lokus N bersilang pada 1 titik di dalam segi tiga ABC.",
+              "spokenText": "Kad lima menunjukkan contoh segi tiga sama kaki ei bi si bertapak lapan sentimeter dan tinggi enam sentimeter. Lokus em yang sama jarak dari bucu ei dan si ialah garis tinggi di tengah segi tiga. Lokus en yang berjarak dua sentimeter dari tapak ei si di dalam segi tiga ialah garis selari pada aras dua sentimeter. Kerana dua sentimeter kurang daripada tinggi enam sentimeter, kedua duanya bersilang pada satu titik."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh dalam zon tiga ini. Membaca perkataan seperti di dalam poligon serta membandingkan ukuran jejari atau jarak dengan tinggi dan sisi poligon mengelakkan kesilapan bilangan titik persilangan."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 8.2B & KBAT",
+          "checks": [
+            {
+              "q": "Apakah lokus bagi satu titik yang bergerak supaya jaraknya sentiasa sama dari dua garis lurus yang bersilang JK dan LM?",
+              "options": [
+                "Satu bulatan yang menyentuh kedua-dua garis",
+                "Pembahagi dua sama sudut bagi sudut antara garis JK dan LM",
+                "Satu garis yang selari dengan garis JK sahaja",
+                "Pembahagi dua sama serenjang bagi titik persilangan"
+              ],
+              "answer": 1,
+              "explanation": "Mana-mana titik pada pembahagi dua sama sudut mempunyai jarak serenjang yang sama ke kedua-dua lengan garis lurus yang bersilang itu.",
+              "spokenText": "Soalan pertama pada kad enam menguji lokus kelima melibatkan dua jalan raya yang bersilang membentuk satu simpang bersudut. Jika seorang pejalan kaki berjalan supaya sentiasa berada pada jarak yang sama dari kedua dua tepi jalan itu, apakah nama garis laluan yang diikutinya."
+            },
+            {
+              "q": "Dalam segi empat sama PQRS bersisi 6 cm, Lokus T berjarak sama dari titik P dan R, manakala Lokus U berjarak 5 cm dari titik Q di dalam PQRS. Berapakah bilangan titik persilangan antara Lokus T dengan Lokus U?",
+              "options": [
+                "0 titik",
+                "2 titik",
+                "1 titik",
+                "4 titik"
+              ],
+              "answer": 2,
+              "explanation": "Lokus T ialah pembahagi serenjang PR iaitu pepenjuru QS (panjang √(6² + 6²) = √72 ≈ 8.49 cm). Lokus U ialah sukuan bulatan berpusat Q berjejari 5 cm (< 6 cm). Kerana 5 cm < 8.49 cm, lengkok memotong pepenjuru QS pada 1 titik sahaja.",
+              "spokenText": "Soalan terakhir Bab Lapan pada kad tujuh menggabungkan dua lokus di dalam segi empat sama pi kiu ar es bersisi enam sentimeter. Lokus ti ialah pepenjuru kiu es yang menghubungkan bucu kiu dan es, manakala lokus yu ialah sukuan bulatan berpusat kiu berjejari lima sentimeter. Fikirkan berapa kali lengkok itu memotong pepenjuru kiu es."
+            }
+          ],
+          "spokenText": "Sekarang selesaikan kedua dua soalan dalam zon empat ini dengan membayangkan kedudukan pembahagi dua sama sudut serta panjang jejari sukuan bulatan di dalam poligon untuk menamatkan Bab Lapan dengan cemerlang."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 8! Ringkasan 5 Lokus & Persilangan",
+          "takeaways": [
+            "Lima lokus 2D utama: bulatan (1 titik), pembahagi serenjang (2 titik), sepasang garis selari (1 garis), garis tengah selari (2 garis selari), dan pembahagi sudut (2 garis bersilang).",
+            "Titik persilangan dua lokus mesti memenuhi kedua-dua syarat secara serentak.",
+            "Sentiasa lukis lengkok binaan jangka lukis dengan kemas dan labelkan setiap lokus serta titik persilangan."
+          ],
+          "examReminder": "Dalam soalan melukis lokus SPM/PT3, jangan padamkan lengkok binaan jangka lukis kerana markah kaedah diberikan pada kesan binaan pembahagi serenjang dan pembahagi sudut yang betul.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Tamat Bab 8 — Teruskan Latihan Flashcard!",
+          "spokenText": "Tahniah! Kamu telah melengkapkan kesemua topik dalam Bab Lapan Lokus dalam Dua Dimensi. Ingat kelima lima lokus piawai dan sentiasa kekalkan kesan lengkok jangka lukis semasa menjawab soalan binaan geometri."
+        }
+      }
+    }
+  ]
+}

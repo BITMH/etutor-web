@@ -1,0 +1,855 @@
+{
+  "chapterId": "fizik-t4-bab01",
+  "form": 4,
+  "subject": "Fizik",
+  "subjectCode": "4531",
+  "bab": 1,
+  "title": "Pengukuran",
+  "pages": "2-23",
+  "spRange": "SP 1.1.1 – 1.2.5",
+  "summary": "Kuasai tujuh kuantiti asas S.I., peranan metrologi SIRIM, imbuhan piawai, sepuluh kuantiti terbitan, perbezaan skalar dan vektor, enam bentuk graf hubungan, lima analisis graf eksperimen serta Eksperimen 1.1 Bandul Ringkas KSSM Fizik Tingkatan 4.",
+  "practiceUrl": "../nota-interaktif/fizik-t4-bab01/",
+  "lessons": [
+    {
+      "id": "fz4-1-1",
+      "code": "1.1",
+      "title": "Kuantiti Fizik, Sistem S.I., Terbitan & Skalar lwn Vektor",
+      "shortTitle": "Kuantiti Fizik & S.I.",
+      "pages": "m.s. 4–10",
+      "sp": "SP 1.1.1 – 1.1.4",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Satu Silap Unit Mampu Menghempaskan Kapal Angkasa?",
+          "diagramType": "f4-b01-kuantiti-asas",
+          "diagramCaption": "Rajah 1.1: Tujuh kuantiti asas S.I. (Jadual 1.1) dan penyelarasan sistem metrik oleh SIRIM berbanding unit Imperial.",
+          "hook": "Pada tahun 1999, kapal angkasa Mars Climate Orbiter bernilai ratusan juta dolar musnah kerana satu pasukan menggunakan unit Imperial (paun-saat) manakala pasukan lain menggunakan unit S.I. (newton-saat). Pengukuran jitu dan piawai sejagat adalah tulang belakang fizik!",
+          "objectives": [
+            "Menghuraikan kepentingan pengukuran jitu serta perbezaan sistem metrik (S.I.) berbanding sistem Imperial dan peranan SIRIM.",
+            "Mengenal pasti tujuh kuantiti asas S.I., imbuhan piawai dan menerbitkan sepuluh kuantiti terbitan Jadual 1.3 dalam unit asas.",
+            "Membezakan kuantiti skalar daripada kuantiti vektor beserta contoh fizikal harian."
+          ],
+          "spokenText": "Selamat datang ke kelas Fizik tingkatan empat bab satu mengenai pengukuran. Bayangkan sebuah kapal angkasa bernilai ratusan juta dolar musnah hanya kerana kekeliruan antara unit metrik dengan unit imperial. Hari ini kita akan menguasai tujuh kuantiti asas sistem antarabangsa, sepuluh kuantiti terbitan serta perbezaan antara kuantiti skalar dengan kuantiti vektor.",
+          "image": {
+            "src": "images/fizik/fz4-1-1-c1.webp",
+            "alt": "Mengapa Satu Silap Unit Mampu Menghempaskan Kapal Angkasa?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/fizik/fz4-1-1.mp4",
+            "poster": "images/fizik/fz4-1-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Metrik vs Imperial & 7 Asas",
+          "title": "Metrologi SIRIM dan Tujuh Kuantiti Asas S.I. (Jadual 1.1)",
+          "facts": [
+            {
+              "lead": "Metrik (S.I.) lwn Imperial:",
+              "text": "Sistem Metrik berasaskan gandaan 10 (m, kg, s, kPa) memudahkan pertukaran antarabangsa berbanding unit Imperial seperti p.s.i., kaki, inci, batu dan paun yang masih kelihatan pada tayar atau paip."
+            },
+            {
+              "lead": "Metrologi & Peranan SIRIM:",
+              "text": "Metrologi ialah kajian pengukuran jitu; Institut Metrologi Kebangsaan Malaysia (SIRIM) menentukur alat ukur piawai negara supaya bacaan di kilang, hospital dan makmal kekal seragam."
+            },
+            {
+              "lead": "7 Kuantiti Asas S.I. (Jadual 1.1):",
+              "text": "Panjang l (meter, m), Jisim m (kilogram, kg), Masa t (saat, s), Suhu termodinamik T (kelvin, K), Arus elektrik I (ampere, A), Keamatan berluminositi Iv (candela, cd) dan Kuantiti bahan n (mol)."
+            }
+          ],
+          "mnemonic": "Perangkap emas SPM: Unit S.I. bagi Jisim ialah kilogram (kg, BUKAN gram) dan Suhu ialah kelvin (K, BUKAN darjah Celsius)!",
+          "spokenText": "Setiap kuantiti fizik terdiri daripada magnitud iaitu nilai berangka dan unit. Malaysia menggunakan sistem metrik berasaskan gandaan sepuluh yang diselaraskan oleh institut metrologi sirim. Terdapat tujuh kuantiti asas iaitu panjang dalam meter, jisim dalam kilogram, masa dalam saat, suhu termodinamik dalam kelvin, arus elektrik dalam ampere, keamatan berluminositi dalam candela dan kuantiti bahan dalam mol.",
+          "image": {
+            "src": "images/fizik/fz4-1-1-c2.webp",
+            "alt": "Metrologi SIRIM dan Tujuh Kuantiti Asas S.I. (Jadual 1.1)",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Imbuhan & Kuantiti Terbitan",
+          "title": "Mengapa Imbuhan Piawai dan Pengungkapan Unit Asas Penting?",
+          "chain": [
+            {
+              "step": "Nilai Terlalu Besar atau Kecil",
+              "text": "Jarak bintang atau saiz zarah atom sukar ditulis dengan banyak digit sifar; imbuhan S.I. (G, M, k, c, m, μ, n, p) menukarkannya kepada bentuk piawai A × 10ⁿ."
+            },
+            {
+              "step": "Gabungan Kuantiti Asas",
+              "text": "Kuantiti asas didarab atau dibahagi untuk membentuk sepuluh kuantiti terbitan Jadual 1.3 seperti ketumpatan (m/V), halaju (s/t) dan pecutan ((v−u)/t)."
+            },
+            {
+              "step": "Unit Khas Terbitan",
+              "text": "Rumus mekanik dan elektrik melahirkan unit khas: Daya 1 N = 1 kg m s⁻², Tekanan 1 Pa = 1 kg m⁻¹ s⁻², Kerja 1 J = 1 kg m² s⁻², dan Cas 1 C = 1 A s."
+            }
+          ],
+          "analogy": "Bayangkan tujuh kuantiti asas sebagai tujuh blok Lego utama; semua kuantiti terbitan seperti daya, tekanan dan tenaga dibina dengan mencantumkan blok asas tersebut.",
+          "spokenText": "Apabila nilai fizik terlalu besar atau terlalu kecil, imbuhan piawai seperti giga, mega, kilo, mili, mikro dan nano digunakan untuk menukarkannya kepada bentuk piawai. Seterusnya, kuantiti asas didarab atau dibahagi untuk menerbitkan sepuluh kuantiti terbitan seperti daya dalam unit newton, tekanan dalam paskal, kerja dalam joule serta cas elektrik dalam coulomb."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Jadual 1.3 Kuantiti Terbitan",
+          "title": "Sepuluh Kuantiti Terbitan dan Unit Asas S.I. Wajib Hafal",
+          "diagramType": "f4-b01-terbitan-imbuhan",
+          "diagramCaption": "Rajah 1.2: Jadual 1.3 sepuluh kuantiti terbitan dalam unit asas S.I. beserta skala imbuhan piawai.",
+          "clauses": [
+            {
+              "clause": "Geometri & Kinematik:",
+              "text": "Luas A (m²), Isi padu V (m³), Ketumpatan ρ = m/V (kg m⁻³), Halaju v = s/t (m s⁻¹) dan Pecutan a = (v − u)/t (m s⁻²)."
+            },
+            {
+              "clause": "Mekanik (Daya, Momentum, Tekanan, Kerja):",
+              "text": "Daya F = ma (kg m s⁻² = N), Momentum p = mv (kg m s⁻¹), Tekanan P = F/A (kg m⁻¹ s⁻² = Pa), dan Tenaga atau Kerja W = Fs (kg m² s⁻² = J)."
+            },
+            {
+              "clause": "Elektrik & Imbuhan Penting:",
+              "text": "Cas elektrik Q = It (A s = C). Ingat imbuhan: Giga (10⁹), Mega (10⁶), kilo (10³), senti (10⁻²), mili (10⁻³), mikro (10⁻⁶), nano (10⁻⁹) dan piko (10⁻¹²)."
+            }
+          ],
+          "spokenText": "Perhatikan bagaimana setiap unit khas boleh dipecahkan semula kepada unit asas es ai. Daya bersamaan jisim darab pecutan memberikan unit kilogram meter per saat kuasa dua iaitu newton. Tekanan ialah daya per luas memberikan kilogram per meter per saat kuasa dua iaitu paskal. Kerja ialah daya darab sesaran memberikan joule, manakala cas ialah arus darab masa memberikan coulomb.",
+          "image": {
+            "src": "images/fizik/fz4-1-1-c4.webp",
+            "alt": "Sepuluh Kuantiti Terbitan dan Unit Asas S.I. Wajib Hafal",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mengungkapkan Unit Terbitan dalam Unit Asas S.I.",
+          "q": "Dalam Jadual 1.3 KSSM, apakah gabungan unit asas S.I. bagi kuantiti terbitan Tenaga Kinetik (unit Joule, J)?",
+          "options": [
+            "kg m s⁻¹",
+            "kg m s⁻²",
+            "kg m² s⁻²",
+            "kg m⁻¹ s⁻²"
+          ],
+          "answer": 2,
+          "explanation": "Tenaga dan kerja mempunyai rumus asas W = F × s. Oleh sebab Daya F mempunyai unit kg m s⁻² dan sesaran s dalam m, maka 1 J = (kg m s⁻²) × m = kg m² s⁻².",
+          "spokenText": "Mari uji kefahaman kamu tentang jadual kuantiti terbitan. Antara gabungan unit asas berikut, manakah yang sepadan dengan unit joule bagi tenaga atau kerja?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Pengelasan Skalar vs Vektor",
+          "title": "Rajah 1.5 dan Jadual 1.4: Pengelasan Skalar dan Vektor",
+          "clauses": [
+            {
+              "clause": "Kuantiti Skalar (Magnitud Sahaja):",
+              "text": "Kuantiti yang hanya mempunyai magnitud tanpa arah, contohnya jarak 50 m, masa, laju, jisim, ketumpatan, suhu, luas, isi padu, kerja dan tenaga."
+            },
+            {
+              "clause": "Kuantiti Vektor (Magnitud + Arah):",
+              "text": "Kuantiti yang mempunyai kedua-dua magnitud dan arah, contohnya sesaran '50 m ke arah pokok', halaju, pecutan, daya, berat dan momentum."
+            },
+            {
+              "clause": "Konvensyen Tanda Arah (+ / −):",
+              "text": "Dalam gerakan satu dimensi, tanda positif (+) dan negatif (−) menunjukkan arah yang bertentangan bagi kuantiti vektor seperti halaju atau daya."
+            }
+          ],
+          "mnemonic": "Kunci pantas: Jisim = Skalar (tetap di mana-mana); Berat = Vektor (daya graviti ke bawah, unit N).",
+          "spokenText": "Dari segi sifat arah pula, kuantiti fizik dibahagikan kepada dua kumpulan. Kuantiti skalar hanya mempunyai magnitud seperti jarak lima puluh meter, jisim, laju, masa, ketumpatan, suhu dan tenaga. Kuantiti vektor pula mempunyai kedua dua magnitud dan arah, misalnya sesaran lima puluh meter ke arah pokok, halaju, pecutan, daya, momentum dan berat.",
+          "image": {
+            "src": "images/fizik/fz4-1-1-c6.webp",
+            "alt": "Rajah 1.5 dan Jadual 1.4: Pengelasan Skalar dan Vektor",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Skalar & Vektor",
+          "title": "Perbandingan Jarak dengan Sesaran serta Jisim dengan Berat",
+          "diagramType": "f4-b01-skalar-vektor",
+          "diagramCaption": "Rajah 1.3: Perbezaan sifat arah kuantiti skalar (jarak, jisim) berbanding kuantiti vektor (sesaran, berat).",
+          "columns": [
+            "Kuantiti Skalar",
+            "Kuantiti Vektor"
+          ],
+          "rows": [
+            {
+              "aspect": "Takrif & Komponen",
+              "left": "Mempunyai magnitud (nilai berangka + unit) sahaja.",
+              "right": "Mempunyai kedua-dua magnitud dan arah tindakan."
+            },
+            {
+              "aspect": "Contoh Pasangan Gerakan",
+              "left": "Jarak (jumlah laluan = 50 m) dan Laju (6 m s⁻¹).",
+              "right": "Sesaran (50 m ke arah pokok) dan Halaju (6 m s⁻¹ ke Timur)."
+            },
+            {
+              "aspect": "Contoh Pasangan Jirim",
+              "left": "Jisim (kg): tetap sama di permukaan Bumi dan Bulan.",
+              "right": "Berat (W = mg, unit N): daya tarikan graviti ke arah pusat planet."
+            }
+          ],
+          "analogy": "Memberitahu pemandu teksi 'memandu 10 km' ialah skalar yang kabur, tetapi 'memandu 10 km ke arah Utara' ialah vektor yang membawa kamu tepat ke destinasi.",
+          "spokenText": "Jadual perbandingan pada kad tujuh meringkaskan perbezaan antara skalar dengan vektor. Jangan keliru antara jarak dengan sesaran, atau antara jisim dengan berat. Jisim kekal sama di Bumi dan di Bulan sebagai kuantiti skalar, manakala berat ialah daya graviti yang bertindak ke bawah maka ia ialah kuantiti vektor."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Lazim Peperiksaan",
+          "title": "Empat Kesilapan Unit dan Skalar-Vektor yang Sering Menjerat Calon",
+          "facts": [
+            {
+              "lead": "Kesilapan Unit Asas Jisim & Suhu:",
+              "text": "Calon sering tersilap memilih gram (g) dan darjah Celsius (°C) sebagai unit S.I., sedangkan unit rasmi S.I. dalam Jadual 1.1 ialah kilogram (kg) dan kelvin (K)."
+            },
+            {
+              "lead": "Kuantiti Asas Tersembunyi dalam Senarai Terbitan:",
+              "text": "Arus elektrik (A) dan suhu (K) ialah kuantiti asas walaupun nampak teknikal; sebaliknya cas elektrik (C = A s) dan voltan ialah kuantiti terbitan."
+            }
+          ],
+          "mnemonic": "Ingat 'P-J-M-S-A-K-K': Panjang, Jisim, Masa, Suhu, Arus, Keamatan berluminositi, Kuantiti bahan — selain tujuh ini ialah terbitan!",
+          "spokenText": "Elakkan dua kesilapan paling kerap dalam kertas satu. Pertama, unit rasmi sistem antarabangsa bagi jisim ialah kilogram dan bukan gram, manakala suhu termodinamik ialah kelvin dan bukan darjah Celsius. Kedua, arus elektrik dalam unit ampere ialah kuantiti asas, tetapi cas elektrik dalam unit coulomb ialah kuantiti terbitan hasil darab arus dengan masa.",
+          "image": {
+            "src": "images/fizik/fz4-1-1-c8.webp",
+            "alt": "Empat Kesilapan Unit dan Skalar-Vektor yang Sering Menjerat Calon",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Mengenal Pasti Pasangan Kuantiti Asas dan Vektor",
+          "q": "Manakah antara kumpulan berikut hanya mengandungi kuantiti vektor semata-mata?",
+          "options": [
+            "Jarak, laju, momentum, tenaga",
+            "Sesaran, halaju, pecutan, berat",
+            "Jisim, ketumpatan, daya, tekanan",
+            "Arus elektrik, masa, sesaran, daya"
+          ],
+          "answer": 1,
+          "explanation": "Sesaran, halaju, pecutan dan berat masing-masing mempunyai magnitud dan arah (vektor). Jarak, laju, tenaga, jisim, ketumpatan, tekanan, arus elektrik dan masa ialah kuantiti skalar.",
+          "spokenText": "Uji kecekapan kamu mengelaskan kuantiti skalar dan vektor. Antara senarai berikut, pilihan manakah yang kesemua kuantitinya ialah kuantiti vektor?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Penukaran Imbuhan dan Unit Asas Tekanan & Daya (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Sebuah kotak berjisim 500 g mengalami pecutan 4.0 m s⁻² apabila ditolak di atas lantai seluas 200 cm². (a) Nyatakan unit S.I. bagi jisim kotak itu dan tukarkan nilainya kepada unit S.I. (b) Ungkapkan unit tekanan P = F/A dalam unit asas S.I. [4 markah]",
+          "steps": [
+            {
+              "code": "U1",
+              "label": "Unit S.I. Jisim:",
+              "text": "Unit S.I. bagi jisim ialah kilogram (kg)."
+            },
+            {
+              "code": "U2",
+              "label": "Penukaran Jisim:",
+              "text": "m = 500 g ÷ 1 000 = 0.5 kg (atau 5.0 × 10⁻¹ kg)."
+            },
+            {
+              "code": "T1",
+              "label": "Unit Asas Daya:",
+              "text": "Daya F = ma mempunyai unit asas kg m s⁻²."
+            },
+            {
+              "code": "T2",
+              "label": "Unit Asas Tekanan:",
+              "text": "Tekanan P = F/A = (kg m s⁻²) / m² = kg m⁻¹ s⁻²."
+            }
+          ],
+          "tip": "Sentiasa tukarkan cm² kepada m² dengan mendarab 10⁻⁴ (kerana 1 cm = 10⁻² m, maka (10⁻² m)² = 10⁻⁴ m²) sebelum mengira tekanan!",
+          "spokenText": "Dalam peperiksaan kertas dua, sentiasa tukarkan unit imbuhan seperti gram dan sentimeter kepada unit asas es ai sebelum membuat pengiraan. Bagi tekanan, bahagikan unit daya iaitu kilogram meter per saat kuasa dua dengan meter kuasa dua untuk memperoleh unit asas kilogram per meter per saat kuasa dua."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Mengaplikasi Imbuhan Piawai & Perbezaan Jisim-Berat di Bulan",
+          "q": "Seorang angkasawan membawa sampel batu berjisim 12 kg dari Bumi ke Bulan yang mempunyai tarikan graviti 1/6 daripada Bumi. Pernyataan manakah yang benar tentang sampel batu itu di Bulan?",
+          "options": [
+            "Jisim berkurang menjadi 2 kg dan berat kekal sama kerana graviti tidak berubah",
+            "Jisim kekal 12 kg (skalar), manakala berat berkurang menjadi 1/6 daripada berat di Bumi (vektor)",
+            "Kedua-dua jisim dan berat menjadi sifar di Bulan kerana tiada atmosfera",
+            "Berat kekal sama dalam unit kilogram manakala jisim berubah dalam unit newton"
+          ],
+          "answer": 1,
+          "explanation": "Jisim ialah kuantiti skalar yang mengukur jumlah jirim dan kekal malar (12 kg) di mana-mana lokasi. Berat ialah daya tarikan graviti (vektor, unit N) yang berkadar terus dengan kekuatan medan graviti, maka ia menjadi 1/6 di Bulan.",
+          "spokenText": "Soalan kei bat ini menguji perbezaan antara jisim dengan berat apabila berada di Bulan. Pilih pernyataan yang paling tepat mengenai jisim dan berat sampel batu tersebut."
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 1",
+          "title": "Rumusan: Kuantiti Asas, Terbitan & Skalar lwn Vektor",
+          "takeaways": [
+            "Sistem Metrik (S.I.) diselaraskan oleh SIRIM; tujuh kuantiti asas ialah m, kg, s, K, A, cd dan mol.",
+            "Sepuluh kuantiti terbitan menggabungkan unit asas seperti Daya (kg m s⁻² = N), Tekanan (kg m⁻¹ s⁻² = Pa), Kerja (kg m² s⁻² = J) dan Cas (A s = C).",
+            "Kuantiti Skalar hanya mempunyai magnitud (jarak, laju, jisim, tenaga); Kuantiti Vektor mempunyai magnitud dan arah (sesaran, halaju, pecutan, daya, berat, momentum)."
+          ],
+          "mnemonic": "7 Asas S.I. (kg & K bukan g & °C) -> Gabung jadi Terbitan -> Asingkan Skalar (magnitud) vs Vektor (+ arah).",
+          "examReminder": "Fokus SPM: Jangan keliru unit S.I. jisim (kg) dan suhu (K), dan ingat Berat ialah vektor manakala Jisim ialah skalar.",
+          "nextLessonId": "fz4-1-2",
+          "nextLessonLabel": "Teruskan ke 1.2 (Bhg. 1) · Enam Pola Graf & Lima Analisis Graf",
+          "spokenText": "Tahniah kerana menamatkan pelajaran pertama bab satu. Kamu telah menguasai tujuh kuantiti asas sistem antarabangsa, sepuluh kuantiti terbitan serta perbezaan kuantiti skalar dengan vektor. Dalam pelajaran seterusnya, kita akan mengkaji enam bentuk graf hubungan dan lima teknik analisis graf eksperimen.",
+          "image": {
+            "src": "images/fizik/fz4-1-1-c12.webp",
+            "alt": "Rumusan: Kuantiti Asas, Terbitan & Skalar lwn Vektor",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz4-1-2",
+      "code": "1.2 (Bhg. 1)",
+      "title": "Enam Pola Graf Hubungan & Lima Analisis Graf Eksperimen",
+      "shortTitle": "Pola & Analisis Graf",
+      "pages": "m.s. 10–14",
+      "sp": "SP 1.2.1 – 1.2.2",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Satu Perkataan Salah pada Graf Boleh Menghanguskan Markah Hubungan!",
+          "diagramType": "f4-b01-enam-pola-graf",
+          "diagramCaption": "Rajah 1.4: Enam bentuk graf hubungan standard antara pemboleh ubah y dengan x mengikut Rajah 1.8 buku teks.",
+          "hook": "Graf anda berbentuk garis lurus condong naik, tetapi tidak melalui asalan (0,0). Jika anda menulis 'y berkadar terus dengan x', pemeriksa SPM terus memberi 0 markah! Mengapakah dua perkataan 'linear' dan 'berkadar terus' amat berbeza?",
+          "objectives": [
+            "Mengenal pasti dan menyatakan hubungan tepat antara pemboleh ubah bagi kesemua enam bentuk graf dalam Rajah 1.8.",
+            "Melaksanakan lima analisis graf eksperimen termasuk kecerunan menggunakan segi tiga besar dan luas di bawah graf.",
+            "Membezakan kaedah interpolasi daripada ekstrapolasi serta teknik meluruskan graf hiperbola."
+          ],
+          "spokenText": "Selamat kembali ke pelajaran kedua bab satu. Ramai calon kehilangan markah mudah dalam kertas tiga dan kertas dua hanya kerana salah menamakan hubungan graf garis lurus yang tidak melalui asalan. Hari ini kita akan menguasai enam bentuk graf hubungan dan lima cara menganalisis graf eksperimen dengan tepat.",
+          "image": {
+            "src": "images/fizik/fz4-1-2-c1.webp",
+            "alt": "Satu Perkataan Salah pada Graf Boleh Menghanguskan Markah Hubungan!",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · 6 Bentuk Graf Rajah 1.8",
+          "title": "Kamus Rasmi Enam Pola Graf Fizik SPM (Rajah 1.8)",
+          "facts": [
+            {
+              "lead": "Pola 1 (Garis Lurus Melalui Asalan 0,0):",
+              "text": "Hanya graf garis lurus yang tepat melalui asalan (pintasan c = 0) layak ditulis sebagai 'y berkadar terus dengan x' (y ∝ x)."
+            },
+            {
+              "lead": "Pola 2 & 3 (Garis Lurus dengan Pintasan c ≠ 0):",
+              "text": "Garis lurus naik dengan pintasan c > 0 ditulis 'y bertambah secara linear dengan x'; jika bercerun negatif, ditulis 'y berkurang secara linear dengan x'."
+            },
+            {
+              "lead": "Pola 4, 5 & 6 (Lengkung & Hiperbola):",
+              "text": "Lengkung naik dari (0,0) atau lengkung turun dari c > 0 disebut 'y bertambah / berkurang dengan x'; lengkung hiperbola tanpa menyentuh paksi disebut 'y berkadar songsang dengan x' (y ∝ 1/x)."
+            }
+          ],
+          "mnemonic": "Syarat mutlak 'Berkadar Terus': MESTI garis lurus DAN MESTI lalu asalan (0,0). Jika ada pintasan c, wajib tulis 'secara linear'!",
+          "spokenText": "Dalam fizik es pi em, pernyataan hubungan antara paksi wai dengan paksi eks mesti mengikut enam pola piawai. Hanya garis lurus yang melalui asalan boleh disebut berkadar terus. Jika garis lurus itu memotong paksi wai pada pintasan bukan sifar, wajib ditulis bertambah atau berkurang secara linear. Lengkung pula ditulis bertambah atau berkurang sahaja, manakala lengkung hiperbola disebut berkadar songsang.",
+          "image": {
+            "src": "images/fizik/fz4-1-2-c2.webp",
+            "alt": "Kamus Rasmi Enam Pola Graf Fizik SPM (Rajah 1.8)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Teknik Segi Tiga Kecerunan",
+          "title": "Mengapa Segi Tiga Kecerunan Mesti Besar dan Titik Diambil di Atas Garis?",
+          "chain": [
+            {
+              "step": "Melukis Garis Penyuaian Terbaik",
+              "text": "Plot semua titik data lalu lukis satu garis lurus yang seimbang merentasi taburan titik tanpa menyambung titik secara zig-zag."
+            },
+            {
+              "step": "Memilih Koordinat Kecerunan",
+              "text": "Tanda dua koordinat baharu (x₁, y₁) dan (x₂, y₂) yang terletak TEPAT di atas garis lurus penyuaian terbaik, bukan titik jadual yang terkeluar."
+            },
+            {
+              "step": "Membina Segi Tiga >= 50%",
+              "text": "Bina segi tiga bersudut tegak sekurang-kurangnya separuh panjang garis lurus supaya ralat bacaan relatif menjadi sangat kecil."
+            }
+          ],
+          "analogy": "Mengukur kecerunan menggunakan segi tiga kecil umpama menentukan kecondongan bumbung dengan melihat dua sentimeter kayu sahaja — sebarang ralat kecil akan membesar berkali ganda.",
+          "spokenText": "Semasa mengira kecerunan graf eksperimen, elakkan kesilapan mengambil titik data jadual yang terkeluar daripada garis penyuaian terbaik. Sebaliknya, tandakan dua titik baharu yang kemas tepat di atas garis lurus dengan saiz segi tiga kecerunan sekurang kurangnya lima puluh peratus panjang garis supaya kejituan bacaan terjamin."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · 5 Analisis Graf Rajah 1.9",
+          "title": "Lima Perkara Analisis Graf Eksperimen (Rajah 1.9)",
+          "diagramType": "f4-b01-analisis-graf",
+          "diagramCaption": "Rajah 1.5: Lima teknik analisis graf eksperimen termasuk kecerunan, luas di bawah graf, interpolasi dan ekstrapolasi.",
+          "clauses": [
+            {
+              "clause": "1 & 2. Hubungan & Kecerunan (m):",
+              "text": "Nyatakan hubungan paksi-y dengan paksi-x mengikut Rajah 1.8 dan hitung kecerunan m = (y₂ − y₁) / (x₂ − x₁) lengkap dengan unit terbitannya."
+            },
+            {
+              "clause": "3. Luas Di Bawah Graf:",
+              "text": "Dalam graf Daya F melawan Pemanjangan spring x, luas segi tiga di bawah graf bersamaan Kerja yang dilakukan atau tenaga keupayaan kenyal, W = ½ F x."
+            },
+            {
+              "clause": "4 & 5. Interpolasi & Ekstrapolasi:",
+              "text": "Interpolasi ialah membaca nilai tersembunyi DI DALAM julat data yang diplot; Ekstrapolasi memanjangkan garis DI LUAR julat ukuran untuk memperoleh pintasan-y seperti halaju awal u."
+            }
+          ],
+          "spokenText": "Lima perkara analisis graf merangkumi menyatakan hubungan, menghitung kecerunan, mengira luas di bawah graf, interpolasi dan ekstrapolasi. Luas segi tiga di bawah graf daya melawan pemanjangan spring bersamaan kerja yang dilakukan. Interpolasi membaca nilai di dalam julat data eksperimen, manakala ekstrapolasi memanjangkan garis ke luar julat untuk mencari pintasan paksi wai.",
+          "image": {
+            "src": "images/fizik/fz4-1-2-c4.webp",
+            "alt": "Lima Perkara Analisis Graf Eksperimen (Rajah 1.9)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Menyatakan Hubungan Graf dan Kaedah Ekstrapolasi",
+          "q": "Dalam satu eksperimen, graf halaju v melawan masa t menghasilkan garis lurus condong naik dengan pintasan pada paksi-v bernilai 4.0 m s⁻¹. Apakah hubungan v dengan t dan cara mendapat nilai 4.0 m s⁻¹ jika t mula diukur pada t = 2.0 s?",
+          "options": [
+            "v berkadar terus dengan t; diperoleh melalui interpolasi",
+            "v bertambah secara linear dengan t; diperoleh melalui ekstrapolasi",
+            "v bertambah dengan t secara lengkung; diperoleh daripada luas bawah graf",
+            "v berkadar songsang dengan t; diperoleh daripada kecerunan"
+          ],
+          "answer": 1,
+          "explanation": "Garis lurus dengan pintasan bukan sifar (c = 4.0 m s⁻¹) bermaksud v bertambah secara linear dengan t. Memanjangkan garis ke luar julat ukuran (kembali ke t = 0) ialah proses ekstrapolasi.",
+          "spokenText": "Uji pemahaman kamu tentang pola graf dan analisis graf. Jika garis lurus halaju melawan masa tidak melalui asalan dan kita memanjangkan garis itu ke masa sifar, apakah nama hubungan dan teknik tersebut?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Meluruskan Graf Hiperbola",
+          "title": "Menukar Lengkung Hiperbola kepada Garis Lurus untuk Mencari Pemalar",
+          "clauses": [
+            {
+              "clause": "Masalah Lengkung Hiperbola (y ∝ 1/x):",
+              "text": "Kecerunan lengkung hiperbola y melawan x sentiasa berubah-ubah pada setiap titik, menjadikannya sukar untuk mengesahkan hubungan songsang dengan mata kasar."
+            },
+            {
+              "clause": "Penyelesaian Plot y melawan 1/x:",
+              "text": "Hitung nilai 1/x bagi setiap data x lalu plot graf y melawan 1/x; jika terhasil garis lurus melalui asalan (0,0), hubungan y ∝ 1/x terbukti secara sah!"
+            },
+            {
+              "clause": "Unit Kecerunan Graf:",
+              "text": "Unit bagi kecerunan sentiasa bersamaan unit paksi-y dibahagi unit paksi-x; contohnya graf s (m) melawan t (s) mempunyai unit kecerunan m s⁻¹ (halaju)."
+            }
+          ],
+          "mnemonic": "Lengkung hiperbola sukar diuji -> Ubah paksi-x kepada 1/x -> Garis lurus melalui (0,0) buktikan y ∝ 1/x.",
+          "spokenText": "Bagaimana ahli fizik mengesahkan sama ada sesuatu lengkung itu benar benar berkadar songsang? Kita memplotkan paksi wai melawan satu per eks. Jika hasilnya garis lurus melalui asalan, hubungan berkadar songsang itu sah. Ingat juga bahawa unit kecerunan ialah unit paksi wai dibahagikan dengan unit paksi eks.",
+          "image": {
+            "src": "images/fizik/fz4-1-2-c6.webp",
+            "alt": "Menukar Lengkung Hiperbola kepada Garis Lurus untuk Mencari Pemalar",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Teknik Graf",
+          "title": "Luas Di Bawah Graf Spring serta Interpolasi lwn Ekstrapolasi",
+          "diagramType": "f4-b01-luas-bawah-graf",
+          "diagramCaption": "Rajah 1.6: Pengiraan kerja melalui luas segi tiga di bawah graf F–x dan transformasi lengkung hiperbola y vs 1/x.",
+          "columns": [
+            "Interpolasi Graf",
+            "Ekstrapolasi Graf"
+          ],
+          "rows": [
+            {
+              "aspect": "Kedudukan Data",
+              "left": "Membaca nilai di DALAM julat data eksperimen yang diplot.",
+              "right": "Memanjangkan garis lurus di LUAR julat data eksperimen."
+            },
+            {
+              "aspect": "Kegunaan Utama Fizik",
+              "left": "Mencari nilai pemboleh ubah yang tidak diukur secara langsung di antara dua titik ujian.",
+              "right": "Menentukan pintasan-y pada x = 0 (contohnya halaju awal u atau rintangan dalam sel)."
+            },
+            {
+              "aspect": "Garis Panduan Lukisan",
+              "left": "Gunakan garis lurus penyuaian terbaik yang padu di kawasan data.",
+              "right": "Gunakan garis putus-putus di luar julat titik eksperimen."
+            }
+          ],
+          "analogy": "Interpolasi seperti meneka tinggi pokok pada minggu ketiga menggunakan rekod minggu kedua dan keempat; ekstrapolasi pula seperti mengunjurkan tingginya pada hari pertama sebelum rekod bermula.",
+          "spokenText": "Perhatikan perbezaan antara interpolasi dengan ekstrapolasi pada kad tujuh. Interpolasi mencari nilai tersembunyi di dalam julat titik eksperimen yang sedia ada, manakala ekstrapolasi memanjangkan garis menggunakan garis putus putus ke luar julat untuk membaca pintasan paksi wai."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Semak Skala & Kecerunan",
+          "title": "Tip Emas Memilih Skala Graf dan Menghitung Luas Kerja",
+          "facts": [
+            {
+              "lead": "Pemilihan Skala Ganjil Dilarang:",
+              "text": "Gunakan skala seragam berasaskan gandaan 1, 2, 5 atau 10 setiap 2 cm pada kertas graf dan elakkan skala ganjil seperti 3, 4, 7 atau 9 supaya pembacaan kekal jitu."
+            },
+            {
+              "lead": "Semakan Luas Bawah Graf F–x:",
+              "text": "Jika paksi daya F dalam N dan pemanjangan x dalam cm, tukarkan x kepada meter (m) sebelum mengira luas segi tiga W = ½ F x supaya jawapan tepat dalam unit Joule (J)."
+            }
+          ],
+          "mnemonic": "Skala cantik: 1-2-5-10 sahaja! Luas F–x mesti tukar cm ke meter sebelum darab ½ F x.",
+          "spokenText": "Sebelum memplot graf di dalam makmal, pastikan skala setiap dua sentimeter menggunakan gandaan satu, dua, lima atau sepuluh sahaja dan elakkan gandaan ganjil seperti tiga atau tujuh. Selain itu, apabila menghitung luas di bawah graf daya melawan pemanjangan spring, tukarkan sentimeter kepada meter terlebih dahulu supaya jawapan kerja tepat dalam unit joule.",
+          "image": {
+            "src": "images/fizik/fz4-1-2-c8.webp",
+            "alt": "Tip Emas Memilih Skala Graf dan Menghitung Luas Kerja",
+            "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Mengira Kerja daripada Luas Di Bawah Graf Spring",
+          "q": "Graf daya regangan F melawan pemanjangan spring x ialah garis lurus melalui asalan sehingga titik (x = 0.20 m, F = 40 N). Berapakah kerja yang dilakukan untuk meregangkan spring tersebut?",
+          "options": [
+            "2.0 J",
+            "4.0 J",
+            "8.0 J",
+            "200 J"
+          ],
+          "answer": 1,
+          "explanation": "Kerja yang dilakukan bersamaan luas segi tiga di bawah graf F–x: W = ½ × tapak × tinggi = ½ × 0.20 m × 40 N = 4.0 J.",
+          "spokenText": "Mari kira kerja yang dilakukan untuk meregangkan spring. Jika graf daya melawan pemanjangan berbentuk segi tiga dengan pemanjangan kosong perpuluhan dua meter dan daya empat puluh newton, berapakah luas di bawah graf tersebut?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 3",
+          "title": "Analisis Graf Hubungan Rintangan & Panjang Dawai (5 Markah)",
+          "marks": "Soalan Kertas 2 & Amali Kertas 3 (5 Markah)",
+          "question": "Dalam eksperimen mengkaji panjang dawai l dengan rintangan R, satu garis lurus melalui (0.20 m, 1.5 Ω) dan (0.80 m, 4.5 Ω) diperoleh. (a) Nyatakan hubungan R dengan l. (b) Hitung kecerunan graf beserta unitnya. (c) Tentukan nilai R apabila l = 0.50 m. [5 markah]",
+          "steps": [
+            {
+              "code": "H1",
+              "label": "Pintasan-y:",
+              "text": "Semak pintasan: apabila l meningkat 0.60 m, R meningkat 3.0 Ω (kecerunan 5.0 Ω m⁻¹); maka pada l = 0, R = 1.5 − 5.0(0.20) = 0.5 Ω (pintasan c ≠ 0)."
+            },
+            {
+              "code": "H2",
+              "label": "Hubungan Tepat:",
+              "text": "R bertambah secara linear dengan l (BUKAN berkadar terus kerana c = 0.5 Ω ≠ 0)."
+            },
+            {
+              "code": "K1",
+              "label": "Kecerunan + Unit:",
+              "text": "m = (4.5 − 1.5) / (0.80 − 0.20) = 3.0 / 0.60 = 5.0 Ω m⁻¹."
+            },
+            {
+              "code": "I1",
+              "label": "Interpolasi:",
+              "text": "Daripada garis pada l = 0.50 m (di dalam julat 0.20–0.80 m), R = 0.5 + 5.0(0.50) = 3.0 Ω."
+            }
+          ],
+          "tip": "Sentiasa semak sama ada garis melalui (0,0) atau ada pintasan c sebelum menulis perkataan 'berkadar terus'!",
+          "spokenText": "Dalam soalan analisis graf kertas tiga, semak dahulu sama ada garis lurus tersebut mempunyai pintasan paksi wai atau tidak. Kerana pintasan bernilai kosong perpuluhan lima ohm, hubungan mesti ditulis bertambah secara linear. Seterusnya, kira kecerunan dengan unit yang betul dan gunakan interpolasi untuk membaca nilai di dalam julat."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menilai Kesilapan Pemilihan Titik Kecerunan Pelajar",
+          "q": "Nadia melukis garis lurus penyuaian terbaik bagi lima titik plot eksperimen, tetapi satu daripada titik data tersebut terletak jauh di luar garis. Ketika mengira kecerunan, dia menggunakan koordinat titik yang terkeluar itu. Mengapakah tindakannya salah?",
+          "options": [
+            "Kerana titik yang terkeluar daripada garis mengandungi ralat eksperimen dan tidak mewakili purata penyuaian terbaik",
+            "Kerana kecerunan hanya boleh dihitung menggunakan titik asalan (0,0) sahaja",
+            "Kerana titik data jadual tidak mempunyai unit fizikal",
+            "Kerana segi tiga kecerunan mesti kurang daripada 20% panjang garis"
+          ],
+          "answer": 0,
+          "explanation": "Garis penyuaian terbaik meminimumkan ralat rawak semua data. Kecerunan wajib dikira daripada dua titik baharu yang terletak tepat di atas garis penyuaian terbaik dengan saiz segi tiga >= 50% panjang garis.",
+          "spokenText": "Soalan kei bat ini menyemak prinsip pengiraan kecerunan yang betul. Mengapakah kita dilarang menggunakan titik jadual yang terkeluar daripada garis lurus penyuaian terbaik?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 2",
+          "title": "Rumusan: Enam Pola Graf & Lima Analisis Graf",
+          "takeaways": [
+            "Rajah 1.8: Garis lurus lalu (0,0) = 'berkadar terus'; garis lurus dengan pintasan c ≠ 0 = 'bertambah/berkurang secara linear'; hiperbola = 'berkadar songsang'.",
+            "Kecerunan m = (y₂ − y₁)/(x₂ − x₁) mesti menggunakan segi tiga >= 50% dengan koordinat tepat di atas garis penyuaian terbaik.",
+            "Luas bawah graf F–x = Kerja (W = ½ F x); interpolasi membaca dalam julat manakala ekstrapolasi memanjangkan garis ke luar julat."
+          ],
+          "mnemonic": "Lalu (0,0) = Berkadar Terus | Ada pintasan = Linear | Hiperbola -> Plot y vs 1/x.",
+          "examReminder": "Fokus SPM: Jangan sesekali tulis 'berkadar terus' jika garis lurus mempunyai pintasan-y ≠ 0, dan sentiasa tulis unit kecerunan!",
+          "nextLessonId": "fz4-1-3",
+          "nextLessonLabel": "Teruskan ke 1.2 (Bhg. 2) · Eksperimen 1.1 Bandul Ringkas",
+          "spokenText": "Syabas kerana menamatkan pelajaran kedua bab satu. Kamu kini menguasai enam bentuk graf hubungan piawai, teknik melukis segi tiga kecerunan besar, pengiraan luas kerja spring serta perbezaan interpolasi dengan ekstrapolasi. Pada pelajaran terakhir bab ini, kita akan membedah Eksperimen satu perpuluhan satu bandul ringkas.",
+          "image": {
+            "src": "images/fizik/fz4-1-2-c12.webp",
+            "alt": "Rumusan: Enam Pola Graf & Lima Analisis Graf",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz4-1-3",
+      "code": "1.2 (Bhg. 2)",
+      "title": "Penyiasatan Saintifik & Eksperimen 1.1 Bandul Ringkas",
+      "shortTitle": "Eksperimen Bandul Ringkas",
+      "pages": "m.s. 14–21",
+      "sp": "SP 1.2.3 – 1.2.5",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bolehkah Seutas Benang dan Ladung Loyang Mengukur Graviti Bumi?",
+          "diagramType": "f4-b01-radas-bandul",
+          "diagramCaption": "Rajah 1.7: Susunan radas Eksperimen 1.1 Bandul Ringkas lengkap dengan papan lapis, pengapit-G dan takrif satu ayunan lengkap.",
+          "hook": "Galileo menemui rahsia jam bandul hanya dengan memerhati lampu candelier bergoyang di katedral: tempoh ayunan tidak bergantung pada berat lampu, tetapi hanya pada panjang rantainya! Dalam makmal Tingkatan 4, bandul ringkas ini membolehkan kita menentukan pecutan graviti Bumi g.",
+          "objectives": [
+            "Mengenal pasti pemboleh ubah dimanipulasikan, bergerak balas dan dimalarkan dalam Eksperimen 1.1 Bandul Ringkas.",
+            "Menghuraikan prosedur pengukuran jitu (20 ayunan lengkap berulang) dan fungsi dua keping papan lapis kecil serta pengapit-G.",
+            "Mentafsir graf T² melawan l untuk mengesahkan hubungan T² ∝ l serta mengira nilai pecutan graviti g."
+          ],
+          "spokenText": "Selamat datang ke pelajaran ketiga bab satu mengenai penyiasatan saintifik dan eksperimen bandul ringkas. Tahukah kamu bahawa seutas benang dengan ladung loyang mampu menentukan nilai pecutan graviti Bumi? Hari ini kita akan mempelajari susunan radas, pemboleh ubah, kawalan ralat serta pengiraan kecerunan graf tempoh kuasa dua melawan panjang bandul.",
+          "image": {
+            "src": "images/fizik/fz4-1-3-c1.webp",
+            "alt": "Bolehkah Seutas Benang dan Ladung Loyang Mengukur Graviti Bumi?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Pemboleh Ubah Eksperimen 1.1",
+          "title": "Reka Bentuk dan Tiga Pemboleh Ubah Eksperimen 1.1",
+          "facts": [
+            {
+              "lead": "Pemboleh Ubah Dimanipulasikan (PM):",
+              "text": "Panjang benang bandul l yang dilaraskan dari 20.0 cm hingga 70.0 cm (diukur dari titik apitan hingga ke pusat ladung loyang)."
+            },
+            {
+              "lead": "Pemboleh Ubah Bergerak Balas (PB):",
+              "text": "Tempoh ayunan lengkap T (s) dan nilai kuasaduanya T² (s²), diperoleh dengan membahagikan masa purata 20 ayunan lengkap dengan 20."
+            },
+            {
+              "lead": "Pemboleh Ubah Dimalarkan (PMa):",
+              "text": "Jisim ladung bandul, sudut ayunan yang kecil (< 10°), dan nilai pecutan graviti setempat g."
+            }
+          ],
+          "mnemonic": "Kunci Eksperimen 1.1: PM = Panjang benang l | PB = Tempoh T & T² | PMa = Jisim ladung & sudut kecil (< 10°).",
+          "spokenText": "Dalam eksperimen satu perpuluhan satu, pemboleh ubah dimanipulasikan ialah panjang benang daripada dua puluh sentimeter hingga tujuh puluh sentimeter. Pemboleh ubah bergerak balas ialah tempoh ayunan ti besar dan ti besar kuasa dua. Pemboleh ubah yang dimalarkan pula ialah jisim ladung serta sudut ayunan kecil kurang daripada sepuluh darjah.",
+          "image": {
+            "src": "images/fizik/fz4-1-3-c2.webp",
+            "alt": "Reka Bentuk dan Tiga Pemboleh Ubah Eksperimen 1.1",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Fungsi Radas & Langkah Jitu",
+          "title": "Mengapa Papan Lapis Diapit dan Masa 20 Ayunan Diulang Dua Kali?",
+          "chain": [
+            {
+              "step": "Dua Keping Papan Lapis + Pengapit-G",
+              "text": "Benang diapit di antara dua keping papan lapis kecil dan diketatkan pada kaki retort dengan pengapit-G supaya titik gantung kekal tetap tanpa tergelincir semasa berayun."
+            },
+            {
+              "step": "Sudut Ayunan Kecil (< 10°)",
+              "text": "Ladung ditarik sedikit (< 10°) dan dilepaskan secara mendatar tanpa tolakan supaya ayunan kekal dalam satu satah tegak mengikut gerakan harmonik ringkas."
+            },
+            {
+              "step": "20 Ayunan Lengkap Diulang t₁ & t₂",
+              "text": "Masa bagi 20 ayunan (A → B → C → B → A) diambil dua kali (t₁ dan t₂), dihitung t_purata = (t₁ + t₂)/2, lalu T = t_purata / 20 untuk meminimumkan ralat rawak masa tindak balas manusia."
+            }
+          ],
+          "analogy": "Mengukur hanya satu ayunan amat mudah terpesong oleh jari kita menekan jam randik; membahagikan kesilapan 0.2 s kepada 20 ayunan mengecilkan ralat menjadi hanya 0.01 s bagi setiap ayunan!",
+          "spokenText": "Setiap komponen radas dalam eksperimen ini mempunyai fungsi khusus. Dua keping papan lapis kecil bersama pengapit ji memegang benang pada titik tetap supaya panjangnya tidak berubah semasa berayun. Mengambil masa dua puluh ayunan lengkap sebanyak dua kali pula dapat mengurangkan ralat rawak akibat masa tindak balas manusia ketika memulakan dan memberhentikan jam randik."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Graf T² lwn l & Rumus g",
+          "title": "Mentafsir Graf T² melawan l untuk Menentukan Pecutan Graviti (g)",
+          "diagramType": "f4-b01-graf-t2-l",
+          "diagramCaption": "Rajah 1.8: Graf T² melawan l berbentuk garis lurus melalui asalan dengan kecerunan m = 4π²/g.",
+          "clauses": [
+            {
+              "clause": "Bentuk Graf T melawan l vs T² melawan l:",
+              "text": "Graf T melawan l menghasilkan lengkung (kerana T ∝ √l), manakala graf T² melawan l menghasilkan garis lurus melalui asalan (0,0), membuktikan T² berkadar terus dengan l."
+            },
+            {
+              "clause": "Rumus Bandul Ringkas:",
+              "text": "Daripada T = 2π √(l / g), mengkuasaduakan kedua-dua belah memberi T² = (4π² / g) · l, sepadan dengan persamaan garis lurus y = mx + c dengan c = 0."
+            },
+            {
+              "clause": "Mengira g daripada Kecerunan (m):",
+              "text": "Kecerunan graf T² melawan l ialah m = 4π² / g (dalam unit s² m⁻¹), maka pecutan graviti g = 4π² / m (≈ 9.81 m s⁻²)."
+            }
+          ],
+          "spokenText": "Apabila tempoh ayunan ti besar diplotkan melawan panjang el, grafnya melengkung. Namun apabila ti besar kuasa dua diplotkan melawan panjang el dalam unit meter, terhasillah garis lurus melalui asalan. Ini membuktikan ti besar kuasa dua berkadar terus dengan el, dan kecerunannya bersamaan empat pai kuasa dua dibahagi pecutan graviti ji.",
+          "image": {
+            "src": "images/fizik/fz4-1-3-c4.webp",
+            "alt": "Mentafsir Graf T² melawan l untuk Menentukan Pecutan Graviti (g)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mengira Tempoh Ayunan T daripada Masa 20 Ayunan",
+          "q": "Dalam Eksperimen 1.1 dengan panjang benang l = 50.0 cm, bacaan masa bagi 20 ayunan lengkap ialah t₁ = 28.4 s dan t₂ = 28.8 s. Berapakah nilai T dan T²?",
+          "options": [
+            "T = 1.43 s, T² = 2.04 s²",
+            "T = 2.86 s, T² = 8.18 s²",
+            "T = 28.6 s, T² = 818 s²",
+            "T = 0.70 s, T² = 0.49 s²"
+          ],
+          "answer": 0,
+          "explanation": "t_purata = (28.4 + 28.8) / 2 = 28.6 s. Tempoh satu ayunan lengkap T = 28.6 / 20 = 1.43 s, dan T² = (1.43)² = 2.04 s².",
+          "spokenText": "Cuba kira tempoh ayunan lengkap bagi panjang benang lima puluh sentimeter jika masa dua puluh ayunan direkodkan sebagai dua puluh lapan perpuluhan empat saat dan dua puluh lapan perpuluhan lapan saat."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Langkah Berjaga-jaga Amali",
+          "title": "Senarai Semak Kawalan Ralat dan Keselamatan Kertas 3",
+          "clauses": [
+            {
+              "clause": "Mengatasi Ralat Paralaks:",
+              "text": "Kedudukan mata hendaklah berserenjang dengan skala pembaris meter semasa mengukur dan melaraskan panjang benang l dari titik apitan ke pusat ladung."
+            },
+            {
+              "clause": "Mengawal Satah Ayunan & Angin:",
+              "text": "Tutup kipas makmal supaya aliran udara tidak mengganggu ayunan bandul, dan pastikan ladung berayun pada satu satah tegak (bukan berpusing membentuk kon)."
+            },
+            {
+              "clause": "Kesilapan Lazim Mengira Ayunan:",
+              "text": "Mula mengira 'kosong' ketika melepaskan ladung di A dan kira 'satu' hanya apabila ladung kembali semula ke titik permulaan A (A → B → C → B → A)."
+            }
+          ],
+          "mnemonic": "3 Penjaga Amali: Mata berserenjang (paralaks) | Kipas tutup (angin) | Kira 0 semasa lepas, 1 bila balik ke A.",
+          "spokenText": "Untuk memperoleh markah penuh langkah berjaga jaga dalam amali kertas tiga, pastikan kedudukan mata berserenjang dengan skala pembaris bagi mengelakkan ralat paralaks. Tutup kipas makmal supaya angin tidak mengganggu gerakan bandul, dan pastikan kiraan satu ayunan lengkap bermula hanya apabila ladung berpatah balik ke titik permulaan yang sama.",
+          "image": {
+            "src": "images/fizik/fz4-1-3-c6.webp",
+            "alt": "Senarai Semak Kawalan Ralat dan Keselamatan Kertas 3",
+            "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Jenis Ralat",
+          "title": "Perbandingan Ralat Paralaks dengan Ralat Rawak Jam Randik",
+          "diagramType": "f4-b01-ralat-amali",
+          "diagramCaption": "Rajah 1.9: Perbandingan punca dan cara mengatasi ralat paralaks serta ralat rawak masa tindak balas dalam amali fizik.",
+          "columns": [
+            "Ralat Paralaks (Alat Skala)",
+            "Ralat Rawak (Jam Randik)"
+          ],
+          "rows": [
+            {
+              "aspect": "Punca Utama Ralat",
+              "left": "Kedudukan mata yang serong (tidak berserenjang) semasa membaca skala pembaris meter.",
+              "right": "Masa tindak balas manusia yang tidak seragam semasa menekan mula dan henti jam randik."
+            },
+            {
+              "aspect": "Kaedah Mengurangkan Ralat",
+              "left": "Letakkan mata tepat berserenjang dengan tanda skala ukuran.",
+              "right": "Ambil masa bagi 20 ayunan lengkap dan ulang bacaan t₁ dan t₂ untuk mendapatkan purata."
+            },
+            {
+              "aspect": "Kesan Jika Diabaikan",
+              "left": "Nilai panjang l sentiasa terlebih atau terkurang daripada nilai sebenar.",
+              "right": "Tempoh T tidak konsisten dan titik graf tersasar dari garis lurus penyuaian terbaik."
+            }
+          ],
+          "analogy": "Ralat paralaks umpama melihat jarum meter kereta dari tempat duduk penumpang sehingga nampak kelajuan berbeza, manakala ralat rawak jam randik seperti refleks tangan pelari yang kadang cepat dan kadang lambat.",
+          "spokenText": "Jadual perbandingan ini membezakan dua ralat utama dalam makmal. Ralat paralaks berpunca daripada kedudukan mata yang serong terhadap pembaris dan diatasi dengan meletakkan mata secara berserenjang. Ralat rawak pula berpunca daripada masa tindak balas manusia pada jam randik dan dikurangkan dengan mengulang bacaan dua puluh ayunan."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Kesan Jisim & Bulan",
+          "title": "Mengapa Jisim Ladung Tidak Mengubah Tempoh Bandul?",
+          "facts": [
+            {
+              "lead": "Bukti daripada Rumus T = 2π √(l/g):",
+              "text": "Rumus tempoh bandul ringkas hanya mengandungi pemboleh ubah panjang l dan pecutan graviti g, serta langsung tiada pemboleh ubah jisim ladung m!"
+            },
+            {
+              "lead": "Bandul di Bulan (g lebih kecil):",
+              "text": "Jika bandul sama dibawa ke Bulan (g_Bulan = 1/6 g_Bumi), nilai pembahagi g menjadi lebih kecil maka tempoh ayunan T menjadi lebih panjang (bandul berayun lebih perlahan)."
+            }
+          ],
+          "mnemonic": "T = 2π √(l/g): Ada l dan g sahaja — jisim m TIADA! Ke Bulan (g kecil) -> T makin panjang.",
+          "spokenText": "Satu soalan kegemaran peperiksaan ialah apa yang berlaku jika jisim ladung digandakan dua kali. Jawapannya tempoh ayunan tidak berubah kerana tiada pemboleh ubah jisim dalam rumus tempoh bandul. Sebaliknya, jika bandul dibawa ke Bulan di mana pecutan graviti lebih kecil, tempoh ayunannya menjadi lebih panjang.",
+          "image": {
+            "src": "images/fizik/fz4-1-3-c8.webp",
+            "alt": "Mengapa Jisim Ladung Tidak Mengubah Tempoh Bandul?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menentukan Fungsi Komponen Radas Bandul Ringkas",
+          "q": "Apakah fungsi utama mengapit benang dengan dua keping papan lapis kecil dan pengapit-G dalam Eksperimen 1.1?",
+          "options": [
+            "Untuk memanjangkan benang secara automatik semasa ladung berayun",
+            "Untuk memegang benang dengan teguh pada titik tetap tanpa tergelincir semasa berayun",
+            "Untuk menambah jisim ladung bandul supaya ayunan lebih laju",
+            "Untuk menghapuskan pecutan graviti Bumi di dalam makmal"
+          ],
+          "answer": 1,
+          "explanation": "Dua keping papan lapis kecil dan pengapit-G memegang benang dengan teguh pada satu titik pangsi yang tetap supaya panjang benang l tidak tergelincir atau berubah semasa berayun.",
+          "spokenText": "Uji ingatan kamu tentang fungsi radas eksperimen satu perpuluhan satu. Mengapakah benang bandul mesti diapit menggunakan dua keping papan lapis kecil dan pengapit ji?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 3",
+          "title": "Menghitung Pecutan Graviti g daripada Kecerunan Graf T²–l (4 Markah)",
+          "marks": "Soalan Amali Kertas 3 SPM (4 Markah)",
+          "question": "Seorang murid memplot graf T² (s²) melawan panjang l (m) daripada Eksperimen 1.1 dan memperoleh garis lurus melalui asalan (0,0) dan titik (0.70 m, 2.82 s²). (a) Nyatakan hubungan T² dengan l. (b) Hitung kecerunan graf. (c) Diberi m = 4π² / g, hitung nilai g. [4 markah]",
+          "steps": [
+            {
+              "code": "H1",
+              "label": "Hubungan:",
+              "text": "T² berkadar terus dengan l (garis lurus melalui asalan)."
+            },
+            {
+              "code": "K1",
+              "label": "Kecerunan m:",
+              "text": "m = (2.82 − 0) / (0.70 − 0) = 4.03 s² m⁻¹."
+            },
+            {
+              "code": "G1",
+              "label": "Gantian Rumus:",
+              "text": "g = 4π² / m = 4 × (3.142)² / 4.03."
+            },
+            {
+              "code": "G2",
+              "label": "Jawapan & Unit:",
+              "text": "g = 39.489 / 4.03 = 9.80 m s⁻²."
+            }
+          ],
+          "tip": "Pastikan panjang benang l ditukarkan daripada cm kepada meter (m) jika soalan meminta kecerunan dalam unit s² m⁻¹ dan nilai g dalam m s⁻²!",
+          "spokenText": "Untuk menyelesaikan soalan pengiraan pecutan graviti daripada graf eksperimen bandul ringkas, pastikan panjang benang sudah berada dalam unit meter. Kemudian kira kecerunan garis lurus melalui asalan, dan bahagikan empat pai kuasa dua dengan kecerunan tersebut untuk memperoleh nilai pecutan graviti sekitar sembilan perpuluhan lapan meter per saat kuasa dua."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Meramalkan Kesan Penggunaan Panjang Benang dan Lokasi Berbeza",
+          "q": "Sebuah jam bandul di makmal sekolah dilaraskan supaya berdetik tepat pada tempoh 2.0 s. Jika jam bandul yang sama dibawa ke puncak gunung yang sangat tinggi (g sedikit lebih kecil) atau benangnya memanjang akibat cuaca panas, apakah yang berlaku kepada tempoh ayunannya?",
+          "options": [
+            "Tempoh ayunan menjadi lebih pendek kerana daya tarikan udara bertambah",
+            "Tempoh ayunan bertambah melebihi 2.0 s (jam berjalan lebih perlahan) kerana l bertambah dan g berkurang",
+            "Tempoh ayunan kekal tepat 2.0 s kerana jisim ladung masih sama",
+            "Bandul berhenti serta-merta kerana sudut ayunan melebihi 10°"
+          ],
+          "answer": 1,
+          "explanation": "Mengikut T = 2π √(l / g), apabila panjang l bertambah atau pecutan graviti g berkurang di puncak gunung, nilai T meningkat (> 2.0 s) lalu menyebabkan jam bandul berayun lebih perlahan.",
+          "spokenText": "Soalan kei bat terakhir bab satu menguji pemahaman kamu tentang rumus tempoh bandul ringkas. Jika panjang benang bertambah akibat cuaca panas dan pecutan graviti sedikit berkurang di puncak gunung, apakah kesan terhadap tempoh ayunan jam bandul tersebut?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Bab 1",
+          "title": "Rumusan Lengkap Bab 1: Pengukuran",
+          "takeaways": [
+            "7 Kuantiti Asas S.I. (m, kg, s, K, A, cd, mol) dan 10 Kuantiti Terbitan (N, Pa, J, C); Skalar hanya bermagnitud manakala Vektor bermagnitud dan berarah.",
+            "6 Pola Graf Rajah 1.8 membezakan 'berkadar terus' (lalu asalan) daripada 'bertambah/berkurang secara linear' (pintasan c ≠ 0) serta 'berkadar songsang' (hiperbola).",
+            "Eksperimen 1.1 Bandul Ringkas: T = t_purata / 20 (ulang t₁, t₂ untuk kurang ralat rawak), sudut < 10°, mata berserenjang (elak paralaks) dan graf T² vs l memberi g = 4π² / m."
+          ],
+          "mnemonic": "7 Asas -> 10 Terbitan -> 6 Pola Graf -> Bandul T² = (4π²/g)l.",
+          "examReminder": "Fokus SPM Bab 1: Unit S.I. kg & K, beza skalar/vektor (jisim vs berat), pantang larang 'berkadar terus' jika c ≠ 0, serta kawalan ralat Eksperimen 1.1.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Latih Tubi KSSM Fizik T4 Bab 1",
+          "spokenText": "Tahniah kerana menamatkan keseluruhan bab satu mengenai pengukuran. Kamu kini menguasai sistem unit antarabangsa, kuantiti terbitan, skalar dan vektor, enam bentuk graf hubungan serta analisis graf eksperimen bandul ringkas. Teruskan menjawab set soalan interaktif untuk memantapkan persediaan peperiksaan es pi em kamu.",
+          "image": {
+            "src": "images/fizik/fz4-1-3-c12.webp",
+            "alt": "Rumusan Lengkap Bab 1: Pengukuran",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,858 @@
+{
+  "chapterId": "fizik-t5-bab03",
+  "form": 5,
+  "subject": "Fizik",
+  "subjectCode": "4531",
+  "bab": 3,
+  "title": "Elektrik",
+  "pages": "90-133",
+  "spRange": "SP 3.1.1 – 3.4.5",
+  "summary": "Kuasai konsep elektrik KSSM Tingkatan 5 daripada medan elektrik (E = F/q = V/d), arus elektrik (I = Q/t) dan beza keupayaan (V = W/Q), Hukum Ohm (V = IR), empat faktor rintangan konduktor (R = ρl/A) dan litar kombinasi bersiri-selari, daya gerak elektrik (d.g.e.) serta rintangan dalam (ε = V + Ir, graf V–I Eksperimen 3.5), hingga tenaga dan kuasa elektrik (E = VIt, P = VI = I²R = V²/R), pengiraan bil kWj serta kecekapan tenaga.",
+  "practiceUrl": "../nota-interaktif/fizik-t5-bab03/",
+  "lessons": [
+    {
+      "id": "fz5-3-1",
+      "code": "3.1–3.2",
+      "title": "Medan Elektrik, Arus, Beza Keupayaan & Rintangan",
+      "shortTitle": "Medan Elektrik, Arus & Rintangan",
+      "pages": "m.s. 92–113",
+      "sp": "SP 3.1.1 – 3.2.6",
+      "durationMin": 9,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Bola Polistirena Berayun Tanpa Henti dan Nyalaan Lilin Meleper di Antara Plat V.L.T.?",
+          "diagramType": "f5-b03-medan-elektrik",
+          "diagramCaption": "Rajah 3.1: Corak garis medan elektrik bagi cas tunggal, plat selari V.L.T. (medan seragam E = V/d) serta rumus asas 3.1.",
+          "hook": "Apabila bekalan Voltan Lampau Tinggi (V.L.T.) dihidupkan, sebiji bola polistirena bersalut logam berulang-alik laju antara dua plat manakala nyalaan lilin meleper lebih jauh ke arah plat negatif. Apakah daya halimunan yang memacunya?",
+          "objectives": [
+            "Melukis corak medan elektrik dan menerangkan kesan medan elektrik (E = F/q = V/d) ke atas bola polistirena dan nyalaan lilin.",
+            "Mendefinisikan dan menghitung arus elektrik (I = Q/t, Q = ne) serta beza keupayaan (V = W/Q).",
+            "Mengaplikasikan Hukum Ohm (V = IR), empat faktor rintangan (R = ρl/A) dan menyelesaikan litar kombinasi bersiri-selari."
+          ],
+          "spokenText": "Selamat datang ke kelas Fizik tingkatan lima bab tiga mengenai elektrik. Pernahkah kamu melihat nyalaan lilin berpecah tidak simetri apabila diletakkan di antara dua plat logam bervoltan tinggi? Kejadian ini membuktikan kewujudan medan elektrik yang mengenakan daya ke atas zarah bercas. Hari ini kita akan mengkaji medan elektrik, arus, beza keupayaan, hukum Ohm, dan litar kombinasi.",
+          "image": {
+            "src": "images/fizik/fz5-3-1-c1.webp",
+            "alt": "Mengapa Bola Polistirena Berayun Tanpa Henti dan Nyalaan Lilin Meleper di Antara Plat V.L.T.?",
+            "credit": "Wikimedia Commons (CC BY 4.0)"
+          },
+          "video": {
+            "src": "video/fizik/fz5-3-1.mp4",
+            "poster": "images/fizik/fz5-3-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Medan Elektrik, Arus & Beza Keupayaan",
+          "title": "Tiga Kuantiti Asas Elektrik: Medan (E), Arus (I) dan Voltan (V)",
+          "facts": [
+            {
+              "lead": "Medan Elektrik (E = F/q = V/d):",
+              "text": "Ruang di sekeliling jasad bercas di mana cas lain mengalami daya tarikan atau tolakan. Antara dua plat selari berjarak d, medan adalah seragam (garis lurus selari, E = V/d)."
+            },
+            {
+              "lead": "Arus Elektrik (I = Q/t, Q = ne):",
+              "text": "Kadar pengaliran cas elektrik Q dalam konduktor (1 A = 1 C s⁻¹). Jumlah cas Q = bilangan elektron n × cas satu elektron (e = 1.6 × 10⁻¹⁹ C)."
+            },
+            {
+              "lead": "Beza Keupayaan (V = W/Q = E/Q):",
+              "text": "Kerja yang dilakukan atau tenaga yang ditukarkan untuk menggerakkan 1 C cas di antara dua titik dalam medan elektrik (1 V = 1 J C⁻¹)."
+            }
+          ],
+          "mnemonic": "Kunci 3.1: Q = I t = n e | V = E / Q | E_medan = V / d (voltan bahagi jarak meter).",
+          "spokenText": "Medan elektrik ialah ruang di sekeliling zarah bercas yang mengenakan daya ke atas cas lain. Antara dua plat selari, kekuatan medan elektrik ialah voltan dibahagi dengan jarak antara plat. Arus elektrik pula ditakrifkan sebagai kadar pengaliran cas, manakala beza keupayaan ialah kerja yang dilakukan untuk menggerakkan satu coulomb cas di antara dua titik.",
+          "image": {
+            "src": "images/fizik/fz5-3-1-c2.webp",
+            "alt": "Tiga Kuantiti Asas Elektrik: Medan (E), Arus (I) dan Voltan (V)",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Bola Polistirena & Nyalaan Lilin",
+          "title": "Mengapa Nyalaan Lilin Lebih Tertarik ke Plat Negatif?",
+          "chain": [
+            {
+              "step": "Pengionan Molekul Udara",
+              "text": "Haba daripada nyalaan lilin mengionkan udara sekeliling menjadi ion positif (berjisim besar dan berat) serta elektron bebas/ion negatif (sangat ringan)."
+            },
+            {
+              "step": "Tindakan Daya Elektrostatik",
+              "text": "Ion positif ditarik kuat ke plat NEGATIF, manakala ion negatif dan elektron ditarik ke plat POSITIF."
+            },
+            {
+              "step": "Bentuk Nyalaan Tidak Simetri",
+              "text": "Oleh sebab ion positif jauh lebih berat dan besar daripada elektron, momentumnya menyebarkan nyalaan lilin jauh lebih besar ke arah plat NEGATIF!"
+            }
+          ],
+          "analogy": "Bola boling berat (ion positif) yang bergolek ke plat negatif menolak api lebih jauh ke sisi itu berbanding bola pingpong ringan (elektron) yang menuju ke plat positif.",
+          "spokenText": "Mari fahami sebab nyalaan lilin meleper lebih banyak ke arah plat negatif dalam aktiviti tiga perpuluhan dua. Haba api mengionkan udara menjadi ion positif yang berat dan elektron yang sangat ringan. Apabila voltan lampau tinggi dihidupkan, ion positif yang berat tertarik ke plat negatif lalu mengheret nyalaan api lebih jauh ke arah plat negatif berbanding ke plat positif."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Hukum Ohm & Faktor Rintangan",
+          "title": "Hukum Ohm (V = IR) dan Empat Faktor Rintangan Konduktor (R = ρl/A)",
+          "diagramType": "f5-b03-ohm-rintangan",
+          "diagramCaption": "Rajah 3.2: Graf V melawan I bagi konduktor Ohm berbanding mentol filamen bukan Ohm, serta empat faktor rintangan.",
+          "clauses": [
+            {
+              "clause": "Hukum Ohm & Konduktor Bukan Ohm (Eksperimen 3.1):",
+              "text": "Arus I berkadar terus dengan beza keupayaan V jika suhu dan sifat fizik tetap (V = IR, graf V–I lurus melalui asalan). Mentol filamen bukan Ohm melengkung ke atas kerana suhu meningkat menaikkan R."
+            },
+            {
+              "clause": "Faktor Panjang (l) & Luas Keratan (A):",
+              "text": "R berkadar terus dengan panjang dawai l dan berkadar songsang dengan luas keratan rentas A (R = ρl/A). Nilai s.w.g. makin besar bermakna dawai makin halus (A kecil), maka R makin besar!"
+            },
+            {
+              "clause": "Jenis Bahan (Kerintangan ρ) & Superkonduktor:",
+              "text": "Kuprum berkerintangan rendah (wayar penyambung); nikrom berkerintangan tinggi (elemen pemanas). Superkonduktor mempunyai rintangan SIFAR di bawah suhu genting Tc."
+            }
+          ],
+          "mnemonic": "s.w.g. BESAR = dawai HALUS = R BESAR! Dalam graf V melawan I, kecerunan graf = R; tetapi dalam graf I melawan V, kecerunan = 1/R!",
+          "spokenText": "Hukum Ohm menyatakan bahawa arus yang mengalir melalui konduktor berkadar terus dengan beza keupayaan pada suhu malar. Bagi mentol filamen, apabila arus bertambah, filamen menjadi panas lalu rintangannya meningkat. Rintangan dawai juga bergantung pada panjang, luas keratan rentas, jenis bahan, dan suhu. Ingat bahawa nombor tolok dawai piawai atau es dabeliu ji yang lebih besar bermaksud dawai yang lebih halus dan rintangan lebih tinggi.",
+          "image": {
+            "src": "images/fizik/fz5-3-1-c4.webp",
+            "alt": "Hukum Ohm (V = IR) dan Empat Faktor Rintangan Konduktor (R = ρl/A)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Menghitung Cas & Rintangan Dawai",
+          "q": "Arus tetap sebanyak 0.8 A mengalir melalui sebuah pemanas selama 2 minit. Berapakah jumlah cas elektrik Q yang mengalir dalam tempoh tersebut?",
+          "options": [
+            "1.6 C",
+            "15.0 C",
+            "96.0 C",
+            "160.0 C"
+          ],
+          "answer": 2,
+          "explanation": "Tukarkan masa kepada saat: t = 2 × 60 = 120 s. Menggunakan Q = I t = 0.8 × 120 = 96.0 C.",
+          "spokenText": "Uji kefahaman asas pengiraan cas elektrik. Jika arus sifar perpuluhan lapan ampere mengalir melalui seutas pemanas selama dua minit, berapakah jumlah cas yang mengalir dalam unit coulomb?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Strategi Menyelesaikan Litar Kombinasi",
+          "title": "Langkah Sistematik Menyelesaikan Litar Gabungan Bersiri dan Selari",
+          "clauses": [
+            {
+              "clause": "Langkah 1 — Ringkaskan Cabang Selari Dahulu:",
+              "text": "Cari rintangan berkesan R_selari bagi perintang yang disambung selari menggunakan 1/R_selari = 1/R₁ + 1/R₂ (atau pintas dua perintang: R₁R₂ / (R₁ + R₂))."
+            },
+            {
+              "clause": "Langkah 2 — Gabungkan Secara Bersiri:",
+              "text": "Tambahkan R_selari dengan perintang bersiri lain untuk mendapat jumlah rintangan berkesan R_jumlah, lalu cari jumlah arus litar I = V / R_jumlah."
+            },
+            {
+              "clause": "Langkah 3 — Bahagi Voltan dan Arus:",
+              "text": "Voltan merentasi cabang selari ialah V_selari = I × R_selari; kemudian arus setiap cabang selari ialah I₁ = V_selari / R₁ dan I₂ = V_selari / R₂."
+            }
+          ],
+          "mnemonic": "Selesaikan SELARI dahulu baru BERSIRI; semak semula: jumlah arus cabang mesti sama dengan arus utama!",
+          "spokenText": "Untuk menyelesaikan litar kombinasi yang menggabungkan sambungan bersiri dan selari, sentiasa ringkaskan bahagian selari terlebih dahulu. Setelah memperoleh rintangan berkesan selari, jumlahkannya dengan perintang bersiri lain untuk mendapat jumlah rintangan litar. Kemudian gunakan hukum Ohm untuk mencari arus utama sebelum membahagikannya ke setiap cabang selari.",
+          "image": {
+            "src": "images/fizik/fz5-3-1-c6.webp",
+            "alt": "Langkah Sistematik Menyelesaikan Litar Gabungan Bersiri dan Selari",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Litar Bersiri vs Selari",
+          "title": "Perbandingan Litar Bersiri dengan Litar Selari (Jadual 3.5)",
+          "diagramType": "f5-b03-litar-kombinasi",
+          "diagramCaption": "Rajah 3.3: Ringkasan hubungan arus I, beza keupayaan V dan rintangan berkesan R bagi litar bersiri berbanding selari.",
+          "columns": [
+            "Litar Bersiri (Satu Laluan)",
+            "Litar Selari (Banyak Cabang)"
+          ],
+          "rows": [
+            {
+              "aspect": "Arus Elektrik (I)",
+              "left": "Sama di setiap titik: I = I₁ = I₂ = I₃.",
+              "right": "Terbahagi mengikut cabang: I = I₁ + I₂ + I₃."
+            },
+            {
+              "aspect": "Beza Keupayaan (V)",
+              "left": "Dikongsi merentasi beban: V = V₁ + V₂ + V₃.",
+              "right": "Sama merentasi setiap cabang: V = V₁ = V₂ = V₃."
+            },
+            {
+              "aspect": "Rintangan Berkesan (R) & Kegunaan",
+              "left": "R = R₁ + R₂ + R₃ (lebih besar daripada setiap R); jika satu rosak, semua terpadam.",
+              "right": "1/R = 1/R₁ + 1/R₂ + 1/R₃ (lebih kecil drpd R terkecil); sesuai untuk pendawaian rumah."
+            }
+          ],
+          "analogy": "Litar bersiri umpama satu lorong tol sempit (semua kereta melalui setiap palang), manakala litar selari umpama lebuh raya berbilang lorong (kenderaan berpecah dan laluan lebih lancar).",
+          "spokenText": "Jadual ini membandingkan litar bersiri dan litar selari. Dalam litar bersiri, arus adalah sama di semua bahagian tetapi voltan dibahagi, dan jumlah rintangan meningkat. Dalam litar selari pula, voltan merentasi setiap cabang adalah sama, arus terpecah mengikut rintangan cabang, dan jumlah rintangan berkesan sentiasa lebih kecil daripada perintang individu yang paling kecil."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Graf & Superkonduktor",
+          "title": "Dua Perangkap Lazim Subtopik 3.1–3.2 dalam SPM",
+          "facts": [
+            {
+              "lead": "Perangkap 1 — Paksi Graf V–I vs I–V:",
+              "text": "Sentiasa periksa label paksi-y dan paksi-x! Jika graf ialah V melawan I, kecerunan = R. Jika graf ialah I melawan V, kecerunan = 1/R (kecerunan lebih landai bermakna R lebih BESAR)!"
+            },
+            {
+              "lead": "Perangkap 2 — Memilih Dawai Panjang & Halus:",
+              "text": "Jika soalan meminta rintangan paling tinggi (elemen pemanas), pilih dawai yang panjang, luas keratan kecil (s.w.g. besar) dan kerintangan tinggi (nikrom). Untuk wayar penyambung, pilih sebaliknya (kuprum pendek & tebal)."
+            }
+          ],
+          "mnemonic": "R = V / I: Semak paksi graf dahulu! Jika I di paksi menegak, cerun landai = rintangan tinggi.",
+          "spokenText": "Sentiasa perhatikan dua perangkap peperiksaan ini. Pertama, periksa paksi graf sebelum menentukan perintang mana lebih besar; jika paksi menegak ialah arus dan paksi mengufuk ialah voltan, garis yang lebih landai mempunyai rintangan yang lebih besar. Kedua, ingat bahawa elemen pemanas memerlukan dawai nikrom yang halus dan panjang supaya rintangannya tinggi dan menjana banyak haba.",
+          "image": {
+            "src": "images/fizik/fz5-3-1-c8.webp",
+            "alt": "Dua Perangkap Lazim Subtopik 3.1–3.2 dalam SPM",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menghitung Rintangan Berkesan Litar Kombinasi",
+          "q": "Dua perintang 6 Ω dan 3 Ω disambungkan secara SELARI, kemudian gabungan itu disambungkan secara BERSIRI dengan satu perintang 4 Ω dan bekalan 12 V. Berapakah arus utama yang mengalir keluar daripada bateri?",
+          "options": [
+            "0.92 A",
+            "1.50 A",
+            "2.00 A",
+            "3.00 A"
+          ],
+          "answer": 2,
+          "explanation": "Bahagian selari: 1/Rp = 1/6 + 1/3 = 3/6 → Rp = 2 Ω. Rintangan jumlah R_total = 2 + 4 = 6 Ω. Maka arus utama I = V / R_total = 12 / 6 = 2.00 A.",
+          "spokenText": "Uji kemahiran pengiraan litar kombinasi kamu. Perintang enam ohm dan tiga ohm disambung selari, lalu disambung bersiri dengan perintang empat ohm dan bateri dua belas volt. Berapakah arus utama yang mengalir?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Medan Elektrik & Pengaliran Cas (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Dua plat logam selari terpisah sejauh 4.0 cm disambungkan ke bekalan V.L.T. 2.0 kV. Sebiji bola polistirena bercas 5.0 × 10⁻⁹ C berada di antara kedua-dua plat. Hitung (a) kekuatan medan elektrik E di antara plat, dan (b) daya elektrostatik F ke atas bola tersebut. [4 markah]",
+          "steps": [
+            {
+              "code": "K1",
+              "label": "Tukar Unit Piawai:",
+              "text": "V = 2.0 kV = 2000 V; jarak d = 4.0 cm = 0.04 m."
+            },
+            {
+              "code": "F1",
+              "label": "Rumus Kekuatan Medan E:",
+              "text": "E = V / d = 2000 / 0.04 = 50 000 V m⁻¹ (atau N C⁻¹)."
+            },
+            {
+              "code": "F2",
+              "label": "Rumus Daya Elektrostatik F:",
+              "text": "F = q E."
+            },
+            {
+              "code": "J1",
+              "label": "Jawapan Akhir:",
+              "text": "F = (5.0 × 10⁻⁹) × 50 000 = 2.5 × 10⁻⁴ N."
+            }
+          ],
+          "tip": "Pastikan kilovolt ditukar kepada volt (× 1000) dan sentimeter ditukar kepada meter (÷ 100) sebelum mengira E = V/d!",
+          "spokenText": "Perhatikan bengkel kertas dua untuk soalan medan elektrik plat selari. Pertama, tukarkan dua kilovolt kepada dua ribu volt dan empat sentimeter kepada sifar perpuluhan sifar empat meter. Kedua, bahagikan voltan dengan jarak untuk mendapat kekuatan medan elektrik. Akhir sekali, darabkan cas bola dengan kekuatan medan elektrik untuk memperoleh daya elektrostatik."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menilai Kesan Sambungan Selari Dalam Pendawaian Rumah",
+          "q": "Mengapakah semua soket dan lampu di dalam sebuah rumah disambungkan secara selari kepada bekalan 240 V dan bukannya secara bersiri?",
+          "options": [
+            "Supaya jumlah arus yang ditarik daripada meter elektrik sentiasa kekal sifar",
+            "Supaya setiap alat menerima voltan penuh 240 V dan boleh dihidupkan atau dimatikan secara berasingan tanpa mengganggu alat lain",
+            "Supaya jumlah rintangan litar rumah menjadi sangat besar bagi mengurangkan haba",
+            "Supaya apabila satu mentol terbakar, semua peralatan lain turut terpadam demi keselamatan"
+          ],
+          "answer": 1,
+          "explanation": "Dalam litar selari, setiap cabang menerima voltan bekalan penuh 240 V dan beroperasi secara bebas: satu suis dimatikan atau satu mentol terbakar tidak memutuskan aliran arus di cabang yang lain.",
+          "spokenText": "Soalan kei bat ini mengaitkan litar selari dengan pendawaian rumah. Mengapakah semua peralatan elektrik di rumah disambungkan secara selari dan bukannya secara bersiri?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 1",
+          "title": "Rumusan: Medan Elektrik, Arus & Rintangan",
+          "takeaways": [
+            "Medan elektrik plat selari E = V/d = F/q; arus I = Q/t (Q = ne) dan beza keupayaan V = W/Q.",
+            "Hukum Ohm (V = IR) dan faktor rintangan konduktor R = ρl/A (panjang l, luas keratan A / s.w.g., bahan ρ, suhu).",
+            "Litar bersiri berkongsi arus sama (R = R₁ + R₂); litar selari berkongsi voltan sama (1/R = 1/R₁ + 1/R₂)."
+          ],
+          "mnemonic": "Q = It, V = IR, R = ρl/A, Selari V sama & 1/R.",
+          "examReminder": "Fokus SPM: Jangan lupa tambah 1/R terlebih dahulu dalam litar selari dan songsangkan jawapan akhir untuk mendapat nilai R!",
+          "nextLessonId": "fz5-3-2",
+          "nextLessonLabel": "Teruskan ke 3.3 · Daya Gerak Elektrik (d.g.e.) & Rintangan Dalam",
+          "spokenText": "Tahniah kerana menamatkan pelajaran pertama bab tiga. Kamu kini memahami medan elektrik, arus, beza keupayaan, hukum Ohm, faktor rintangan dawai, serta litar kombinasi. Seterusnya, kita akan mengkaji daya gerak elektrik dan rintangan dalam sel kering.",
+          "image": {
+            "src": "images/fizik/fz5-3-1-c12.webp",
+            "alt": "Rumusan: Medan Elektrik, Arus & Rintangan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz5-3-2",
+      "code": "3.3",
+      "title": "Daya Gerak Elektrik (d.g.e.) & Rintangan Dalam",
+      "shortTitle": "D.G.E. & Rintangan Dalam",
+      "pages": "m.s. 114–121",
+      "sp": "SP 3.3.1 – 3.3.4",
+      "durationMin": 7,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Bacaan Voltmeter Bateri 1.5 V Menurun Sebaik Sahaja Suis Ditutup?",
+          "diagramType": "f5-b03-litar-dge",
+          "diagramCaption": "Rajah 3.4: Litar Eksperimen 3.5 menunjukkan perbezaan bacaan voltmeter ketika suis terbuka (V = ε) berbanding suis tertutup (V = ε − Ir).",
+          "hook": "Sebiji sel kering berlabel 1.5 V menunjukkan bacaan tepat 1.50 V ketika suis terbuka. Sebaik sahaja suis ditutup dan mentol menyala, bacaan voltmeter jatuh ke 1.25 V! Ke mana hilangnya 0.25 V itu?",
+          "objectives": [
+            "Mendefinisikan daya gerak elektrik (d.g.e., ε) dan menerangkan punca rintangan dalam (r) di dalam sel.",
+            "Menggunakan persamaan ε = V + Ir = I(R + r) dan menentukan ε serta r daripada graf V melawan I (Eksperimen 3.5).",
+            "Membandingkan sambungan sel kering secara bersiri dan selari dari segi d.g.e. berkesan dan rintangan dalam berkesan."
+          ],
+          "spokenText": "Selamat kembali ke pelajaran kedua bab tiga mengenai daya gerak elektrik dan rintangan dalam. Pernahkah kamu mengukur voltan bateri menggunakan voltmeter ketika suis terbuka lalu mendapati bacaannya menurun sebaik sahaja suis ditutup dan arus mula mengalir? Kehilangan voltan itu berlaku di dalam sel itu sendiri akibat rintangan dalam. Mari kita bongkar konsep ini.",
+          "image": {
+            "src": "images/fizik/fz5-3-2-c1.webp",
+            "alt": "Mengapa Bacaan Voltmeter Bateri 1.5 V Menurun Sebaik Sahaja Suis Ditutup?",
+            "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Takrif d.g.e. & Rintangan Dalam",
+          "title": "Beza Antara Daya Gerak Elektrik (ε) dengan Beza Keupayaan (V)",
+          "facts": [
+            {
+              "lead": "Takrif Daya Gerak Elektrik (d.g.e., ε):",
+              "text": "Tenaga yang dibekalkan oleh sumber elektrik untuk menggerakkan 1 C cas melalui satu litar lengkap (unit: V atau J C⁻¹). Bukan sejenis daya!"
+            },
+            {
+              "lead": "Takrif Rintangan Dalam (r):",
+              "text": "Rintangan terhadap pengaliran cas di dalam sumber elektrik yang disebabkan oleh elektrolit dan elektrod di dalam sel kering atau bateri."
+            },
+            {
+              "lead": "Susutan Voltan (Ir = ε − V):",
+              "text": "Sebahagian tenaga dibebaskan sebagai haba di dalam bateri untuk mengatasi rintangan dalam r (Ir), menyebabkan beza keupayaan terminal V lebih kecil daripada ε apabila arus mengalir."
+            }
+          ],
+          "mnemonic": "Suis TERBUKA (I = 0): Bacaan Voltmeter = ε (d.g.e.); Suis TERTUTUP (I > 0): Bacaan Voltmeter = V = ε − Ir.",
+          "spokenText": "Daya gerak elektrik ialah tenaga yang dibekalkan atau kerja yang dilakukan oleh suatu sumber elektrik untuk menggerakkan satu coulomb cas dalam satu litar lengkap. Apabila suis terbuka dan tiada arus mengalir, bacaan voltmeter merentasi sel menyamai daya gerak elektriknya. Sebaik sahaja suis ditutup, rintangan dalam elektrolit bateri menyebabkan susutan voltan, lalu beza keupayaan terminal menjadi lebih kecil.",
+          "image": {
+            "src": "images/fizik/fz5-3-2-c2.webp",
+            "alt": "Beza Antara Daya Gerak Elektrik (ε) dengan Beza Keupayaan (V)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Kesan Bateri Lama & Rintangan Dalam Tinggi",
+          "title": "Mengapa Bateri Lama Gagal Menghidupkan Lampu Suluh Terang?",
+          "chain": [
+            {
+              "step": "Elektrolit Kering Dalam Sel Lama",
+              "text": "Apabila sel kering menjadi lama, bahan kimia elektrolit beransur kering dan merosot, menyebabkan rintangan dalam r meningkat tinggi."
+            },
+            {
+              "step": "Susutan Voltan Ir Membesar",
+              "text": "Mengikut V = ε − Ir, walaupun voltmeter berintangan tinggi tanpa beban masih membaca nilai hampir ε, apabila suis ditutup nilai Ir yang hilang di dalam sel menjadi besar."
+            },
+            {
+              "step": "Voltan Terminal V & Arus Menjunam",
+              "text": "Arus litar I = ε / (R + r) menjadi sangat kecil dan mentol menyala malap atau enjin kereta gagal dihidupkan!"
+            }
+          ],
+          "analogy": "Bateri lama umpama tangki air penuh yang paip keluarnya tersumbat karat (r tinggi): apabila paip ditutup tekanan nampak penuh, tetapi sebaik dibuka air hanya menitis perlahan!",
+          "spokenText": "Sekarang kita faham mengapa bateri lama yang masih menunjukkan bacaan voltan hampir penuh ketika diuji tanpa beban gagal menyalakan lampu suluh dengan terang. Apabila sel menjadi tua, rintangan dalam meningkat dengan ketara. Sebaik sahaja suis ditutup, sebahagian besar tenaga elektrik hilang sebagai haba di dalam sel akibat susutan voltan, menjadikan arus ke mentol amat kecil."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Eksperimen 3.5 & Graf V melawan I",
+          "title": "Menentukan ε dan r Secara Grafik Daripada Graf V Melawan I",
+          "diagramType": "f5-b03-graf-vi-dge",
+          "diagramCaption": "Rajah 3.5: Graf linear beza keupayaan V melawan arus I (Eksperimen 3.5) dengan pintasan paksi-V = ε dan kecerunan = −r.",
+          "clauses": [
+            {
+              "clause": "Persamaan Garis Lurus (V = −r I + ε):",
+              "text": "Daripada ε = V + Ir, menyusun semula sebagai y = mx + c menghasilkan V = (−r) I + ε."
+            },
+            {
+              "clause": "Pintasan Paksi-V (Apabila I = 0):",
+              "text": "Memanjangkan (ekstrapolasi) garis lurus sehingga memotong paksi menegak V memberikan nilai daya gerak elektrik ε."
+            },
+            {
+              "clause": "Kecerunan Graf (m = −r):",
+              "text": "Kecerunan negatif graf V melawan I memberikan −r, maka rintangan dalam r = −(kecerunan) = (V₁ − V₂) / (I₂ − I₁) dalam unit Ohm (Ω)."
+            }
+          ],
+          "mnemonic": "Pada graf V–I: Pintasan menegak = ε, Kecerunan positifkan = r! (Jangan tulis r bernilai negatif!).",
+          "spokenText": "Dalam eksperimen tiga perpuluhan lima, reostat dilaraskan untuk mengubah arus ai dan merekodkan bacaan beza keupayaan vi yang sepadan. Apabila graf beza keupayaan melawan arus diplotkan, ia menghasilkan garis lurus bercerun negatif. Dengan mengekstrapolasi garis sehingga arus sifar, pintasan pada paksi voltan memberikan daya gerak elektrik, manakala magnitud kecerunan garis lurus ialah rintangan dalam sel.",
+          "image": {
+            "src": "images/fizik/fz5-3-2-c4.webp",
+            "alt": "Menentukan ε dan r Secara Grafik Daripada Graf V Melawan I",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Menghitung Rintangan Dalam Sel Daripada Bacaan Voltmeter",
+          "q": "Sebiji sel kering mempunyai d.g.e. 1.5 V. Apabila disambungkan kepada satu perintang luar R, arus yang mengalir ialah 0.5 A dan bacaan voltmeter merentasi sel turun kepada 1.2 V. Berapakah rintangan dalam r sel itu?",
+          "options": [
+            "0.3 Ω",
+            "0.6 Ω",
+            "2.4 Ω",
+            "3.0 Ω"
+          ],
+          "answer": 1,
+          "explanation": "Susutan voltan Ir = ε − V = 1.5 − 1.2 = 0.3 V. Oleh sebab I = 0.5 A, maka r = 0.3 / 0.5 = 0.6 Ω.",
+          "spokenText": "Mari uji pemahaman rumus daya gerak elektrik. Sebiji sel kering berdaya gerak elektrik satu perpuluhan lima volt disambungkan kepada perintang luar lalu mengalirkan arus sifar perpuluhan lima ampere. Jika bacaan voltmeter turun kepada satu perpuluhan dua volt, berapakah rintangan dalam sel itu?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Langkah Jitu Eksperimen 3.5",
+          "title": "Langkah Berjaga-jaga & Reka Bentuk Eksperimen 3.5 SPM",
+          "clauses": [
+            {
+              "clause": "Tujuan Penggunaan Reostat:",
+              "text": "Untuk mengubah jumlah rintangan litar dan melaraskan arus I kepada nilai berbeza (contohnya 0.2 A, 0.4 A, 0.6 A, 0.8 A, 1.0 A)."
+            },
+            {
+              "clause": "Mengelakkan Pemanasan Berlebihan Sel:",
+              "text": "Buka suis serta-merta selepas mengambil setiap bacaan supaya sel tidak menjadi panas (perubahan suhu mengubah r dan menyusutkan ε)."
+            },
+            {
+              "clause": "Kedudukan Mata & Sambungan:",
+              "text": "Pastikan semua wayar penyambung diikat ketat dan kedudukan mata berserenjang dengan skala ammeter serta voltmeter untuk mengelakkan ralat paralaks."
+            }
+          ],
+          "mnemonic": "Buka suis selepas baca = elak haba ubah r; wayar ketat = tiada rintangan sentuhan tambahan!",
+          "spokenText": "Untuk soalan amali kertas tiga bagi eksperimen tiga perpuluhan lima, ingat dua langkah berjaga jaga utama. Pertama, buka suis sebaik sahaja setiap pasangan bacaan direkodkan supaya suhu sel tidak meningkat dan nilai rintangan dalam kekal malar. Kedua, pastikan kedudukan mata berserenjang dengan jarum skala bagi mengelakkan ralat paralaks.",
+          "image": {
+            "src": "images/fizik/fz5-3-2-c6.webp",
+            "alt": "Langkah Berjaga-jaga & Reka Bentuk Eksperimen 3.5 SPM",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Sambungan Sel",
+          "title": "Sambungan Sel Kering Serupa Secara Bersiri vs Selari",
+          "diagramType": "f5-b03-sel-bersiri-selari",
+          "diagramCaption": "Rajah 3.6: Perbandingan d.g.e. berkesan dan rintangan dalam berkesan apabila dua sel kering disambung secara bersiri berbanding selari.",
+          "columns": [
+            "Sel Disambung Bersiri (n Sel)",
+            "Sel Disambung Selari (n Sel)"
+          ],
+          "rows": [
+            {
+              "aspect": "d.g.e. Berkesan (ε_jumlah)",
+              "left": "ε_jumlah = n ε (contoh 2 sel 1.5 V bersiri = 3.0 V).",
+              "right": "ε_jumlah = ε (kekal 1.5 V walaupun 2 sel selari)."
+            },
+            {
+              "aspect": "Rintangan Dalam Berkesan (r_jumlah)",
+              "left": "r_jumlah = n r (bertambah besar: 2r).",
+              "right": "r_jumlah = r / n (berkurang menjadi lebih kecil: r/2)."
+            },
+            {
+              "aspect": "Kelebihan & Aplikasi (Aktiviti 3.8)",
+              "left": "Membekalkan voltan tinggi untuk lampu suluh berkuasa tinggi atau pek bateri EV.",
+              "right": "Setiap sel membekalkan arus lebih kecil (I/n), bateri tahan lebih lama dan kurang kehilangan tenaga Ir."
+            }
+          ],
+          "analogy": "Sel bersiri umpama menyambung dua pam air berturutan untuk menembak air lebih tinggi (tekanan berganda); sel selari umpama dua pam bersebelahan membahagi kerja supaya tahan lebih lama!",
+          "spokenText": "Apabila dua sel kering serupa disambung secara bersiri, daya gerak elektrik berkesan menjadi dua kali ganda namun rintangan dalam berkesan turut berganda. Sebaliknya, apabila dua sel serupa disambung secara selari, daya gerak elektrik kekal sama dengan satu sel tetapi rintangan dalam berkesan menjadi separuh. Ini menjadikan arus setiap sel lebih kecil dan bateri bertahan lebih lama."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Kereta Elektrik & Sel Suria",
+          "title": "Aplikasi Sambungan Bateri Kenderaan Elektrik (E.V.) & Panel Suria",
+          "facts": [
+            {
+              "lead": "Mengapa Pek Bateri E.V. Guna Gabungan Bersiri-Selari:",
+              "text": "Sambungan bersiri meningkatkan voltan ke ratusan volt untuk memacu motor berkuasa tinggi, manakala sambungan selari meningkatkan kapasiti simpanan cas dan menurunkan rintangan dalam berkesan."
+            },
+            {
+              "lead": "Panel Sel Suria:",
+              "text": "Sel suria yang disambung bersiri meningkatkan beza keupayaan output, manakala sambungan selari membekalkan arus maksimum lebih tinggi tanpa susutan besar."
+            }
+          ],
+          "mnemonic": "Nak VOLTAN tinggi -> BERSIRI; Nak ARUS lama & r kecil -> SELARI; Nak kedua-duanya (EV/Suria) -> KOMBINASI!",
+          "spokenText": "Dalam teknologi moden seperti kenderaan elektrik dan sistem panel suria, sel disambungkan secara gabungan bersiri dan selari. Sambungan bersiri membina voltan tinggi yang diperlukan oleh motor, manakala sambungan selari merendahkan rintangan dalam keseluruhan pek bateri supaya tenaga tidak banyak terbazir sebagai haba semasa pengecasan pantas.",
+          "image": {
+            "src": "images/fizik/fz5-3-2-c8.webp",
+            "alt": "Aplikasi Sambungan Bateri Kenderaan Elektrik (E.V.) & Panel Suria",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menghitung Arus Litar Dengan Dua Sel Selari",
+          "q": "Dua biji sel kering serupa, setiap satunya ber-d.g.e. 1.5 V dan berintangan dalam 0.4 Ω, disambungkan secara SELARI lalu disambungkan kepada satu perintang luar 2.8 Ω. Berapakah arus yang mengalir melalui perintang 2.8 Ω itu?",
+          "options": [
+            "0.50 A",
+            "0.83 A",
+            "1.00 A",
+            "1.50 A"
+          ],
+          "answer": 0,
+          "explanation": "Untuk 2 sel selari: ε_jumlah = 1.5 V (kekal sama) dan r_jumlah = 0.4 / 2 = 0.2 Ω. Maka I = ε_jumlah / (R + r_jumlah) = 1.5 / (2.8 + 0.2) = 1.5 / 3.0 = 0.50 A.",
+          "spokenText": "Cuba hitung arus dalam litar sel selari ini. Dua biji sel kering setiap satu berdaya gerak elektrik satu perpuluhan lima volt dan rintangan dalam sifar perpuluhan empat ohm disambung selari kepada perintang dua perpuluhan lapan ohm. Berapakah arus yang mengalir?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan D.G.E., Rintangan Dalam & Graf V–I (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Sebiji bateri membekalkan arus 0.6 A apabila disambungkan kepada perintang 4.0 Ω, dan membekalkan arus 0.3 A apabila disambungkan kepada perintang 9.0 Ω. Hitung (a) rintangan dalam r bateri itu, dan (b) daya gerak elektrik ε bateri tersebut. [4 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Persamaan Keadaan 1:",
+              "text": "ε = I₁(R₁ + r) = 0.6(4.0 + r) = 2.4 + 0.6r."
+            },
+            {
+              "code": "F2",
+              "label": "Persamaan Keadaan 2:",
+              "text": "ε = I₂(R₂ + r) = 0.3(9.0 + r) = 2.7 + 0.3r."
+            },
+            {
+              "code": "K1",
+              "label": "Samakan Kedua-Dua Persamaan:",
+              "text": "2.4 + 0.6r = 2.7 + 0.3r → 0.3r = 0.3 → r = 1.0 Ω."
+            },
+            {
+              "code": "J1",
+              "label": "Ganti r Untuk Dapat ε:",
+              "text": "ε = 0.6(4.0 + 1.0) = 3.0 V (Semak: 0.3(9.0 + 1.0) = 3.0 V)."
+            }
+          ],
+          "tip": "Untuk soalan dua perintang berbeza tanpa bacaan voltmeter, bina dua persamaan serentak ε = I(R + r) dan samakan kedua-duanya!",
+          "spokenText": "Soalan persamaan serentak dua kes perintang luar ini amat popular dalam kertas dua. Bina dua persamaan menggunakan rumus daya gerak elektrik sama dengan arus darab jumlah rintangan luar dan rintangan dalam. Apabila kedua dua persamaan disamakan, kita terus mendapat nilai rintangan dalam satu ohm dan daya gerak elektrik tiga volt."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menerangkan Mengapa Bateri Kereta Perlu Mempunyai Rintangan Dalam Sangat Rendah",
+          "q": "Sebuah motor penghidup enjin kereta memerlukan arus yang sangat besar (kira-kira 150 A) untuk menghidupkan enjin. Mengapakah lapan buah sel kering 1.5 V biasa yang disambung bersiri (jumlah 12 V) masih TIDAK mampu menghidupkan kereta?",
+          "options": [
+            "Kerana jumlah voltan 12 V masih terlalu kecil berbanding voltan bateri kereta",
+            "Kerana susunan bersiri 8 sel kering menghasilkan rintangan dalam berkesan yang besar (8r), menyebabkan susutan voltan Ir sangat besar dan arus maksimum terlalu kecil",
+            "Kerana sel kering menghasilkan arus ulang-alik yang tidak serasi dengan motor penghidup",
+            "Kerana sel kering tidak mempunyai kutub positif dan negatif yang jelas"
+          ],
+          "answer": 1,
+          "explanation": "Lapan sel kering 1.5 V bersiri memang menghasilkan 12 V, tetapi rintangan dalamnya turut dijumlahkan (8r). Apabila cuba menarik arus besar, susutan voltan Ir di dalam sel terlalu tinggi lalu voltan terminal jatuh mendadak dan arus yang terhasil jauh di bawah 150 A.",
+          "spokenText": "Soalan kei bat ini mengaitkan rintangan dalam dengan bateri kereta. Mengapakah lapan sel kering satu perpuluhan lima volt yang disambung bersiri untuk mendapat dua belas volt masih tidak mampu menghidupkan enjin kereta?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 2",
+          "title": "Rumusan: D.G.E. & Rintangan Dalam",
+          "takeaways": [
+            "d.g.e. (ε) ialah tenaga untuk menggerakkan 1 C cas dalam satu litar lengkap (bacaan voltmeter semasa suis terbuka, I = 0).",
+            "Persamaan teras: ε = V + Ir = I(R + r); daripada graf V melawan I, pintasan-V = ε dan kecerunan = −r.",
+            "Sel bersiri meningkatkan d.g.e. (nε) dan rintangan dalam (nr); sel selari mengekalkan d.g.e. (ε) dan menurunkan rintangan dalam (r/n)."
+          ],
+          "mnemonic": "ε = V + Ir | Graf V–I: Pintasan = ε, Cerun = −r | Bersiri tambah voltan, Selari tahan lama!",
+          "examReminder": "Fokus SPM: Sentiasa tulis nilai rintangan dalam r sebagai positif (Ω) walaupun kecerunan graf V–I bernilai negatif!",
+          "nextLessonId": "fz5-3-3",
+          "nextLessonLabel": "Teruskan ke 3.4 · Tenaga, Kuasa Elektrik & Kos Tenaga kWj",
+          "spokenText": "Syabas kerana menamatkan pelajaran kedua bab tiga. Kamu kini menguasai perbezaan antara daya gerak elektrik dengan beza keupayaan terminal, cara mentafsir graf eksperimen tiga perpuluhan lima, serta kesan sambungan sel bersiri dan selari. Dalam pelajaran terakhir bab tiga, kita akan mengira kuasa elektrik dan bil elektrik.",
+          "image": {
+            "src": "images/fizik/fz5-3-2-c12.webp",
+            "alt": "Rumusan: D.G.E. & Rintangan Dalam",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz5-3-3",
+      "code": "3.4",
+      "title": "Tenaga, Kuasa Elektrik & Kos Tenaga kWj",
+      "shortTitle": "Tenaga, Kuasa & Bil kWj",
+      "pages": "m.s. 122–130",
+      "sp": "SP 3.4.1 – 3.4.5",
+      "durationMin": 7,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bagaimana Memilih Fius Selamat dan Mengira Kos Sebenar Penghawa Dingin Sebulan?",
+          "diagramType": "f5-b03-tenaga-kuasa",
+          "diagramCaption": "Rajah 3.7: Peta rumus tenaga elektrik E dan kuasa elektrik P serta tafsiran label kadar kuasa 240 V, 1000 W.",
+          "hook": "Di belakang cerek elektrik tertera label '240 V, 2000 W'. Apakah maksud nombor tersebut, mengapa kita tidak boleh menggunakan fius 5 A untuk cerek itu, dan berapakah kos elektriknya dalam bil bulanan TNB?",
+          "objectives": [
+            "Menghubungkan tenaga elektrik (E = VIt) dengan kuasa elektrik (P = E/t = VI = I²R = V²/R) dan mentafsir kadar kuasa alat elektrik.",
+            "Menghitung jumlah tenaga elektrik dalam unit kWj serta kos penggunaan berdasarkan blok tarif elektrik.",
+            "Menilai kecekapan alat elektrik (% kecekapan = P_output/P_input × 100%) dan amalan penjimatan tenaga di rumah."
+          ],
+          "spokenText": "Selamat datang ke pelajaran ketiga bab tiga mengenai tenaga dan kuasa elektrik. Setiap peralatan elektrik di rumah mempunyai label kadar kuasa seperti dua ratus empat puluh volt dan seribu watt. Tahukah kamu cara memilih fius yang selamat daripada label itu dan bagaimana mengira kos bil elektrik bulanan? Mari kita kuasai topik ini.",
+          "image": {
+            "src": "images/fizik/fz5-3-3-c1.webp",
+            "alt": "Bagaimana Memilih Fius Selamat dan Mengira Kos Sebenar Penghawa Dingin Sebulan?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Rumus Tenaga & Kuasa Elektrik",
+          "title": "Empat Bentuk Rumus Tenaga dan Kuasa yang Wajib Dihafal",
+          "facts": [
+            {
+              "lead": "Tenaga Elektrik (E = VIt):",
+              "text": "Daripada V = E/Q dan Q = It, maka E = V I t (unit S.I.: Joule, J). Apabila P = E/t, maka E = P t."
+            },
+            {
+              "lead": "Tiga Bentuk Rumus Kuasa (P):",
+              "text": "P = V I (unit: Watt, W = J s⁻¹). Menggantikan V = IR menghasilkan P = I² R; menggantikan I = V/R menghasilkan P = V² / R."
+            },
+            {
+              "lead": "Maksud Label '240 V, 1000 W':",
+              "text": "Alat itu membebaskan atau menukarkan 1000 J tenaga elektrik setiap saat apabila disambungkan kepada bekalan kuasa 240 V."
+            }
+          ],
+          "mnemonic": "Pilih rumus ikut data tetap: Jika R tetap dan V berubah guna P = V²/R; jika I sama (bersiri) guna P = I²R!",
+          "spokenText": "Tenaga elektrik yang ditukarkan di dalam alat elektrik ialah voltan darab arus darab masa dalam unit Joule. Kuasa elektrik pula ialah kadar pemindahan tenaga iaitu tenaga dibahagi masa dalam unit Watt. Tiga rumus kuasa yang penting ialah voltan darab arus, arus kuasa dua darab rintangan, dan voltan kuasa dua dibahagi rintangan. Label dua ratus empat puluh volt seribu watt bermaksud alat itu menukar seribu Joule tenaga setiap saat pada bekalan dua ratus empat puluh volt.",
+          "image": {
+            "src": "images/fizik/fz5-3-3-c2.webp",
+            "alt": "Empat Bentuk Rumus Tenaga dan Kuasa yang Wajib Dihafal",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Pengurangan Voltan Bekalan & Rintangan Tetap",
+          "title": "Apa Berlaku Jika Alat '240 V, 1000 W' Disambung ke Bekalan 120 V?",
+          "chain": [
+            {
+              "step": "1. Cari Rintangan Tetap Alat (R)",
+              "text": "Rintangan elemen pemanas alat adalah tetap (bergantung pada dimensi fizikalnya): R = V² / P = 240² / 1000 = 57.6 Ω."
+            },
+            {
+              "step": "2. Kira Kuasa Baharu Pada 120 V",
+              "text": "Apabila voltan jatuh separuh ke 120 V, JANGAN bahagi kuasa dengan 2! Guna P_baharu = V_baharu² / R = 120² / 57.6 = 250 W."
+            },
+            {
+              "step": "3. Kesan Kuasa Kuasa Dua",
+              "text": "Oleh sebab P berkadar terus dengan V², apabila voltan menjadi separuh (½ V), kuasa output menyusut menjadi SUKU (¼ P) iaitu 250 W sahaja!"
+            }
+          ],
+          "analogy": "Jangan sekali-kali anggap arus kekal sama apabila voltan berubah — rintangan alatlah yang tetap, jadi voltan berkurang separuh menurunkan arus separuh juga, menjadikan kuasa V × I jatuh ke satu perempat!",
+          "spokenText": "Ini ialah soalan perangkap klasik dalam peperiksaan. Jika sebuah pemanas berlabel dua ratus empat puluh volt seribu watt disambungkan kepada bekalan seratus dua puluh volt, kuasa baharunya bukan lima ratus watt. Rintangan pemanas itu kekal tetap, jadi oleh kerana kuasa berkadar dengan voltan kuasa dua, voltan yang menjadi separuh mengurangkan kuasa menjadi satu perempat iaitu dua ratus lima puluh watt sahaja."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Mengira Unit Elektrik (kWj) & Bil TNB",
+          "title": "Langkah Pengiraan Tenaga Dalam Unit kWj dan Kos Bil Elektrik",
+          "diagramType": "f5-b03-kira-bil-kwj",
+          "diagramCaption": "Rajah 3.8: Tiga langkah mengira unit kilowatt-jam (kWj) dan kos penggunaan elektrik bulanan isi rumah.",
+          "clauses": [
+            {
+              "clause": "1. Unit Komersial Tenaga Elektrik (kWj):",
+              "text": "1 unit elektrik = 1 kilowatt-jam (1 kWj) = tenaga yang digunakan oleh alat berkuasa 1 kW (1000 W) selama 1 jam = 1000 W × 3600 s = 3.6 × 10⁶ J."
+            },
+            {
+              "clause": "2. Rumus Tenaga Dalam kWj:",
+              "text": "Tenaga (kWj) = Kuasa (kW) × Masa (jam). Sentiasa tukar Watt kepada kilowatt (÷ 1000) dan minit kepada jam (÷ 60)!"
+            },
+            {
+              "clause": "3. Pengiraan Kos Tarif Berperingkat:",
+              "text": "Contoh blok tarif: 200 unit pertama × RM0.218, 100 unit seterusnya × RM0.334, dan unit selebihnya × RM0.516. Jumlahkan semua blok mengikut bilangan hari sebulan."
+            }
+          ],
+          "mnemonic": "Unit kWj = (Watt ÷ 1000) × (Jam penggunaan); 1 kWj = 3.6 × 10⁶ J!",
+          "spokenText": "Untuk mengira bil elektrik rumah, tenaga tidak disukat dalam unit Joule tetapi dalam unit kilowatt jam. Satu kilowatt jam ialah tenaga yang digunakan oleh peralatan berkuasa satu kilowatt selama satu jam, bersamaan tiga perpuluhan enam juta Joule. Sentiasa tukarkan kuasa daripada watt kepada kilowatt dan masa kepada jam sebelum mendarab kedua duanya dan mengira kos mengikut blok tarif.",
+          "image": {
+            "src": "images/fizik/fz5-3-3-c4.webp",
+            "alt": "Langkah Pengiraan Tenaga Dalam Unit kWj dan Kos Bil Elektrik",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Memilih Kadar Fius yang Sesuai Untuk Cerek Elektrik",
+          "q": "Sebuah cerek elektrik berlabel '240 V, 2000 W'. Jika nilai fius piawai yang tersedia ialah 3 A, 5 A, 10 A dan 13 A, fius manakah paling selamat dan sesuai untuk palam cerek itu?",
+          "options": [
+            "3 A",
+            "5 A",
+            "10 A",
+            "13 A"
+          ],
+          "answer": 2,
+          "explanation": "Arus operasi normal I = P / V = 2000 / 240 = 8.33 A. Fius 3 A dan 5 A akan terus lebur semasa operasi biasa, manakala 13 A terlalu tinggi berbanding 10 A. Pilih fius yang sedikit lebih tinggi daripada arus normal: 10 A.",
+          "spokenText": "Uji kemahiran memilih fius. Sebuah cerek elektrik mempunyai label dua ratus empat puluh volt dan dua ribu watt. Antara fius tiga, lima, sepuluh, dan tiga belas ampere, manakah pilihan yang paling selamat dan sesuai?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Kecekapan & Label Cekap Tenaga 5 Bintang",
+          "title": "Kecekapan Peralatan Elektrik & Langkah Penjimatan Tenaga",
+          "clauses": [
+            {
+              "clause": "Rumus Kecekapan Peralatan Elektrik:",
+              "text": "Kecekapan (%) = (Kuasa output berguna / Kuasa input) × 100% = (Tenaga output berguna / Tenaga input) × 100%."
+            },
+            {
+              "clause": "Mengapa Kecekapan Sentiasa < 100%:",
+              "text": "Sebahagian tenaga input terlesap sebagai tenaga haba atau bunyi yang tidak diingini akibat rintangan dawai dan geseran mekanikal."
+            },
+            {
+              "clause": "Amalan Penjimatan Tenaga (Suruhanjaya Tenaga):",
+              "text": "Pilih peralatan berlabel 5 Bintang, gunakan lampu LED berkecekapan tinggi, laraskan penyaman udara pada 24 °C–26 °C, dan matikan suis utama (elak mod tunggu sedia)."
+            }
+          ],
+          "mnemonic": "Kecekapan = (Output Berguna ÷ Input) × 100%; Label 5 Bintang = paling cekap dan bil paling rendah!",
+          "spokenText": "Kecekapan sesuatu peralatan elektrik ditakrifkan sebagai nisbah kuasa output berguna kepada kuasa input didarab seratus peratus. Tiada peralatan mencapai seratus peratus kecekapan kerana sebahagian tenaga terlesap sebagai haba. Untuk menjimatkan bil elektrik dan menjaga alam sekitar, gunakan peralatan berlabel lima bintang, pilih lampu el ai di, dan tutup suis peralatan apabila tidak digunakan.",
+          "image": {
+            "src": "images/fizik/fz5-3-3-c6.webp",
+            "alt": "Kecekapan Peralatan Elektrik & Langkah Penjimatan Tenaga",
+            "credit": "Wikimedia Commons (CC BY 2.0)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Tiga Jenis Lampu",
+          "title": "Perbandingan Kecekapan Mentol Filamen, Pendaflour & Lampu LED",
+          "diagramType": "f5-b03-kecekapan-lampu",
+          "diagramCaption": "Rajah 3.9: Perbandingan kuasa cahaya berguna berbanding kehilangan haba bagi mentol filamen, lampu pendaflour dan lampu LED.",
+          "columns": [
+            "Mentol Filamen (Berpijar)",
+            "Lampu Pendaflour & Lampu LED"
+          ],
+          "rows": [
+            {
+              "aspect": "Cara Penghasilan Cahaya",
+              "left": "Memanaskan filamen tungsten hingga suhu sangat tinggi (~2500 °C) sehingga memancarkan cahaya.",
+              "right": "Pendaflour: nyahcas gas wap merkuri; LED: diod semikonduktor memancarkan cahaya terus tanpa haba tinggi."
+            },
+            {
+              "aspect": "Kecekapan Tenaga",
+              "left": "Sangat rendah (~10%): hampir 90% tenaga elektrik terbazir sebagai haba.",
+              "right": "Pendaflour (~40%) dan LED paling tinggi (~80–90% menjadi cahaya)."
+            },
+            {
+              "aspect": "Jangka Hayat & Kos Jangka Panjang",
+              "left": "Murah dibeli tetapi jangka hayat pendek dan bil elektrik jauh lebih mahal.",
+              "right": "LED paling tahan lama, tidak mengandungi merkuri dan sangat menjimatkan bil elektrik."
+            }
+          ],
+          "analogy": "Mentol filamen umpama menyalakan api unggun semata-mata untuk membaca buku — terlalu banyak haba terbazir berbanding cahaya; LED pula seperti lampu suluh moden yang fokus dan sejuk!",
+          "spokenText": "Rajah dan jadual ini membandingkan kecekapan tiga jenis lampu utama. Mentol filamen hanya menukar sekitar sepuluh peratus tenaga kepada cahaya dan membazirkan sembilan puluh peratus sebagai haba. Lampu pendaflour mempunyai kecekapan sederhana sekitar empat puluh peratus. Lampu el ai di pula paling cekap kerana menukarkan lebih lapan puluh peratus tenaga elektrik kepada cahaya dengan jangka hayat yang sangat panjang."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Bil Elektrik & Kuasa Output",
+          "title": "Dua Perangkap Pengiraan kWj dan Kecekapan dalam SPM",
+          "facts": [
+            {
+              "lead": "Perangkap 1 — Bilangan Hari Sebulan:",
+              "text": "Jika soalan menyatakan penggunaan 3 jam sehari selama bulan Jun (30 hari) atau sebulan (30 hari), JANGAN lupa mendarab dengan bilangan hari sebelum mengira kos!"
+            },
+            {
+              "lead": "Perangkap 2 — Membezakan Kuasa Input vs Output:",
+              "text": "Motor elektrik berlabel 240 V, 2.0 A mengangkat beban 30 kg setinggi 5 m dalam masa 4 s: Kuasa input = VI = 480 W; Kuasa output berguna = mgh / t = (30 × 9.81 × 5) / 4 = 367.9 W; Kecekapan = (367.9 / 480) × 100% = 76.6%!"
+            }
+          ],
+          "mnemonic": "Sentiasa semak 'sehari' vs '30 hari'; untuk motor angkat beban, Output berguna = mgh / t atau ½mv² / t!",
+          "spokenText": "Berhati hati dengan dua perangkap ini semasa mengira soalan kertas dua. Pertama, apabila soalan menyatakan tempoh penggunaan dalam jam sehari bagi satu bulan, jangan lupa mendarab jumlah unit harian dengan bilangan hari dalam bulan tersebut. Kedua, bagi motor yang mengangkat beban, kuasa output berguna dikira daripada tenaga keupayaan graviti dibahagi masa manakala kuasa input ialah voltan darab arus.",
+          "image": {
+            "src": "images/fizik/fz5-3-3-c8.webp",
+            "alt": "Dua Perangkap Pengiraan kWj dan Kecekapan dalam SPM",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menghitung Kos Penggunaan Elektrik Bulanan",
+          "q": "Sebuah penyaman udara berkuasa 1.5 kW digunakan selama 6 jam setiap hari selama 30 hari. Jika kadar tarif elektrik ialah RM 0.30 bagi setiap kWj, berapakah kos penggunaan elektrik penyaman udara itu untuk 30 hari?",
+          "options": [
+            "RM 2.70",
+            "RM 9.00",
+            "RM 81.00",
+            "RM 270.00"
+          ],
+          "answer": 2,
+          "explanation": "Jumlah tenaga = Kuasa (kW) × Masa (jam) = 1.5 × (6 × 30) = 1.5 × 180 = 270 kWj. Kos = 270 × RM 0.30 = RM 81.00.",
+          "spokenText": "Uji kemahiran pengiraan bil elektrik kamu. Sebuah penyaman udara berkuasa satu perpuluhan lima kilowatt beroperasi selama enam jam sehari selama tiga puluh hari. Jika tarif ialah tiga puluh sen seunit, berapakah jumlah kos elektriknya?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Kecekapan Kren Elektrik Mengangkat Beban (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Sebuah motor elektrik disambungkan kepada bekalan 24 V dan menarik arus 5.0 A untuk mengangkat beban 18 kg setinggi 4.0 m dalam masa 8.0 s. Hitung (a) kuasa input motor, dan (b) kecekapan motor tersebut. [g = 9.81 m s⁻²] [4 markah]",
+          "steps": [
+            {
+              "code": "K1",
+              "label": "Kuasa Input Elektrik (P_in):",
+              "text": "P_in = V I = 24 × 5.0 = 120 W."
+            },
+            {
+              "code": "K2",
+              "label": "Kuasa Output Mekanikal (P_out):",
+              "text": "P_out = Kerja / masa = m g h / t = (18 × 9.81 × 4.0) / 8.0 = 706.32 / 8.0 = 88.29 W."
+            },
+            {
+              "code": "F1",
+              "label": "Rumus Kecekapan:",
+              "text": "Kecekapan = (P_out / P_in) × 100%."
+            },
+            {
+              "code": "J1",
+              "label": "Jawapan Akhir:",
+              "text": "Kecekapan = (88.29 / 120) × 100% = 73.6%."
+            }
+          ],
+          "tip": "Anda juga boleh menggunakan tenaga (E_out = mgh = 706.32 J dan E_in = VIt = 960 J) untuk mendapat peratusan kecekapan yang sama tepat!",
+          "spokenText": "Dalam soalan kecekapan motor kren ini, langkah pertama ialah mencari kuasa input elektrik menggunakan voltan darab arus iaitu seratus dua puluh watt. Langkah kedua ialah mencari kuasa output berguna daripada tenaga keupayaan graviti dibahagi masa. Akhir sekali, bahagikan kuasa output dengan kuasa input dan darab seratus peratus untuk mendapat kecekapan tujuh puluh tiga perpuluhan enam peratus."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menilai Pengaruh Voltan Ke Atas Kuasa Pemanas Air",
+          "q": "Sebuah pemanas air rendam berlabel '240 V, 1200 W' digunakan di negara yang membekalkan voltan sesalur 120 V sahaja. Jika pemanas itu mengambil masa 4 minit untuk mendidihkan air di Malaysia (240 V), berapa lamakah masa yang diperlukannya untuk mendidihkan isi padu air yang sama pada bekalan 120 V?",
+          "options": [
+            "2 minit",
+            "4 minit",
+            "8 minit",
+            "16 minit"
+          ],
+          "answer": 3,
+          "explanation": "Oleh sebab P = V²/R dan R tetap, mengurangkan voltan menjadi separuh (240 V → 120 V) menurunkan kuasa P menjadi ¼ (1200 W → 300 W). Kerana tenaga haba Q = P × t adalah sama, masa t mestilah 4 kali ganda lebih lama: 4 × 4 = 16 minit!",
+          "spokenText": "Soalan kei bat terakhir bab tiga menguji hubungan kuasa dengan masa pemanasan. Jika pemanas air dua ratus empat puluh volt mengambil masa empat minit untuk mendidihkan air, berapa lamakah masa yang diperlukan pada bekalan seratus dua puluh volt?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 3 & Bab 3",
+          "title": "Rumusan: Tenaga, Kuasa Elektrik & Penguasaan Bab 3",
+          "takeaways": [
+            "Tenaga E = VIt = Pt; Kuasa P = VI = I²R = V²/R (jika V menjadi separuh pada R tetap, P menjadi ¼).",
+            "Unit tenaga bil elektrik: 1 kWj = P(kW) × t(jam) = 3.6 × 10⁶ J; pilih fius sedikit melebihi arus normal I = P/V.",
+            "Kecekapan (%) = (P_output / P_input) × 100%; lampu LED dan peralatan 5 Bintang memaksimumkan penjimatan tenaga."
+          ],
+          "mnemonic": "E = VIt, P = VI = I²R = V²/R, 1 kWj = kW × jam, Kecekapan = Output/Input × 100%.",
+          "examReminder": "Fokus SPM Bab 3: Sentiasa bezakan d.g.e. (suis terbuka) dengan beza keupayaan (suis tertutup) serta tukar kW dan jam apabila mengira bil elektrik!",
+          "nextLessonId": null,
+          "nextLessonLabel": "Teruskan ke Latih Tubi Interaktif Bab 3",
+          "spokenText": "Tahniah kerana berjaya menamatkan kesemua pelajaran dalam bab tiga mengenai elektrik. Kamu kini menguasai medan elektrik, hukum Ohm, litar kombinasi, daya gerak elektrik, rintangan dalam, serta pengiraan kuasa dan bil elektrik. Teruskan ke nota interaktif untuk latihan penuh bab ini.",
+          "image": {
+            "src": "images/fizik/fz5-3-3-c12.webp",
+            "alt": "Rumusan: Tenaga, Kuasa Elektrik & Penguasaan Bab 3",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

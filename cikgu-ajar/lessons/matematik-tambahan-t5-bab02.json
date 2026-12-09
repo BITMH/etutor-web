@@ -1,0 +1,598 @@
+{
+  "chapterId": "matematik-tambahan-t5-bab02",
+  "form": 5,
+  "subject": "Matematik Tambahan",
+  "bab": 2,
+  "title": "Pembezaan",
+  "textbookRef": "Buku Teks KSSM Matematik Tambahan Tingkatan 5 (m.s. 28–79)",
+  "practiceUrl": "../kssm/tingkatan-5/matematik-tambahan/bab-2/",
+  "lessons": [
+    {
+      "id": "amt5-2-1",
+      "code": "2.1",
+      "title": "Had Fungsi & Pembezaan Prinsip Pertama",
+      "shortTitle": "Had & Prinsip Pertama",
+      "pages": "m.s. 30–37",
+      "sp": "SP 2.1.1 – 2.1.3",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Mengira Kecerunan Pada Satu Titik Tunggal?",
+          "hook": "Kalkulus yang dipelopori oleh Newton dan Leibniz bermula daripada konsep had. Apabila titik kedua B(x+δx, y+δy) digerakkan semakin rapat kepada A(x, y) sehingga δx → 0, garis perentas berubah menjadi garis tangen!",
+          "objectives": [
+            "Menentukan nilai had suatu fungsi termasuk bentuk tak tentu 0/0 melalui pemfaktoran dan pendaraban konjugat.",
+            "Menerangkan perkaitan antara kecerunan perentas δy/δx dengan kecerunan tangen dy/dx apabila δx → 0.",
+            "Menentukan terbitan pertama dy/dx bagi fungsi y = axⁿ (n = 1, 2, 3) menggunakan prinsip pertama."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tambahan Tingkatan Lima, Bab Dua, Pembezaan. Hari ini kita belajar dua perpuluhan satu mengikut buku teks muka surat tiga puluh hingga tiga puluh tujuh. Mari kita fahami bagaimana konsep had mengatasi bentuk tak tentu sifar per sifar dan melahirkan pembezaan prinsip pertama."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Menilai Had (0/0) & Prinsip Pertama dy/dx",
+          "diagramType": "am-limit-diff",
+          "diagramCaption": "Rajah 2.1: Apabila penggantian terus memberi 0/0, faktorkan atau darab konjugat untuk memansuhkan faktor (x − a). Prinsip pertama mentakrifkan dy/dx sebagai had (δx→0) bagi δy/δx.",
+          "formulaBox": "had (x→a) f(x) = L   |   (√A − B)(√A + B) = A − B²   |   dy/dx = had (δx→0) [f(x+δx) − f(x)] / δx",
+          "diagramSpoken": "Perhatikan dua kotak konsep pada kad dua. Kotak kiri menunjukkan cara mengatasi bentuk tak tentu sifar per sifar dengan memfaktorkan ungkapan atau mendarabkan konjugat surd supaya faktor penyifar dapat dimansuhkan. Kotak kanan pula memaparkan takrif prinsip pertama iaitu di wai per di eks bersamaan had apabila delta eks menghampiri sifar bagi delta wai per delta eks.",
+          "conceptsSpoken": "Kad tiga merumuskan empat langkah asas had dan prinsip pertama. Pertama, cuba penggantian langsung terlebih dahulu. Kedua, jika terhasil sifar per sifar, faktorkan pengangka dan penyebut. Ketiga, jika melibatkan punca kuasa dua, darabkan dengan konjugatnya. Keempat, prinsip pertama memfaktorkan keluar delta eks sebelum mengambil had sifar.",
+          "concepts": [
+            {
+              "term": "Penggantian Terus vs 0/0",
+              "desc": "Jika mengganti x = a memberi nombor nyata, itulah hadnya. Jika mendapat 0/0, faktor (x − a) wajib dimansuhkan dahulu."
+            },
+            {
+              "term": "Pemfaktoran Ungkapan",
+              "desc": "Gunakan beza dua kuasa dua a² − b² = (a − b)(a + b) atau pemfaktoran kuadratik untuk memotong faktor penyifar."
+            },
+            {
+              "term": "Pendaraban Konjugat Surd",
+              "desc": "Untuk ungkapan berpunca seperti √(x + 1) − 1, darab pengangka dan penyebut dengan konjugat √(x + 1) + 1."
+            },
+            {
+              "term": "4 Langkah Prinsip Pertama",
+              "desc": "Cari δy = f(x + δx) − f(x), bahagi dengan δx untuk mendapat δy/δx, kemudian ambil had apabila δx → 0 untuk memperoleh dy/dx."
+            }
+          ],
+          "spokenText": "Teliti rajah dan empat konsep pada zon dua. Ingat bahawa simbol di wai per di eks bukanlah suatu pecahan biasa, sebaliknya mewakili nilai had kepada kecerunan tangen pada titik eks koma wai apabila tokokan delta eks mengecil menghampiri sifar."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 1 & 3: Had 0/0 & Prinsip Pertama",
+          "examples": [
+            {
+              "title": "Contoh 1(b) & (c) (Buku Teks m.s. 32–33): Pemfaktoran & Konjugat",
+              "problem": "Nilaikan (a) had (x→1) (x² − 1) / (x − 1)   dan   (b) had (x→0) [√(x + 1) − 1] / x.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Faktorkan x² − 1 dan mansuh (x − 1)",
+                  "math": "had (x→1) [(x + 1)(x − 1) / (x − 1)] = had (x→1) (x + 1) = 1 + 1 = 2",
+                  "note": "Kekalkan perkataan 'had' sehingga nilai x = 1 digantikan."
+                },
+                {
+                  "label": "Langkah 2 — Darab konjugat [√(x + 1) + 1] atas dan bawah",
+                  "math": "had (x→0) [x / (x(√(x + 1) + 1))] = had (x→0) [1 / (√(x + 1) + 1)] = 1 / 2",
+                  "note": "(√(x+1) − 1)(√(x+1) + 1) = (x + 1) − 1 = x, lalu x dimansuhkan."
+                }
+              ],
+              "answer": "(a) 2   (b) 1/2",
+              "spokenText": "Pada kad empat, Contoh Satu menunjukkan cara menghapuskan bentuk tak tentu sifar per sifar. Dalam soalan pertama, eks kuasa dua tolak satu difaktorkan kepada eks tambah satu darab eks tolak satu, lalu faktor eks tolak satu dipotong sebelum menggantikan eks sama dengan satu untuk mendapat dua. Dalam soalan kedua pula, mendarab konjugat punca kuasa dua membolehkan faktor eks di pengangka dan penyebut dimansuhkan bagi memperoleh setengah."
+            },
+            {
+              "title": "Contoh 3 (Buku Teks m.s. 36): Prinsip Pertama bagi y = 3x²",
+              "problem": "Cari terbitan pertama dy/dx bagi fungsi y = 3x² dengan menggunakan prinsip pertama.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari tokokan δy = f(x + δx) − f(x)",
+                  "math": "y + δy = 3(x + δx)² = 3x² + 6x(δx) + 3(δx)²  =>  δy = 6x(δx) + 3(δx)²",
+                  "note": "Kembangkan kuasa dua dengan teliti dan tolak y = 3x²."
+                },
+                {
+                  "label": "Langkah 2 — Bahagi kedua-dua belah dengan δx",
+                  "math": "δy / δx = [6x(δx) + 3(δx)²] / δx = 6x + 3(δx)",
+                  "note": "Setiap sebutan mesti mengandungi faktor δx untuk dimansuhkan."
+                },
+                {
+                  "label": "Langkah 3 — Ambil had apabila δx → 0",
+                  "math": "dy/dx = had (δx→0) (6x + 3δx) = 6x + 3(0) = 6x",
+                  "note": "Ganti δx = 0 hanya selepas nisbah δy/δx dipermudahkan."
+                }
+              ],
+              "answer": "dy/dx = 6x",
+              "spokenText": "Kad lima membimbing Contoh Tiga menggunakan prinsip pertama ke atas fungsi wai sama dengan tiga eks kuasa dua. Pertama, cari delta wai dengan menolakkan tiga eks kuasa dua daripada tiga darab eks tambah delta eks kuasa dua untuk mendapat enam eks delta eks tambah tiga delta eks kuasa dua. Kedua, bahagikan dengan delta eks menjadi enam eks tambah tiga delta eks, dan akhirnya gantikan delta eks dengan sifar untuk memperoleh enam eks."
+            }
+          ],
+          "spokenText": "Perhatikan langkah kerja yang kemas pada zon tiga. Semasa menyelesaikan soalan had, kekalkan perkataan had di hadapan ungkapan pada setiap baris sehingga langkah penggantian nombor terakhir supaya markah kaedah penuh tidak terlepas."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 2.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Nilaikan had (x→3) [3 − √(2x + 3)] / (x − 3). (Latihan Kendiri 2.1 Q2h)",
+              "options": [
+                "-1/3",
+                "1/3",
+                "0",
+                "-1/6"
+              ],
+              "answer": 0,
+              "explanation": "Darab konjugat [3 + √(2x + 3)]: pengangka menjadi 9 − (2x + 3) = 6 − 2x = −2(x − 3). Hapus faktor (x − 3), lalu ganti x = 3 memberi −2 / (3 + 3) = −1/3.",
+              "spokenText": "Soalan pertama pada kad enam menguji kaedah konjugat daripada Latihan Kendiri dua perpuluhan satu. Darabkan pengangka dan penyebut dengan konjugat tiga tambah punca kuasa dua dua eks campur tiga, faktorkan negatif dua untuk memotong eks tolak tiga, kemudian gantikan eks dengan tiga."
+            },
+            {
+              "q": "Dengan menggunakan prinsip pertama, tentukan dy/dx bagi fungsi lengkung y = 2x² − 5x.",
+              "options": [
+                "2x − 5",
+                "4x − 5",
+                "4x + 5",
+                "2x² − 5"
+              ],
+              "answer": 1,
+              "explanation": "δy = 2(x + δx)² − 5(x + δx) − (2x² − 5x) = 4x(δx) + 2(δx)² − 5(δx). Bahagi δx memberi 4x + 2δx − 5. Apabila δx → 0, dy/dx = 4x − 5.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, terbitkan di wai per di eks bagi wai sama dengan dua eks kuasa dua tolak lima eks menggunakan prinsip pertama. Cari tokokan delta wai, bahagikan semua sebutan dengan delta eks, dan ambil had apabila delta eks menghampiri sifar."
+            }
+          ],
+          "spokenText": "Kini masa untuk menyemak kefahaman kamu di zon empat. Sentiasa berhati hati dengan tanda negatif apabila mengembangkan ungkapan di dalam konjugat mahupun semasa menolak fungsi asal dalam prinsip pertama."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 2.1 & Jambatan ke Petua Pembezaan",
+          "takeaways": [
+            "Bentuk tak tentu 0/0 diselesaikan dengan pemfaktoran atau mendarab konjugat untuk memotong faktor (x − a).",
+            "Prinsip pertama: dy/dx = had (δx→0) [f(x + δx) − f(x)] / δx.",
+            "Hanya gantikan δx = 0 selepas faktor δx di penyebut berjaya dimansuhkan."
+          ],
+          "examReminder": "Jika soalan menyatakan 'Dengan menggunakan prinsip pertama...', pelajar yang terus memakai rumus kuasa nxⁿ⁻¹ akan mendapat 0 markah walaupun jawapan akhirnya betul!",
+          "nextLessonId": "amt5-2-2",
+          "nextLessonLabel": "Sambung Kelas 2.2: Pembezaan Peringkat Pertama (Rantai, Darab & Bahagi)",
+          "spokenText": "Syabas, kamu sudah menguasai konsep had dan pembezaan prinsip pertama dalam subtopik dua perpuluhan satu. Dalam Kelas dua perpuluhan dua seterusnya, kita akan menggunakan rumus pantas kuasa serta tiga petua utama iaitu petua rantai, hasil darab dan hasil bahagi."
+        }
+      }
+    },
+    {
+      "id": "amt5-2-2",
+      "code": "2.2",
+      "title": "Pembezaan Peringkat Pertama (Rantai, Darab & Bahagi)",
+      "shortTitle": "Petua Rantai, Darab & Bahagi",
+      "pages": "m.s. 38–48",
+      "sp": "SP 2.2.1 – 2.2.4",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Empat Senjata Pantas Membezakan Sebarang Fungsi Algebra",
+          "hook": "Bayangkan betapa panjangnya prinsip pertama untuk membezakan y = (3x² − 4x)⁷ atau y = x / √(4x − 1). Dengan rumus kuasa, petua rantai, hasil darab dan hasil bahagi, semuanya selesai dalam beberapa baris!",
+          "objectives": [
+            "Menentukan terbitan pertama bagi fungsi berbentuk axⁿ dengan menukar punca kuasa dan pecahan kepada indeks.",
+            "Membezakan fungsi gubahan y = uⁿ menggunakan petua rantai dy/dx = (dy/du) × (du/dx).",
+            "Mengaplikasikan petua hasil darab (uv' + vu') dan petua hasil bahagi [(vu' − uv') / v²] dengan tepat."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke Kelas dua perpuluhan dua mengikut buku teks muka surat tiga puluh lapan hingga empat puluh lapan. Hari ini kita tinggalkan pengiraan panjang prinsip pertama dan kuasai empat petua pembezaan peringkat pertama iaitu rumus kuasa, petua rantai, petua hasil darab serta petua hasil bahagi."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Empat Petua Pembezaan Peringkat Pertama",
+          "diagramType": "am-diff-rules",
+          "diagramCaption": "Rajah 2.2: Ringkasan empat petua pembezaan: Kuasa Asas d/dx(axⁿ) = anxⁿ⁻¹, Petua Rantai (dy/du)(du/dx), Hasil Darab uv' + vu' dan Hasil Bahagi (vu' − uv')/v².",
+          "formulaBox": "d/dx(axⁿ) = anxⁿ⁻¹   |   dy/dx = (dy/du)(du/dx)   |   (uv)' = uv' + vu'   |   (u/v)' = (vu' − uv') / v²",
+          "diagramSpoken": "Perhatikan empat kotak petua pembezaan pada kad dua. Di bahagian atas ialah rumus kuasa asas dan petua rantai untuk fungsi gubahan. Di bahagian bawah pula ialah petua hasil darab yu di vi per di eks tambah vi di yu per di eks, serta petua hasil bahagi yang wajib bermula dengan vi di yu per di eks tolak yu di vi per di eks per vi kuasa dua.",
+          "conceptsSpoken": "Kad tiga merumuskan cara memilih petua yang tepat. Pertama, sentiasa tukar punca kuasa atau pemboleh ubah di penyebut kepada bentuk indeks sebelum membezakan. Kedua, gunakan petua rantai bagi kurungan berkuasa dengan tidak melupakan darab terbitan dalaman. Ketiga, guna petua hasil darab apabila dua fungsi eks didarabkan. Keempat, kekalkan tertib penolakan hasil bahagi.",
+          "concepts": [
+            {
+              "term": "Rumus Kuasa axⁿ",
+              "desc": "Bawa kuasa n ke hadapan dan tolak 1: d/dx(axⁿ) = anxⁿ⁻¹. Terbitan sebarang pemalar k ialah 0; tukar √x = x^(1/2) dan 1/x² = x⁻² dahulu."
+            },
+            {
+              "term": "Petua Rantai (Komposit)",
+              "desc": "Bagi y = uⁿ dengan u = h(x), dy/dx = n uⁿ⁻¹ × (du/dx). Jangan tertinggal faktor terbitan dalaman du/dx!"
+            },
+            {
+              "term": "Petua Hasil Darab (uv)",
+              "desc": "Jika y = uv, maka dy/dx = u(dv/dx) + v(du/dx). Sangat berguna apabila satu daripada faktor melibatkan punca kuasa."
+            },
+            {
+              "term": "Petua Hasil Bahagi (u / v)",
+              "desc": "Jika y = u / v, maka dy/dx = [v(du/dx) − u(dv/dx)] / v². Sentiasa mulakan pengangka dengan penyebut v didarab u'!"
+            }
+          ],
+          "spokenText": "Teliti rajah empat petua pada zon dua. Satu tip pintar yang menjimatkan masa ialah jika pecahan mempunyai pengangka berbentuk pemalar sahaja seperti enam per dua tolak eks kuasa dua, lebih pantas membawanya ke atas sebagai enam darab dua tolak eks kuasa negatif dua dan memakai petua rantai berbanding petua hasil bahagi."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 6–10: Indeks, Rantai, Darab & Bahagi",
+          "examples": [
+            {
+              "title": "Contoh 6 & 7 (m.s. 41–43): Bentuk Indeks & Petua Rantai",
+              "problem": "Cari dy/dx bagi (a) y = (2x + 1)(x − 1) / x   dan   (b) y = √(6x² + 8).",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kembang & bahagi setiap sebutan dengan x",
+                  "math": "y = (2x² − x − 1) / x = 2x − 1 − x⁻¹  =>  dy/dx = 2 − 0 − (−1)x⁻² = 2 + 1/x²",
+                  "note": "Permudahkan pecahan tunggal menjadi sebutan indeks berasingan dahulu."
+                },
+                {
+                  "label": "Langkah 2 — Tukar y = √(6x² + 8) kepada indeks & guna petua rantai",
+                  "math": "y = (6x² + 8)^(1/2)  =>  dy/dx = ½(6x² + 8)^(-1/2) × (12x) = 6x / √(6x² + 8)",
+                  "note": "Jangan lupa mendarab dengan du/dx = 12x."
+                }
+              ],
+              "answer": "(a) 2 + 1/x²   (b) 6x / √(6x² + 8)",
+              "spokenText": "Pada kad empat, kita lihat bagaimana penukaran indeks dan petua rantai berfungsi. Bagi soalan ei, kembangkan pengangka dan bahagikan setiap sebutan dengan eks untuk mendapat dua eks tolak satu tolak eks kuasa negatif satu sebelum membezakan menjadi dua tambah satu per eks kuasa dua. Bagi soalan bi pula, gunakan petua rantai ke atas punca kuasa dan darabkan dengan terbitan dalaman dua belas eks."
+            },
+            {
+              "title": "Contoh 8(b) & 10(b) (m.s. 45–47): Hasil Darab & Hasil Bahagi",
+              "problem": "Bezakan terhadap x: (a) y = (3x + 2)√(4x − 1)   dan   (b) y = x / √(4x − 1).",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Petua hasil darab dengan u = 3x + 2, v = (4x − 1)^(1/2)",
+                  "math": "dy/dx = (3x + 2)[½(4x − 1)^(-1/2)(4)] + √(4x − 1)(3) = (18x + 1) / √(4x − 1)",
+                  "note": "Samakan penyebut √(4x − 1): (6x + 4) + 3(4x − 1) = 18x + 1."
+                },
+                {
+                  "label": "Langkah 2 — Petua hasil bahagi dengan u = x, v = (4x − 1)^(1/2)",
+                  "math": "dy/dx = [√(4x−1)(1) − x · 2/√(4x−1)] / (4x − 1) = (2x − 1) / (4x − 1)^(3/2)",
+                  "note": "Penyebut v² ialah [√(4x − 1)]² = 4x − 1."
+                }
+              ],
+              "answer": "(a) (18x + 1) / √(4x − 1)   (b) (2x − 1) / (4x − 1)^(3/2)",
+              "spokenText": "Kad lima menunjukkan aplikasi petua hasil darab dan hasil bahagi. Dalam soalan ei, bezakan faktor pertama dan kedua secara bergilir lalu samakan penyebut punca kuasa dua empat eks tolak satu untuk meringkaskannya menjadi lapan belas eks tambah satu di pengangka. Dalam soalan bi, penyebut hasil bahagi ialah empat eks tolak satu kerana kuasa setengah apabila dikuasaduakan menjadi kuasa satu."
+            }
+          ],
+          "spokenText": "Perhatikan teknik meringkaskan pecahan berpunca kuasa pada zon tiga. Dalam kertas peperiksaan, sentiasa samakan penyebut atau faktorkan kuasa terendah supaya jawapan akhir terbitan pertama tersusun kemas sebagai satu pecahan tunggal."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 2.2 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Diberi d/dx [ (2x − 3) / (x + 5) ] = r / (x + 5)². Apakah nilai pemalar r? (Kendiri 2.5)",
+              "options": [
+                "7",
+                "-13",
+                "13",
+                "10"
+              ],
+              "answer": 2,
+              "explanation": "Dengan petua hasil bahagi: [(x + 5)(2) − (2x − 3)(1)] / (x + 5)² = (2x + 10 − 2x + 3) / (x + 5)² = 13 / (x + 5)². Jadi r = 13.",
+              "spokenText": "Soalan pertama pada kad enam menguji petua hasil bahagi bagi pecahan dua eks tolak tiga per eks tambah lima. Mulakan pengangka dengan eks tambah lima darab dua tolak dua eks tolak tiga darab satu, kemudian buka kurungan dengan teliti untuk mencari nilai pemalar ar."
+            },
+            {
+              "q": "Cari nilai dy/dx bagi lengkung y = (3x − 2)⁴ apabila x = 1.",
+              "options": [
+                "4",
+                "12",
+                "36",
+                "3"
+              ],
+              "answer": 1,
+              "explanation": "Menggunakan petua rantai: dy/dx = 4(3x − 2)³ × 3 = 12(3x − 2)³. Apabila x = 1, dy/dx = 12(3(1) − 2)³ = 12(1)³ = 12.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, bezakan wai sama dengan tiga eks tolak dua kuasa empat menggunakan petua rantai. Jangan lupa mendarabkan dengan tiga iaitu terbitan dalam kurungan sebelum menggantikan eks sama dengan satu."
+            }
+          ],
+          "spokenText": "Sekarang uji kefahaman kamu di zon empat. Perhatikan tanda tolak di hadapan kurungan semasa melaksanakan petua hasil bahagi serta faktor terbitan dalaman bagi petua rantai."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 2.2 & Jambatan ke Terbitan Kedua",
+          "takeaways": [
+            "Tukar bentuk punca kuasa dan pecahan penyebut kepada indeks negatif atau pecahan dahulu sebelum membezakan.",
+            "Petua rantai wajib mendarab terbitan luar dengan terbitan dalaman (du/dx).",
+            "Tertib petua hasil bahagi ialah [v(du/dx) − u(dv/dx)] / v² — jangan terbalikkan u dan v."
+          ],
+          "examReminder": "Dalam petua hasil bahagi, dua kesilapan paling kerap ialah tertinggal tanda negatif apabila membuka kurungan −u(dv/dx) dan tertukar susunan u(dv/dx) di hadapan!",
+          "nextLessonId": "amt5-2-3",
+          "nextLessonLabel": "Sambung Kelas 2.3: Pembezaan Peringkat Kedua & Titik Pusingan",
+          "spokenText": "Bagus! Kamu kini menguasai kesemua empat petua pembezaan peringkat pertama dalam subtopik dua perpuluhan dua. Dalam Kelas dua perpuluhan tiga seterusnya, kita akan membezakan terbitan pertama sekali lagi untuk mendapat terbitan kedua dan menentukan titik maksimum atau minimum."
+        }
+      }
+    },
+    {
+      "id": "amt5-2-3",
+      "code": "2.3",
+      "title": "Pembezaan Peringkat Kedua & Titik Pusingan",
+      "shortTitle": "Terbitan Kedua & Pusingan",
+      "pages": "m.s. 49–50",
+      "sp": "SP 2.3.1",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Membezakan Puncak, Lembah dan Titik Lengkok Balas",
+          "hook": "Pada puncak dan lembah trek roller coaster, kecerunan tangen seketika ialah sifar (dy/dx = 0). Bagaimanakah terbitan kedua d²y/dx² membezakan puncak maksimum daripada lembah minimum?",
+          "objectives": [
+            "Menentukan pembezaan peringkat kedua d²y/dx² atau f''(x) daripada terbitan pertama dy/dx.",
+            "Mencari koordinat titik pegun pada lengkung dengan menyelesaikan persamaan dy/dx = 0.",
+            "Mengelaskan titik pegun kepada titik maksimum, minimum atau titik lengkok balas menggunakan ujian terbitan kedua atau ujian tanda."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke Kelas dua perpuluhan tiga mengikut buku teks muka surat empat puluh sembilan hingga lima puluh. Hari ini kita pelajari pembezaan peringkat kedua iaitu di kuasa dua wai per di eks kuasa dua serta peranannya menguji sama ada titik pegun itu maksimum, minimum atau lengkok balas."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Ujian Terbitan Kedua d²y/dx² & Titik Pusingan",
+          "diagramType": "am-second-deriv",
+          "diagramCaption": "Rajah 2.3: Titik pegun berlaku apabila dy/dx = 0. Jika d²y/dx² < 0, titik itu ialah Titik Maksimum; jika d²y/dx² > 0, titik itu ialah Titik Minimum.",
+          "formulaBox": "d²y/dx² = d/dx(dy/dx)   |   dy/dx = 0:  d²y/dx² < 0 (Maksimum),  d²y/dx² > 0 (Minimum)",
+          "diagramSpoken": "Perhatikan rajah pada kad dua. Apabila kecerunan tangen di wai per di eks sama dengan sifar, kita menguji nilai terbitan kedua di kuasa dua wai per di eks kuasa dua. Kotak merah di kiri menunjukkan jika terbitan kedua kurang daripada sifar, lengkung melengkung ke bawah menghasilkan titik maksimum. Kotak hijau di kanan pula menunjukkan jika terbitan kedua lebih daripada sifar, ia membentuk titik minimum.",
+          "conceptsSpoken": "Kad tiga merumuskan empat perkara penting terbitan kedua. Pertama, terbitan kedua ialah membezakan terbitan pertama sekali lagi terhadap eks. Kedua, titik pegun diperoleh apabila di wai per di eks sama dengan sifar. Ketiga, tanda terbitan kedua terbalik daripada namanya iaitu negatif untuk maksimum dan positif untuk minimum. Keempat, jika terbitan kedua sifar, wajib uji tanda di kiri dan kanan titik.",
+          "concepts": [
+            {
+              "term": "Definisi Terbitan Kedua",
+              "desc": "d²y/dx² = d/dx(dy/dx) atau f''(x) = d/dx[f'(x)]; mewakili kadar perubahan kecerunan lengkung."
+            },
+            {
+              "term": "Syarat Titik Pegun (dy/dx = 0)",
+              "desc": "Pada sebarang titik puncak, lembah atau lengkok balas mendatar, tangennya mengufuk dengan dy/dx = 0."
+            },
+            {
+              "term": "Ujian Terbitan Kedua",
+              "desc": "Pada dy/dx = 0: d²y/dx² < 0 → Titik Maksimum (+ ke −); d²y/dx² > 0 → Titik Minimum (− ke +)."
+            },
+            {
+              "term": "Titik Lengkok Balas",
+              "desc": "Jika d²y/dx² = 0, jangan terus meneka! Bina jadual tanda dy/dx di kiri dan kanan; jika tanda kekal sama (cth. − ke 0 ke −), ia titik lengkok balas."
+            }
+          ],
+          "spokenText": "Teliti rajah dan empat konsep pada zon dua. Sentiasa ingat dua peringatan penting: pertama, di kuasa dua wai per di eks kuasa dua bukan bermakna terbitan pertama dikuasaduakan; kedua, jangan terus menyimpulkan titik lengkok balas hanya kerana terbitan kedua sifar tanpa menyemak jadual perubahan tanda kecerunan."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 11, 12 & Penentuan Titik Pusingan",
+          "examples": [
+            {
+              "title": "Contoh 11(a) & 12 (Buku Teks m.s. 49–50): Hitung & Selesai f'(x) = f''(x)",
+              "problem": "(a) Cari d²y/dx² bagi y = x³ + 4/x².   (b) Diberi f(x) = x³ + 2x² + 3x + 4, cari nilai x jika f'(x) = f''(x).",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tukar ke indeks & bezakan dua kali",
+                  "math": "y = x³ + 4x⁻²  =>  dy/dx = 3x² − 8x⁻³  =>  d²y/dx² = 6x + 24x⁻⁴ = 6x + 24/x⁴",
+                  "note": "(−8)(−3) = +24 dan kuasa berkurang dari −3 kepada −4."
+                },
+                {
+                  "label": "Langkah 2 — Cari f'(x) dan f''(x), lalu samakan",
+                  "math": "f'(x) = 3x² + 4x + 3,  f''(x) = 6x + 4  =>  3x² − 2x − 1 = 0  =>  (3x + 1)(x − 1) = 0",
+                  "note": "Nilai x yang memenuhi f'(x) = f''(x) ialah x = −1/3 atau x = 1."
+                }
+              ],
+              "answer": "(a) 6x + 24/x⁴   (b) x = −1/3 atau x = 1",
+              "spokenText": "Pada kad empat, kita pelajari Contoh Sebelas dan Contoh Dua Belas daripada buku teks. Bagi soalan ei, tukar empat per eks kuasa dua kepada empat eks kuasa negatif dua, beza sekali untuk mendapat negatif lapan eks kuasa negatif tiga, dan beza sekali lagi untuk mendapat positif dua puluh empat per eks kuasa empat. Bagi soalan bi pula, samakan terbitan pertama dan kedua bagi membentuk persamaan kuadratik lalu faktorkan."
+            },
+            {
+              "title": "Titik Pusingan Lengkung Kubik y = 2x³ + 3x² − 12x + 5",
+              "problem": "Tentukan koordinat titik-titik pusingan bagi lengkung y = 2x³ + 3x² − 12x + 5 dan tentukan sifat setiap satunya.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Selesaikan dy/dx = 0 untuk koordinat x",
+                  "math": "dy/dx = 6x² + 6x − 12 = 6(x + 2)(x − 1) = 0  =>  x = −2  atau  x = 1",
+                  "note": "Ganti ke y: pada x = −2, y = 25; pada x = 1, y = −2."
+                },
+                {
+                  "label": "Langkah 2 — Hitung d²y/dx² untuk menguji sifat titik",
+                  "math": "d²y/dx² = 12x + 6  |  x = −2: 12(−2) + 6 = −18 (< 0)  |  x = 1: 12(1) + 6 = +18 (> 0)",
+                  "note": "Negatif bermaksud maksimum; positif bermaksud minimum."
+                },
+                {
+                  "label": "Langkah 3 — Nyatakan koordinat & jenis titik pusingan",
+                  "math": "(−2, 25) ialah Titik Maksimum   |   (1, −2) ialah Titik Minimum",
+                  "note": "Sentiasa tulis koordinat penuh (x, y) jika diminta titik pusingan."
+                }
+              ],
+              "answer": "Titik maksimum (−2, 25) dan titik minimum (1, −2).",
+              "spokenText": "Kad lima menunjukkan prosedur penuh mencari dan menguji titik pusingan. Setelah memfaktorkan enam eks kuasa dua tambah enam eks tolak dua belas sama dengan sifar, kita peroleh eks bersamaan negatif dua dan satu. Masukkan nilai ini ke dalam persamaan asal wai untuk koordinat lengkap, kemudian semak dengan terbitan kedua dua belas eks tambah enam untuk mengesahkan negatif dua koma dua puluh lima sebagai maksimum dan satu koma negatif dua sebagai minimum."
+            }
+          ],
+          "spokenText": "Perhatikan bagaimana terbitan kedua pada zon tiga memberi jawapan pantas terhadap sifat titik pusingan tanpa perlu melukis graf. Jangan lupa untuk sentiasa menggantikan nilai eks kembali ke persamaan asal wai apabila soalan meminta koordinat titik pusingan."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 2.3 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Bagi lengkung y = x³ − 3x² − 9x + 11, apakah koordinat titik maksimum serta nilai d²y/dx² pada titik tersebut?",
+              "options": [
+                "(3, −16), d²y/dx² = 12",
+                "(−1, 16), d²y/dx² = 12",
+                "(−1, 16), d²y/dx² = −12",
+                "(1, 0), d²y/dx² = 0"
+              ],
+              "answer": 2,
+              "explanation": "dy/dx = 3x² − 6x − 9 = 3(x − 3)(x + 1) = 0 -> x = −1 atau 3. d²y/dx² = 6x − 6. Pada x = −1, y = (−1) − 3 + 9 + 11 = 16 dan d²y/dx² = −12 (< 0, maksimum).",
+              "spokenText": "Soalan pertama pada kad enam menguji pencarian titik maksimum bagi lengkung kubik. Bezakan persamaan sekali, samakan dengan sifar untuk memperoleh dua punca eks, kemudian gunakan terbitan kedua enam eks tolak enam untuk mengenal pasti titik yang memberi nilai negatif."
+            },
+            {
+              "q": "Jika suatu titik pegun mempunyai dy/dx = 0 dan d²y/dx² = 0, apakah langkah wajib untuk menentukan sama ada ia titik lengkok balas?",
+              "options": [
+                "Terus menyimpulkan ia sebagai titik maksimum",
+                "Uji tanda dy/dx di sebelah kiri dan kanan nilai x tersebut",
+                "Gantikan x = 0 ke dalam persamaan asal lengkung",
+                "Kamirkan semula d²y/dx² terhadap x"
+              ],
+              "answer": 1,
+              "explanation": "Apabila d²y/dx² = 0, ujian terbitan kedua tidak muktamad. Kita wajib menyemak perubahan tanda dy/dx sedikit ke kiri dan sedikit ke kanan titik pegun tersebut.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, fikirkan kes khas apabila terbitan pertama dan terbitan kedua kedua duanya bernilai sifar. Apakah tindakan wajib yang perlu kamu lakukan untuk mengesahkan kewujudan titik lengkok balas?"
+            }
+          ],
+          "spokenText": "Kini masa untuk menyemak kefahaman kamu di zon empat. Pastikan kamu mengingati hubungan antara tanda terbitan kedua dengan bentuk lengkung maksimum dan minimum."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 2.3 & Jambatan ke Aplikasi Pembezaan",
+          "takeaways": [
+            "d²y/dx² diperoleh dengan membezakan dy/dx sekali lagi terhadap x.",
+            "Pada titik pegun (dy/dx = 0): d²y/dx² < 0 memberi titik maksimum, manakala d²y/dx² > 0 memberi titik minimum.",
+            "Jika d²y/dx² = 0, wajib uji perubahan tanda dy/dx di kiri dan kanan titik tersebut."
+          ],
+          "examReminder": "Jangan kelirukan d²y/dx² dengan (dy/dx)²! Juga ingat: tanda terbitan kedua yang NEGATIF (< 0) menandakan nilai MAKSIMUM, bukannya minimum.",
+          "nextLessonId": "amt5-2-4",
+          "nextLessonLabel": "Sambung Kelas 2.4: Aplikasi Pembezaan (Tangen, Kadar & Tokokan Kecil)",
+          "spokenText": "Syabas! Kamu sudah menguasai pembezaan peringkat kedua dan pengelasan titik pusingan dalam subtopik dua perpuluhan tiga. Dalam Kelas dua perpuluhan empat terakhir untuk bab ini, kita akan menakluki aplikasi penuh pembezaan termasuk tangen, normal, pengoptimuman, kadar perubahan dan tokokan kecil."
+        }
+      }
+    },
+    {
+      "id": "amt5-2-4",
+      "code": "2.4",
+      "title": "Aplikasi Pembezaan (Tangen, Kadar & Tokokan Kecil)",
+      "shortTitle": "Aplikasi Pembezaan",
+      "pages": "m.s. 51–75",
+      "sp": "SP 2.4.1 – 2.4.10",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Dari Tangen Jalan Melengkung ke Kadar Air Tangki Kon & Anggaran Kalkulus",
+          "hook": "Pembezaan merentasi empat aplikasi besar Kertas 2 SPM: persamaan tangen dan normal, pengoptimuman luas atau isi padu, kadar perubahan terhadap masa serta penghampiran nilai tanpa kalkulator!",
+          "objectives": [
+            "Menentukan kecerunan dan persamaan garis tangen serta garis normal pada sesuatu titik di atas lengkung.",
+            "Menyelesaikan masalah pengoptimuman (nilai maksimum/minimum) dan kadar perubahan terhubung menggunakan petua rantai.",
+            "Menganggarkan tokokan kecil δy ≈ (dy/dx)δx serta peratus perubahan fungsi."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas dua perpuluhan empat, kelas aplikasi pembezaan mengikut buku teks muka surat lima puluh satu hingga tujuh puluh lima. Hari ini kita gabungkan kesemua kemahiran pembezaan untuk membina persamaan tangen dan normal, menyelesaikan kadar perubahan terhubung serta menghitung anggaran nilai melalui tokokan kecil."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Empat Aplikasi Utama Pembezaan",
+          "diagramType": "am-diff-apps",
+          "diagramCaption": "Rajah 2.4: Ringkasan aplikasi pembezaan: Tangen & Normal (m₁m₂ = −1), Kadar Perubahan dy/dt = (dy/dx)(dx/dt) dan Tokokan Kecil δy ≈ (dy/dx)δx.",
+          "formulaBox": "Normal: m_N = −1 / m_T   |   Kadar: dy/dt = (dy/dx)(dx/dt)   |   Tokokan: δy ≈ (dy/dx)δx",
+          "diagramSpoken": "Perhatikan tiga kotak aplikasi pada kad dua. Kotak biru menunjukkan kecerunan tangen ialah di wai per di eks manakala kecerunan normal ialah negatif satu per kecerunan tangen. Kotak hijau menunjukkan petua rantai bagi kadar perubahan terhadap masa. Kotak kuning di bawah pula menunjukkan rumus penghampiran tokokan kecil.",
+          "conceptsSpoken": "Kad tiga merumuskan empat aplikasi pembezaan. Pertama, tangen dan normal berkait melalui hasil darab kecerunan negatif satu. Kedua, masalah pengoptimuman mencari nilai maksimum atau minimum menggunakan terbitan pertama sama dengan sifar. Ketiga, kadar perubahan tangki kon perlu menggunakan segi tiga serupa untuk menyingkirkan satu pemboleh ubah. Keempat, tokokan kecil menganggarkan nilai hampir tanpa kalkulator.",
+          "concepts": [
+            {
+              "term": "Tangen & Normal (m₁m₂ = −1)",
+              "desc": "Kecerunan tangen m_T = f'(a); normal berserenjang 90° dengan m_N = −1 / m_T. Bina garis melalui y − y₁ = m(x − x₁)."
+            },
+            {
+              "term": "Pengoptimuman Maks/Min",
+              "desc": "Bina persamaan sasaran dalam satu pemboleh ubah, selesaikan dA/dx = 0 atau dV/dx = 0, dan sahkan dengan d²A/dx²."
+            },
+            {
+              "term": "Kadar Perubahan Terhubung",
+              "desc": "Guna dy/dt = (dy/dx) × (dx/dt). Untuk bekas kon, guna nisbah segi tiga serupa r / R = h / H dahulu; kadar menyusut bertanda negatif (−)."
+            },
+            {
+              "term": "Tokokan Kecil & Peratus",
+              "desc": "δy ≈ (dy/dx)δx, nilai hampir y_baru ≈ y_asal + δy, dan peratus perubahan %Δy = (δy / y) × 100%."
+            }
+          ],
+          "spokenText": "Teliti rajah dan empat aplikasi pada zon dua. Dua perkataan kunci yang wajib diberi perhatian dalam kadar perubahan ialah selari yang bermaksud kecerunan sama, dan menyusut atau mengalir keluar yang bermaksud kadar perubahan wajib diletakkan tanda negatif."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 14, 20 & Penghampiran Kecil",
+          "examples": [
+            {
+              "title": "Contoh 14 & Contoh 20 (m.s. 54 & 66): Tangen/Normal & Bekas Kon",
+              "problem": "(a) Cari persamaan tangen & normal bagi f(x) = x³ − 2x² + 5 di P(2, 5). (b) Air mengalir keluar dari kon (jejari 5 cm, tinggi 12 cm) pada dV/dt = −4 cm³/s; cari dh/dt pada h = 3 cm.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari kecerunan tangen & normal di P(2, 5)",
+                  "math": "f'(x) = 3x² − 4x  =>  m_T = f'(2) = 4  |  Tangen: y = 4x − 3  |  Normal: y − 5 = −¼(x − 2) => 4y + x = 22",
+                  "note": "Ganti x = 2 ke dalam f'(x) untuk m_T = 4, lalu m_N = −1/4."
+                },
+                {
+                  "label": "Langkah 2 — Ungkapkan V kon dalam sebutan h sahaja",
+                  "math": "r/5 = h/12 => r = 5h/12  |  V = ⅓π(5h/12)²h = (25π/432)h³  =>  dV/dh = (25π/144)h²",
+                  "note": "Nisbah segi tiga serupa membuang pemboleh ubah r sebelum membezakan."
+                },
+                {
+                  "label": "Langkah 3 — Guna petua rantai dV/dt = (dV/dh)(dh/dt) pada h = 3",
+                  "math": "Pada h = 3, dV/dh = 25π/16  =>  dh/dt = −4 ÷ (25π/16) = −64/(25π) ≈ −0.8148 cm/s",
+                  "note": "Tanda negatif menunjukkan paras air sedang menyusut."
+                }
+              ],
+              "answer": "(a) Tangen y = 4x − 3, Normal 4y + x = 22   (b) dh/dt = −0.8148 cm/s",
+              "spokenText": "Pada kad empat, kita gabungkan Contoh Empat Belas dan Contoh Dua Puluh. Untuk lengkung di titik pi dua koma lima, terbitan pertama memberi kecerunan tangen empat dan kecerunan normal negatif suku. Bagi masalah bekas kon pula, gunakan segi tiga serupa untuk menggantikan ar dengan lima hec per dua belas, bezakan isi padu terhadap hec, lalu bahagikan kadar negatif empat dengan terbitan tersebut pada hec tiga sentimeter."
+            },
+            {
+              "title": "Latihan Kendiri 2.14 Q3 (m.s. 73): Penghampiran Kecil Pecahan",
+              "problem": "Diberi y = 16 / x². Menggunakan kaedah pembezaan pada x = 2, anggarkan nilai hampir bagi 16 / (2.02)².",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari dy/dx, nilai asal y dan δx",
+                  "math": "y = 16x⁻² => dy/dx = −32/x³  |  Pada x = 2: y = 4, dy/dx = −32/8 = −4  |  δx = +0.02",
+                  "note": "Pilih titik rujukan x = 2 kerana 2.02 = 2 + 0.02."
+                },
+                {
+                  "label": "Langkah 2 — Hitung tokokan δy dan nilai hampir",
+                  "math": "δy ≈ (dy/dx)δx = (−4)(0.02) = −0.08  =>  16/(2.02)² ≈ 4 + (−0.08) = 3.92",
+                  "note": "δy negatif kerana apabila penyebut membesar, nilai pecahan mengecil."
+                }
+              ],
+              "answer": "Nilai hampir = 3.92",
+              "spokenText": "Kad lima membimbing anggaran tanpa kalkulator bagi enam belas per dua perpuluhan sifar dua kuasa dua. Tetapkan fungsi asal wai sama dengan enam belas per eks kuasa dua pada eks bersamaan dua untuk memperoleh wai empat dan kecerunan negatif empat. Darabkan kecerunan ini dengan tokokan sifar perpuluhan sifar dua bagi mendapat tokokan negatif sifar perpuluhan sifar lapan, menghasilkan nilai hampir tiga perpuluhan sembilan dua."
+            }
+          ],
+          "spokenText": "Perhatikan langkah langkah pada zon tiga. Dalam soalan penghampiran kecil, sentiasa nyatakan dengan jelas nilai asal eks, nilai asal wai serta tanda positif atau negatif bagi tokokan delta eks sebelum menggantikannya ke dalam rumus anggaran."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 2.4 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Seutas wayar panjang 80 cm dibengkokkan menjadi sektor POQ berjejari j cm dengan luas A = ½j(80 − 2j). Berapakah luas maksimum sektor POQ itu? (Kendiri 2.11)",
+              "options": [
+                "200 cm²",
+                "800 cm²",
+                "1600 cm²",
+                "400 cm²"
+              ],
+              "answer": 3,
+              "explanation": "A = 40j − j². Untuk maksimum, dA/dj = 40 − 2j = 0 -> j = 20 cm (d²A/dj² = −2 < 0). Maka luas maksimum A = 40(20) − (20)² = 400 cm².",
+              "spokenText": "Soalan pertama pada kad enam menguji masalah pengoptimuman luas sektor. Kembangkan ungkapan luas dalam sebutan jei, bezakan terhadap jei dan samakan dengan sifar untuk memperoleh jejari optimum sebelum mengira luas maksimumnya."
+            },
+            {
+              "q": "Luas segi tiga POQ diberi oleh A = ½(6x² − x³). Diberi x menokok dengan kadar 2 unit/s. Hitung kadar tokokan A apabila x = 2. (Sumatif Q15)",
+              "options": [
+                "6 unit²/s",
+                "12 unit²/s",
+                "24 unit²/s",
+                "-15 unit²/s"
+              ],
+              "answer": 1,
+              "explanation": "dA/dx = ½(12x − 3x²). Pada x = 2, dA/dx = ½(24 − 12) = 6. Dengan petua rantai: dA/dt = (dA/dx)(dx/dt) = 6 × 2 = 12 unit²/s.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, bezakan luas ei terhadap eks dahulu kemudian gantikan eks bersamaan dua. Selepas itu, darabkan nilai tersebut dengan kadar tokokan eks dua unit per saat menggunakan petua rantai."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan semak faham di zon empat untuk mengesahkan penguasaan kamu terhadap masalah pengoptimuman dan kadar perubahan terhubung."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 2! Sedia Untuk Latihan Topikal Pembezaan",
+          "takeaways": [
+            "Tangen dan normal dihubungkan oleh m₁m₂ = −1; garis selari mempunyai kecerunan yang sama.",
+            "Dalam kadar perubahan kon atau sfera, singkirkan pemboleh ubah tambahan sebelum membezakan dan tanda negatif untuk susutan.",
+            "Anda telah menamatkan keseluruhan Bab 2 Pembezaan (2.1 hingga 2.4) mengikut buku teks KSSM!"
+          ],
+          "examReminder": "Dalam soalan peratus perubahan seperti 'x berubah p%', tulis δx = (p/100)x dan bahagikan δy dengan y sebelum mendarab 100% — pemalar asal selalunya saling termansuh!",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Latihan Topikal Bab 2: Pembezaan",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua empat kelas dalam Bab Dua Pembezaan daripada had dan prinsip pertama, petua rantai, hasil darab dan hasil bahagi, terbitan kedua hingga aplikasi lengkap pembezaan. Klik pautan latihan di bawah untuk menguji kemahiran kamu dengan soalan topikal es pi em."
+        }
+      }
+    }
+  ]
+}

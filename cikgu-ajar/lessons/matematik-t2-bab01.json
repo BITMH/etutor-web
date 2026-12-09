@@ -1,0 +1,454 @@
+{
+  "chapterId": "matematik-t2-bab01",
+  "form": 2,
+  "subject": "Matematik",
+  "subjectCode": "1449",
+  "bab": 1,
+  "title": "Pola dan Jujukan",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 2",
+  "pages": "Subtopik 1.1 – 1.3",
+  "spRange": "SP 1.1.1 – 1.3.3",
+  "summary": "Kuasai pengecaman pola nombor termasuk Segi Tiga Pascal dan Nombor Fibonacci, pembentukan jujukan nombor, serta generalisasi sebutan ke-n menggunakan ungkapan algebra.",
+  "practiceUrl": "../kssm/tingkatan-2/matematik/bab-1/",
+  "lessons": [
+    {
+      "id": "m2-1-1",
+      "code": "1.1",
+      "title": "Pola Nombor, Segi Tiga Pascal & Nombor Fibonacci",
+      "shortTitle": "Pola, Segi Tiga Pascal & Fibonacci",
+      "pages": "Subtopik 1.1",
+      "sp": "SP 1.1.1",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengapa Kelopak Bunga Raya dan Corak Jubin Mengikut Pola?",
+          "hook": "Daripada susunan biji bunga matahari, susunan kerusi stadium hingga corak songket tradisional Terengganu, alam dan reka bentuk sarat dengan pola teratur. Mari teroka pola nombor genap, ganjil, Segi Tiga Pascal dan Nombor Fibonacci.",
+          "objectives": [
+            "Mengenal pasti dan memerihalkan pola pelbagai set nombor dan objek dalam kehidupan sebenar.",
+            "Menentukan nombor genap dan nombor ganjil serta sifat penambahan atau pendarabannya.",
+            "Membina dan melengkapkan susunan Segi Tiga Pascal serta Nombor Fibonacci."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Dua, Bab Satu iaitu Pola dan Jujukan. Hari ini kita belajar subtopik satu perpuluhan satu mengenai pola nombor serta objek di sekeliling kita. Mari kita teroka nombor genap, nombor ganjil, Segi Tiga Pascal dan Nombor Fibonacci."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Pola Nombor: Genap, Ganjil, Segi Tiga Pascal & Fibonacci",
+          "diagramType": "m2-pattern-pascal",
+          "diagramCaption": "Rajah 1.1: Susunan Segi Tiga Pascal membentuk setiap nombor daripada hasil tambah dua nombor tepat di atasnya, manakala Nombor Fibonacci menambah dua nombor sebelumnya.",
+          "formulaBox": "Pascal: Kiri & Kanan = 1, Tengah = atas kiri + atas kanan   |   Fibonacci: Tₙ = Tₙ₋₁ + Tₙ₋₂",
+          "diagramSpoken": "Perhatikan rajah Segi Tiga Pascal dan Nombor Fibonacci pada kad dua. Dalam Segi Tiga Pascal, bahagian tepi sentiasa nombor satu, manakala setiap nombor di tengah ialah hasil tambah dua nombor tepat di atasnya. Di sebelah kanan pula, Nombor Fibonacci bermula dengan sifar, satu, satu, dua, tiga, lima, lapan dan seterusnya.",
+          "conceptsSpoken": "Kad tiga merumuskan empat konsep pola. Pertama, pola ialah aturan tertentu dalam senarai nombor atau objek. Kedua, nombor genap boleh dibahagi tepat dengan dua manakala nombor ganjil berbaki satu. Ketiga, Segi Tiga Pascal dibina melalui penambahan berpasangan dari atas. Keempat, Nombor Fibonacci menjumlahkan dua sebutan sebelumnya.",
+          "concepts": [
+            {
+              "term": "Maksud Pola",
+              "desc": "Aturan atau corak tertentu yang berulang dalam senarai nombor atau objek seperti corak jubin dan susunan daun."
+            },
+            {
+              "term": "Nombor Genap & Ganjil",
+              "desc": "Genap (2, 4, 6, 8, ...) dibahagi tepat dengan 2; ganjil (1, 3, 5, 7, ...) berbaki 1 apabila dibahagi 2."
+            },
+            {
+              "term": "Segi Tiga Pascal",
+              "desc": "Bermula dengan 1 di puncak; setiap nombor di baris bawah ialah hasil tambah dua nombor tepat di atasnya."
+            },
+            {
+              "term": "Nombor Fibonacci",
+              "desc": "Urutan 0, 1, 1, 2, 3, 5, 8, 13, ... dengan setiap nombor ialah hasil tambah dua nombor sebelumnya."
+            }
+          ],
+          "spokenText": "Teliti kedua dua pola klasik pada zon dua ini. Selain mencari perbezaan antara dua nombor bersebelahan, biasakan mata memerhati hasil tambah berpasangan seperti dalam Segi Tiga Pascal dan jujukan Fibonacci."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Membina Segi Tiga Pascal & Nombor Fibonacci",
+          "examples": [
+            {
+              "title": "Contoh 1: Melengkapkan Baris Segi Tiga Pascal",
+              "problem": "Baris ke-5 Segi Tiga Pascal ialah 1, 4, 6, 4, 1. Bina baris ke-6 dan baris ke-7 dengan lengkap.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung baris ke-6 daripada baris ke-5",
+                  "math": "Tepi = 1 | 1+4=5, 4+6=10, 6+4=10, 4+1=5 | Baris ke-6: 1, 5, 10, 10, 5, 1",
+                  "note": "Setiap baris bermula dan berakhir dengan nombor 1."
+                },
+                {
+                  "label": "Langkah 2 — Hitung baris ke-7 daripada baris ke-6",
+                  "math": "1+5=6, 5+10=15, 10+10=20, 10+5=15, 5+1=6 | Baris ke-7: 1, 6, 15, 20, 15, 6, 1",
+                  "note": "Semak jumlah baris: 16 -> 32 -> 64 (digandakan 2 setiap baris)."
+                }
+              ],
+              "answer": "Baris ke-6: 1, 5, 10, 10, 5, 1; Baris ke-7: 1, 6, 15, 20, 15, 6, 1.",
+              "spokenText": "Pada kad empat, kita bina baris keenam dan ketujuh Segi Tiga Pascal bermula daripada baris kelima iaitu satu, empat, enam, empat, satu. Letakkan nombor satu di kedua dua hujung, lalu jumlahkan pasangan bersebelahan untuk mendapat satu, lima, sepuluh, sepuluh, lima, satu bagi baris keenam, diikuti satu, enam, lima belas, dua puluh, lima belas, enam, satu bagi baris ketujuh."
+            },
+            {
+              "title": "Contoh 2: Nombor Fibonacci & Pola Pendaraban",
+              "problem": "Lengkapkan susunan Fibonacci 1, 1, 2, 3, 5, 8, p, 21, q dan nyatakan pola dalam perkataan bagi set nombor 4, 12, 36, 108, ...",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari nilai p dan q dalam Fibonacci",
+                  "math": "p = 5 + 8 = 13  (semak: 8 + 13 = 21)  |  q = 13 + 21 = 34",
+                  "note": "Setiap sebutan ialah hasil tambah dua sebutan di hadapannya."
+                },
+                {
+                  "label": "Langkah 2 — Kenal pasti pola bagi 4, 12, 36, 108",
+                  "math": "12 ÷ 4 = 3,  36 ÷ 12 = 3,  108 ÷ 36 = 3",
+                  "note": "Nisbah antara sebutan berturutan adalah malar iaitu 3."
+                }
+              ],
+              "answer": "p = 13, q = 34; pola bagi 4, 12, 36, 108 ialah mendarab nombor sebelumnya dengan 3.",
+              "spokenText": "Kad lima menunjukkan cara mencari nombor yang hilang dalam susunan Fibonacci serta memerihal pola pendaraban. Untuk mencari pi, tambah lima dengan lapan menghasilkan tiga belas, kemudian tambah tiga belas dengan dua puluh satu untuk mendapat kiu iaitu tiga puluh empat. Bagi empat, dua belas, tiga puluh enam, polanya ialah mendarab nombor sebelumnya dengan tiga."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh pada zon tiga ini langkah demi langkah. Sentiasa semak sebutan berikutnya selepas mengisi nilai yang hilang untuk memastikan pola kekal konsisten dari kiri ke kanan."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 1.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Satu baris dalam Segi Tiga Pascal ialah 1, 5, x, 10, y, 1 (terbentuk daripada baris 1, 4, 6, 4, 1). Apakah nilai x + y?",
+              "options": [
+                "11",
+                "14",
+                "15",
+                "20"
+              ],
+              "answer": 2,
+              "explanation": "Daripada baris atas 1, 4, 6, 4, 1: x = 4 + 6 = 10 dan y = 4 + 1 = 5. Maka x + y = 10 + 5 = 15.",
+              "spokenText": "Soalan pertama pada kad enam menguji kefahaman Segi Tiga Pascal. Daripada baris sebelumnya iaitu satu, empat, enam, empat, satu, cari nilai eks dan wai pada baris di bawahnya, kemudian jumlahkan kedua dua nilai tersebut."
+            },
+            {
+              "q": "Dalam jujukan Nombor Fibonacci 2, 3, 5, 8, 13, m, 34, ..., apakah nilai m?",
+              "options": [
+                "18",
+                "21",
+                "23",
+                "26"
+              ],
+              "answer": 1,
+              "explanation": "Setiap nombor Fibonacci ialah hasil tambah dua nombor sebelumnya: m = 8 + 13 = 21 (dan 13 + 21 = 34).",
+              "spokenText": "Pada kad tujuh, lengkapkan sebutan yang hilang dalam susunan Nombor Fibonacci ini. Jumlahkan dua nombor tepat sebelum huruf em dan pastikan hasil tambah em bersama tiga belas memberikan tiga puluh empat."
+            }
+          ],
+          "spokenText": "Sekarang uji kefahaman kamu dengan menjawab kedua dua soalan aneka pilihan di zon empat mengenai susunan Segi Tiga Pascal dan Nombor Fibonacci sebelum melihat rumusan pelajaran."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 1.1 & Jambatan Ke Subtopik Jujukan",
+          "takeaways": [
+            "Pola ialah aturan tetap bagi suatu set nombor atau objek dalam situasi harian.",
+            "Segi Tiga Pascal terbentuk dengan menjumlahkan dua nombor di baris atasnya (hujung sentiasa 1).",
+            "Nombor Fibonacci terbentuk dengan menjumlahkan dua sebutan sebelumnya."
+          ],
+          "examReminder": "Apabila diminta menyatakan pola dalam perkataan, nyatakan operasi dan nombornya dengan tepat seperti 'menolak 6 daripada nombor sebelumnya'.",
+          "nextLessonId": "m2-1-2",
+          "nextLessonLabel": "Sambung Kelas 1.2: Jujukan Nombor & Pola Operasi Tetap",
+          "spokenText": "Syabas! Kamu sudah menguasai subtopik satu perpuluhan satu mengenai pola nombor, Segi Tiga Pascal dan Fibonacci. Dalam kelas satu perpuluhan dua selepas ini, kita akan membezakan senarai nombor yang membentuk jujukan daripada yang bukan jujukan."
+        }
+      }
+    },
+    {
+      "id": "m2-1-2",
+      "code": "1.2",
+      "title": "Jujukan Nombor & Pola Operasi Tetap",
+      "shortTitle": "Jujukan & Pola Operasi",
+      "pages": "Subtopik 1.2",
+      "sp": "SP 1.2.1 – 1.2.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Adakah Semua Senarai Nombor Itu Suatu Jujukan?",
+          "hook": "Bayangkan nombor rumah di satu lorong yang naik 2 setiap pintu berbanding nombor plat kereta yang rawak. Dalam matematik, bukan semua senarai nombor layak dipanggil jujukan. Mari belajar cara mengujinya!",
+          "objectives": [
+            "Menerangkan maksud jujukan dengan tepat.",
+            "Mengenal pasti sama ada suatu set nombor atau objek membentuk jujukan atau bukan.",
+            "Melengkapkan sebutan yang hilang dan melanjutkan suatu jujukan nombor."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas satu perpuluhan dua mengenai Jujukan. Hari ini kita akan belajar membezakan senarai nombor yang benar benar membentuk jujukan daripada senarai rawak, selain melengkapkan sebarang sebutan yang hilang mengikut pola tetap."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Mengenal Pasti Jujukan & Empat Operasi Asas",
+          "diagramType": "m2-sequence-rule",
+          "diagramCaption": "Rajah 1.2: Suatu jujukan mempunyai aturan operasi yang tetap antara setiap sebutan berturutan (+, -, × atau ÷), sama ada meningkat mahupun menurun.",
+          "formulaBox": "Semak Beza: Tₙ₊₁ - Tₙ (malar?)   atau   Semak Nisbah: Tₙ₊₁ ÷ Tₙ (malar?)",
+          "diagramSpoken": "Perhatikan rajah pada kad dua. Bagi jujukan lima, sembilan, tiga belas, tujuh belas, dua puluh satu, setiap lompatan menambah empat secara tekal. Di bahagian bawah pula dipaparkan contoh jujukan menurun iaitu tolak enam setiap langkah serta jujukan bahagi dua setiap langkah.",
+          "conceptsSpoken": "Kad tiga merumuskan empat perkara penting tentang jujukan. Pertama, jujukan ialah set nombor yang disusun mengikut suatu pola tertentu. Kedua, uji semua pasangan berturutan sebelum membuat keputusan. Ketiga, pola boleh melibatkan tambah atau tolak nombor tetap. Keempat, pola juga boleh melibatkan darab atau bahagi nombor tetap.",
+          "concepts": [
+            {
+              "term": "Maksud Jujukan",
+              "desc": "Suatu set nombor atau objek yang disusun mengikut suatu tertib dan pola tertentu."
+            },
+            {
+              "term": "Ujian Pengesahan Jujukan",
+              "desc": "Semak setiap pasangan berturutan; jika hanya satu langkah berbeza (cth: +3, +4, +3), senarai itu bukan jujukan."
+            },
+            {
+              "term": "Jujukan Tambah atau Tolak",
+              "desc": "Beza antara dua sebutan berturutan adalah malar (cth: +7 menaik atau -6 menurun termasuk nombor negatif)."
+            },
+            {
+              "term": "Jujukan Darab atau Bahagi",
+              "desc": "Nisbah antara dua sebutan berturutan adalah malar (cth: ×3 atau ÷2 secara berturutan)."
+            }
+          ],
+          "spokenText": "Jangan terus meneka daripada dua nombor pertama sahaja! Pada zon dua ini, pastikan kamu menguji semua pasangan sebutan yang diberi sebelum menyimpulkan sama ada suatu senarai itu jujukan atau bukan."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Menguji & Melengkapkan Jujukan Nombor",
+          "examples": [
+            {
+              "title": "Contoh 1: Mengenal Pasti Jujukan atau Bukan Jujukan",
+              "problem": "Tentukan sama ada set nombor berikut ialah jujukan dan nyatakan polanya: (a) 19, 13, 7, 1, -5, ...  (b) 3, 6, 10, 13, 18, ...",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Uji perbezaan set (a)",
+                  "math": "13 - 19 = -6,  7 - 13 = -6,  1 - 7 = -6,  -5 - 1 = -6",
+                  "note": "Semua perbezaan sama iaitu -6, maka set (a) ialah suatu jujukan."
+                },
+                {
+                  "label": "Langkah 2 — Uji perbezaan set (b)",
+                  "math": "6 - 3 = +3,  10 - 6 = +4,  13 - 10 = +3,  18 - 13 = +5",
+                  "note": "Operasi berubah-ubah (+3, +4, +3, +5) tanpa pola seragam."
+                }
+              ],
+              "answer": "(a) Ya, jujukan (pola: menolak 6); (b) Bukan jujukan.",
+              "spokenText": "Pada kad empat, kita uji dua set nombor. Bagi set ei, tolak sembilan belas daripada tiga belas dapat negatif enam, dan kesemua pasangan seterusnya juga memberi negatif enam, maka ia ialah jujukan dengan pola menolak enam. Bagi set bi pula, bezanya bertukar tukar antara tambah tiga, tambah empat dan tambah lima, jadi ia bukan jujukan."
+            },
+            {
+              "title": "Contoh 2: Melengkapkan Sebutan Hilang dalam Jujukan",
+              "problem": "Lengkapkan kedua-dua jujukan berikut: (a) 320, 160, p, 40, q, 10  (b) -11, -4, r, 10, 17, s",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Selesaikan jujukan (a) menggunakan nisbah",
+                  "math": "160 ÷ 320 = 1/2 (bahagi 2)  ->  p = 160 ÷ 2 = 80,  q = 40 ÷ 2 = 20",
+                  "note": "Semak: 80 ÷ 2 = 40 dan 20 ÷ 2 = 10 (sepadan)."
+                },
+                {
+                  "label": "Langkah 2 — Selesaikan jujukan (b) dengan integer negatif",
+                  "math": "-4 - (-11) = +7,  17 - 10 = +7  ->  r = -4 + 7 = 3,  s = 17 + 7 = 24",
+                  "note": "Semak: 3 + 7 = 10 (tepat)."
+                }
+              ],
+              "answer": "(a) p = 80, q = 20; (b) r = 3, s = 24.",
+              "spokenText": "Kad lima melatih kamu mencari sebutan yang hilang. Dalam soalan ei, tiga ratus dua puluh turun ke seratus enam puluh menunjukkan operasi bahagi dua, memberi pi sama dengan lapan puluh dan kiu sama dengan dua puluh. Dalam soalan bi, bezanya ialah tambah tujuh, maka ar sama dengan tiga dan es sama dengan dua puluh empat."
+            }
+          ],
+          "spokenText": "Perhatikan bagaimana integer negatif seperti negatif sebelas ke negatif empat diuji menggunakan tolakan tertib. Sentiasa semak dengan sebutan selepas tempat kosong untuk mengelak kesilapan tanda."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 1.2 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Antara set nombor berikut, yang manakah merupakan suatu jujukan?",
+              "options": [
+                "4, 8, 13, 17, 22",
+                "1, 4, 9, 15, 25",
+                "10, 7, 5, 2, 0",
+                "243, 81, 27, 9, 3"
+              ],
+              "answer": 3,
+              "explanation": "Set 243, 81, 27, 9, 3 mempunyai pola tetap iaitu membahagi nombor sebelumnya dengan 3 (243÷3=81, 81÷3=27, 27÷3=9, 9÷3=3).",
+              "spokenText": "Soalan pertama pada kad enam menguji kecekapan mengenal pasti jujukan sebenar. Semak kesemua empat pilihan jawapan satu persatu dan cari pilihan yang mengekalkan operasi yang sama dari awal hingga akhir."
+            },
+            {
+              "q": "Lengkapkan jujukan nombor -8, x, 6, 13, y, 27 dan hitung nilai x + y.",
+              "options": [
+                "19",
+                "21",
+                "17",
+                "-19"
+              ],
+              "answer": 0,
+              "explanation": "Beza tetap ialah 13 - 6 = +7. Maka x = -8 + 7 = -1 (semak: -1 + 7 = 6) dan y = 13 + 7 = 20 (semak: 20 + 7 = 27). Jadi x + y = -1 + 20 = 19.",
+              "spokenText": "Pada kad tujuh, tentukan beza tetap menggunakan pasangan nombor enam dan tiga belas yang bersebelahan. Gunakan beza itu untuk mencari nilai eks serta nilai wai, lalu tambahkan kedua duanya."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan di zon empat untuk mengesahkan kamu mahir menguji jujukan dan mengisi sebutan yang hilang mengikut operasi tetap tambah, tolak, darab atau bahagi."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 1.2 & Jambatan Ke Ungkapan Algebra",
+          "takeaways": [
+            "Suatu set nombor ialah jujukan hanya jika semua sebutan berturutan mematuhi pola yang tetap.",
+            "Uji kedua-dua kemungkinan iaitu beza tetap (+ / -) atau nisbah tetap (× / ÷).",
+            "Berhati-hati semasa mengira beza melibatkan integer negatif seperti -4 - (-11) = +7."
+          ],
+          "examReminder": "Jangan berhenti menyemak selepas dua sebutan pertama; dalam soalan peperiksaan, pengganggu sering berubah pola pada sebutan keempat.",
+          "nextLessonId": "m2-1-3",
+          "nextLessonLabel": "Sambung Kelas 1.3: Generalisasi Pola Algebra (Tₙ) & Masalah",
+          "spokenText": "Bagus! Kamu telah menguasai konsep jujukan dalam subtopik satu perpuluhan dua. Dalam kelas seterusnya iaitu satu perpuluhan tiga, kita akan menulis pola jujukan dalam bentuk ungkapan algebra untuk meramal sebutan kesepuluh atau keseratus dengan pantas."
+        }
+      }
+    },
+    {
+      "id": "m2-1-3",
+      "code": "1.3",
+      "title": "Generalisasi Pola Algebra (Tₙ) & Penyelesaian Masalah",
+      "shortTitle": "Ungkapan Algebra Tₙ & Masalah",
+      "pages": "Subtopik 1.3",
+      "sp": "SP 1.3.1 – 1.3.3",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Mengira Kerusi Baris Ke-50 Tanpa Menyenaraikan Semua?",
+          "hook": "Jika dewan sekolah menyusun 14 kerusi di baris pertama dan bertambah 4 kerusi setiap baris berikutnya, menyenaraikan hingga baris ke-50 memakan masa. Dengan rumus algebra sebutan ke-n, jawapannya boleh dikira dalam 5 saat!",
+          "objectives": [
+            "Memerihalkan pola suatu jujukan menggunakan nombor, perkataan dan ungkapan algebra.",
+            "Menentukan sebutan tertentu bagi suatu jujukan menggunakan rumus sebutan ke-n.",
+            "Menyelesaikan masalah kehidupan sebenar yang melibatkan jujukan nombor."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Bab Satu iaitu subtopik satu perpuluhan tiga mengenai Pola dan Jujukan. Hari ini kita belajar menterjemah pola kepada ungkapan algebra sebutan ke en dan menggunakannya untuk menyelesaikan masalah harian dengan pantas."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "3 Cara Memerihalkan Pola & Rumus Sebutan ke-n (Tₙ)",
+          "diagramType": "m2-nth-term-pattern",
+          "diagramCaption": "Rajah 1.3: Jadual memetakan kedudukan n = 1, 2, 3 kepada sebutan jujukan 5, 9, 13 untuk menerbitkan ungkapan algebra umum Tₙ = 4n + 1.",
+          "formulaBox": "Jujukan berbeza malar d:   Tₙ = dn + c  (ganti n = 1 untuk cari pemalar c)",
+          "diagramSpoken": "Perhatikan jadual pada kad dua. Sebutan pertama lima ditulis sebagai empat darab satu tambah satu. Sebutan kedua sembilan ialah empat darab dua tambah satu. Maka apabila kedudukan diganti dengan huruf en, kita memperoleh rumus umum sebutan ke en iaitu empat en tambah satu.",
+          "conceptsSpoken": "Kad tiga merumuskan empat langkah utama subtopik ini. Pertama, pola boleh dinyatakan dalam nombor, perkataan dan ungkapan algebra. Kedua, untuk jujukan berbeza tetap, darabkan beza dengan en lalu laraskan pemalar. Ketiga, gantikan en dengan kedudukan yang diminta. Keempat, semak rumus dengan sebutan kedua dan ketiga.",
+          "concepts": [
+            {
+              "term": "3 Bentuk Perihalan Pola",
+              "desc": "Contoh bagi 5, 9, 13, 17: Nombor (+4); Perkataan (Menambah 4 kepada nombor sebelumnya); Algebra (4n + 1, n = 1, 2, 3, ...)."
+            },
+            {
+              "term": "Membina Ungkapan Algebra Tₙ",
+              "desc": "Jika beza tetap ialah d, mulakan dengan dn lalu tambah atau tolak pemalar c supaya sepadan dengan T₁ pada n = 1."
+            },
+            {
+              "term": "Menentukan Sebutan Tertentu",
+              "desc": "Untuk mencari sebutan ke-k (Tₖ), gantikan terus n = k ke dalam rumus Tₙ tanpa perlu menyenaraikan sebutan awal."
+            },
+            {
+              "term": "Semakan Tiga Sebutan",
+              "desc": "Sentiasa uji rumus Tₙ yang dibina pada n = 1, n = 2 dan n = 3 untuk memastikan ketepatan sebelum menjawab."
+            }
+          ],
+          "spokenText": "Kuasai teknik membina rumus di zon dua ini kerana ia menjadi asas penting hingga ke Tingkatan Lima. Ingat untuk sentiasa menyatakan julat nilai en seperti en sama dengan satu, dua, tiga dan seterusnya."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Membina Rumus Tₙ & Masalah Susunan Kerusi Dewan",
+          "examples": [
+            {
+              "title": "Contoh 1: Tiga Perihalan Pola & Mencari T₁₂",
+              "problem": "Diberi jujukan 5, 9, 13, 17, ... Nyatakan polanya dalam (a) nombor, (b) perkataan, (c) ungkapan algebra bagi n = 1, 2, 3, ..., dan cari sebutan ke-12.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Perihal nombor & perkataan",
+                  "math": "Beza: +4  |  (a) +4   (b) Menambah 4 kepada nombor sebelumnya",
+                  "note": "Pastikan tanda + atau - dinyatakan dengan jelas."
+                },
+                {
+                  "label": "Langkah 2 — Terbitkan ungkapan algebra Tₙ",
+                  "math": "T₁ = 5 = 4(1) + 1,  T₂ = 9 = 4(2) + 1  ->  Tₙ = 4n + 1  (n = 1, 2, 3, ...)",
+                  "note": "Pekali n ialah beza tetap 4; semak T₃ = 4(3) + 1 = 13."
+                },
+                {
+                  "label": "Langkah 3 — Hitung sebutan ke-12 (n = 12)",
+                  "math": "T₁₂ = 4(12) + 1 = 48 + 1 = 49",
+                  "note": "Ganti terus n = 12 ke dalam rumus."
+                }
+              ],
+              "answer": "(a) +4; (b) Menambah 4 kepada nombor sebelumnya; (c) 4n + 1 (n = 1, 2, 3, ...); T₁₂ = 49.",
+              "spokenText": "Pada kad empat, jujukan lima, sembilan, tiga belas, tujuh belas mempunyai beza positif empat. Dalam bentuk algebra, darabkan empat dengan kedudukan en lalu tambah satu supaya sebutan pertama menjadi lima. Menggantikan en sama dengan dua belas menghasilkan sebutan kedua belas bernilai empat puluh sembilan."
+            },
+            {
+              "title": "Contoh 2: Masalah Harian Susunan Kerusi Dewan",
+              "problem": "Dewan sekolah menyusun 14 kerusi pada baris pertama, 18 kerusi pada baris kedua, 22 kerusi pada baris ketiga dan seterusnya. Bina rumus bilangan kerusi Tₙ dan hitung bilangan kerusi pada baris ke-15.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bentuk jujukan dan cari beza",
+                  "math": "14, 18, 22, ...  ->  beza tetap = +4 kerusi setiap baris",
+                  "note": "Baris pertama sepadan dengan n = 1."
+                },
+                {
+                  "label": "Langkah 2 — Bina rumus Tₙ dan semak",
+                  "math": "T₁ = 14 = 4(1) + 10  ->  Tₙ = 4n + 10  (n = 1, 2, 3, ...)",
+                  "note": "Semak T₂ = 4(2) + 10 = 18 dan T₃ = 4(3) + 10 = 22."
+                },
+                {
+                  "label": "Langkah 3 — Cari bilangan kerusi baris ke-15",
+                  "math": "T₁₅ = 4(15) + 10 = 60 + 10 = 70 kerusi",
+                  "note": "Jawapan munasabah dan tepat."
+                }
+              ],
+              "answer": "Tₙ = 4n + 10; baris ke-15 mempunyai 70 kerusi.",
+              "spokenText": "Kad lima menyelesaikan masalah susunan kerusi dewan sekolah. Bermula dengan empat belas kerusi dan bertambah empat setiap baris, rumus sebutan ke en ialah empat en tambah sepuluh. Semakan untuk baris kedua dan ketiga memberi lapan belas dan dua puluh dua, manakala baris kelima belas mempunyai tujuh puluh kerusi."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh dalam zon tiga. Sentiasa bina ungkapan algebra menggunakan beza tetap sebagai pekali en, kemudian selaraskan nombor tetapnya berdasarkan sebutan pertama."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 1.3 & Aplikasi",
+          "checks": [
+            {
+              "q": "Diberi sebutan ke-n suatu jujukan ialah Tₙ = 3n² - 2 bagi n = 1, 2, 3, ... Hitung nilai sebutan ke-5 (T₅).",
+              "options": [
+                "28",
+                "71",
+                "73",
+                "77"
+              ],
+              "answer": 2,
+              "explanation": "Gantikan n = 5 ke dalam rumus: T₅ = 3(5)² - 2 = 3(25) - 2 = 75 - 2 = 73.",
+              "spokenText": "Soalan pertama pada kad enam menguji penggantian nilai ke dalam rumus sebutan ke en yang melibatkan kuasa dua. Gantikan en sama dengan lima, kuasa duakan lima dahulu mengikut tertib operasi sebelum mendarab tiga dan menolak dua."
+            },
+            {
+              "q": "Aisyah menabung RM25 pada minggu pertama, RM32 pada minggu kedua, RM39 pada minggu ketiga dan seterusnya mengikut pola yang sama. Berapakah simpanan Aisyah pada minggu ke-10?",
+              "options": [
+                "RM81",
+                "RM88",
+                "RM95",
+                "RM70"
+              ],
+              "answer": 1,
+              "explanation": "Beza tetap ialah +7. Rumus Tₙ = 7n + 18 (kerana 7(1) + 18 = 25). Bagi n = 10: T₁₀ = 7(10) + 18 = 70 + 18 = RM88.",
+              "spokenText": "Soalan kedua pada kad tujuh ialah masalah simpanan mingguan Aisyah. Cari pertambahan tetap setiap minggu, bina rumus sebutan ke en bermula dengan minggu pertama bernilai dua puluh lima ringgit, kemudian hitung simpanannya pada minggu kesepuluh."
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan di zon empat untuk menguji kemahiran membentuk serta menggunakan rumus algebra sebutan ke en sebelum kita menamatkan keseluruhan pelajaran Bab Satu."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 1! Sedia Untuk Latihan Topikal",
+          "takeaways": [
+            "Pola jujukan boleh diperihalkan dalam tiga bentuk: nombor, perkataan dan ungkapan algebra Tₙ.",
+            "Rumus jujukan linear: darabkan beza tetap d dengan n, kemudian laraskan pemalar supaya tepat pada T₁.",
+            "Tahniah! Kamu telah melengkapkan kesemua tiga subtopik Bab 1 Pola dan Jujukan."
+          ],
+          "examReminder": "Jika soalan meminta ungkapan algebra pola jujukan, pastikan kamu menyertakan takrif n = 1, 2, 3, ... (atau n = 0, 1, 2, ... jika bermula dari 0).",
+          "nextLessonId": null,
+          "nextLessonLabel": "Teruskan ke Latihan KSSM Bab 1: Pola dan Jujukan",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua tiga pelajaran dalam Bab Satu Pola dan Jujukan. Teruskan ke halaman latihan interaktif Bab Satu untuk memantapkan kemahiran mencari pola serta rumus algebra sebutan ke en."
+        }
+      }
+    }
+  ]
+}

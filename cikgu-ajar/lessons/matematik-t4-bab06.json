@@ -1,0 +1,461 @@
+{
+  "chapterId": "matematik-t4-bab06",
+  "form": 4,
+  "subject": "Matematik",
+  "bab": 6,
+  "title": "Ketaksamaan Linear dalam Dua Pemboleh Ubah",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 4 (m.s. 154–181)",
+  "practiceUrl": "../kssm/tingkatan-4/matematik/bab-6/",
+  "lessons": [
+    {
+      "id": "6-1a",
+      "code": "6.1A",
+      "title": "Pemodelan Situasi Ketaksamaan Linear",
+      "shortTitle": "Model Situasi & Unit",
+      "pages": "m.s. 154–158",
+      "sp": "SP 6.1.1",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Papan Tanda Terowong & Bajet Belian Diterjemahkan?",
+          "hook": "Had ketinggian terowong jalan raya (h < 4.75 m) hanya menyekat satu kuantiti, tetapi had berat muatan lori (y ≤ x + 4090) atau belian dua jenis buku melibatkan dua pemboleh ubah x dan y secara serentak.",
+          "objectives": [
+            "Membezakan situasi satu pemboleh ubah dengan situasi dua pemboleh ubah x dan y.",
+            "Memilih simbol ketaksamaan yang tepat (<, >, ≤, ≥) berdasarkan frasa maksimum, minimum, melebihi dan kurang daripada.",
+            "Menyeragamkan unit (sen vs RM) serta menghapuskan pecahan atau perpuluhan kepada bentuk integer."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Empat, Bab Enam. Hari ini kita belajar enam perpuluhan satu ei mengikut buku teks muka surat seratus lima puluh empat hingga seratus lima puluh lapan. Kamu akan belajar menukar ayat situasi harian kepada ketaksamaan linear dua pemboleh ubah."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Empat Simbol Teras, Penyeragaman Unit & Bentuk Integer",
+          "diagramType": "ineq-modeling",
+          "diagramCaption": "Rajah 6.1A: Kata kunci menentukan simbol — 'sekurang-kurangnya / minimum' guna ≥ dan 'tidak melebihi / maksimum' guna ≤ (garis padu), manakala 'lebih daripada' guna > dan 'kurang daripada' guna < (garis sempang).",
+          "formulaBox": "ax + by ≤ c   |   ax + by ≥ c   |   ax + by < c   |   ax + by > c",
+          "diagramSpoken": "Perhatikan empat kotak kata kunci pada kad dua. Frasa paling kurang atau minimum menggunakan simbol lebih besar atau sama dengan. Frasa tidak melebihi atau maksimum menggunakan simbol kurang atau sama dengan. Sebaliknya, kata lebih daripada dan kurang daripada tidak mempunyai tanda sama dengan.",
+          "conceptsSpoken": "Kad tiga merumuskan empat prinsip pemodelan. Pertama, dua jenis barang atau dua keadaan berbeza memerlukan pemboleh ubah eks dan wai. Kedua, pilih simbol mengikut had sempadan. Ketiga, samakan unit sen dengan ringgit dahulu. Keempat, darab nombor positif untuk hapuskan pecahan.",
+          "concepts": [
+            { "term": "1 vs 2 Pemboleh Ubah", "desc": "Satu ukuran tunggal (cth. had tinggi h < 4.75 m) guna 1 pemboleh ubah; dua barang atau dua keadaan (berat dengan vs tanpa muatan) guna x dan y." },
+            { "term": "Empat Simbol Ketaksamaan", "desc": "≤ (tidak melebihi / maksimum / selebih-lebihnya), ≥ (sekurang-kurangnya / minimum / tidak kurang), < (kurang daripada), > (lebih daripada)." },
+            { "term": "Penyeragaman Unit Wajib", "desc": "Jangan campurkan sen dengan RM! Tukar RM50 kepada 5000 sen (atau tukar 30 sen kepada RM0.30) sebelum membina ketaksamaan." },
+            { "term": "Hapus Pecahan & Perpuluhan", "desc": "Darabkan kedua-dua belah ketaksamaan dengan nombor positif yang sama (cth. × 2) supaya semua pekali menjadi integer ringkas." }
+          ]
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 1–2 & Praktis 6.1a: Buku, Poster & Kuih",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 157–158, Contoh 1 & 2): Buku & Poster",
+              "problem": "(a) Taufik membeli x buku rujukan (RM14) dan y buku latihan (RM9) dengan amaun maksimum RM100. (b) Puan Hidayah membeli k poster kecil (RM12.50) dan b poster besar (RM18.50) dengan peruntukan RM150.",
+              "steps": [
+                { "label": "Langkah 1 — Modelkan (a) belanja maksimum", "math": "14x + 9y ≤ 100   (setara dengan 9y ≤ 100 - 14x)", "note": "'Maksimum' bermakna jumlah kos boleh sama dengan atau kurang daripada RM100 (≤)." },
+                { "label": "Langkah 2 — Tukar perpuluhan (b) kepada pecahan", "math": "12.50k + 18.50b ≤ 150 -> (25/2)k + (37/2)b ≤ 150", "note": "Perhatikan kedua-dua harga berakhir dengan .50 (per dua)." },
+                { "label": "Langkah 3 — Darab +2 untuk bentuk integer", "math": "25k + 37b ≤ 300", "note": "Tanda ≤ kekal tidak berubah kerana didarab dengan nombor positif." }
+              ],
+              "answer": "(a) 14x + 9y ≤ 100;   (b) 25k + 37b ≤ 300.",
+              "spokenText": "Pada kad empat, kita bina ketaksamaan bajet Taufik iaitu empat belas eks tambah sembilan wai tidak melebihi seratus. Untuk poster Puan Hidayah, harga perpuluhan dua belas ringgit lima puluh sen dan lapan belas ringgit lima puluh sen didarabkan dengan dua menjadi dua puluh lima kei tambah tiga puluh tujuh bi tidak melebihi tiga ratus."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 158, Praktis 6.1a Q1c & Q1d): Kuih & Nasi Lemak",
+              "problem": "(a) Karipap 30 sen (x) dan kuih kasturi 40 sen (y) dengan sumbangan RM50. (b) Nasi lemak telur RM1.50 (x) dan nasi lemak ayam RM3.50 (y) perlu melebihi RM120.",
+              "steps": [
+                { "label": "Langkah 1 — Seragamkan unit sen kepada RM50 = 5000 sen", "math": "30x + 40y ≤ 5000 -> bahagi +10 -> 3x + 4y ≤ 500", "note": "Sentiasa bahagi dengan faktor sepunya terbesar untuk bentuk termudah." },
+                { "label": "Langkah 2 — Gunakan tanda ketat '>' untuk 'melebihi'", "math": "1.50x + 3.50y > 120 -> darab +2 -> 3x + 7y > 240", "note": "Kerana perkataan 'melebihi', tanda '>' tidak termasuk sama dengan." }
+              ],
+              "answer": "(a) 3x + 4y ≤ 500;   (b) 3x + 7y > 240.",
+              "spokenText": "Lihat kad lima dan awas perangkap unit! Tukarkan lima puluh ringgit kepada lima ribu sen dahulu supaya sepadan dengan harga tiga puluh sen dan empat puluh sen, lalu bahagikan dengan sepuluh. Bagi jualan nasi lemak pula, kata melebihi memakai simbol lebih besar tanpa tanda sama dengan."
+            }
+          ]
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 6.1A Sebelum Teruskan",
+          "checks": [
+            {
+              "q": "Puan Linda Lim membeli x kg ikan tenggiri (RM25/kg) dan y kg udang (RM45/kg) dengan perbelanjaan tidak melebihi RM250 (Praktis 6.1a Q1a m.s. 158). Ketaksamaan ringkas manakah yang betul?",
+              "options": [
+                "5x + 9y < 50",
+                "5x + 9y ≤ 50",
+                "5x + 9y ≥ 50",
+                "9x + 5y ≤ 50"
+              ],
+              "answer": 1,
+              "explanation": "Daripada 25x + 45y ≤ 250 ('tidak melebihi' bermaksud ≤), bahagikan semua sebutan dengan +5 untuk memperoleh 5x + 9y ≤ 50.",
+              "spokenText": "Soalan pertama pada kad enam menguji perbelanjaan membeli ikan tenggiri dan udang. Kenal pasti simbol yang betul bagi frasa tidak melebihi dua ratus lima puluh ringgit, kemudian bahagikan kesemua sebutan dengan lima untuk bentuk termudah."
+            },
+            {
+              "q": "Seekor anak ayam berharga RM2.00 (a) dan seekor anak itik berharga RM1.50 (i) dengan modal maksimum Pak Halim sebanyak RM500 (Praktis 6.1a Q1b). Bentuk integer manakah yang tepat?",
+              "options": [
+                "4a + 3i ≤ 1000",
+                "4a + 3i < 1000",
+                "2a + 3i ≤ 500",
+                "4a + 3i ≥ 1000"
+              ],
+              "answer": 0,
+              "explanation": "Modal maksimum RM500 memberikan 2a + 1.5i ≤ 500. Darab kedua-dua belah dengan +2 menghasilkan 4a + 3i ≤ 1000.",
+              "spokenText": "Untuk soalan ketujuh, tulis dahulu harga dua ringgit untuk anak ayam ei dan satu ringgit lima puluh sen untuk anak itik ai tidak melebihi modal lima ratus ringgit. Kemudian darabkan semua sebutan dengan dua supaya perpuluhan hilang."
+            }
+          ]
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 6.1A & Langkah Seterusnya",
+          "takeaways": [
+            "Gunakan ≤ atau ≥ apabila had sempadan dibenarkan ('maksimum', 'minimum', 'selebih-lebihnya', 'sekurang-kurangnya').",
+            "Gunakan < atau > untuk syarat ketat ('kurang daripada', 'lebih daripada', 'melebihi').",
+            "Seragamkan unit sen kepada RM (atau sebaliknya) dan darab/bahagi pemalar positif untuk bentuk integer."
+          ],
+          "examReminder": "Jangan sekali-kali mencampurkan harga dalam sen dengan bajet dalam RM tanpa menukar unit terlebih dahulu!",
+          "nextLessonId": "6-1b",
+          "nextLessonLabel": "Sambung Kelas 6.1B: Tentusah Titik & Garis Padu vs Sempang",
+          "spokenText": "Syabas! Kamu telah kuasai asas pemodelan situasi dan penukaran unit dalam enam perpuluhan satu ei. Sentiasa periksa kata kunci maksimum atau melebihi serta seragamkan unit sebelum mempermudahkan. Sekarang teruskan ke Kelas enam perpuluhan satu bi untuk ujian titik dan lorekan rantau."
+        }
+      }
+    },
+    {
+      "id": "6-1b",
+      "code": "6.1B",
+      "title": "Tentusah Titik, Garis Padu vs Sempang & Lorekan",
+      "shortTitle": "Ujian Titik & Lorek Rantau",
+      "pages": "m.s. 159–165",
+      "sp": "SP 6.1.2 – 6.1.3",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Di Mana Kedudukan Titik (x, y) dan Bahagian Mana Perlu Dilorek?",
+          "hook": "Setiap garis lurus y = mx + c membahagikan satah Cartes kepada tiga bahagian: tepat pada garis, di rantau atas, dan di rantau bawah. Sempadan pula dilukis padu atau sempang bergantung pada simbolnya.",
+          "objectives": [
+            "Menentusahkan sama ada titik (x, y) berada pada garis, di rantau atas atau di rantau bawah y = mx + c.",
+            "Membezakan garis padu (≤, ≥) dengan garis sempang (<, >) ketika melukis sempadan rantau.",
+            "Menyusun y sebagai perkara rumus berpekali positif dengan membalikkan tanda apabila membahagi negatif."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas enam perpuluhan satu bi mengikut buku teks muka surat seratus lima puluh sembilan hingga seratus enam puluh lima. Hari ini kita belajar menguji kedudukan titik pada satah Cartes, memilih garis padu atau garis sempang, serta mengelakkan perangkap pekali negatif pada pemboleh ubah wai."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Ujian Titik, Garis Padu vs Sempang & Hukum Pekali Negatif",
+          "diagramType": "ineq-solid-dashed",
+          "diagramCaption": "Rajah 6.1B: Kiri — y ≥ mx + c menggunakan garis padu dengan lorekan di rantau atas. Kanan — y < mx + c menggunakan garis sempang (titik pada garis tidak termasuk) dengan lorekan di rantau bawah.",
+          "formulaBox": "Rantau Atas: y > mx + c   |   Pada Garis: y = mx + c   |   Rantau Bawah: y < mx + c   |   Bahagi (-) ⇒ Terbalikkan Tanda!",
+          "diagramSpoken": "Teliti dua panel pada kad dua. Panel kiri menunjukkan garis padu biru dengan lorekan di bahagian atas bagi tanda lebih besar atau sama dengan. Panel kanan menunjukkan garis sempang merah terputus dengan lorekan di bahagian bawah bagi tanda kurang daripada.",
+          "conceptsSpoken": "Kad tiga merangkumkan empat peraturan penting. Pertama, bandingkan nilai wai dengan hasil em eks tambah si untuk menguji titik. Kedua, garis mengufuk wai sama dengan hec dan garis mencancang eks sama dengan kei. Ketiga, garis padu untuk tanda termasuk sama. Keempat, songsangkan tanda apabila membahagi nombor negatif.",
+          "concepts": [
+            { "term": "Tentusah Titik (Atas/Pada/Bawah)", "desc": "Ganti x ke dalam mx + c lalu banding dengan y: jika y = mx + c (pada garis), y > mx + c (rantau atas), y < mx + c (rantau bawah)." },
+            { "term": "Garis Khas y = h & x = k", "desc": "Bagi garis mengufuk y = h: atas (y > h), bawah (y < h). Bagi garis mencancang x = k: kanan (x > k), kiri (x < k)." },
+            { "term": "Garis Padu vs Garis Sempang", "desc": "Tanda ≤ dan ≥ guna garis PADU (titik pada garis termasuk). Tanda < dan > guna garis SEMPANG (titik pada garis tidak termasuk)." },
+            { "term": "Hukum Pekali Negatif (-y)", "desc": "Jadikan +y di sebelah kiri sebelum melorek! Apabila mendarab atau membahagi dengan nombor negatif, wajib terbalikkan tanda ketaksamaan." }
+          ]
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 4, 5 & 6d: Ujian Titik & Pekali Negatif",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 161, Contoh 4): Menguji Titik Tanpa Melukis Graf",
+              "problem": "Diberi garis lurus y = -3x + 6. Tanpa melukis graf, tentukan kedudukan titik (a) (2, 5) dan (b) (-1, 9).",
+              "steps": [
+                { "label": "Langkah 1 — Uji titik (2, 5)", "math": "Kira -3(2) + 6 = 0. Banding y = 5 dengan 0 -> 5 > 0", "note": "Maka titik (2, 5) berada di rantau atas dan memenuhi y > -3x + 6." },
+                { "label": "Langkah 2 — Uji titik (-1, 9)", "math": "Kira -3(-1) + 6 = 3 + 6 = 9. Banding y = 9 dengan 9 -> 9 = 9", "note": "Maka titik (-1, 9) terletak tepat pada garis lurus y = -3x + 6." }
+              ],
+              "answer": "(2, 5) memenuhi y > -3x + 6; (-1, 9) pada garis y = -3x + 6.",
+              "spokenText": "Pada kad empat, kita tentusahkan kedudukan titik tanpa melukis graf. Gantikan eks sama dengan dua ke dalam negatif tiga eks tambah enam untuk mendapat sifar. Oleh sebab wai ialah lima iaitu lebih besar daripada sifar, titik itu berada di rantau atas. Titik kedua pula memberi nilai sama sembilan, jadi terletak pada garis."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 164, Contoh 6d): Perangkap x - y > 4",
+              "problem": "Lukis graf dan nyatakan jenis garis serta kawasan lorekan bagi ketaksamaan x - y > 4.",
+              "steps": [
+                { "label": "Langkah 1 — Pindahkan x ke kanan", "math": "-y > -x + 4", "note": "Perhatikan pekali y masih bernilai negatif (-1)!" },
+                { "label": "Langkah 2 — Bahagi dengan -1 & terbalikkan tanda", "math": "y < x - 4", "note": "Tanda '>' wajib diterbalikkan menjadi '<' apabila membahagi dengan -1." },
+                { "label": "Langkah 3 — Tentukan garis & rantau", "math": "Garis SEMPANG y = x - 4, lorek RANTAU BAWAH.", "note": "Jika tidak terbalikkan tanda, murid tersilap lorek rantau atas!" }
+              ],
+              "answer": "y < x - 4 (garis sempang, rantau bawah).",
+              "spokenText": "Awas perangkap popular pada kad lima! Untuk ketaksamaan eks tolak wai lebih besar daripada empat, pindahkan eks ke sebelah kanan dahulu. Kemudian bahagikan kesemua sebutan dengan negatif satu sambil membalikkan tanda menjadi wai kurang daripada eks tolak empat, iaitu garis sempang dan lorek rantau bawah."
+            }
+          ]
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 6.1B Dalam Kelas",
+          "checks": [
+            {
+              "q": "Diberi garis lurus y = 4x - 5 (Praktis 6.1b Q3a m.s. 162). Antara pernyataan berikut, yang manakah benar tentang titik (2, 4)?",
+              "options": [
+                "Terletak pada garis y = 4x - 5",
+                "Berada di rantau atas dan memenuhi y > 4x - 5",
+                "Berada di rantau bawah dan memenuhi y < 4x - 5",
+                "Berada di sebelah kiri paksi-y"
+              ],
+              "answer": 1,
+              "explanation": "Gantikan x = 2: 4(2) - 5 = 3. Oleh kerana koordinat y = 4 > 3, titik (2, 4) berada di rantau atas dan memenuhi y > 4x - 5.",
+              "spokenText": "Uji kebolehan menyemak titik pada kad enam. Gantikan nilai eks sama dengan dua ke dalam ungkapan empat eks tolak lima, kemudian bandingkan hasilnya dengan nilai wai iaitu empat. Tentukan sama ada titik itu berada pada garis, di atas atau di bawah."
+            },
+            {
+              "q": "Bagi ketaksamaan linear 2x - 3y > 6, manakah huraian garis sempadan dan rantau lorekan yang TEPAT?",
+              "options": [
+                "Garis padu, lorek rantau atas",
+                "Garis sempang, lorek rantau atas",
+                "Garis padu, lorek rantau bawah",
+                "Garis sempang, lorek rantau bawah"
+              ],
+              "answer": 3,
+              "explanation": "Susun 2x - 3y > 6 -> -3y > -2x + 6 -> bahagi -3 dan terbalikkan tanda: y < (2/3)x - 2. Tanda '<' memberi garis sempang dan lorek rantau bawah.",
+              "spokenText": "Soalan ketujuh menguji hukum pekali negatif. Susun dua eks tolak tiga wai lebih besar daripada enam supaya wai menjadi perkara rumus positif. Ingat untuk terbalikkan simbol ketaksamaan apabila membahagi negatif tiga sebelum memilih jenis garis dan kawasan lorekan."
+            }
+          ]
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 6.1B & Langkah Seterusnya",
+          "takeaways": [
+            "Uji titik dengan menggantikan x ke dalam mx + c dan membandingkannya dengan koordinat y.",
+            "Garis padu digunakan untuk ≤ / ≥; garis sempang digunakan untuk < / >.",
+            "Sentiasa susun +y di sebelah kiri dan terbalikkan tanda apabila membahagi atau mendarab nombor negatif."
+          ],
+          "examReminder": "Jangan terus melorek berpandukan tanda asal jika bentuknya ax - by > c — jadikan +y perkara rumus dahulu!",
+          "nextLessonId": "6-2a",
+          "nextLessonLabel": "Sambung Kelas 6.2A: Sistem Ketaksamaan & Rantau Sepunya",
+          "spokenText": "Hebat! Kamu sudah menguasai ujian titik, perbezaan garis padu dengan sempang serta hukum pekali negatif dalam enam perpuluhan satu bi. Sekarang mari sambung ke Kelas enam perpuluhan dua ei untuk menggabungkan beberapa ketaksamaan menjadi satu sistem dan melorek rantau sepunya."
+        }
+      }
+    },
+    {
+      "id": "6-2a",
+      "code": "6.2A",
+      "title": "Sistem Ketaksamaan Linear & Rantau Sepunya",
+      "shortTitle": "Sistem & Lorek Rantau Sepunya",
+      "pages": "m.s. 166–171",
+      "sp": "SP 6.2.1 – 6.2.3",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Menggabungkan Banyak Kekangan Serentak dalam Satu Rantau?",
+          "hook": "Sebuah agensi pelancongan perlu membawa 150 pelancong dan 2000 kg bagasi menggunakan bas dan van. Apabila banyak syarat digabungkan serentak, kita bina sistem ketaksamaan dan lorek kawasan bertindihnya.",
+          "objectives": [
+            "Membina sistem ketaksamaan linear daripada pelbagai syarat harian mengikut jadual frasa KSSM.",
+            "Menentusahkan rantau sepunya bagi suatu sistem menggunakan jadual titik uji Benar/Palsu.",
+            "Melukis dan melorek rantau sepunya yang memuaskan kesemua ketaksamaan secara serentak."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke subtopik baharu, enam perpuluhan dua ei mengikut buku teks muka surat seratus enam puluh enam hingga seratus tujuh puluh satu. Dalam pelajaran ini, kita gabungkan beberapa ketaksamaan dalam satu graf untuk mencari rantau sepunya yang memenuhi kesemua syarat serentak."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "11 Frasa Sistem, Titik Uji & 3 Langkah Lorek Rantau Sepunya",
+          "diagramType": "ineq-system-region",
+          "diagramCaption": "Rajah 6.2A: Rantau sepunya R ialah kawasan hijau yang bertindih memenuhi kesemua garis sempadan serentak (garisan biru padu, garisan jingga sempang, paksi-x dan paksi-y).",
+          "formulaBox": "y sekurang-kurangnya k kali x ⇒ y ≥ kx   |   y selebih-lebihnya k kali x ⇒ y ≤ kx   |   Rantau Sepunya = Pertindihan Semua Syarat",
+          "diagramSpoken": "Perhatikan graf pada kad dua. Kawasan hijau berlabel rantau ar ialah kawasan bertindih yang memenuhi kesemua garis sempadan serentak. Ikut tiga langkah mudah: lukis setiap garis padu atau sempang, tandakan anak panah arah bagi setiap syarat, lalu lorek kawasan pertindihan sepenuhnya.",
+          "conceptsSpoken": "Kad tiga meringkaskan empat strategi sistem ketaksamaan. Pertama, kuasai frasa seperti tidak kurang dan paling banyak kei kali. Kedua, jadikan wai perkara rumus seperti eks lebih besar atau sama dua wai menjadi wai kurang atau sama setengah eks. Ketiga, titik uji mesti benar untuk semua syarat.",
+          "concepts": [
+            { "term": "Frasa Perbandingan & Nisbah", "desc": "'y tidak kurang daripada x' (y ≥ x); 'y sekurang-kurangnya k kali x' (y ≥ kx); 'y selebih-lebihnya k kali x' (y ≤ kx); 'beza y dan x kurang k' (y - x < k)." },
+            { "term": "Susun Perkara Rumus y", "desc": "Jika syarat memberi x ≥ 2y, tukarkan kepada y ≤ x/2 supaya kamu tahu rantau berada di BAWAH garis y = x/2, bukan di atas!" },
+            { "term": "Jadual Titik Uji (Benar/Palsu)", "desc": "Pilih satu titik dalam setiap rantau A, B, C, D dan gantikan ke dalam semua ketaksamaan. Hanya rantau sepunya memberi BENAR bagi kesemuanya." },
+            { "term": "3 Langkah Melorek", "desc": "(1) Lukis semua garis (padu/sempang); (2) Tandakan arah anak panah atau huruf pada setiap rantau; (3) Lorek kawasan bertindih sahaja dengan kemas." }
+          ]
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 7, 8 & 9: Kem Kepimpinan & Titik Uji",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 167, Contoh 7 & 8): Membina Sistem Ketaksamaan",
+              "problem": "(a) Kem Kepimpinan (x = murid T5, y = murid T4): jumlah selebih-lebihnya 40, T5 tidak kurang daripada T4, dan sekurang-kurangnya 15 orang T4. (b) Tempahan dakwat P (RM14, x) dan Q (RM18, y): jumlah ≤ 25, y sekurang-kurangnya 2 kali x, maksimum y ialah 8, jumlah kos ≤ RM400.",
+              "steps": [
+                { "label": "Langkah 1 — Tulis sistem (a) Kem Kepimpinan", "math": "x + y ≤ 40   |   x ≥ y   |   y ≥ 15", "note": "Perhatikan x ≥ y bermaksud y ≤ x apabila melorek." },
+                { "label": "Langkah 2 — Tulis sistem (b) Tempahan Dakwat", "math": "x + y ≤ 25   |   y ≥ 2x   |   y ≤ 8   |   14x + 18y ≤ 400", "note": "Ketaksamaan kos juga boleh diringkaskan menjadi 7x + 9y ≤ 200." }
+              ],
+              "answer": "(a) x+y ≤ 40, x ≥ y, y ≥ 15;   (b) x+y ≤ 25, y ≥ 2x, y ≤ 8, 14x+18y ≤ 400.",
+              "spokenText": "Pada kad empat, kita terjemahkan syarat kem kepimpinan dan tempahan dakwat. Pastikan kata tidak kurang daripada menggunakan tanda lebih besar atau sama dengan, manakala kata maksimum dan tidak melebihi memakai tanda kurang atau sama dengan. Awas susunan pemboleh ubah wai paling kurang dua kali eks menjadi wai lebih besar atau sama dua eks."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 169 & 171, Contoh 9 & 11): Menentusah & Melorek",
+              "problem": "(a) Uji titik (4, 2) di A, (4, 7) di C dan (8, 6) di D bagi sistem y ≤ (3/4)x + 2 dan x + y ≥ 7. (b) Nyatakan jenis garis untuk sistem 2y ≥ x, x + y < 4 dan x ≥ 0.",
+              "steps": [
+                { "label": "Langkah 1 — Uji titik pada sistem (a)", "math": "(4, 2): 2 ≤ 5 (Benar), 6 ≥ 7 (Palsu). (4, 7): 7 ≤ 5 (Palsu). (8, 6): 6 ≤ 8 (Benar), 14 ≥ 7 (Benar).", "note": "Hanya Rantau D memenuhi kedua-dua syarat serentak!" },
+                { "label": "Langkah 2 — Semak garis sistem (b)", "math": "y ≥ x/2 (padu, atas); y < -x + 4 (sempang, bawah); x ≥ 0 (padu, kanan paksi-y).", "note": "Lorek rantau bertindih antara ketiga-tiga garis tanpa melepasi garis sempang x + y = 4." }
+              ],
+              "answer": "(a) Rantau D;   (b) Kawasan bertindih di kanan paksi-y, atas y = x/2 dan bawah garis sempang x + y = 4.",
+              "spokenText": "Kad lima menunjukkan cara menyemak rantau menggunakan titik uji. Hanya titik lapan, enam dalam rantau di memberikan nilai benar untuk semua ketaksamaan serentak. Untuk sistem kedua pula, garis eks tambah wai kurang daripada empat wajib dilukis sebagai garis sempang dan rantau berlorek berada di bawahnya."
+            }
+          ]
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 6.2A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Sebuah kilang mengeluarkan kasut kanak-kanak (x) dan kasut dewasa (y) (Praktis 6.2a Q2 m.s. 167): pengeluaran maksimum 500 pasang, kasut kanak-kanak selebih-lebihnya tiga kali kasut dewasa, dan pengeluaran minimum kasut dewasa 200 pasang. Sistem manakah yang betul?",
+              "options": [
+                "x + y ≤ 500, x ≤ 3y, y ≥ 200",
+                "x + y < 500, x ≥ 3y, y ≥ 200",
+                "x + y ≤ 500, y ≤ 3x, y ≤ 200",
+                "x + y ≥ 500, x ≤ 3y, y ≥ 200"
+              ],
+              "answer": 0,
+              "explanation": "Jumlah maksimum 500 memberi x + y ≤ 500; 'x selebih-lebihnya 3 kali y' memberi x ≤ 3y; 'minimum y ialah 200' memberi y ≥ 200.",
+              "spokenText": "Soalan pada kad enam menguji terjemahan tiga syarat pengeluaran kasut kilang. Berwaspada dengan susunan ayat kasut murid paling banyak tiga kali kasut dewasa, dan pastikan tanda kurang atau lebih besar sepadan dengan kata maksimum dan minimum."
+            },
+            {
+              "q": "Titik koordinat manakah yang MEMUASKAN kesemua tiga ketaksamaan dalam sistem 2y ≥ x, x + y < 4 dan x ≥ 0 (Contoh 11 m.s. 171) secara serentak?",
+              "options": [
+                "(0, 4)",
+                "(2, 2)",
+                "(1, 2)",
+                "(3, 1)"
+              ],
+              "answer": 2,
+              "explanation": "Uji (1, 2): 2(2) = 4 ≥ 1 (Benar), 1 + 2 = 3 < 4 (Benar), 1 ≥ 0 (Benar)! Titik (0, 4) dan (2, 2) gagal syarat ketat x + y < 4 kerana jumlahnya sama dengan 4.",
+              "spokenText": "Soalan ketujuh menguji kesemua tiga syarat secara serentak. Gantikan koordinat setiap pilihan dan berhati hati dengan syarat ketat eks tambah wai kurang daripada empat, yang menolak sebarang titik di atas garis sempadan."
+            }
+          ]
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 6.2A & Langkah Seterusnya",
+          "takeaways": [
+            "Terjemahkan setiap syarat kekangan menjadi ketaksamaan tersendiri mengikut jadual frasa KSSM.",
+            "Sentiasa susun +y sebagai perkara rumus sebelum menentukan anak panah atas atau bawah.",
+            "Rantau sepunya ialah kawasan pertindihan kesemua syarat dan boleh disahkan dengan satu titik uji."
+          ],
+          "examReminder": "Dalam SPM, jangan lorek melepasi garisan sempadan atau tertinggal garis sempang apabila simbolnya ialah < atau >.",
+          "nextLessonId": "6-2b",
+          "nextLessonLabel": "Sambung Kelas 6.2B: Songsangan Graf & Pengoptimuman",
+          "spokenText": "Mantap! Kamu telah belajar cara membina sistem ketaksamaan dan melorek rantau sepunya dalam enam perpuluhan dua ei. Sentiasa semak dengan satu titik uji untuk memastikan kawasan berlorek betul. Kini klik ke Kelas enam perpuluhan dua bi untuk menulis ketaksamaan daripada graf serta menyelesaikan masalah pengoptimuman."
+        }
+      }
+    },
+    {
+      "id": "6-2b",
+      "code": "6.2B",
+      "title": "Songsangan Graf & Penyelesaian Masalah Pengoptimuman",
+      "shortTitle": "Songsangan Graf & Pengoptimuman",
+      "pages": "m.s. 172–181",
+      "sp": "SP 6.2.4",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Membaca Rantau Berlorek Secara Terbalik & Mencari Nilai Maksimum?",
+          "hook": "Dalam soalan Kertas 2 SPM, kamu kerap diminta membaca tiga ketaksamaan daripada rantau berlorek yang sudah dilukis, ataupun mencari bilangan peserta maksimum dan keuntungan optimum daripada rantau sepunya.",
+          "objectives": [
+            "Menentukan persamaan garis lurus dan menulis tiga ketaksamaan daripada rantau berlorek pada graf.",
+            "Membaca julat, nilai minimum dan nilai maksimum bagi x atau y daripada rantau sepunya pada sukuan pertama.",
+            "Menjustifikasikan sama ada suatu kombinasi (x, y) berada di dalam atau di luar rantau berlorek."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas penutup Bab Enam, iaitu enam perpuluhan dua bi mengikut buku teks muka surat seratus tujuh puluh dua hingga seratus lapan puluh satu. Kali ini kita belajar membaca ketaksamaan daripada rantau berlorek serta menentukan nilai minimum dan maksimum dalam masalah pengoptimuman."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Kemahiran Songsang Graf & Membaca Nilai Optimum pada Rantau",
+          "diagramType": "ineq-optimization",
+          "diagramCaption": "Rajah 6.2B: Rantau berlorek pada sukuan pertama dibatasi beberapa sempadan. Nilai maksimum atau julat x dibaca terus di dalam rantau sepunya bagi sebarang nilai y yang ditetapkan.",
+          "formulaBox": "m = (y₂ - y₁) / (x₂ - x₁)   |   Paksi-x: y = 0   |   Paksi-y: x = 0   |   Nilai Sah ⇔ (x, y) ∈ Rantau R",
+          "diagramSpoken": "Lihat poligon rantau berlorek pada kad dua. Setiap bucu sempadan membantu kita menguji nilai maksimum dan minimum. Apabila satu nilai wai ditetapkan, kita hanya perlu membaca julat eks yang berada di dalam kawasan berlorek itu lalu memilih integer terbesar untuk nilai maksimum.",
+          "conceptsSpoken": "Kad tiga meringkaskan empat tip penting. Pertama, kenal pasti kesemua sempadan termasuk paksi eks dan paksi wai. Kedua, hitung kecerunan dan pintasan wai bagi garis condong. Ketiga, graf situasi harian dilukis di sukuan pertama. Keempat, semak sama ada titik sasaran duduk dalam rantau sepunya.",
+          "concepts": [
+            { "term": "Kenal 3 Sempadan Rantau", "desc": "Lihat sekeliling kawasan berlorek: paksi-x ialah y = 0, paksi-y ialah x = 0, garis mendatar ialah y = h, dan garis condong dicari melalui y = mx + c." },
+            { "term": "Kecerunan & Pintasan-y", "desc": "Untuk garis condong melalui dua titik pada graf, kira m = (y₂ - y₁)/(x₂ - x₁), baca pintasan c, kemudian pilih ≤/≥ (padu) atau </> (sempang)." },
+            { "term": "Graf Sukuan Pertama", "desc": "Masalah objek harian (peserta, buku, kain) hanya berada di sukuan pertama kerana x ≥ 0 dan y ≥ 0." },
+            { "term": "Julat & Justifikasi Titik", "desc": "Diberi satu nilai (cth. y = 5), baca selang nilai x di dalam rantau R untuk minimum dan maksimum. Jika titik terkeluar dari R, syarat tidak dipatuhi." }
+          ]
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 12–15: Songsangan Graf, Koir & Taman Tema",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 172–173, Contoh 12a & 13a): Tulis 3 Ketaksamaan",
+              "problem": "Tentukan 3 ketaksamaan bagi: (a) Rantau di bawah garis sempang x + y = 8 pada sukuan I. (b) Rantau di bawah garis padu y = 5, di atas garis padu melalui (0, 0) dan (5, 5), dan di kanan paksi-y.",
+              "steps": [
+                { "label": "Langkah 1 — Jawab bahagian (a)", "math": "Bawah garis sempang x + y = 8 -> x + y < 8; atas paksi-x -> y ≥ 0; kanan paksi-y -> x ≥ 0", "note": "Perhatikan jenis garis sempang memberi tanda ketat '<'." },
+                { "label": "Langkah 2 — Bina persamaan condong (b)", "math": "m = (5 - 0)/(5 - 0) = 1, c = 0 -> garis y = x", "note": "Rantau berada di atas garis padu y = x (y ≥ x), bawah garis padu y = 5 (y ≤ 5), dan kanan paksi-y (x ≥ 0)." }
+              ],
+              "answer": "(a) x+y < 8, y ≥ 0, x ≥ 0;   (b) y ≤ 5, y ≥ x, x ≥ 0.",
+              "spokenText": "Pada kad empat, kita baca graf secara songsang untuk menulis tiga ketaksamaan. Bagi bahagian ei, garis sempang memberi tanda kurang daripada lapan, manakala paksi eks dan paksi wai memberi eks dan wai tidak negatif. Bagi bahagian bi, garis melalui sifar sifar dan lima lima mempunyai kecerunan satu iaitu wai sama dengan eks."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 174–175, Contoh 14 & 15): Koir & Taman Tema",
+              "problem": "(a) Koir (x = perempuan, y = lelaki): x + y ≤ 20 dan x ≥ 2y. Jika y = 5, cari min & maks x; bolehkah y = 8? (b) Taman Tema (x = kanak-kanak, y = dewasa): x + y ≤ 30 dan y ≥ x. Cari maksimum kanak-kanak.",
+              "steps": [
+                { "label": "Langkah 1 — Baca julat koir apabila y = 5", "math": "x ≥ 2(5) = 10 dan x ≤ 20 - 5 = 15 -> 10 ≤ x ≤ 15", "note": "Jika y = 8, syarat perlu x ≥ 16, tetapi 16 + 8 = 24 > 20 (di luar rantau berlorek, TIDAK dipatuhi)." },
+                { "label": "Langkah 2 — Cari persilangan taman tema (b)", "math": "Pada bucu x + y = 30 dan y = x -> x + x = 30 -> x = 15", "note": "Jika x = 18 kanak-kanak, mereka tidak boleh menaiki serentak kerana melebihi had maksimum 15 orang." }
+              ],
+              "answer": "(a) Min x = 10, Maks x = 15; y = 8 tidak dipatuhi;   (b) Maksimum kanak-kanak = 15.",
+              "spokenText": "Kad lima menunjukkan masalah pengoptimuman koir dan taman tema. Apabila lima peserta lelaki menyertai koir, peserta perempuan mesti antara sepuluh hingga lima belas orang, tetapi lapan lelaki gagal kerana terkeluar dari rantau berlorek. Bagi kereta api taman tema, bilangan maksimum penumpang muda ialah lima belas orang."
+            }
+          ]
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 6.2B & Strategi SPM",
+          "checks": [
+            {
+              "q": "Suatu rantau berlorek pada satah Cartes dibatasi oleh garis padu y = -1/2 x + 2 di sebelah atas, garis padu y = x - 4 di sebelah bawah, dan paksi-y di sebelah kiri (Contoh 13b m.s. 173). Tiga ketaksamaan manakah yang mentakrifkannya?",
+              "options": [
+                "y ≤ -1/2 x + 2,  y ≥ x - 4,  x ≥ 0",
+                "y ≥ -1/2 x + 2,  y ≤ x - 4,  x ≥ 0",
+                "y < -1/2 x + 2,  y > x - 4,  x ≤ 0",
+                "y ≤ -1/2 x + 2,  y ≥ x - 4,  y ≥ 0"
+              ],
+              "answer": 0,
+              "explanation": "Rantau berada di bawah garis padu y = -1/2 x + 2 (≤), di atas garis padu y = x - 4 (≥), dan di kanan paksi-y (x ≥ 0).",
+              "spokenText": "Soalan pada kad enam menguji kemahiran menulis ketaksamaan daripada sempadan graf. Semak kedudukan rantau sama ada di bawah atau di atas setiap garis padu, serta semak sebelah kanan paksi wai yang bermakna eks tidak negatif."
+            },
+            {
+              "q": "Puan Kiran Kaur membeli x meter kain bunga dan y meter kain abstrak memenuhi x + y ≤ 120 dan y ≥ (1/3)x (Praktis 6.2d Q4 m.s. 176). Berapakah panjang maksimum, dalam meter, kain bercorak bunga (x) yang boleh dibeli?",
+              "options": [
+                "30 m",
+                "60 m",
+                "90 m",
+                "120 m"
+              ],
+              "answer": 2,
+              "explanation": "Nilai x maksimum berlaku di persilangan garis x + y = 120 dan y = (1/3)x: gantikan menjadi x + (1/3)x = 120 -> (4/3)x = 120 -> x = 90 meter (dengan y = 30 m).",
+              "spokenText": "Soalan terakhir pada kad tujuh meminta panjang maksimum kain bercorak bunga eks. Nilai paling besar itu terletak pada titik persilangan antara dua garis sempadan itu. Selesaikan persamaan serentak itu untuk mendapatkan nilai eks yang tepat."
+            }
+          ]
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 6! Sedia Untuk Ujian Topikal SPM",
+          "takeaways": [
+            "Untuk menulis ketaksamaan daripada graf, kenal pasti 3 sempadan (m dan c), jenis garis (padu/sempang) dan arah lorekan.",
+            "Nilai maksimum/minimum serta julat pemboleh ubah dibaca terus daripada bucu dan sempadan rantau sepunya.",
+            "Anda telah melengkapkan keseluruhan Bab 6 Tingkatan 4 (6.1A hingga 6.2B) mengikut buku teks!"
+          ],
+          "examReminder": "Sentiasa tulis justifikasi lengkap dalam Kertas 2: 'Ya/Tidak, kerana titik tersebut berada di dalam/luar rantau berlorek.'",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Ujian Topikal Bab 6",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua empat kelas dalam Bab Enam Ketaksamaan Linear dalam Dua Pemboleh Ubah. Kini kamu sudah mahir memodelkan syarat, melorek rantau sepunya dan membaca nilai maksimum. Klik butang di bawah untuk mencuba Ujian Topikal Bab Enam."
+        }
+      }
+    }
+  ]
+}

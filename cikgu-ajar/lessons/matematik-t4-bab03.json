@@ -1,0 +1,588 @@
+{
+  "chapterId": "matematik-t4-bab03",
+  "form": 4,
+  "subject": "Matematik",
+  "bab": 3,
+  "title": "Penaakulan Logik",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 4 (m.s. 54–93)",
+  "practiceUrl": "../kssm/tingkatan-4/matematik/bab-3/",
+  "lessons": [
+    {
+      "id": "3-1a",
+      "code": "3.1A",
+      "title": "Pernyataan, Pengkuantiti, Penafian (~p) & Pernyataan Majmuk",
+      "shortTitle": "Pernyataan, Penafian & Majmuk",
+      "pages": "m.s. 56–64",
+      "sp": "SP 3.1.1 – 3.1.3",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bila Ayat Matematik Dianggap Benar, Palsu atau Bukan Pernyataan?",
+          "hook": "Seperti perbahasan di Parlimen dan reka bentuk litar komputer, logik bermula dengan menilai kebenaran ayat. Namun bukan semua ayat matematik boleh disahkan benar atau palsu tanpa syarat yang lengkap!",
+          "objectives": [
+            "Membezakan pernyataan daripada ayat bukan pernyataan serta menentukan nilai kebenarannya.",
+            "Menggunakan pengkuantiti 'semua' dan 'sebilangan' dengan tepat serta membina penafian (~p).",
+            "Menentukan nilai kebenaran pernyataan majmuk yang digabungkan dengan kata hubung 'dan' atau 'atau'."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Empat, Bab Tiga Penaakulan Logik. Hari ini kita belajar tiga perpuluhan satu ei mengikut buku teks muka surat lima puluh enam hingga enam puluh empat. Mari kita fahami maksud pernyataan, peranan pengkuantiti semua dan sebilangan, penafian serta pernyataan majmuk."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Syarat Pernyataan, Penafian (~p) & Jadual 'dan' / 'atau'",
+          "diagramType": "logic-statement",
+          "diagramCaption": "Rajah 3.1A: Pernyataan mesti boleh dinilai benar atau palsu sahaja. Soalan, arahan dan persamaan terbuka (x + 1 = 5) bukan pernyataan; penafian (~p) membalikkan nilai kebenaran.",
+          "formulaBox": "Penafian ~p: Tambah 'tidak' / 'bukan'   |   p dan q: Kedua-dua Benar   |   p atau q: Sekurang-kurangnya satu Benar",
+          "diagramSpoken": "Perhatikan rajah pada kad dua. Pernyataan ialah ayat yang dapat ditentukan nilai kebenarannya sama ada benar ataupun palsu, seperti lima lebih besar daripada dua. Sebaliknya, ayat tanya, ayat arahan dan persamaan terbuka seperti eks tambah satu sama dengan lima bukanlah pernyataan kerana nilainya belum pasti.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan asas logik. Pertama, ayat perintah, seruan dan persamaan terbuka bukan pernyataan. Kedua, pengkuantiti semua menuntut tiada pengecualian manakala sebilangan bermaksud sekurang kurangnya satu. Ketiga, penafian menyongsangkan kebenaran asal. Keempat, kata hubung dan memerlukan kedua duanya benar.",
+          "concepts": [
+            {
+              "term": "Pernyataan vs Bukan Pernyataan",
+              "desc": "Ayat tanya, perintah, seruan dan persamaan terbuka (3x + 5 = 17) bukan pernyataan; identiti algebra seperti (a+b)(a-b)=a²-b² adalah pernyataan."
+            },
+            {
+              "term": "Pengkuantiti: Semua vs Sebilangan",
+              "desc": "'Semua' mesti benar 100%; 'Sebilangan' palsu jika sifat itu sebenarnya dipenuhi semua ahli (cth. semua kuasa dua sempurna ialah nombor bulat)."
+            },
+            {
+              "term": "Penafian Pernyataan (~p)",
+              "desc": "Guna 'tidak' atau 'bukan' (atau 'Semua' -> 'Bukan semua', '=' -> '≠', '∈' -> '∉'). Nilai kebenaran sentiasa terbalik."
+            },
+            {
+              "term": "Pernyataan Majmuk (dan / atau)",
+              "desc": "'p dan q' hanya Benar jika kedua-duanya Benar. 'p atau q' Benar selagi sekurang-kurangnya satu bahagian Benar."
+            }
+          ],
+          "spokenText": "Teliti rajah ringkasan di zon dua. Untuk menguji sama ada sesuatu ayat ialah pernyataan, pastikan kita boleh menentukan ia benar atau palsu. Ingat juga bahawa menafikan ayat semua mestilah dimulakan dengan frasa bukan semua, manakala pernyataan majmuk atau sudah benar jika salah satu bahagiannya benar."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 1–7: Pengkuantiti, Penafian & Majmuk",
+          "examples": [
+            {
+              "title": "Contoh 1, 3 & 4 (Buku Teks m.s. 57–60): Pernyataan, Pengkuantiti & ~p",
+              "problem": "Nilai dan nafikan: (a) x + 3 = 5  (b) Sebilangan nombor kuasa dua sempurna ialah nombor bulat  (c) Semua gandaan 5 ialah gandaan 10.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Uji (a) x + 3 = 5",
+                  "math": "BUKAN pernyataan (persamaan terbuka bergantung pada nilai x)",
+                  "note": "Berbeza dengan -6 < -8 yang merupakan pernyataan palsu."
+                },
+                {
+                  "label": "Langkah 2 — Uji pengkuantiti (b)",
+                  "math": "PALSU — kerana SEMUA kuasa dua sempurna ialah nombor bulat",
+                  "note": "Awas perangkap menggunakan 'sebilangan' bagi sifat menyeluruh!"
+                },
+                {
+                  "label": "Langkah 3 — Nafikan (c) dengan tepat",
+                  "math": "~p: Bukan semua gandaan 5 ialah gandaan 10 (Benar)",
+                  "note": "Jangan tulis 'Semua gandaan 5 bukan gandaan 10'."
+                }
+              ],
+              "answer": "(a) Bukan pernyataan; (b) Palsu; (c) ~p: Bukan semua gandaan 5 ialah gandaan 10.",
+              "spokenText": "Pada kad empat, perhatikan tiga perangkap lazim buku teks. Persamaan terbuka eks tambah tiga sama dengan lima bukan pernyataan. Pernyataan sebilangan nombor kuasa dua sempurna ialah nombor bulat bernilai palsu kerana semuanya ialah nombor bulat. Penafian bagi semua pula wajib ditulis sebagai bukan semua."
+            },
+            {
+              "title": "Contoh 6 & 7 (Buku Teks m.s. 61–63): Pernyataan Majmuk 'dan' vs 'atau'",
+              "problem": "Tentukan kebenaran: (a) 9 dan 91 ialah nombor perdana  (b) Hasil tambah sudut pedalaman segi tiga atau segi empat ialah 360°.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Pecah (a) kepada p dan q",
+                  "math": "p: 9 perdana (Palsu, 3×3); q: 91 perdana (Palsu, 7×13) -> 'p dan q' PALSU",
+                  "note": "91 boleh dibahagi dengan 7 dan 13!"
+                },
+                {
+                  "label": "Langkah 2 — Pecah (b) kepada p atau q",
+                  "math": "p: Segi tiga 360° (Palsu, 180°); q: Segi empat 360° (Benar) -> 'p atau q' BENAR",
+                  "note": "Bagi kata hubung 'atau', satu bahagian Benar sudah memadai."
+                }
+              ],
+              "answer": "(a) Palsu   (b) Benar",
+              "spokenText": "Kad lima membimbing Contoh Enam dan Tujuh mengenai pernyataan majmuk. Pecahkan ayat kepada dua pernyataan tunggal dahulu. Untuk sembilan dan sembilan puluh satu ialah nombor perdana, kedua duanya palsu lalu jawapannya palsu. Bagi gabungan atau pada sudut pedalaman segi empat pula, satu bahagian benar sudah mencukupi."
+            }
+          ],
+          "spokenText": "Perhatikan contoh kerja di papan putih zon tiga. Apabila berdepan ayat majmuk padat, sentiasa pecahkan ayat menjadi dua pernyataan tunggal pi dan kiu sebelum menilai jadual kebenaran kata hubung dan ataupun atau."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 3.1A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Antara pernyataan berikut, yang manakah bernilai BENAR? (Contoh 3 & Praktis Kendiri 3.1a)",
+              "options": [
+                "Sebilangan garis lurus memintas paksi-y.",
+                "Semua segi empat mempunyai empat sudut tepat.",
+                "Semua poligon mempunyai pepenjuru.",
+                "Sebilangan nombor kuasa dua sempurna ialah nombor bulat."
+              ],
+              "answer": 0,
+              "explanation": "Garis condong atau mengufuk memintas paksi-y manakala garis mencancang x = k (k ≠ 0) tidak, maka 'Sebilangan garis lurus memintas paksi-y' adalah Benar.",
+              "spokenText": "Soalan pertama pada kad enam menguji penggunaan pengkuantiti semua dan sebilangan. Periksa pengecualian seperti segi tiga yang tiada pepenjuru atau garis menegak yang tidak memintas paksi wai sebelum memilih satu satunya pernyataan yang benar."
+            },
+            {
+              "q": "Antara pernyataan majmuk berikut, yang manakah bernilai BENAR? (Praktis Kendiri 3.1c Q2)",
+              "options": [
+                "3 jam = 120 minit dan 4 minit = 240 saat.",
+                "Pekali bagi 9x ialah 9 dan 9⁰ = 0.",
+                "49 ialah gandaan 7 dan nombor kuasa dua sempurna.",
+                "6 atau 8 ialah nombor ganjil."
+              ],
+              "answer": 2,
+              "explanation": "49 boleh dibahagi tepat dengan 7 (Benar) dan 49 = 7² ialah kuasa dua sempurna (Benar), maka gabungan 'dan' bernilai Benar. Dalam pilihan lain, 3 jam = 180 minit (Palsu), 9⁰ = 1 (Palsu), dan 6 serta 8 ialah genap (Palsu).",
+              "spokenText": "Pada kad tujuh, uji nilai kebenaran kedua dua bahagian dalam setiap pernyataan majmuk. Ingat bahawa kata hubung dan hanya bernilai benar apabila bahagian kiri serta kanan kedua duanya benar secara serentak."
+            }
+          ],
+          "spokenText": "Sekarang semak kefahaman asas pernyataan kamu dalam zon empat. Uji setiap pilihan dengan teliti termasuk kes khas seperti kuasa sifar dan jenis garis lurus."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 3.1A & Transformasi Implikasi",
+          "takeaways": [
+            "Pernyataan mesti mempunyai nilai tetap Benar atau Palsu; ayat tanya, perintah dan persamaan terbuka bukan pernyataan.",
+            "Penafian (~p) bagi 'Semua A...' ditulis sebagai 'Bukan semua A...', bukan 'Semua A tidak...'.",
+            "'p dan q' memerlukan kedua-duanya Benar; 'p atau q' cukup sekurang-kurangnya satu Benar."
+          ],
+          "examReminder": "Calon kerap tertipu menganggap nombor seperti 91 (= 7 × 13) atau 1 sebagai nombor perdana dalam soalan logik Kertas 1!",
+          "nextLessonId": "3-1b",
+          "nextLessonLabel": "Sambung Kelas 3.1B: Implikasi, Akas & Kontrapositif",
+          "spokenText": "Mantap! Kamu sudah menguasai perbezaan pernyataan, penafian tidak pi serta pernyataan majmuk dan atau. Jom teruskan ke Kelas tiga perpuluhan satu bi untuk mendalami implikasi, akas, songsangan, kontrapositif serta kuasa satu contoh penyangkal."
+        }
+      }
+    },
+    {
+      "id": "3-1b",
+      "code": "3.1B",
+      "title": "Implikasi, Akas, Songsangan, Kontrapositif & Penyangkal",
+      "shortTitle": "Implikasi & Kontrapositif",
+      "pages": "m.s. 64–71",
+      "sp": "SP 3.1.4 – 3.1.6",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Apakah Rahsia Hubungan 'Jika p, maka q' dan Kontrapositifnya?",
+          "hook": "Apabila guru berkata 'Jika kamu menyiapkan semua soalan, maka kamu boleh bermain di padang', struktur sebab dan akibat itu ialah implikasi. Dalam logik, daripada satu implikasi kita boleh membina tiga varian baharu serta menguji kebenarannya.",
+          "objectives": [
+            "Mengenal pasti antejadian dan akibat dalam implikasi 'jika p, maka q' serta membelah 'p jika dan hanya jika q'.",
+            "Membina akas, songsangan dan kontrapositif bagi suatu implikasi termasuk yang melibatkan ketaksamaan.",
+            "Membandingkan kesetaraan nilai kebenaran serta memberikan satu contoh penyangkal bagi pernyataan palsu."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke Kelas tiga perpuluhan satu bi mengikut buku teks muka surat enam puluh empat hingga tujuh puluh satu. Dalam kelas ini, kita akan belajar membina implikasi, menerbitkan akas, songsangan dan kontrapositif, serta menggunakan satu contoh penyangkal untuk menafikan pernyataan palsu."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Empat Bentuk Implikasi & Hukum Kesetaraan Kebenaran",
+          "diagramType": "logic-implication",
+          "diagramCaption": "Rajah 3.1B: Implikasi (Jika p, maka q) sentiasa setara dengan Kontrapositif (Jika ~q, maka ~p), manakala Akas (Jika q, maka p) sentiasa setara dengan Songsangan (Jika ~p, maka ~q).",
+          "formulaBox": "Implikasi ≡ Kontrapositif (p -> q ≡ ~q -> ~p)   |   Akas ≡ Songsangan (q -> p ≡ ~p -> ~q)   |   Hanya B -> P = PALSU",
+          "diagramSpoken": "Perhatikan empat petak transformasi pada kad dua. Implikasi asal ialah jika pi, maka kiu. Apabila kita tukar tempat, terhasillah akas iaitu jika kiu, maka pi. Apabila kedua duanya dinafikan, itulah songsangan. Apabila ditukar tempat dan dinafikan serentak, itulah kontrapositif.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan emas implikasi. Pertama, antejadian duduk selepas jika manakala akibat duduk selepas maka. Kedua, penafian bagi tanda lebih besar ialah lebih kecil atau sama dengan. Ketiga, implikasi hanya palsu apabila antejadian benar tetapi akibat palsu. Keempat, contoh penyangkal mesti memenuhi syarat depan dahulu.",
+          "concepts": [
+            {
+              "term": "Antejadian, Akibat & Bikondisional",
+              "desc": "Dalam 'Jika p, maka q', p ialah antejadian dan q ialah akibat. 'p jika dan hanya jika q' terbelah kepada p -> q dan q -> p."
+            },
+            {
+              "term": "Penafian Simbol Ketaksamaan",
+              "desc": "Penafian '>' ialah '≤', manakala penafian '<' ialah '≥' (tanda sama dengan '=' wajib dimasukkan!)."
+            },
+            {
+              "term": "Hukum Kebenaran Implikasi",
+              "desc": "'Jika p, maka q' HANYA Palsu apabila p Benar dan q Palsu serentak; jika antejadian p Palsu, implikasi automatik Benar."
+            },
+            {
+              "term": "Contoh Penyangkal",
+              "desc": "Satu kes khusus yang memenuhi antejadian (syarat depan) tetapi melanggar akibat (syarat belakang) sudah cukup membuktikan pernyataan palsu."
+            }
+          ],
+          "spokenText": "Teliti peta transformasi implikasi di zon dua. Rahsia besar Rangsangan Minda Tiga ialah nilai kebenaran implikasi sentiasa sama dengan kontrapositifnya, manakala akas sentiasa sama dengan songsangannya. Ingat juga bahawa apabila antejadian bernilai palsu, keseluruhan implikasi terus menjadi benar."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 11–15: Implikasi, Kebenaran & Penyangkal",
+          "examples": [
+            {
+              "title": "Contoh 11 & 12 (Buku Teks m.s. 65, 67): Dua Implikasi & Ketaksamaan",
+              "problem": "(a) Tulis dua implikasi daripada '√r = 15 jika dan hanya jika r = 225'. (b) Bina akas, songsangan dan kontrapositif bagi 'Jika p² - q² > 0, maka (p + q)(p - q) > 0'.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Pecah (a) kepada dua arah",
+                  "math": "Implikasi 1: Jika √r = 15, maka r = 225.  |  Implikasi 2: Jika r = 225, maka √r = 15.",
+                  "note": "Pastikan perkataan 'Jika' dan 'maka' ditulis lengkap."
+                },
+                {
+                  "label": "Langkah 2 — Bina 3 bentuk bagi (b)",
+                  "math": "Akas: Jika (p+q)(p-q) > 0, maka p²-q² > 0. | Songsangan: Jika p²-q² ≤ 0, maka (p+q)(p-q) ≤ 0.",
+                  "note": "Kontrapositif: Jika (p+q)(p-q) ≤ 0, maka p²-q² ≤ 0."
+                }
+              ],
+              "answer": "Tanda '>' bertukar menjadi '≤' semasa menafikan songsangan dan kontrapositif.",
+              "spokenText": "Kad empat menunjukkan Contoh Sebelas dan Dua Belas. Untuk ayat jika dan hanya jika, pecahkan kepada dua implikasi berasingan iaitu arah ke hadapan dan arah songsang. Semasa membina songsangan serta kontrapositif ketaksamaan, tukar tanda lebih besar kepada lebih kecil atau sama dengan."
+            },
+            {
+              "title": "Contoh 13 & 15(e) (Buku Teks m.s. 69, 71): Nilai Kebenaran & Penyangkal",
+              "problem": "Uji 'Jika k² > 0, maka k > 0': bina kontrapositifnya, tentukan nilai kebenaran dan beri contoh penyangkal jika palsu.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tulis kontrapositif (~q -> ~p)",
+                  "math": "Jika k ≤ 0, maka k² ≤ 0.",
+                  "note": "Tukar tempat dan nafikan kedua-dua ketaksamaan."
+                },
+                {
+                  "label": "Langkah 2 — Uji dengan contoh penyangkal",
+                  "math": "Ambil k = -2 (memenuhi k ≤ 0), tetapi (-2)² = 4 > 0 (melanggar k² ≤ 0) -> PALSU.",
+                  "note": "Nilai kebenaran implikasi asal juga Palsu kerana k = -2 memberi (-2)² > 0 tetapi -2 tidak > 0."
+                }
+              ],
+              "answer": "Kontrapositif: Jika k ≤ 0, maka k² ≤ 0 (Palsu; penyangkal k = -2).",
+              "spokenText": "Dalam kad lima, kita selesaikan Contoh Lima Belas ii. Kontrapositif bagi jika kei kuasa dua lebih besar daripada sifar, maka kei lebih besar daripada sifar ialah jika kei kurang atau sama dengan sifar, maka kei kuasa dua kurang atau sama dengan sifar. Ia palsu dengan penyangkal kei sama dengan negatif dua."
+            }
+          ],
+          "spokenText": "Perhatikan contoh kerja di zon tiga. Untuk mengelakkan kesilapan ketika menulis kontrapositif, bina dahulu bentuk akasnya di fikiran, kemudian barulah nafikan kedua dua bahagian sambil menukar tanda ketaksamaan dengan cermat."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 3.1B Dalam Kelas",
+          "checks": [
+            {
+              "q": "Apakah bentuk KONTRAPOSITIF bagi implikasi 'Jika w < 7, maka w < 5'? (Praktis Kendiri 3.1f Q2e)",
+              "options": [
+                "Jika w < 5, maka w < 7",
+                "Jika w ≥ 7, maka w ≥ 5",
+                "Jika w ≥ 5, maka w ≥ 7",
+                "Jika w > 5, maka w > 7"
+              ],
+              "answer": 2,
+              "explanation": "Kontrapositif ialah 'Jika ~q, maka ~p'. Penafian bagi q (w < 5) ialah w ≥ 5, dan penafian bagi p (w < 7) ialah w ≥ 7.",
+              "spokenText": "Soalan pertama pada kad enam menguji cara membina kontrapositif ketaksamaan. Tukar kedudukan kedua dua syarat dahulu, kemudian nafikan tanda lebih kecil dengan menyertakan tanda sama dengan supaya menjadi lebih besar atau sama dengan."
+            },
+            {
+              "q": "Tentukan nilai kebenaran bagi (Implikasi, Akas, Songsangan, Kontrapositif) untuk 'Jika 2 × 3 = 6, maka 8 - 2 × 3 = 18'. (Contoh 13)",
+              "options": [
+                "Palsu, Benar, Benar, Palsu",
+                "Palsu, Palsu, Benar, Benar",
+                "Benar, Palsu, Palsu, Benar",
+                "Palsu, Palsu, Palsu, Palsu"
+              ],
+              "answer": 0,
+              "explanation": "Antejadian p (2×3 = 6) Benar tetapi akibat q (8 - 6 = 18) Palsu. Maka Implikasi (B -> P) = Palsu, Kontrapositif = Palsu, manakala Akas (P -> B) dan Songsangan (P -> B) kedua-duanya Benar.",
+              "spokenText": "Pada kad tujuh, ingat hukum emas jadual kebenaran Contoh Tiga Belas. Oleh sebab antejadian dua darab tiga sama dengan enam benar tetapi akibatnya lapan tolak enam sama dengan lapan belas palsu, tentukan status keempat empat bentuknya mengikut hukum kesetaraan."
+            }
+          ],
+          "spokenText": "Uji kecekapan kamu membina kontrapositif dan menilai kebenaran implikasi pada zon empat. Jangan terlepas tanda sama dengan ketika menafikan ketaksamaan."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 3.1B & Penghujahan Deduktif",
+          "takeaways": [
+            "Implikasi (p -> q) ≡ Kontrapositif (~q -> ~p); Akas (q -> p) ≡ Songsangan (~p -> ~q).",
+            "Jika antejadian palsu, implikasi automatik bernilai Benar; hanya kombinasi (p Benar, q Palsu) bernilai Palsu.",
+            "Contoh penyangkal mesti memenuhi bahagian 'jika' sambil menyangkal bahagian 'maka'."
+          ],
+          "examReminder": "Kesalahan paling kerap dalam Kertas 2 ialah menafikan '<' sebagai '>' sahaja tanpa tanda '=' — sentiasa tulis '≥' dan '≤'!",
+          "nextLessonId": "3-2a",
+          "nextLessonLabel": "Sambung Kelas 3.2A: Hujah Deduktif (Bentuk I–III)",
+          "spokenText": "Syabas! Kamu telah menamatkan keseluruhan Subtopik tiga perpuluhan satu dengan cemerlang. Sekarang mari melangkah ke Subtopik tiga perpuluhan dua di Kelas tiga perpuluhan dua ei untuk menguasai cara menilai kesahan dan kemunasabahan hujah deduktif mengikut tiga bentuk piawai."
+        }
+      }
+    },
+    {
+      "id": "3-2a",
+      "code": "3.2A",
+      "title": "Hujah Deduktif: Bentuk I–III, Kesahan & Kemunasabahan",
+      "shortTitle": "Hujah Deduktif Bentuk I–III",
+      "pages": "m.s. 72–81",
+      "sp": "SP 3.2.1 – 3.2.3",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Kenapa Premis Benar Tidak Menjamin Hujah Itu Sah?",
+          "hook": "Suatu hujah ringkas terdiri daripada dua premis dan satu kesimpulan. Dalam hujah deduktif yang bergerak dari premis umum ke kesimpulan khusus, struktur ayat menentukan kesahan manakala kebenaran ayat menentukan kemunasabahan!",
+          "objectives": [
+            "Membezakan pernyataan khusus daripada pernyataan umum serta membezakan hujah deduktif dengan hujah induktif.",
+            "Menentukan sama ada suatu hujah deduktif sah (mematuhi Bentuk I, II atau III) dan munasabah.",
+            "Membina premis atau kesimpulan yang tepat bagi melengkapkan suatu hujah deduktif yang sah dan munasabah."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas tiga perpuluhan dua ei mengikut buku teks muka surat tujuh puluh dua hingga lapan puluh satu. Dalam kelas ini, kita akan membezakan hujah deduktif daripada hujah induktif, serta mempelajari tiga bentuk hujah deduktif yang sah dan syarat kemunasabahannya."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Tiga Bentuk Hujah Deduktif Sah & Syarat Munasabah",
+          "diagramType": "logic-deductive",
+          "diagramCaption": "Rajah 3.2A: Hujah deduktif hanya SAH jika menepati Bentuk I (Semua A ialah B; C ialah A -> C ialah B), Bentuk II (p -> q; p -> q) atau Bentuk III (p -> q; ~q -> ~p).",
+          "formulaBox": "Sah = Patuhi Bentuk I, II atau III   |   Munasabah = Sah + Semua Premis & Kesimpulan BENAR",
+          "diagramSpoken": "Rajah pada kad dua memaparkan tiga bentuk hujah deduktif yang sah. Bentuk satu menggunakan semua ei ialah bi, si ialah ei, maka si ialah bi. Bentuk dua mengesahkan syarat pi untuk merumus kiu. Bentuk tiga pula menafikan akibat kiu untuk merumus bukan pi.",
+          "conceptsSpoken": "Kad tiga merumuskan empat hukum penghujahan. Pertama, deduktif bergerak dari umum ke khusus. Kedua, kesahan bergantung pada struktur bentuk satu, dua atau tiga sahaja. Ketiga, mengesahkan akibat atau menafikan antejadian ialah tidak sah. Keempat, hujah munasabah mesti sah serta semua ayatnya benar.",
+          "concepts": [
+            {
+              "term": "Deduktif (Umum -> Khusus)",
+              "desc": "Membina kesimpulan khusus (satu objek/nombor) daripada premis umum ('Semua...' atau rumus am)."
+            },
+            {
+              "term": "3 Bentuk Hujah Sah",
+              "desc": "Bentuk I (C∈A -> C∈B), Bentuk II (p->q; p benar -> q benar) dan Bentuk III (p->q; ~q benar -> ~p benar)."
+            },
+            {
+              "term": "2 Struktur TIDAK SAH",
+              "desc": "Premis 2 berbentuk 'q benar' (mengesahkan akibat) atau '~p benar' (menafikan antejadian) sentiasa TIDAK SAH."
+            },
+            {
+              "term": "Sah vs Munasabah",
+              "desc": "Hujah Bentuk I dengan Premis 1 palsu tetap SAH tetapi TIDAK MUNASABAH. Hujah tidak sah tetap tidak sah walau premisnya benar."
+            }
+          ],
+          "spokenText": "Lihat ketiga tiga jadual bentuk sah di zon dua. Kesahan suatu hujah deduktif tidak ditentukan oleh kebenaran fakta dunia nyata, sebaliknya semata mata oleh bentuk strukturnya. Setelah disahkan mematuhi Bentuk satu, dua atau tiga, barulah kita periksa kebenaran premis untuk menilai kemunasabahan."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 17, 19 & 20: Audit Kesahan & Lengkapkan Hujah",
+          "examples": [
+            {
+              "title": "Rangsangan Minda 6 & Contoh 17 (m.s. 76–77): Uji Sah & Munasabah",
+              "problem": "Uji: (a) Premis 1: Semua pelakon pandai menari; Premis 2: Jasmine ialah pelakon -> Jasmine pandai menari. (b) Jika k dibahagi tepat 8, maka k dibahagi tepat 4; 12 tidak boleh dibahagi tepat 8 -> 12 tidak boleh dibahagi tepat 4.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Audit bentuk (a)",
+                  "math": "Mematuhi Bentuk I -> SAH, tetapi Premis 1 palsu -> TIDAK MUNASABAH",
+                  "note": "Bukan semua pelakon pandai menari."
+                },
+                {
+                  "label": "Langkah 2 — Audit bentuk (b)",
+                  "math": "Premis 2 menafikan antejadian (~p), bukan akibat (~q) -> TIDAK SAH",
+                  "note": "Juga tidak munasabah kerana 12 ÷ 4 = 3 (kesimpulan palsu)."
+                }
+              ],
+              "answer": "(a) Sah tetapi tidak munasabah; (b) Tidak sah dan tidak munasabah.",
+              "spokenText": "Pada kad empat, kita audit dua perangkap utama buku teks. Hujah Jasmine mematuhi Bentuk satu maka ia sah, namun tidak munasabah kerana bukan semua pelakon pandai menari. Hujah kedua pula tidak sah kerana menafikan bahagian depan syarat, padahal dua belas boleh dibahagi tepat dengan empat."
+            },
+            {
+              "title": "Contoh 19(b) & 20(c) (Buku Teks m.s. 80): Lengkapkan Kesimpulan & Premis",
+              "problem": "(a) P1: Jika ax²+bx+c=0 ada punca nyata, maka b²-4ac ≥ 0. P2: 2x²+px-2=0 ada punca nyata. Cari Kesimpulan. (b) P1: Jika x = k, maka k punca 3x²-5=12. Kesimpulan: x ≠ 9. Cari Premis 2.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Guna Bentuk II untuk (a)",
+                  "math": "Ganti a=2, b=p, c=-2 ke dalam b²-4ac ≥ 0 -> Kesimpulan: p² - 4(2)(-2) ≥ 0",
+                  "note": "Corak p -> q; p benar -> q benar."
+                },
+                {
+                  "label": "Langkah 2 — Guna Bentuk III untuk (b)",
+                  "math": "Kesimpulan ialah ~p (x ≠ 9), maka Premis 2 ialah ~q: 9 bukan punca bagi persamaan 3x² - 5 = 12.",
+                  "note": "Corak p -> q; ~q benar -> ~p benar."
+                }
+              ],
+              "answer": "(a) p² - 4(2)(-2) ≥ 0   (b) 9 bukan punca bagi persamaan 3x² - 5 = 12.",
+              "spokenText": "Kad lima membimbing cara melengkapkan hujah deduktif. Bagi soalan pertama, gantikan pekali dua, pi dan negatif dua mengikut Bentuk dua untuk menulis kesimpulan pembeza layan. Bagi soalan kedua, oleh sebab kesimpulannya ialah eks tidak sama dengan sembilan, tulis premis dua dengan menafikan akibat bagi nilai sembilan."
+            }
+          ],
+          "spokenText": "Perhatikan contoh kerja di zon tiga. Apabila diminta menyatakan alasan mengapa sesuatu hujah tidak sah dalam peperiksaan, tulis dengan tepat bahawa hujah tersebut tidak mematuhi mana mana bentuk hujah deduktif yang sah."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 3.2A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Premis 1: Semua gandaan 5 ialah gandaan 10. Premis 2: 35 ialah gandaan 5. Kesimpulan: 35 ialah gandaan 10. Apakah status hujah ini? (Praktis Kendiri 3.2b Q1)",
+              "options": [
+                "Sah dan munasabah",
+                "Sah tetapi tidak munasabah",
+                "Tidak sah tetapi munasabah",
+                "Tidak sah dan tidak munasabah"
+              ],
+              "answer": 1,
+              "explanation": "Strukturnya tepat mengikut Bentuk I (Semua A ialah B; C ialah A -> C ialah B), maka SAH. Namun Premis 1 dan kesimpulan adalah palsu (35 bukan gandaan 10), maka TIDAK MUNASABAH.",
+              "spokenText": "Soalan pertama pada kad enam menguji perbezaan sah dan munasabah. Periksa dahulu sama ada strukturnya sepadan dengan Bentuk satu, kemudian semak kebenaran ayat semua gandaan lima ialah gandaan sepuluh serta tiga puluh lima ialah gandaan sepuluh."
+            },
+            {
+              "q": "Premis 1: Jika garis lurus l₁ selari dengan l₂, maka kecerunan l₁ = kecerunan l₂. Kesimpulan: l₁ tidak selari dengan l₂. Apakah Premis 2 yang membentuk hujah sah Bentuk III? (Praktis Kendiri 3.2b Q6)",
+              "options": [
+                "l₁ selari dengan l₂",
+                "Kecerunan l₁ = kecerunan l₂",
+                "Kecerunan l₁ ≠ kecerunan l₂",
+                "l₁ berserenjang dengan l₂"
+              ],
+              "answer": 2,
+              "explanation": "Mengikut Bentuk III (Jika p, maka q; bukan q benar -> bukan p benar), kerana kesimpulan ialah ~p (l₁ tidak selari l₂), maka Premis 2 mestilah ~q iaitu 'Kecerunan l₁ ≠ kecerunan l₂'.",
+              "spokenText": "Pada kad tujuh, perhatikan kesimpulan yang menafikan bahagian hadapan implikasi iaitu garis tidak selari. Mengikut struktur Bentuk tiga, premis kedua wajib menafikan bahagian belakang implikasi iaitu kecerunan kedua dua garis tidak sama."
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan pada zon empat ini untuk memastikan kamu cekap membezakan struktur bentuk sah daripada kebenaran pernyataan."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 3.2A & Penghujahan Induktif",
+          "takeaways": [
+            "Hujah deduktif bergerak dari premis umum kepada kesimpulan khusus.",
+            "Hanya 3 bentuk deduktif yang sah: Bentuk I (C∈A -> C∈B), Bentuk II (p -> q; p => q) dan Bentuk III (p -> q; ~q => ~p).",
+            "Kesahan bergantung pada bentuk; kemunasabahan menuntut bentuk sah SERTA semua premis dan kesimpulan benar."
+          ],
+          "examReminder": "Dalam Kertas 2, untuk menulis alasan tidak munasabah, nyatakan secara spesifik premis atau kesimpulan mana yang palsu (cth. 'Tidak munasabah kerana Premis 1 adalah palsu').",
+          "nextLessonId": "3-2b",
+          "nextLessonLabel": "Sambung Kelas 3.2B: Hujah Induktif, Pola & KBAT",
+          "spokenText": "Cemerlang! Kamu kini mahir mengaudit kesahan serta melengkapkan hujah deduktif mengikut ketiga tiga bentuk piawai. Mari tamatkan Bab Tiga di Kelas tiga perpuluhan dua bi untuk mempelajari hujah induktif, pembinaan rumus pola nombor dan masalah harian kei bat."
+        }
+      }
+    },
+    {
+      "id": "3-2b",
+      "code": "3.2B",
+      "title": "Kekuatan Hujah Induktif, Rumus Pola & Masalah KBAT",
+      "shortTitle": "Hujah Induktif & Pola KBAT",
+      "pages": "m.s. 82–93",
+      "sp": "SP 3.2.4 – 3.2.6",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Mengubah Pemerhatian Khusus Menjadi Rumus Umum?",
+          "hook": "Ahli sains dan jurutera kilang meneliti beberapa kes khusus dahulu sebelum merumuskan satu hukum atau rumus am. Dalam matematik, kekuatan hujah induktif tidak diukur oleh bilangan premisnya, tetapi oleh kebenaran kesimpulannya!",
+          "objectives": [
+            "Menentukan sama ada suatu hujah induktif kuat atau lemah serta meyakinkan atau tidak meyakinkan.",
+            "Membina kesimpulan induktif yang kuat (rumus umum berserta julat n) bagi sesuatu pola nombor.",
+            "Menyelesaikan masalah harian dan KBAT yang menggabungkan penaakulan induktif dan deduktif."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Bab Tiga, tiga perpuluhan dua bi mengikut buku teks muka surat lapan puluh dua hingga sembilan puluh tiga. Di sini kita akan menilai kekuatan dan keyakinan hujah induktif, membina rumus umum daripada pola nombor serta menyelesaikan masalah kei bat harian."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Kuat vs Lemah, Meyakinkan & 3 Langkah Bina Rumus Pola",
+          "diagramType": "logic-inductive",
+          "diagramCaption": "Rajah 3.2B: Perhatikan ciri sepunya dalam premis khusus (3, 9, 19 mengikuti 2(1)²+1, 2(2)²+1, 2(3)²+1), lalu bina kesimpulan umum 2n² + 1 berserta julat n = 1, 2, 3, ...",
+          "formulaBox": "Lemah => Tidak Meyakinkan   |   Kuat + Premis Palsu => Tidak Meyakinkan   |   Kuat + Semua Premis Benar => Meyakinkan",
+          "diagramSpoken": "Rajah pada kad dua menunjukkan aliran penaakulan induktif daripada premis khusus kepada kesimpulan umum. Perhatikan nombor yang berubah dari satu baris ke baris seterusnya iaitu satu, dua, tiga digantikan dengan huruf en, menghasilkan rumus umum dua en kuasa dua tambah satu bersama julat en.",
+          "conceptsSpoken": "Kad tiga menekankan empat panduan penting hujah induktif. Pertama, kesimpulan benar menjadikan hujah kuat walaupun premis sedikit. Kedua, hujah kuat hanya meyakinkan jika semua premis benar. Ketiga, rumus pola wajib menyatakan julat en dengan tepat. Keempat, masalah harian menggabungkan induksi dan deduksi.",
+          "concepts": [
+            {
+              "term": "Kuat vs Lemah (Nilai Kesimpulan)",
+              "desc": "Kekuatan bergantung pada kebenaran kesimpulan, BUKAN bilangan premis. '4 kerusi bilik merah -> semua kerusi di rumah merah' tetap LEMAH."
+            },
+            {
+              "term": "Meyakinkan vs Tidak Meyakinkan",
+              "desc": "Hujah lemah sentiasa tidak meyakinkan. Hujah kuat dengan walaupun satu premis palsu (cth. '1 ialah nombor perdana') adalah TIDAK MEYAKINKAN."
+            },
+            {
+              "term": "3 Langkah Bina Rumus Pola",
+              "desc": "(1) Teliti contoh khusus; (2) Kenal pasti bahagian tetap vs bahagian berubah; (3) Tulis rumus algebra bersama julat '; n = 1, 2, 3, ...' (atau mula n = 0)."
+            },
+            {
+              "term": "Sintesis Induktif + Deduktif",
+              "desc": "Bina rumus am daripada jadual data (induktif), kemudian gantikan nilai hari atau jam sasaran untuk membuat ramalan (deduktif)."
+            }
+          ],
+          "spokenText": "Perhatikan gambar rajah induksi di zon dua. Jangan lupa satu syarat penting dalam peperiksaan apabila membina rumus pola nombor: kamu wajib menyertakan julat nilai en di sebelah rumus itu, sama ada bermula daripada satu atau sifar mengikut corak sebutan pertama."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 21–23: Audit Induktif, Pola & Kilang TOY",
+          "examples": [
+            {
+              "title": "Contoh 21(b),(e) & 22(d) (Buku Teks m.s. 82, 84): Kekuatan & Pola 0, 9, 24, 45",
+              "problem": "(a) Audit hujah: '1, 2, 3, 5 ialah nombor perdana -> semua nombor perdana boleh dibahagi tepat dengan 1 dan diri sendiri'. (b) Bina rumus induktif bagi 0, 9, 24, 45, ...",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Audit premis & kesimpulan (a)",
+                  "math": "Kesimpulan benar -> KUAT, tetapi Premis 1 ('1 perdana') PALSU -> TIDAK MEYAKINKAN",
+                  "note": "1 hanya ada satu faktor, jadi bukan nombor perdana."
+                },
+                {
+                  "label": "Langkah 2 — Kesan pola (b) 0, 9, 24, 45",
+                  "math": "0 = 3(1)² - 3;  9 = 3(2)² - 3;  24 = 3(3)² - 3;  45 = 3(4)² - 3",
+                  "note": "Rumus umum: 3n² - 3 ; n = 1, 2, 3, 4, ..."
+                }
+              ],
+              "answer": "(a) Kuat tetapi tidak meyakinkan; (b) 3n² - 3 ; n = 1, 2, 3, 4, ...",
+              "spokenText": "Pada kad empat, kita lihat Contoh Dua Puluh Satu dan Dua Puluh Dua. Hujah nombor perdana itu kuat kerana kesimpulannya benar, tetapi tidak meyakinkan sebab satu bukan nombor perdana. Untuk pola sifar, sembilan, dua puluh empat, empat puluh lima, rumusnya ialah tiga en kuasa dua tolak tiga."
+            },
+            {
+              "title": "Contoh 23(b) (Buku Teks m.s. 86–87): Pengeluaran Kilang TOY",
+              "problem": "Kilang TOY menghasilkan 270, 520, 770, 1 020 kereta mainan bagi 4 jam pertama (8–11 pagi). Beroperasi 15 jam/hari × 5 hari seminggu, cukupkah untuk pesanan 25 000 unit?",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bina rumus induktif",
+                  "math": "270 = 250(1)+20, 520 = 250(2)+20 ... -> Rumus: 250n + 20 ; n = 1, 2, 3, 4, ...",
+                  "note": "Beza tetap ialah 250 unit setiap jam."
+                },
+                {
+                  "label": "Langkah 2 — Kira pengeluaran 15 jam × 5 hari",
+                  "math": "Sehari (n=15): 250(15) + 20 = 3 770 unit -> 5 hari: 5 × 3 770 = 18 850 unit (< 25 000)",
+                  "note": "Tidak mencukupi! Cadangan: tambah operasi kepada 20 jam/hari (5 × 5 020 = 25 100 unit)."
+                }
+              ],
+              "answer": "Tidak dapat (18 850 < 25 000); panjangkan waktu kerja kepada 20 jam sehari.",
+              "spokenText": "Kad lima menyelesaikan Contoh Dua Puluh Tiga bi tentang kilang kereta mainan. Pola dua ratus tujuh puluh, lima ratus dua puluh memberi rumus dua ratus lima puluh en tambah dua puluh. Pada lima belas jam sehari selama lima hari, hasilnya lapan belas ribu lapan ratus lima puluh, jadi kilang perlu tambah waktu kerja."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh induktif dan aplikasi harian pada zon tiga. Apabila pola nombor meningkat dengan kadar tetap seperti dua ratus lima puluh sejam, beza tetap itu terus menjadi pekali di hadapan pemboleh ubah en sebelum melaras nilai pemalar."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 3.2B & KBAT",
+          "checks": [
+            {
+              "q": "Premis 1: 24 ialah gandaan 6. Premis 2: 36 ialah gandaan 6. Premis 3: 40 ialah gandaan 6. Kesimpulan: Semua gandaan 6 ialah nombor genap. Apakah status hujah ini? (Praktis Kendiri 3.2d Q5)",
+              "options": [
+                "Kuat dan meyakinkan",
+                "Kuat tetapi tidak meyakinkan",
+                "Lemah dan tidak meyakinkan",
+                "Sah tetapi tidak munasabah"
+              ],
+              "answer": 1,
+              "explanation": "Kesimpulan 'Semua gandaan 6 ialah nombor genap' adalah benar (maka KUAT). Namun Premis 3 ('40 ialah gandaan 6') adalah palsu, menyebabkan hujah ini TIDAK MEYAKINKAN.",
+              "spokenText": "Soalan pertama pada kad enam menguji ketelitian kamu menyemak setiap premis induktif. Pastikan sama ada kesimpulannya benar dahulu untuk menentukan kuat atau lemah, kemudian periksa nombor dua puluh empat, tiga puluh enam dan empat puluh sebagai gandaan enam."
+            },
+            {
+              "q": "Bentuk satu kesimpulan induktif yang kuat bagi pola nombor 4, 5, 7, 11, ... dengan pola 2⁰ + 3, 2¹ + 3, 2² + 3, 2³ + 3, ...",
+              "options": [
+                "2ⁿ + 3 ; n = 1, 2, 3, 4, ...",
+                "2ⁿ + 3 ; n = 0, 1, 2, 3, ...",
+                "2n + 3 ; n = 0, 1, 2, 3, ...",
+                "2ⁿ⁻¹ + 3 ; n = 0, 1, 2, 3, ..."
+              ],
+              "answer": 1,
+              "explanation": "Sebutan pertama menggunakan kuasa 0 (2⁰ + 3 = 4), diikuti kuasa 1, 2, 3. Maka rumus amnya ialah 2ⁿ + 3 dengan julat bermula dari n = 0, 1, 2, 3, ...",
+              "spokenText": "Pada kad tujuh, perhatikan nombor yang berubah ialah kuasa kepada asas dua, bermula dengan sifar, satu, dua dan tiga. Oleh itu, pilih rumus dengan kuasa en serta julat en bermula dari sifar, bukannya satu."
+            }
+          ],
+          "spokenText": "Uji kefahaman akhir Bab Tiga kamu dalam zon empat ini. Semak semula setiap premis untuk mengelak angka perangkap dan pastikan julat en sepadan dengan sebutan pertama."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 3! Sedia Untuk Ujian Topikal SPM",
+          "takeaways": [
+            "Hujah induktif kuat bergantung pada kebenaran kesimpulan, tetapi hanya meyakinkan apabila semua premisnya benar.",
+            "Setiap rumus induktif pola nombor wajib disertai julat nilai n yang tepat (cth. ; n = 1, 2, 3, ... atau bermula n = 0).",
+            "Anda telah melengkapkan keseluruhan Bab 3 Penaakulan Logik (3.1A hingga 3.2B) mengikut buku teks KSSM!"
+          ],
+          "examReminder": "Jangan tertukar istilah peperiksaan: hujah DEDUKTIF dinilai dengan 'Sah & Munasabah', manakala hujah INDUKTIF dinilai dengan 'Kuat & Meyakinkan'.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Ujian Topikal Bab 3 (20 MCQ + 6 Kertas 2 TP1–TP6)",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua empat kelas dalam Bab Tiga Penaakulan Logik. Sebagai langkah seterusnya, cikgu syorkan kamu klik terus ke halaman Ujian Topikal Bab Tiga untuk menguji kefahaman dengan dua puluh soalan objektif dan enam soalan kertas dua bersama semakan Cikgu ei ai."
+        }
+      }
+    }
+  ]
+}

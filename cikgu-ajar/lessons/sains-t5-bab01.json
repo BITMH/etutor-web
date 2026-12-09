@@ -1,0 +1,867 @@
+{
+  "chapterId": "sains-t5-bab01",
+  "form": 5,
+  "subject": "Sains",
+  "subjectCode": "55",
+  "bab": 1,
+  "title": "Mikroorganisma",
+  "textbookRef": "Buku Teks KSSM Sains Tingkatan 5",
+  "pages": "m.s. 2–45",
+  "spRange": "SP 1.1.1 – 1.3.3",
+  "summary": "Kuasai pengelasan lima kumpulan mikroorganisma dan peranan flora normal, lima faktor pertumbuhan mikrob dalam Eksperimen 1.1 dan 1.2, mikroorganisma berfaedah serta bioteknologi hijau (ekoenzim dan serum Lactobacillus), teknik aseptik, Eksperimen 1.3 antibiotik dan kaedah rawatan penyakit berjangkit mengikut buku teks KSSM Sains Tingkatan 5.",
+  "practiceUrl": "../kssm/tingkatan-5/sains/bab-1/",
+  "lessons": [
+    {
+      "id": "sn5-1-1",
+      "code": "1.1–1.2",
+      "title": "Dunia Mikroorganisma (Flora Normal, 5 Kumpulan Mikrob) & Faktor Pertumbuhan",
+      "shortTitle": "Dunia Mikrob & Faktor Pertumbuhan",
+      "pages": "m.s. 4–27",
+      "sp": "SP 1.1.1 – 1.1.2",
+      "durationMin": 7,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Benarkah Tangan yang Kelihatan Bersih Bebas Daripada Mikrob?",
+          "diagramType": "s5-b01-lima-mikrob",
+          "diagramCaption": "Rajah 1.1: Lima kumpulan mikroorganisma utama serta manfaat flora normal pada badan manusia.",
+          "hook": "Selain patogen berbahaya, badan kita sebenarnya dihuni oleh berjuta-juta mikroorganisma baik yang digelar flora normal. Namun apabila keseimbangan terganggu atau kebersihan diabaikan, mikrob boleh membiak dengan pantas!",
+          "objectives": [
+            "Menghuraikan maksud mikroorganisma, lokasi serta empat manfaat flora normal pada badan manusia.",
+            "Mengelaskan lima kumpulan mikroorganisma (fungi, alga, protozoa, bakteria dan virus) mengikut saiz, struktur dan pembiakan.",
+            "Menganalisis kewujudan mikrob dan lima faktor pertumbuhannya berdasarkan Eksperimen 1.1 dan 1.2."
+          ],
+          "spokenText": "Selamat datang ke kelas Sains tingkatan lima bab satu iaitu Mikroorganisma. Tahukah kamu bahawa tubuh badan kita dihuni berjuta mikroorganisma baik yang dipanggil flora normal? Hari ini kita akan mengenali peranan flora normal, membandingkan lima kumpulan mikroorganisma serta mengkaji kewujudan dan lima faktor pertumbuhan mikrob melalui eksperimen makmal.",
+          "image": {
+            "src": "images/sains/sn5-1-1-c1.webp",
+            "alt": "Benarkah Tangan yang Kelihatan Bersih Bebas Daripada Mikrob?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn5-1-1.mp4",
+            "poster": "images/sains/sn5-1-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Flora Normal & Mikrob Eukariot",
+          "title": "Flora Normal, Fungi, Alga dan Protozoa",
+          "facts": [
+            {
+              "lead": "Flora Normal Badan Manusia:",
+              "text": "Mikroorganisma tidak berbahaya pada kulit (Staphylococcus sp., Corynebacterium sp.), salur pernafasan atas, usus kecil (Escherichia coli, Lactobacillus sp.) dan uretra. Ia bersaing merebut nutrien untuk menghalang patogen, mensintesiskan Vitamin B12 dan Vitamin K, serta merangsang tisu kolon dan antibodi."
+            },
+            {
+              "lead": "Fungi (10–100 µm) vs Alga (1–ratusan µm):",
+              "text": "Fungi tiada klorofil (yis Saccharomyces cerevisiae bertunas; mukor Mucor sp. membentuk hifa dan sporangium berspora). Alga (Chlamydomonas sp., Spirogyra sp.) berkloroplas untuk fotosintesis, maka tidak dijumpai di dasar laut dalam."
+            },
+            {
+              "lead": "Protozoa (5–250 µm):",
+              "text": "Organisma unisel air tawar atau tanah lembap seperti Amoeba sp. yang mengunjurkan pseudopodium untuk bergerak dan menjalankan fagositosis, serta Paramecium sp. berbentuk selipar dengan silia."
+            }
+          ],
+          "analogy": "Flora normal ibarat pengawal keselamatan mesra di pusat beli-belah: mereka memenuhi setiap ruang supaya penceroboh (patogen) gagal mendapat tempat dan bekalan makanan.",
+          "spokenText": "Flora normal hidup pada kulit, salur pernafasan, usus kecil dan uretra untuk mengekang pertumbuhan patogen serta mensintesiskan vitamin bi dua belas dan vitamin ke. Bagi lima kumpulan mikrob pula, fungi seperti yis membiak secara pertunasan manakala mukor membebaskan spora. Alga mempunyai kloroplas untuk fotosintesis, sementara protozoa seperti ameba bergerak menggunakan kaki palsu."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Bakteria vs Virus",
+          "title": "Keunikan Struktur Bakteria, Endospora dan Zarah Virus",
+          "chain": [
+            {
+              "step": "Bakteria",
+              "text": "Berukuran 0.2–10 µm dalam empat bentuk: kokus (sfera, Streptococcus sp.), basilus (rod, Bacillus anthracis), spirilum (pilin, Treponema sp.) dan vibrio (koma, Vibrio cholerae). Dinding sel terbina daripada asid amino dan polisakarida."
+            },
+            {
+              "step": "Endospora",
+              "text": "Apabila persekitaran terlalu panas atau kering, bakteria seperti Bacillus sp. membentuk endospora berdinding perlindungan kuat untuk bertahan sehingga keadaan pulih."
+            },
+            {
+              "step": "Virus (< 0.5 µm)",
+              "text": "Mikrob paling seni yang hanya dapat dilihat melalui mikroskop elektron; tidak mempunyai dinding sel atau membran sel, hanya terdiri daripada teras DNA atau RNA berkapsid protein dan hanya membiak di dalam sel perumah seperti bakteriofaj."
+            }
+          ],
+          "mnemonic": "Bakteria 4 Bentuk = K-B-S-V (Kokus, Basilus, Spirilum, Vibrio) | Hanya VIRUS tiada dinding sel dan membran sel!",
+          "spokenText": "Sekarang bandingkan bakteria dengan virus. Bakteria mempunyai empat bentuk asas iaitu kokus, basilus, spirilum dan vibrio dengan dinding sel daripada asid amino serta polisakarida, malah mampu membentuk endospora tahan suhu ekstrem. Sebaliknya, virus bersaiz kurang daripada sifar perpuluhan lima mikrometer, tiada dinding atau membran sel dan hanya membiak setelah menyuntik bahan genetik ke dalam sel perumah."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Eksperimen 1.1 & 1.2",
+          "title": "Kewujudan Mikrob & 5 Faktor Pertumbuhan Bacillus sp.",
+          "diagramType": "s5-b01-faktor-pertumbuhan",
+          "diagramCaption": "Rajah 1.2: Lima faktor pertumbuhan mikroorganisma serta prosedur wajib piring Petri dalam Eksperimen 1.1 dan 1.2.",
+          "clauses": [
+            {
+              "clause": "Eksperimen 1.1 (Kebersihan Jari):",
+              "text": "Piring A (jari tidak dibasuh -> koloni terbanyak), B (dibasuh air -> koloni sedikit), C (dibasuh sabun & air -> koloni paling sedikit) dan D (tidak dicoret -> tiada koloni sebagai kawalan)."
+            },
+            {
+              "clause": "4 SOP Piring Petri:",
+              "text": "Sterilkan agar-agar nutrien & piring; lekatkan pita selofan untuk mengelak pencemaran udara; telangkupkan piring supaya air kondensasi tidak menitis ke atas agar-agar; simpan di almari gelap selama 3 hari."
+            },
+            {
+              "clause": "5 Faktor Eksperimen 1.2 A–E:",
+              "text": "Pertumbuhan pesat memerlukan nutrien mencukupi, kelembapan, persekitaran gelap (sinar UV membunuh mikrob), suhu optimum 35°C–37°C dan nilai pH 7 neutral (asid HCl atau alkali NaOH merencatkan)."
+            }
+          ],
+          "spokenText": "Dalam eksperimen satu perpuluhan satu, jari yang dibasuh dengan sabun dan air menghasilkan koloni bakteria paling sedikit, manakala piring yang tidak dicoret bertindak sebagai kawalan. Pastikan piring Petri dilekat pita selofan dan diterbalikkan agar wap kondensasi tidak menitis ke permukaan agar nutrien. Seterusnya, eksperimen satu perpuluhan dua membuktikan bakteria membiak paling pesat pada suhu tiga puluh tujuh darjah Celsius dan nilai pi ej tujuh.",
+          "image": {
+            "src": "images/sains/sn5-1-1-c4.webp",
+            "alt": "Kewujudan Mikrob & 5 Faktor Pertumbuhan Bacillus sp.",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Klasifikasi Struktur Sel Mikroorganisma",
+          "q": "Berdasarkan skema Praktis Sumatif 1 No. 2, kumpulan mikroorganisma manakah yang langsung TIDAK mempunyai dinding sel dan membran sel?",
+          "options": [
+            "Fungi seperti yis dan mukor",
+            "Alga seperti Chlamydomonas sp.",
+            "Bakteria seperti Bacillus anthracis",
+            "Virus seperti bakteriofaj dan influenza"
+          ],
+          "answer": 3,
+          "explanation": "Hanya virus tidak mempunyai dinding sel mahupun membran sel kerana virus hanyalah zarah asid nukleik (DNA atau RNA) yang diselaputi lapisan protein kapsid.",
+          "spokenText": "Mari uji kefahaman awal kamu tentang pengelasan lima kumpulan mikroorganisma. Kumpulan manakah yang tidak mempunyai dinding sel dan membran sel menurut pengelasan sains?"
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Suhu, Cahaya & Aplikasi pH",
+          "title": "Perangkap Eksperimen 1.2 & Aplikasi Harian Faktor Pertumbuhan",
+          "facts": [
+            {
+              "lead": "Penyejukan Dawai Gelung & Agar-Agar Ketuhar:",
+              "text": "Dawai gelung steril dan agar-agar panas mesti disejukkan ke suhu bilik sebelum menyentuh kultur Bacillus sp. supaya haba tinggi tidak membunuh bakteria yang dikaji."
+            },
+            {
+              "lead": "Mengapa Piring F Diletakkan di Tingkap (Bukan Terik Matahari):",
+              "text": "Cahaya matahari terus menghasilkan haba melampau dan sinaran UV kuat yang membunuh bakteria serta mengganggu pemboleh ubah dimalarkan (suhu)."
+            },
+            {
+              "lead": "Aplikasi Nilai pH & Kelembapan Harian:",
+              "text": "Buah atau sayur dijeruk dalam cuka berasid untuk merencatkan bakteria perosak, ikan dikeringkan untuk menyingkir kelembapan, dan ubat gigi beralkali meneutralkan asid mulut."
+            }
+          ],
+          "mnemonic": "Ingat N-K-C-S-P: Nutrien, Kelembapan, Cahaya, Suhu (35°C–37°C), pH (7 neutral).",
+          "spokenText": "Pelajar perlu berwaspada dengan langkah kawalan eksperimen satu perpuluhan dua. Dawai gelung yang membara mesti disejukkan ke suhu bilik supaya tidak membunuh kultur bakteria yang ingin dipindahkan. Selain itu, piring kajian cahaya diletakkan berhampiran tingkap dan bukan di bawah terik matahari terus bagi mengawal suhu serta mengelakkan sinaran ultraungu membunuh bakteria.",
+          "image": {
+            "src": "images/sains/sn5-1-1-c6.webp",
+            "alt": "Perangkap Eksperimen 1.2 & Aplikasi Harian Faktor Pertumbuhan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza",
+          "title": "Kesan Suhu Rendah (5°C), Optimum (37°C) & Tinggi (> 60°C)",
+          "columns": [
+            "Keadaan Suhu",
+            "Kesan Terhadap Pertumbuhan Bacillus sp."
+          ],
+          "rows": [
+            {
+              "aspect": "Suhu Peti Sejuk (5°C – 7°C)",
+              "left": "Mikrob menjadi dorman / tidak aktif.",
+              "right": "Pertumbuhan direncatkan (koloni sedikit), tetapi bakteria masih hidup dan boleh membiak semula apabila dipanaskan ke 37°C."
+            },
+            {
+              "aspect": "Suhu Optimum (35°C – 37°C)",
+              "left": "Suhu badan manusia yang paling sesuai.",
+              "right": "Kadar pembahagian sel maksimum; koloni paling banyak dan bubur nutrien menjadi paling keruh."
+            },
+            {
+              "aspect": "Suhu Tinggi (> 60°C / 70°C – 77°C)",
+              "left": "Melebihi had toleransi enzim bakteria.",
+              "right": "Bakteria mati; tiada koloni terbentuk walaupun piring dikembalikan ke suhu 37°C."
+            }
+          ],
+          "mnemonic": "5°C = Rencat (tidur) | 37°C = Optimum (aktif) | >60°C = Mati (musnah).",
+          "spokenText": "Jadual pada kad tujuh merumuskan kesan tiga julat suhu ke atas pertumbuhan bakteria. Pada suhu peti sejuk lima darjah Celsius, bakteria hanya direncatkan dan boleh aktif semula apabila suhu dinaikkan. Sebaliknya, pada suhu tiga puluh tujuh darjah Celsius, pertumbuhan mencapai tahap maksimum, manakala suhu melebihi enam puluh darjah Celsius membunuh bakteria."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 8 · Kesilapan Lazim",
+          "title": "Mengapa Piring Petri Wajib Diterbalikkan dan Bukan Disimpan Tegak?",
+          "chain": [
+            {
+              "step": "Punca",
+              "text": "Semasa pengeraman selama 3 hari, lembapan daripada agar-agar nutrien menyejat dan terkondensasi menjadi titisan air pada bahagian dalam penutup piring Petri."
+            },
+            {
+              "step": "Jika Disimpan Tegak",
+              "text": "Titisan air kondensasi dari penutup akan menitis terus ke permukaan agar-agar nutrien, menghanyutkan koloni bakteria dan merosakkan pertumbuhan sampel."
+            },
+            {
+              "step": "Langkah Tepat",
+              "text": "Piring Petri diterbalikkan (ditelangkupkan) supaya air kondensasi kekal pada penutup di bahagian bawah dan permukaan agar-agar kekal rata untuk pemerhatian koloni."
+            }
+          ],
+          "analogy": "Menelangkupkan piring Petri umpama menutup cawan minuman panas dengan piring terbalik agar titisan wap tidak jatuh semula ke dalam permukaan krim kek.",
+          "spokenText": "Satu soalan yang amat kerap muncul dalam kertas dua ialah sebab piring Petri diterbalikkan sebelum disimpan di dalam almari gelap. Apabila lembapan daripada agar nutrien terkondensasi pada bahagian dalam penutup, piring yang disimpan tegak menyebabkan titisan air menitis ke permukaan agar dan merosakkan koloni. Menelangkupkan piring mengelakkan masalah ini.",
+          "image": {
+            "src": "images/sains/sn5-1-1-c8.webp",
+            "alt": "Mengapa Piring Petri Wajib Diterbalikkan dan Bukan Disimpan Tegak?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Perbezaan Kesan Suhu 5°C dan 70°C ke Atas Bakteria",
+          "q": "Piring H disimpan pada 5°C dan Piring I pada 70°C selama 3 hari. Selepas dipindahkan ke suhu 37°C, hanya Piring H menunjukkan pertumbuhan koloni. Mengapa?",
+          "options": [
+            "Suhu 5°C membekukan nutrien menjadi gula tambahan",
+            "Suhu 5°C hanya merencatkan pertumbuhan bakteria, manakala suhu 70°C telah membunuh bakteria tersebut",
+            "Bakteria dalam Piring I berubah menjadi alga berfotosintesis",
+            "Piring H mendapat lebih banyak sinaran UV semasa di dalam peti sejuk"
+          ],
+          "answer": 1,
+          "explanation": "Suhu rendah 5°C hanya memperlahankan atau merencatkan aktiviti mikrob tanpa membunuhnya; suhu tinggi melebihi 60°C (70°C) membunuh sel bakteria secara kekal.",
+          "spokenText": "Sekarang uji pemahaman kamu tentang kesan suhu rendah berbanding suhu tinggi. Mengapakah bakteria yang disimpan pada lima darjah Celsius masih boleh membiak semula apabila dipindahkan ke tiga puluh tujuh darjah Celsius?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Mentafsir Eksperimen Suhu Bubur Nutrien (4 Markah)",
+          "marks": "Praktis Sumatif 1 No. 3 (4 Markah)",
+          "question": "Tiga tabung uji berisi bubur nutrien dan Bacillus sp. disimpan pada suhu 7°C (P), 37°C (Q) dan 77°C (R) selama 3 hari. Bandingkan kekeruhan bubur nutrien dalam tabung uji Q dengan P dan R serta berikan sebabnya. [4 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Pemerhatian Tabung Q:",
+              "text": "Bubur nutrien dalam tabung uji Q (37°C) adalah paling keruh berbanding P dan R."
+            },
+            {
+              "code": "F2",
+              "label": "Inferens Suhu 37°C:",
+              "text": "Suhu 37°C merupakan suhu optimum yang paling sesuai untuk pertumbuhan pesat bakteria Bacillus sp."
+            },
+            {
+              "code": "F3",
+              "label": "Keadaan Tabung P (7°C):",
+              "text": "Bubur nutrien P kurang keruh kerana suhu rendah merencatkan pertumbuhan bakteria."
+            },
+            {
+              "code": "F4",
+              "label": "Keadaan Tabung R (77°C):",
+              "text": "Bubur nutrien R kekal jernih kerana suhu tinggi melebihi 60°C telah membunuh bakteria."
+            }
+          ],
+          "tip": "Dalam soalan kekeruhan bubur nutrien, sentiasa nyatakan tahap kekeruhan (paling keruh vs jernih) diikuti punca biologi pada setiap suhu.",
+          "spokenText": "Apabila menjawab soalan berstruktur tentang kekeruhan bubur nutrien dalam kertas dua, susun jawapan kamu secara sistematik. Mulakan dengan menyatakan bahawa tabung uji pada tiga puluh tujuh darjah Celsius adalah paling keruh kerana itu ialah suhu optimum pertumbuhan bakteria. Kemudian jelaskan bahawa suhu tujuh darjah Celsius merencatkan pertumbuhan manakala tujuh puluh tujuh darjah Celsius membunuh bakteria."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Kawalan Pemboleh Ubah Cahaya dalam Eksperimen 1.2",
+          "q": "Mengapakah dalam Eksperimen 1.2 C (kesan cahaya), piring Petri F diletakkan berhampiran tingkap makmal dan BUKAN di bawah terik cahaya matahari secara langsung?",
+          "options": [
+            "Kerana tingkap membekalkan lebih banyak nutrien glukosa ke dalam agar-agar",
+            "Kerana cahaya matahari terus membawa haba tinggi dan sinar UV kuat yang membunuh bakteria serta mengubah suhu yang dimalarkan",
+            "Kerana agar-agar akan berubah menjadi kertas litmus merah di bawah matahari",
+            "Kerana bakteria memerlukan cahaya matahari langsung untuk membentuk endospora"
+          ],
+          "answer": 1,
+          "explanation": "Terik matahari terus menghasilkan haba melampau dan sinaran UV yang membunuh Bacillus sp., sekali gus merosakkan kawalan pemboleh ubah dimalarkan iaitu suhu.",
+          "spokenText": "Soalan kei bat ini menguji kemahiran kawalan pemboleh ubah kamu. Mengapakah piring kajian kesan cahaya dalam eksperimen satu perpuluhan dua diletakkan di tepi tingkap dan bukan terus di bawah terik cahaya matahari?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran",
+          "title": "Rumusan Dunia Mikrob & Faktor Pertumbuhan",
+          "takeaways": [
+            "Flora normal di kulit, salur pernafasan, usus kecil dan uretra menghalang patogen serta mensintesiskan Vitamin B12 dan Vitamin K.",
+            "Lima kumpulan mikrob ialah fungi, alga, protozoa, bakteria (kokus, basilus, spirilum, vibrio; endospora) dan virus (< 0.5 µm, tiada dinding dan membran sel).",
+            "Pertumbuhan bakteria optimum dicapai dengan nutrien, kelembapan, keadaan gelap, suhu 35°C–37°C dan pH 7; piring Petri wajib dilekat pita selofan dan diterbalikkan."
+          ],
+          "mnemonic": "Virus = Tiada Dinding & Membran Sel | Optimum Bakteria = 37°C, pH 7, Gelap, Lembap, Nutrien.",
+          "examReminder": "Fokus Peperiksaan: Hafal dua vitamin hasil flora normal (B12 dan K), sebab piring Petri diterbalikkan dan beza suhu 5°C berbanding 70°C.",
+          "nextLessonId": "sn5-1-2",
+          "nextLessonLabel": "Teruskan ke 1.3–1.4 · Mikrob Berfaedah & Bioteknologi Hijau",
+          "spokenText": "Syabas kerana menamatkan pelajaran pertama bab satu dengan cemerlang. Kamu kini menguasai peranan flora normal, ciri lima kumpulan mikroorganisma serta lima faktor pertumbuhannya beserta tatacara keselamatan makmal. Dalam pelajaran seterusnya, kita akan meneroka bagaimana mikroorganisma berfaedah membantu industri, pertanian, perubatan serta bioteknologi hijau.",
+          "image": {
+            "src": "images/sains/sn5-1-1-c12.webp",
+            "alt": "Rumusan Dunia Mikrob & Faktor Pertumbuhan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sn5-1-2",
+      "code": "1.3–1.4",
+      "title": "Mikroorganisma Berfaedah dalam Industri, Pertanian, Perubatan & Bioteknologi Hijau",
+      "shortTitle": "Mikrob Berfaedah & Bioteknologi Hijau",
+      "pages": "m.s. 28–33",
+      "sp": "SP 1.2.1 – 1.2.2",
+      "durationMin": 6,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bagaimana Makhluk Halus Membuat Roti Gebu, Insulin dan Pembersih Hijau?",
+          "diagramType": "s5-b01-mikrob-berfaedah",
+          "diagramCaption": "Rajah 1.3: Peranan mikroorganisma berfaedah merentas sektor perindustrian, pertanian dan perubatan.",
+          "hook": "Walaupun sesetengah mikrob membawa penyakit, sebahagian besar mikroorganisma menjadi tulang belakang industri makanan, kesuburan pertanian, penghasilan ubat menyelamatkan nyawa serta teknologi hijau merawat air sisa.",
+          "objectives": [
+            "Mengenal pasti aplikasi mikroorganisma berfaedah dalam sektor perindustrian, pertanian dan perubatan.",
+            "Menghuraikan penyediaan larutan pembersih ekoenzim nisbah 3:1:10 serta membandingkannya dengan pencuci kimia.",
+            "Menjelaskan kegunaan serum bakteria Lactobacillus sp. dalam rawatan air sisa dan penternakan."
+          ],
+          "spokenText": "Selamat kembali ke pelajaran kedua bab satu. Jangan sangka semua mikroorganisma membawa penyakit kerana sebahagian besar daripadanya sangat berjasa kepada manusia. Hari ini kita akan mengkaji peranan mikrob berfaedah dalam industri makanan, pertanian, perubatan serta mempelajari penyediaan larutan pembersih ekoenzim dan serum laktobasilus dalam bioteknologi hijau.",
+          "image": {
+            "src": "images/sains/sn5-1-2-c1.webp",
+            "alt": "Bagaimana Makhluk Halus Membuat Roti Gebu, Insulin dan Pembersih Hijau?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn5-1-2.mp4",
+            "poster": "images/sains/sn5-1-2-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Industri & Pertanian",
+          "title": "Peranan Mikrob Berfaedah dalam Perindustrian dan Pertanian",
+          "facts": [
+            {
+              "lead": "Sektor Perindustrian Makanan & Kulit:",
+              "text": "Yis (Saccharomyces cerevisiae) menjalankan penapaian menghasilkan roti, kek, tapai, kicap dan tempe. Lactobacillus bulgaricus dan Bifidobacteria sp. menapai susu menjadi yogurt dan minuman kultur, manakala Lactobacillus subtilis memproses barangan kulit."
+            },
+            {
+              "lead": "Sektor Pertanian (Bekalan Nitrat):",
+              "text": "Bakteria pengikat nitrogen (Rhizobium sp. dalam nodul akar kekacang) dan bakteria penitritan (Nitrosomonas sp. dan Nitrobacter sp.) membekalkan ion nitrat subur untuk tanaman."
+            },
+            {
+              "lead": "Pencernaan Haiwan Herbivor:",
+              "text": "Bifidobacteria sp. dan mikrob usus membantu haiwan herbivor seperti lembu mencernakan selulosa tumbuhan kepada nutrien yang boleh diserap."
+            }
+          ],
+          "mnemonic": "Industri: Yis (roti) & Lactobacillus (yogurt/kulit) | Tani: Rhizobium (kekacang) & Nitrosomonas/Nitrobacter (nitrat).",
+          "spokenText": "Dalam sektor perindustrian, yis menapai gula untuk menaikkan doh roti serta menghasilkan kicap dan tempe, manakala bakteria laktobasilus menghasilkan yogurt dan melembutkan barangan kulit. Dalam bidang pertanian pula, bakteria pengikat nitrogen dalam nodul akar kekacang dan bakteria penitritan membekalkan ion nitrat kepada tanaman serta membantu pencernaan selulosa haiwan herbivor."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Sektor Perubatan",
+          "title": "Antibiotik Penisilin, Insulin DNA Rekombinan dan Vaksin",
+          "chain": [
+            {
+              "step": "Antibiotik",
+              "text": "Kulat Penicillium notatum atau Penicillium chrysogenum menghasilkan antibiotik penisilin untuk merawat jangkitan bakteria berbahaya."
+            },
+            {
+              "step": "Hormon Insulin",
+              "text": "Teknologi DNA rekombinan menyisipkan gen insulin manusia ke dalam bakteria Escherichia coli bagi menghasilkan hormon insulin untuk pesakit diabetes melitus secara besar-besaran."
+            },
+            {
+              "step": "Vaksin",
+              "text": "Patogen yang dilemahkan atau dimatikan seperti Rotavirus, Salmonella sp. dan Poliovirus digunakan sebagai vaksin bagi merangsang pembentukan antibodi keimunan aktif."
+            }
+          ],
+          "analogy": "Teknologi DNA rekombinan E. coli umpama menyelitkan resipi khas ke dalam mesin pencetak kilang supaya bakteria mencetak hormon insulin manusia dengan pantas.",
+          "spokenText": "Dalam bidang perubatan, mikroorganisma berjasa menghasilkan tiga penyelamat nyawa utama. Pertama, kulat penisilium menghasilkan antibiotik penisilin bagi membunuh bakteria jangkitan. Kedua, kejuruteraan genetik di en ei rekombinan membolehkan bakteria menghasilkan hormon insulin manusia bagi merawat pesakit diabetes. Ketiga, patogen yang dilemahkan dijadikan vaksin untuk mencegah wabak penyakit."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Bioteknologi Hijau",
+          "title": "Larutan Pembersih Ekoenzim Formula 3:1:10",
+          "diagramType": "s5-b01-ekoenzim-serum",
+          "diagramCaption": "Rajah 1.4: Nisbah bahan penyediaan larutan pembersih ekoenzim 3:1:10 serta kegunaan serum bakteria Lactobacillus sp.",
+          "clauses": [
+            {
+              "clause": "Nisbah Wajib 3 : 1 : 10:",
+              "text": "Campurkan 3 bahagian sisa buah-buahan atau sayur-sayuran, 1 bahagian gula merah dan 10 bahagian air di dalam bekas plastik bertutup."
+            },
+            {
+              "clause": "Ruang Gas & Tempoh Peram:",
+              "text": "Tinggalkan 20% ruang kosong di bahagian atas bekas untuk pengumpulan gas dan biarkan penapaian berlangsung selama 3 bulan di tempat teduh."
+            },
+            {
+              "clause": "Pengurusan Gas Bebas Metana:",
+              "text": "Penutup bekas mesti dilonggarkan atau dibuka secara berkala pada minggu awal untuk melepaskan gas penapaian agar bekas tidak meletup dan hasil kekal bebas gas metana (CH4)."
+            }
+          ],
+          "spokenText": "Bioteknologi hijau memanfaatkan sisa dapur seperti kulit buah dan sayuran untuk menghasilkan larutan pembersih ekoenzim. Nisbah wajibnya ialah tiga bahagian sisa pertanian, satu bahagian gula merah dan sepuluh bahagian air yang diperam selama tiga bulan. Pastikan penutup bekas dilonggarkan secara berkala pada peringkat awal agar gas penapaian terbebas dengan selamat tanpa menghasilkan gas metana.",
+          "image": {
+            "src": "images/sains/sn5-1-2-c4.webp",
+            "alt": "Larutan Pembersih Ekoenzim Formula 3:1:10",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Memadankan Mikrob Berfaedah Mengikut Bidang",
+          "q": "Pasangan mikroorganisma dan produk berfaedah manakah yang BETUL?",
+          "options": [
+            "Rhizobium sp. — menghasilkan hormon insulin manusia melalui DNA rekombinan",
+            "Lactobacillus bulgaricus — menapai susu menjadi yogurt probiotik",
+            "Penicillium notatum — mengikat gas nitrogen di dalam nodul akar kekacang",
+            "Poliovirus — menghasilkan antibiotik penisilin untuk merawat luka"
+          ],
+          "answer": 1,
+          "explanation": "Lactobacillus bulgaricus menapai laktosa susu menghasilkan yogurt, manakala Rhizobium sp. mengikat nitrogen, Penicillium menghasilkan penisilin dan E. coli rekombinan menghasilkan insulin.",
+          "spokenText": "Mari semak ingatan kamu tentang peranan mikroorganisma berfaedah merentas sektor industri, pertanian dan perubatan. Pasangan mikroorganisma dan produk manakah yang tepat?"
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Serum Lactobacillus sp.",
+          "title": "Empat Kegunaan Utama Serum Bakteria Lactobacillus sp.",
+          "facts": [
+            {
+              "lead": "1. Rawatan Air Sisa & Enap Cemar:",
+              "text": "Serum Lactobacillus sp. dimasukkan ke dalam sistem saliran untuk menguraikan enap cemar dan bahan pencemar organik secara biologi tanpa bahan kimia berbahaya."
+            },
+            {
+              "lead": "2. Kawalan Bau Busuk:",
+              "text": "Menyingkirkan bau busuk di dalam longkang, tandas, kolam kumbahan dan kawasan kandang ternakan."
+            },
+            {
+              "lead": "3. Penternakan & Enzim Penghadaman:",
+              "text": "Membantu pencernaan haiwan ternakan dengan menghasilkan enzim pencernaan serta meningkatkan kesihatan usus."
+            },
+            {
+              "lead": "4. Penghasilan Baja Kompos:",
+              "text": "Mempercepatkan penguraian sisa organik pertanian menjadi baja kompos yang subur dan mesra alam."
+            }
+          ],
+          "analogy": "Serum Lactobacillus bertindak seperti pasukan pembersih ekologi: ia menguraikan sisa kotoran dan menghapuskan bau busuk tanpa meninggalkan racun di sungai.",
+          "spokenText": "Selain ekoenzim, serum bakteria laktobasilus amat penting dalam bioteknologi hijau. Serum ini digunakan untuk merawat air sisa dan menyingkirkan enap cemar dalam sistem saliran tanpa memerlukan bahan kimia beracun. Di samping itu, serum tersebut menghapuskan bau busuk, membekalkan enzim bagi membantu pencernaan ternakan serta mempercepat penghasilan baja kompos.",
+          "image": {
+            "src": "images/sains/sn5-1-2-c6.webp",
+            "alt": "Empat Kegunaan Utama Serum Bakteria Lactobacillus sp.",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza",
+          "title": "Jadual 1.1: Larutan Pembersih Ekoenzim vs Bahan Pencuci Kimia",
+          "columns": [
+            "Larutan Pembersih Ekoenzim",
+            "Bahan Pencuci Kimia"
+          ],
+          "rows": [
+            {
+              "aspect": "Penghasilan & Kos",
+              "left": "Penapaian sisa buah/sayur; kos rendah dan mudah dibuat.",
+              "right": "Penggunaan bahan kimia sintetik; kos pembelian lebih tinggi."
+            },
+            {
+              "aspect": "Tindakan Terhadap Gris",
+              "left": "Enzim menguraikan lemak dan gris kepada molekul kecil yang tidak menyumbat saliran.",
+              "right": "Surfaktan menghasilkan buih yang berisiko menyumbatkan paip saliran."
+            },
+            {
+              "aspect": "Tenaga & Alam Sekitar",
+              "left": "Tidak perlu disental kuat; sisa sedikit dan tidak mencemarkan alam.",
+              "right": "Perlu disental kuat; menghasilkan sisa pencemaran tinggi ke sungai."
+            }
+          ],
+          "mnemonic": "Ekoenzim = Enzim urai gris -> Molekul kecil -> Tak sumbat paip! | Kimia = Surfaktan berbuih -> Sumbat saliran!",
+          "spokenText": "Jadual pada kad tujuh membandingkan larutan pembersih ekoenzim dengan pencuci kimia. Ekoenzim bertindak melalui enzim semula jadi yang menguraikan lemak dan gris kepada molekul kecil agar tidak menyumbatkan saliran serta tidak perlu disental kuat. Sebaliknya, pencuci kimia mengandungi surfaktan berbuih yang mudah menyumbat paip dan mencemarkan sungai."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 8 · Keselamatan Penapaian",
+          "title": "Mengapa Penutup Bekas Ekoenzim Perlu Dibuka Berkala & Bebas Metana?",
+          "chain": [
+            {
+              "step": "Penapaian Aktif",
+              "text": "Pada minggu-minggu awal penapaian sisa buah dan gula merah, mikrob menghasilkan gas karbon dioksida dengan banyak di dalam bekas bertutup."
+            },
+            {
+              "step": "Risiko Ditutup Rapat",
+              "text": "Jika bekas tiada 20% ruang kosong atau tidak dibuka secara berkala, tekanan gas akan meningkat tinggi sehingga boleh menyebabkan bekas menggelembung atau meletup."
+            },
+            {
+              "step": "Kualiti Ekoenzim",
+              "text": "Melepaskan gas secara berkala memastikan penapaian berjalan lancar dan larutan akhir bebas daripada pengumpulan gas metana berbau busuk."
+            }
+          ],
+          "mnemonic": "Ingat tiga angka Ekoenzim: Nisbah 3 : 1 : 10, Ruang kosong 20%, Peram 3 bulan!",
+          "spokenText": "Dalam penyediaan larutan pembersih ekoenzim, kita wajib meninggalkan dua puluh peratus ruang kosong di bahagian atas bekas serta membuka penutupnya secara berkala. Jika bekas ditutup ketat sepanjang tiga bulan tanpa melepaskan gas penapaian, tekanan tinggi boleh menyebabkan bekas meletup. Pelepasan gas berkala juga memastikan hasil akhir bebas gas metana.",
+          "image": {
+            "src": "images/sains/sn5-1-2-c8.webp",
+            "alt": "Mengapa Penutup Bekas Ekoenzim Perlu Dibuka Berkala & Bebas Metana?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Mekanisme Tindakan Ekoenzim Mengikut Jadual 1.1",
+          "q": "Berdasarkan Jadual 1.1, mengapakah larutan pembersih ekoenzim dapat membersihkan sinki berminyak tanpa menyumbatkan paip saliran?",
+          "options": [
+            "Ekoenzim menghasilkan lapisan buih surfaktan yang tebal untuk menolak lemak",
+            "Enzim dalam ekoenzim menguraikan lemak dan gris kepada molekul yang lebih kecil",
+            "Ekoenzim membekukan minyak menjadi pepejal keras di dalam paip",
+            "Gula merah dalam ekoenzim melarutkan paip PVC secara langsung"
+          ],
+          "answer": 1,
+          "explanation": "Enzim semula jadi dalam ekoenzim menguraikan lemak dan gris menjadi molekul kecil yang mudah mengalir tanpa menyumbat paip saliran dan tanpa memerlukan sentalan kuat.",
+          "spokenText": "Uji pemahaman kamu terhadap perbandingan jadual satu perpuluhan satu. Mengapakah larutan pembersih ekoenzim mampu menyingkirkan gris di sinki tanpa menyebabkan saliran tersumbat?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Kelebihan Serum Lactobacillus sp. Merawat Saliran (4 Markah)",
+          "marks": "Praktis Formatif 1.2 No. 3–4 (4 Markah)",
+          "question": "Majlis perbandaran memilih menggunakan serum bakteria Lactobacillus sp. berbanding bahan kimia peluntur untuk merawat air sisa longkang. Wajarkan pilihan tersebut. [4 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Penguraian Biologi:",
+              "text": "Serum Lactobacillus sp. menguraikan bahan pencemar organik dan enap cemar secara semula jadi."
+            },
+            {
+              "code": "F2",
+              "label": "Kawalan Bau:",
+              "text": "Menyingkirkan bau busuk di dalam sistem saliran dengan berkesan."
+            },
+            {
+              "code": "F3",
+              "label": "Mesra Alam:",
+              "text": "Tidak mencemarkan sungai atau memusnahkan hidupan akuatik dengan sisa bahan kimia toksik."
+            },
+            {
+              "code": "F4",
+              "label": "Kos Efektif:",
+              "text": "Lebih murah, selamat dan mampan untuk kegunaan jangka panjang."
+            }
+          ],
+          "tip": "Untuk soalan kewajaran teknologi hijau, gabungkan 4 aspek: mekanisme biologi (urai enap cemar), kesan harian (hapus bau), alam sekitar (tiada toksin) dan ekonomi (kos rendah).",
+          "spokenText": "Apabila diminta mewajarkan penggunaan serum bakteria laktobasilus berbanding bahan kimia dalam kertas dua, susun empat hujah utama. Nyatakan bahawa serum ini menguraikan enap cemar secara biologi, menyingkirkan bau busuk dengan berkesan, tidak memusnahkan hidupan akuatik dengan bahan toksik serta menjimatkan kos rawatan jangka panjang."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Kesan Kemusnahan Mikrob Pertanian pada Kekacang & Ternakan",
+          "q": "Jika penggunaan bahan kimia melampau membunuh semua Rhizobium sp. di ladang kacang soya dan bakteria usus lembu ternakan, apakah kesan yang paling tepat?",
+          "options": [
+            "Pokok kacang soya menghasilkan lebih banyak buah tanpa baja nitrogen",
+            "Pokok kacang gagal mengikat nitrogen udara menjadi nitrat manakala lembu sukar mencernakan selulosa rumput",
+            "Lembu dapat mencernakan selulosa menggunakan klorofil daun secara terus",
+            "Bakteria usus digantikan oleh virus untuk mensintesis hormon insulin"
+          ],
+          "answer": 1,
+          "explanation": "Rhizobium sp. menukar gas nitrogen udara kepada ion nitrat untuk kekacang, manakala haiwan herbivor memerlukan bakteria usus untuk merembeskan selulase bagi mencernakan selulosa.",
+          "spokenText": "Soalan kei bat ini menguji kesan rantaian sekiranya mikroorganisma berfaedah pertanian dimusnahkan. Apakah yang terjadi kepada pokok kacang soya dan pencernaan lembu apabila bakteria berfaedah ini tiada?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran",
+          "title": "Rumusan Mikrob Berfaedah & Bioteknologi Hijau",
+          "takeaways": [
+            "Mikrob berfaedah memacu industri (yis, Lactobacillus), pertanian (Rhizobium, penitritan, pencerna selulosa) dan perubatan (penisilin, insulin E. coli, vaksin).",
+            "Ekoenzim disediakan daripada 3 bahagian sisa buah/sayur : 1 bahagian gula merah : 10 bahagian air (3 bulan) dengan enzim yang mengurai lemak tanpa menyumbat paip.",
+            "Serum Lactobacillus sp. merawat air sisa, menyingkirkan enap cemar serta bau busuk, membantu pencernaan ternakan dan menghasilkan kompos."
+          ],
+          "mnemonic": "3 : 1 : 10 Ekoenzim + 4 Tugas Serum Lactobacillus = Saliran Bersih Bebas Toksin!",
+          "examReminder": "Fokus Peperiksaan: Bezakan antara vaksin (cegah jangkitan melalui patogen dilemahkan) dengan penisilin (antibiotik rawat bakteria) serta hafal Jadual 1.1.",
+          "nextLessonId": "sn5-1-3",
+          "nextLessonLabel": "Teruskan ke 1.5–1.6 · Teknik Aseptik, Antibiotik & Rawatan",
+          "spokenText": "Tahniah kerana melengkapkan pelajaran kedua bab satu. Kamu kini memahami bagaimana mikroorganisma berfaedah menyumbang kepada makanan, pertanian, ubat moden serta bioteknologi hijau melalui ekoenzim dan serum laktobasilus. Dalam pelajaran terakhir bab ini, kita akan mempelajari teknik aseptik, eksperimen antibiotik dan rawatan penyakit berjangkit.",
+          "image": {
+            "src": "images/sains/sn5-1-2-c12.webp",
+            "alt": "Rumusan Mikrob Berfaedah & Bioteknologi Hijau",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sn5-1-3",
+      "code": "1.5–1.6",
+      "title": "Teknik Aseptik, Antibiotik, Pencegahan & Rawatan Penyakit Berjangkit",
+      "shortTitle": "Teknik Aseptik, Antibiotik & Rawatan",
+      "pages": "m.s. 34–43",
+      "sp": "SP 1.3.1 – 1.3.3",
+      "durationMin": 6,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Doktor Tidak Memberi Antibiotik Untuk Demam Selesema?",
+          "diagramType": "s5-b01-teknik-aseptik",
+          "diagramCaption": "Rajah 1.5: Lima kaedah teknik aseptik serta perbezaan antara pensterilan autoklaf, pendidihan, antiseptik dan disinfektan.",
+          "hook": "Ungkapan mencegah lebih baik daripada merawat sangat tepat bagi penyakit berjangkit. Sebelum patogen sempat menyerang, teknik aseptik menyekat penularannya, manakala ubat yang tepat mesti dipilih mengikut jenis patogen!",
+          "objectives": [
+            "Menghuraikan lima kaedah teknik aseptik termasuk perbezaan antara autoklaf, pendidihan, antiseptik dan disinfektan.",
+            "Menganalisis Eksperimen 1.3 kesan kepekatan antibiotik penisilin terhadap keluasan kawasan jernih.",
+            "Memadankan penyakit berjangkit dengan kelas rawatan yang betul (antibiotik, antifungal atau antiviral) serta risiko superbugs."
+          ],
+          "spokenText": "Selamat datang ke pelajaran penutup bab satu iaitu teknik aseptik, antibiotik dan rawatan penyakit berjangkit. Pernahkah kamu tertanya mengapa doktor tidak memberi antibiotik apabila kita demam selesema biasa? Hari ini kita akan membezakan lima kaedah teknik aseptik, mengkaji zon jernih eksperimen antibiotik serta memadankan penyakit dengan ubat yang tepat.",
+          "image": {
+            "src": "images/sains/sn5-1-3-c1.webp",
+            "alt": "Mengapa Doktor Tidak Memberi Antibiotik Untuk Demam Selesema?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn5-1-3.mp4",
+            "poster": "images/sains/sn5-1-3-c1.webp"
+          }
+        },
+        {
+          "type": "timeline",
+          "tag": "Kad 2 · 5 Kaedah Teknik Aseptik",
+          "title": "Membezakan Lima Kaedah Pencegahan Jangkitan Patogen",
+          "events": [
+            {
+              "year": "Kaedah 1",
+              "label": "Pensterilan (Autoklaf & Penapis Mikron)",
+              "detail": "Autoklaf menggunakan stim bertekanan tinggi pada suhu 121°C hingga > 130°C untuk membunuh semua mikrob termasuk endospora; penapis mikron (0.1–10 µm) menapis mikrob daripada cecair."
+            },
+            {
+              "year": "Kaedah 2",
+              "label": "Pendidihan (100°C)",
+              "detail": "Membunuh kebanyakan mikroorganisma pada botol susu atau alat pergigian, namun TIDAK mampu memusnahkan endospora bakteria tahan haba."
+            },
+            {
+              "year": "Kaedah 3",
+              "label": "Penggunaan Antiseptik (Tisu Hidup)",
+              "detail": "Bahan kimia yang selamat disapu pada kulit manusia atau luka untuk menghalang pertumbuhan mikrob, contohnya acriflavine (ubat kuning), povidone, proflavine dan alkohol isopropil 70%."
+            },
+            {
+              "year": "Kaedah 4 & 5",
+              "label": "Disinfektan (Benda Mati) & Sinaran Mengion",
+              "detail": "Disinfektan (peluntur, cecair klorin, hidrogen peroksida) mencuci lantai, tandas dan radas; sinaran mengion (sinar UV, sinar-X, sinar gama) mensterilkan bilik bedah dan menembusi sel mikrob."
+            }
+          ],
+          "mnemonic": "ANTI-septik = Atas kulit (luka) | DIS-infektan = Dinding/Lantai/Radas | Autoklaf >121°C bunuh spora!",
+          "spokenText": "Teknik aseptik mempunyai lima kaedah penting. Pensterilan menggunakan autoklaf pada suhu melebihi seratus dua puluh satu darjah Celsius berupaya membunuh semua mikrob termasuk endospora, berbeza daripada pendidihan pada seratus darjah Celsius yang tidak memusnahkan endospora. Ingat juga bahawa antiseptik disapu pada kulit dan luka, manakala disinfektan hanya untuk permukaan benda mati."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Antibiotik & Eksperimen 1.3",
+          "title": "Tindakan Penisilin (Eksperimen 1.3) & Kesan Kepekatan",
+          "chain": [
+            {
+              "step": "Penemuan & Sasaran",
+              "text": "Penisilin yang ditemukan oleh Sir Alexander Fleming daripada kulat Penicillium hanya membunuh atau merencatkan bakteria dan langsung tidak berkesan ke atas virus."
+            },
+            {
+              "step": "Eksperimen 1.3 (Zon Jernih)",
+              "text": "Empat ceper kertas turas direndam air suling (0% sebagai kawalan) serta penisilin 10%, 20% dan 30% di atas agar-agar berkultur Bacillus sp. dan dieram dalam gelap selama 3 hari."
+            },
+            {
+              "step": "Keputusan",
+              "text": "Semakin tinggi kepekatan antibiotik penisilin (10% -> 20% -> 30%), semakin besar luas kawasan jernih yang diukur dengan kertas grid lut sinar kerana lebih banyak bakteria dibunuh."
+            }
+          ],
+          "analogy": "Kawasan jernih di sekeliling ceper penisilin umpama zon bebas kuman; lebih pekat ubatnya, lebih luas kawasan bakteria yang berjaya dihapuskan.",
+          "spokenText": "Antibiotik ialah bahan daripada kulat atau bakteria yang digunakan untuk membunuh atau merencatkan bakteria lain. Dalam eksperimen satu perpuluhan tiga, semakin tinggi kepekatan larutan penisilin dari sepuluh hingga tiga puluh peratus, semakin luas kawasan jernih yang terbentuk di atas kultur bakteria basilus. Ceper air suling tanpa antibiotik pula bertindak sebagai kawalan."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Rawatan Mengikut Patogen",
+          "title": "Padanan Rasmi Penyakit Berjangkit dan Kelas Ubat (Rajah 1.41)",
+          "diagramType": "s5-b01-antibiotik-rawatan",
+          "diagramCaption": "Rajah 1.6: Keputusan zon jernih Eksperimen 1.3 dan tiga kelas ubat rawatan penyakit berjangkit mengikut patogen.",
+          "clauses": [
+            {
+              "clause": "Antibiotik -> Bakteria:",
+              "text": "Antibiotik seperti penisilin membunuh bakteria penyebab pneumonia (Streptococcus pneumoniae), tibi dan kolera."
+            },
+            {
+              "clause": "Antifungal -> Kulat / Fungi:",
+              "text": "Antifungal seperti clotrimazole merawat jangkitan kulat seperti athlete's foot (Trichophyton rubrum), kurap dan panau."
+            },
+            {
+              "clause": "Antiviral -> Virus:",
+              "text": "Antiviral seperti acyclovir merencatkan pembiakan virus bagi merawat penyakit kayap (Varicella-zoster), influenza, denggi dan HIV."
+            }
+          ],
+          "spokenText": "Setiap jenis penyakit berjangkit memerlukan kelas ubat yang tepat berdasarkan patogen penyebabnya. Jangkitan bakteria seperti pneumonia dirawat menggunakan antibiotik seperti penisilin. Jangkitan kulat seperti kurap dan panau dirawat menggunakan antifungal seperti klotrimazol. Manakala jangkitan virus seperti kayap, influenza dan denggi dirawat dengan ubat antiviral.",
+          "image": {
+            "src": "images/sains/sn5-1-3-c4.webp",
+            "alt": "Padanan Rasmi Penyakit Berjangkit dan Kelas Ubat (Rajah 1.41)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Membezakan Autoklaf, Pendidihan, Antiseptik dan Disinfektan",
+          "q": "Berdasarkan Praktis Formatif 1.3 No. 3(c), mengapakah pensterilan alatan bedah menggunakan autoklaf jauh lebih berkesan daripada mendidihkan alatan dalam air 100°C?",
+          "options": [
+            "Autoklaf menggunakan peluntur klorin untuk melarutkan logam bedah",
+            "Autoklaf menggunakan stim bertekanan tinggi pada suhu 121°C hingga > 130°C yang berupaya membunuh mikrob dan endospora tahan haba",
+            "Pendidihan pada 100°C hanya membunuh virus tetapi membiakkan bakteria baharu",
+            "Autoklaf menyejukkan alatan ke suhu 5°C supaya mikrob kekal aktif"
+          ],
+          "answer": 1,
+          "explanation": "Pendidihan pada suhu 100°C tidak memusnahkan endospora bakteria tertentu yang tahan suhu mendidih; autoklaf mencapai suhu melebihi 121°C hingga 130°C di bawah tekanan tinggi bagi membunuh semua mikrob serta sporanya.",
+          "spokenText": "Mari semak kefahaman kamu tentang teknik aseptik. Mengapakah penggunaan autoklaf lebih berkesan untuk mensterilkan alatan pembedahan berbanding kaedah pendidihan biasa pada suhu seratus darjah Celsius?"
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Kawalan Eksperimen 1.3",
+          "title": "Tujuan Ceper Air Suling (0%) & Keselamatan Selepas Eksperimen",
+          "facts": [
+            {
+              "lead": "Fungsi Ceper Kertas Turas Air Suling (0%):",
+              "text": "Bertindak sebagai KAWALAN untuk membuktikan bahawa kawasan jernih yang terbentuk di atas agar-agar nutrien adalah disebabkan oleh tindakan antibiotik penisilin, bukan oleh kertas turas atau air."
+            },
+            {
+              "lead": "Ujian ke Atas Virus (Gagal Bentuk Zon Jernih):",
+              "text": "Jika ceper penisilin diletakkan di atas sel yang dijangkiti virus, tiada kawasan jernih terbentuk kerana antibiotik hanya bertindak ke atas bakteria."
+            },
+            {
+              "lead": "Langkah Keselamatan Selepas Eksperimen:",
+              "text": "Semua piring Petri dan radas terpakai wajib direndam dalam larutan disinfektan klorin dan tangan dibasuh bersih dengan sabun dan air."
+            }
+          ],
+          "mnemonic": "Air Suling (0%) = Kawalan | Selepas Makmal = Rendam Disinfektan + Cuci Tangan Sabun!",
+          "spokenText": "Dalam eksperimen satu perpuluhan tiga, ceper kertas turas yang direndam air suling berfungsi sebagai kawalan untuk membuktikan kawasan jernih terhasil akibat antibiotik penisilin dan bukan kertas turas itu sendiri. Selepas eksperimen tamat, semua radas terpakai wajib direndam dalam disinfektan serta tangan dicuci bersih dengan sabun.",
+          "image": {
+            "src": "images/sains/sn5-1-3-c6.webp",
+            "alt": "Tujuan Ceper Air Suling (0%) & Keselamatan Selepas Eksperimen",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza",
+          "title": "Perbandingan Antiseptik vs Disinfektan & Tiga Kelas Rawatan",
+          "columns": [
+            "Kategori",
+            "Sasaran & Contoh Rasmi KSSM"
+          ],
+          "rows": [
+            {
+              "aspect": "Antiseptik",
+              "left": "Tisu hidup (kulit manusia atau luka).",
+              "right": "Acriflavine (ubat kuning), povidone, proflavine, alkohol isopropil 70%."
+            },
+            {
+              "aspect": "Disinfektan",
+              "left": "Benda bukan hidup (lantai, tandas, cadar, radas).",
+              "right": "Bahan peluntur, cecair klorin, hidrogen peroksida."
+            },
+            {
+              "aspect": "Antibiotik vs Antifungal vs Antiviral",
+              "left": "Khusus mengikut kumpulan patogen.",
+              "right": "Penisilin (bakteria pneumonia); Clotrimazole (kulat athlete's foot); Acyclovir (virus kayap)."
+            }
+          ],
+          "mnemonic": "Persamaan Antiseptik & Disinfektan: Kedua-duanya bahan kimia pemusnah patogen. Beza: Kulit hidup vs Benda mati!",
+          "spokenText": "Jadual pada kad tujuh merumuskan perbezaan antara antiseptik dengan disinfektan serta tiga jenis ubat rawatan penyakit berjangkit. Persamaan antiseptik dan disinfektan ialah kedua duanya bahan kimia pembasmi patogen, tetapi antiseptik digunakan pada kulit luka manakala disinfektan pada permukaan bukan hidup."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 8 · Kerintangan Antibiotik",
+          "title": "Bagaimana Kegagalan Menghabiskan Dos Melahirkan Superbugs?",
+          "chain": [
+            {
+              "step": "Salah Guna",
+              "text": "Pesakit mengambil antibiotik tanpa preskripsi, tidak mengikut jadual masa atau menghentikan dos lebih awal apabila berasa sudah sihat sebelum tempoh preskripsi tamat."
+            },
+            {
+              "step": "Mutasi Bakteria",
+              "text": "Bakteria paling kuat yang terselamat akan terus membiak dan bermutasi menjadi kebal terhadap antibiotik yang sama."
+            },
+            {
+              "step": "Bahaya Superbugs",
+              "text": "Terhasil strain bakteria rintang antibiotik (superbugs) yang amat sukar dirawat dan boleh membawa maut jika menjangkiti pesakit lain."
+            }
+          ],
+          "analogy": "Berhenti makan antibiotik separuh jalan umpama menghentikan serangan bomba ketika bara api masih menyala: api akan marak semula dan menjadi lebih sukar dipadamkan.",
+          "spokenText": "Mengapakah label ubat antibiotik sentiasa mewajibkan pesakit makan sehingga habis? Jika pesakit berhenti mengambil antibiotik lebih awal atau menyalahgunakannya bagi demam virus, bakteria kuat yang terselamat akan bermutasi dan membentuk kekebalan. Strain bakteria kebal ini dipanggil superbag dan amat sukar dirawat.",
+          "image": {
+            "src": "images/sains/sn5-1-3-c8.webp",
+            "alt": "Bagaimana Kegagalan Menghabiskan Dos Melahirkan Superbugs?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Meramalkan Keputusan Eksperimen 1.3",
+          "q": "Empat ceper diletakkan di atas agar-agar berkultur Bacillus sp.: air suling (0%), penisilin 10%, 20% dan 30%. Manakah pemerhatian yang tepat selepas 3 hari?",
+          "options": [
+            "Ceper 0% menghasilkan kawasan jernih paling besar kerana mencairkan bakteria",
+            "Ceper 30% membentuk kawasan jernih paling luas, manakala ceper 0% tiada kawasan jernih",
+            "Semua ceper 10%, 20% dan 30% membentuk kawasan jernih yang sama saiz",
+            "Ceper 30% membentuk kawasan jernih paling luas pada sel yang dijangkiti virus influenza"
+          ],
+          "answer": 1,
+          "explanation": "Semakin tinggi kepekatan penisilin (10% -> 20% -> 30%), semakin banyak bakteria Bacillus sp. dibunuh lalu kawasan jernih semakin luas; ceper 0% air suling adalah kawalan dan tiada kawasan jernih.",
+          "spokenText": "Uji pemahaman kamu tentang eksperimen satu perpuluhan tiga. Apabila kepekatan ceper penisilin dinaikkan dari sepuluh hingga tiga puluh peratus di atas kultur basilus, bagaimanakah perbezaan saiz kawasan jernih yang terbentuk?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Eksperimen Antibiotik & KBAT Virus (4 Markah)",
+          "marks": "Praktis Sumatif 1 No. 1 & KBAT (4 Markah)",
+          "question": "Dalam Eksperimen 1.3 (ceper penisilin 0%, 10%, 20%, 30% atas Bacillus sp.), nyatakan hipotesis, pemboleh ubah dimalarkan serta sebab doktor tidak memberi antibiotik kepada pesakit selesema. [4 markah]",
+          "steps": [
+            {
+              "code": "H",
+              "label": "Hipotesis:",
+              "text": "Semakin tinggi kepekatan antibiotik penisilin, semakin besar luas kawasan jernih yang terbentuk."
+            },
+            {
+              "code": "PVD",
+              "label": "Pemboleh Ubah Dimalarkan:",
+              "text": "Jenis bakteria (Bacillus sp.), diameter ceper kertas turas (6 mm) dan suhu persekitaran."
+            },
+            {
+              "code": "F1",
+              "label": "Punca Selesema:",
+              "text": "Demam selesema disebabkan oleh jangkitan virus, sedangkan antibiotik hanya membunuh atau merencatkan bakteria."
+            },
+            {
+              "code": "K",
+              "label": "Rawatan & Risiko:",
+              "text": "Ubat antiviral diperlukan; penyalahgunaan antibiotik hanya mencetuskan kerintangan antibiotik (superbugs)."
+            }
+          ],
+          "tip": "Dalam soalan eksperimen 1.3, sebutkan unit kepekatan dan pasangan lengkap 'semakin tinggi kepekatan antibiotik, semakin besar luas kawasan jernih' tanpa tertinggal perkataan 'luas'.",
+          "spokenText": "Dalam soalan berstruktur eksperimen antibiotik kertas dua, pastikan hipotesis kamu menyebut semakin tinggi kepekatan antibiotik semakin besar luas kawasan jernih. Nyatakan jenis bakteria dan suhu sebagai pemboleh ubah dimalarkan, dan jelaskan bahawa selesema disebabkan oleh virus maka ubat antiviral diperlukan bagi mengelak kerintangan."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Memilih Kelas Rawatan Tepat Mengikut Patogen",
+          "q": "Seorang pesakit menghidap penyakit kayap akibat jangkitan virus Varicella-zoster, manakala rakannya menghidap athlete's foot akibat kulat Trichophyton rubrum. Apakah rawatan paling tepat bagi kedua-duanya?",
+          "options": [
+            "Kedua-duanya dirawat dengan antibiotik penisilin dosis tinggi",
+            "Kayap dirawat dengan antiviral (acyclovir) manakala athlete's foot dirawat dengan antifungal (clotrimazole)",
+            "Kayap dirawat dengan disinfektan klorin manakala athlete's foot dengan vaksin",
+            "Kayap dirawat dengan antifungal manakala athlete's foot dirawat dengan antiviral"
+          ],
+          "answer": 1,
+          "explanation": "Mengikut Rajah 1.41 KSSM, kayap disebabkan virus (dirawat dengan antiviral seperti acyclovir), manakala athlete's foot disebabkan kulat/fungi (dirawat dengan antifungal seperti clotrimazole).",
+          "spokenText": "Soalan terakhir bab satu menguji ketepatan padanan penyakit dan kelas ubatnya. Apakah rawatan yang paling sesuai bagi pesakit jangkitan virus kayap berbanding pesakit jangkitan kulat pada kaki?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Bab 1",
+          "title": "Rumusan Lengkap Bab 1: Mikroorganisma",
+          "takeaways": [
+            "Lima teknik aseptik ialah pensterilan (autoklaf >121°C–130°C & penapis mikron), pendidihan (100°C), antiseptik (kulit/luka), disinfektan (benda mati) dan sinaran mengion.",
+            "Eksperimen 1.3 membuktikan semakin tinggi kepekatan penisilin, semakin luas kawasan jernih; air suling (0%) ialah kawalan negatif.",
+            "Rawatan patogen: Antibiotik (bakteria), Antifungal (kulat/fungi), Antiviral (virus) — sentiasa habiskan dos antibiotik untuk mencegah superbugs."
+          ],
+          "mnemonic": "Bakteria -> Antibiotik | Kulat -> Antifungal | Virus -> Antiviral | Cegah awal -> Vaksin & Teknik Aseptik!",
+          "examReminder": "Fokus Peperiksaan: Kuasai perbezaan autoklaf dengan pendidihan, antiseptik dengan disinfektan, fungsi ceper air suling dan pasangan penyakit Rajah 1.41.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Latih Tubi KSSM Sains Bab 1",
+          "spokenText": "Tahniah kerana menamatkan keseluruhan bab satu Mikroorganisma dengan jayanya. Kamu kini memahami teknik aseptik, keselamatan makmal, peranan antibiotik dalam eksperimen zon jernih serta rawatan khusus bagi bakteria, kulat dan virus. Teruskan dengan latih tubi untuk memantapkan persediaan peperiksaan es pi em kamu.",
+          "image": {
+            "src": "images/sains/sn5-1-3-c12.webp",
+            "alt": "Rumusan Lengkap Bab 1: Mikroorganisma",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,855 @@
+{
+  "chapterId": "fizik-t4-bab02",
+  "form": 4,
+  "subject": "Fizik",
+  "subjectCode": "4531",
+  "bab": 2,
+  "title": "Daya dan Gerakan I",
+  "pages": "24-75",
+  "spRange": "SP 2.1.1 – 2.8.1",
+  "summary": "Kuasai gerakan linear, pita detik 50 Hz dan photogate, empat persamaan gerakan seragam, tafsiran graf s-t, v-t dan a-t, gerakan jatuh bebas dan Eksperimen 2.1, inersia serta Eksperimen 2.2 Neraca Inersia, Prinsip Keabadian Momentum, Hukum Newton Kedua (F = ma), impuls dan keselamatan kenderaan serta berat (W = mg).",
+  "practiceUrl": "../nota-interaktif/fizik-t4-bab02/",
+  "lessons": [
+    {
+      "id": "fz4-2-1",
+      "code": "2.1–2.3",
+      "title": "Gerakan Linear, Pita Detik, Graf Gerakan & Jatuh Bebas",
+      "shortTitle": "Linear, Graf & Jatuh Bebas",
+      "pages": "m.s. 26–51",
+      "sp": "SP 2.1.1 – 2.3.2",
+      "durationMin": 9,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bulu Pelepah dan Duit Syiling: Siapakah Tiba Dahulu di dalam Vakum?",
+          "diagramType": "f4-b02-pita-detik-suvat",
+          "diagramCaption": "Rajah 2.1: Jangka masa detik 50 Hz (1 detik = 0.02 s), kelebihan sistem photogate dan empat persamaan gerakan linear.",
+          "hook": "Di udara biasa, duit syiling jauh lebih pantas mencecah lantai berbanding bulu pelepah. Tetapi apabila semua udara disedut keluar dari tiub kaca vakum, kedua-duanya jatuh bersebelahan dan mencecah dasar serentak! Bagaimana pita detik, graf dan empat rumus gerakan merungkai rahsia gerakan ini?",
+          "objectives": [
+            "Membezakan jarak dengan sesaran, laju dengan halaju serta mengira halaju dan pecutan daripada pita detik 50 Hz dan sistem photogate.",
+            "Memilih dan menggunakan empat persamaan gerakan linear seragam (SUVAT) serta menterjemah graf s–t, v–t dan a–t.",
+            "Menghuraikan gerakan jatuh bebas (g = 9.81 m s⁻²), Eksperimen 2.1 dan konvensyen tanda (+) serta (−)."
+          ],
+          "spokenText": "Selamat datang ke bab dua Fizik tingkatan empat mengenai daya dan gerakan satu. Dalam pelajaran pertama ini, kita akan membongkar rahsia gerakan garis lurus daripada pita detik lima puluh hertz dan sistem photogate, mempelajari empat rumus gerakan seragam, membaca graf gerakan serta memahami mengapa bulu pelepah dan syiling jatuh serentak di dalam ruang vakum.",
+          "image": {
+            "src": "images/fizik/fz4-2-1-c1.webp",
+            "alt": "Bulu Pelepah dan Duit Syiling: Siapakah Tiba Dahulu di dalam Vakum?",
+            "credit": "Wikimedia Commons (Public domain)"
+          },
+          "video": {
+            "src": "video/fizik/fz4-2-1.mp4",
+            "poster": "images/fizik/fz4-2-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Jarak vs Sesaran & Pita Detik 50 Hz",
+          "title": "Gerakan Linear, Jangka Masa Detik 50 Hz dan Photogate",
+          "facts": [
+            {
+              "lead": "Jarak (Skalar) lwn Sesaran (Vektor):",
+              "text": "Jika objek bergerak 5 m ke kanan lalu 12 m bersudut tegak, jumlah jarak ialah 17 m (laju = jarak/masa), tetapi sesaran ialah garis lurus terpendek √(5² + 12²) = 13 m pada arah tertentu."
+            },
+            {
+              "lead": "Jangka Masa Detik 50 Hz (1 detik = 0.02 s):",
+              "text": "Bergetar 50 kali sesaat (5 detik = 0.10 s, 10 detik = 0.20 s). Apabila mengira pecutan dari detik pertama (u) ke detik ke-n (v), masa perubahan halaju ialah t = (n − 1) × 0.02 s!"
+            },
+            {
+              "lead": "Kelebihan Photogate & Pemasa Elektronik:",
+              "text": "Tiada pita kertas diseret pada troli (menghapuskan daya geseran) serta kejituan masa mencecah 0.001 s berbanding 0.02 s pada jangka masa detik."
+            }
+          ],
+          "mnemonic": "Perangkap klasik pita detik: Dari detik 1 ke detik ke-7 ada 7 − 1 = 6 selang detik (0.12 s), BUKAN 7 detik!",
+          "spokenText": "Jangka masa detik menggunakan bekalan arus ulang alik lima puluh hertz yang menghasilkan lima puluh titik setiap saat, bermakna satu detik mengambil masa kosong perpuluhan kosong dua saat. Untuk bacaan lebih jitu tanpa geseran pita kertas, sistem photogate dengan pemasa elektronik mengesan masa sehingga kosong perpuluhan kosong satu saat lebih halus iaitu satu milisaat.",
+          "image": {
+            "src": "images/fizik/fz4-2-1-c2.webp",
+            "alt": "Gerakan Linear, Jangka Masa Detik 50 Hz dan Photogate",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Terbitan 4 Persamaan SUVAT",
+          "title": "Bagaimana Empat Persamaan Gerakan Linear Seragam Terbentuk?",
+          "chain": [
+            {
+              "step": "Rumus (1) & (2): Takrif Pecutan & Halaju Purata",
+              "text": "Daripada a = (v − u)/t terbit v = u + at (tiada s). Daripada sesaran = halaju purata × masa terbit s = ½(u + v)t (tiada a)."
+            },
+            {
+              "step": "Rumus (3): Menggantikan v daripada (1) ke (2)",
+              "text": "s = ½(u + u + at)t menghasilkan s = ut + ½at² (tiada v — sesuai apabila halaju akhir tidak diberi)."
+            },
+            {
+              "step": "Rumus (4): Menghapuskan Masa t",
+              "text": "Mengkuasaduakan v = u + at menghasilkan v² = u² + 2as (tiada t — amat berguna bagi soalan jarak brek tanpa maklumat masa)."
+            }
+          ],
+          "analogy": "Empat persamaan SUVAT seperti empat anak kunci berbeza: kenal pasti pemboleh ubah yang TIADA dalam soalan, lalu pilih kunci yang tidak mengandungi huruf tersebut.",
+          "spokenText": "Empat persamaan gerakan seragam diterbitkan terus daripada takrif pecutan dan halaju purata. Apabila soalan menyebut objek mula dari keadaan pegun, terus catat halaju awal yu bersamaan sifar. Jika objek membrek sehingga berhenti, halaju akhir vi pula bernilai sifar. Pilih rumus berdasarkan kuantiti yang tidak disebut dalam soalan."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Graf s-t, v-t dan a-t",
+          "title": "Pentafsiran dan Terjemahan Graf Gerakan Linear (Subtopik 2.2)",
+          "diagramType": "f4-b02-graf-gerakan",
+          "diagramCaption": "Rajah 2.2: Hubungan kecerunan dan luas di bawah graf antara graf s–t, v–t dan a–t termasuk kawasan arah negatif.",
+          "clauses": [
+            {
+              "clause": "Graf Sesaran-Masa (s–t):",
+              "text": "Kecerunan graf s–t = Halaju (v). Garis mendatar bermaksud objek pegun (v = 0); garis lurus condong naik bermaksud halaju seragam; lengkung naik bermaksud halaju bertambah."
+            },
+            {
+              "clause": "Graf Halaju-Masa (v–t):",
+              "text": "Kecerunan graf v–t = Pecutan (a), manakala Luas di bawah graf v–t = Sesaran (s). Garis mendatar pada v–t bermaksud halaju malar (a = 0), bukan pegun!"
+            },
+            {
+              "clause": "Arah Negatif (v < 0) — Jarak lwn Sesaran:",
+              "text": "Kawasan di bawah paksi masa (L₄) menandakan gerakan berarah bertentangan. Jumlah Jarak = L₁ + L₂ + L₃ + L₄ (semua positif), manakala Sesaran Bersih = (L₁ + L₂ + L₃) − L₄."
+            }
+          ],
+          "spokenText": "Sentiasa periksa label paksi wai sebelum mentafsir graf gerakan. Pada graf sesaran melawan masa, kecerunan mewakili halaju dan garis mendatar bermaksud objek pegun. Sebaliknya pada graf halaju melawan masa, garis mendatar bermaksud halaju seragam dengan pecutan sifar, kecerunan mewakili pecutan, dan luas di bawah graf mewakili sesaran.",
+          "image": {
+            "src": "images/fizik/fz4-2-1-c4.webp",
+            "alt": "Pentafsiran dan Terjemahan Graf Gerakan Linear (Subtopik 2.2)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Memilih Persamaan Gerakan & Membaca Graf Halaju-Masa",
+          "q": "Sebuah kereta bergerak pada halaju malar 30 m s⁻¹ selama 6 s sebelum membrek secara seragam dan berhenti sepenuhnya pada saat ke-10 (4 s kemudian). Berapakah pecutannya semasa membrek dan jumlah sesaran kereta itu?",
+          "options": [
+            "Pecutan = +7.5 m s⁻², Sesaran = 180 m",
+            "Pecutan = −7.5 m s⁻², Sesaran = 240 m",
+            "Pecutan = −5.0 m s⁻², Sesaran = 300 m",
+            "Pecutan = −3.0 m s⁻², Sesaran = 120 m"
+          ],
+          "answer": 1,
+          "explanation": "Semasa membrek (6 s hingga 10 s), a = (0 − 30) / 4 = −7.5 m s⁻². Jumlah sesaran ialah luas trapezium di bawah graf v–t: segi empat (30 × 6 = 180 m) + segi tiga (½ × 4 × 30 = 60 m) = 240 m.",
+          "spokenText": "Cuba selesaikan masalah gerakan kereta yang bergerak tiga puluh meter per saat selama enam saat lalu membrek sehingga berhenti empat saat kemudian. Hitung pecutan semasa membrek dan jumlah sesaran keseluruhan."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Gerakan Jatuh Bebas",
+          "title": "Jatuh Bebas, Kebuk Vakum dan Eksperimen 2.1 (g = 9.81 m s⁻²)",
+          "clauses": [
+            {
+              "clause": "Takrif Gerakan Jatuh Bebas:",
+              "text": "Gerakan objek apabila hanya daya graviti bertindak ke atasnya (mengabaikan rintangan udara). Di dalam kebuk vakum, bulu pelepah dan duit syiling jatuh dengan pecutan seragam g = 9.81 m s⁻² dan tiba serentak."
+            },
+            {
+              "clause": "Eksperimen 2.1 (Pelepas Elektromagnet & 2 Photogate):",
+              "text": "Bola keluli dilepaskan melalui dua photogate pada jarak pemisahan h memberi nilai pecutan graviti g = 2h / (t₂² − t₁²)."
+            },
+            {
+              "clause": "Konvensyen Tanda Menegak (+ / −):",
+              "text": "Ambil arah ke atas sebagai (+) dan ke bawah sebagai (−). Maka pecutan graviti sentiasa g = −9.81 m s⁻², dan di puncak lontaran ke atas, halaju sementara v = 0 m s⁻¹."
+            }
+          ],
+          "mnemonic": "Lontaran menegak: Atas (+), Bawah (−), di Puncak v = 0, dan sepanjang masa g = −9.81 m s⁻².",
+          "spokenText": "Gerakan jatuh bebas berlaku apabila hanya daya graviti bertindak tanpa rintangan udara. Dalam eksperimen dua perpuluhan satu, bola keluli dijatuhkan melalui dua photogate untuk menentukan nilai pecutan graviti purata sembilan perpuluhan lapan satu meter per saat kuasa dua. Untuk pengiraan menegak, ambil arah ke atas sebagai positif dan arah ke bawah sebagai negatif.",
+          "image": {
+            "src": "images/fizik/fz4-2-1-c6.webp",
+            "alt": "Jatuh Bebas, Kebuk Vakum dan Eksperimen 2.1 (g = 9.81 m s⁻²)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Khatulistiwa vs Kutub & Graf Jatuh",
+          "title": "Variasi Pecutan Graviti Bumi dan Rintangan Udara",
+          "diagramType": "f4-b02-jatuh-bebas",
+          "diagramCaption": "Rajah 2.3: Gerakan jatuh bebas dalam vakum, rumus Eksperimen 2.1 dan variasi g antara Khatulistiwa dengan Kutub Bumi.",
+          "columns": [
+            "Jatuh Bebas (Dalam Vakum)",
+            "Jatuh di Dalam Udara Biasa"
+          ],
+          "rows": [
+            {
+              "aspect": "Daya yang Bertindak",
+              "left": "Hanya daya tarikan graviti (berat) bertindak.",
+              "right": "Daya graviti ke bawah ditentang oleh rintangan udara ke atas."
+            },
+            {
+              "aspect": "Pecutan Objek Berbeza Jisim",
+              "left": "Semua objek (bulu & syiling) jatuh dengan pecutan sama g = 9.81 m s⁻².",
+              "right": "Bulu pelepah berluas permukaan besar mengalami rintangan udara tinggi lalu jatuh lebih perlahan."
+            },
+            {
+              "aspect": "Khatulistiwa lwn Kutub Bumi",
+              "left": "Di Khatulistiwa, jarak dari pusat Bumi lebih jauh (g = 9.78 m s⁻²).",
+              "right": "Di Kutub Bumi yang lebih leper, g lebih besar sedikit (9.83 m s⁻²)."
+            }
+          ],
+          "analogy": "Rintangan udara bertindak seperti payung terjun halimunan yang menahan objek berluas permukaan besar daripada memecut pada kadar penuh 9.81 m s⁻².",
+          "spokenText": "Perhatikan mengapa nilai pecutan graviti sedikit berbeza di permukaan Bumi. Oleh sebab Bumi agak leper di kutub dan membonjol di khatulistiwa, jarak dari pusat Bumi ke kutub lebih dekat lalu memberikan pecutan graviti sembilan perpuluhan lapan tiga meter per saat kuasa dua berbanding sembilan perpuluhan lapan atau tujuh lapan di khatulistiwa."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Graf & Lontaran",
+          "title": "Dua Perangkap Kritikal Graf a–t dan Tanda Negatif Jatuh Bebas",
+          "facts": [
+            {
+              "lead": "Terjemahan Graf v–t ke a–t:",
+              "text": "Apabila graf v–t mempunyai garis lurus condong turun (nyahpecutan tetap seperti −7.5 m s⁻²), lukisan pada graf a–t ialah garis mendatar di bawah paksi masa, BUKAN garis condong!"
+            },
+            {
+              "lead": "Objek Dilepas dari Tebing:",
+              "text": "Jika sebiji batu dilepaskan (u = 0) dari tebing tinggi 10 m, sesarannya ke bawah ialah s = −10 m dan g = −9.81 m s⁻², memberi v = −14.0 m s⁻¹ (tanda negatif bermaksud arah ke bawah)."
+            }
+          ],
+          "mnemonic": "Kecerunan malar pada v–t -> Garis mendatar pada a–t! Jatuh ke bawah: s negatif, g negatif, v negatif.",
+          "spokenText": "Berhati hati dengan dua perangkap lazim ini. Pertama, semasa menterjemahkan garis condong pada graf halaju melawan masa kepada graf pecutan melawan masa, lukiskan garis mendatar kerana nilai pecutannya adalah malar. Kedua, bagi objek yang jatuh ke bawah dari tebing, masukkan sesaran es dan pecutan graviti ji dengan tanda negatif.",
+          "image": {
+            "src": "images/fizik/fz4-2-1-c8.webp",
+            "alt": "Dua Perangkap Kritikal Graf a–t dan Tanda Negatif Jatuh Bebas",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Mengira Pecutan daripada Pita Detik 50 Hz",
+          "q": "Satu jalur pita detik daripada jangka masa detik 50 Hz mempunyai 6 titik berturutan (detik ke-1 hingga detik ke-5). Jika halaju pada detik pertama ialah 0.20 m s⁻¹ dan halaju pada detik ke-5 ialah 1.00 m s⁻¹, berapakah pecutan troli itu?",
+          "options": [
+            "8.0 m s⁻²",
+            "10.0 m s⁻²",
+            "16.0 m s⁻²",
+            "50.0 m s⁻²"
+          ],
+          "answer": 1,
+          "explanation": "Dari detik ke-1 hingga detik ke-5 terdapat (5 − 1) = 4 selang masa perubahan halaju (jika 5 detik atau 6 titik = 5 selang; di sini detik ke-1 hingga detik ke-5 mempunyai 4 selang = 4 × 0.02 s = 0.08 s). Maka a = (1.00 − 0.20) / 0.08 = 0.80 / 0.08 = 10.0 m s⁻².",
+          "spokenText": "Uji ketelitian kamu membaca selang pita detik lima puluh hertz. Jika perubahan halaju diukur dari detik pertama ke detik kelima iaitu sebanyak empat selang masa, berapakah pecutan troli tersebut?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Lontaran Bola Menegak ke Atas & Jumlah Sesaran (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Sebiji bola dilontar menegak ke atas dengan halaju awal 19.62 m s⁻¹. Abaikan rintangan udara (g = 9.81 m s⁻²). Hitung (a) masa untuk bola mencapai puncak tertinggi dan (b) ketinggian maksimum yang dicapai. [4 markah]",
+          "steps": [
+            {
+              "code": "D1",
+              "label": "Konvensyen Tanda:",
+              "text": "u = +19.62 m s⁻¹, g = −9.81 m s⁻², dan di puncak tertinggi v = 0 m s⁻¹."
+            },
+            {
+              "code": "M1",
+              "label": "Masa ke Puncak:",
+              "text": "Guna v = u + gt: 0 = 19.62 + (−9.81)t ⇒ t = 19.62 / 9.81 = 2.0 s."
+            },
+            {
+              "code": "S1",
+              "label": "Rumus Tanpa t (Semak):",
+              "text": "Guna v² = u² + 2gs: 0 = (19.62)² + 2(−9.81)s."
+            },
+            {
+              "code": "S2",
+              "label": "Ketinggian Maksimum:",
+              "text": "s = (19.62)² / 19.62 = 19.62 m (arah ke atas)."
+            }
+          ],
+          "tip": "Masa naik ke puncak = masa turun semula ke paras asal jika rintangan udara diabaikan (jumlah masa pergi balik = 2 × 2.0 = 4.0 s).",
+          "spokenText": "Apabila menyelesaikan masalah lontaran bola menegak ke atas, tulis dengan jelas halaju di puncak tertinggi bersamaan sifar dan pecutan graviti bernilai negatif sembilan perpuluhan lapan satu. Gunakan persamaan pertama untuk mencari masa ke puncak iaitu dua saat, dan persamaan keempat untuk mendapat tinggi maksimum sembilan belas perpuluhan enam dua meter."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Membezakan Jumlah Jarak dan Sesaran Bersih daripada Graf v–t",
+          "q": "Sebuah robot bergerak mengikut graf v–t: dari t = 0–4 s ia membentuk segi tiga positif seluas 24 m, dan dari t = 4–6 s ia membentuk segi tiga di bawah paksi masa seluas 8 m. Berapakah laju purata dan halaju purata robot dalam 6 s?",
+          "options": [
+            "Laju purata = 2.67 m s⁻¹, Halaju purata = 5.33 m s⁻¹",
+            "Laju purata = 5.33 m s⁻¹, Halaju purata = 2.67 m s⁻¹",
+            "Laju purata = 4.00 m s⁻¹, Halaju purata = 4.00 m s⁻¹",
+            "Laju purata = 5.33 m s⁻¹, Halaju purata = 5.33 m s⁻¹"
+          ],
+          "answer": 1,
+          "explanation": "Jumlah jarak (skalar) = 24 + 8 = 32 m, maka laju purata = 32 / 6 = 5.33 m s⁻¹. Sesaran bersih (vektor) = 24 − 8 = +16 m, maka halaju purata = 16 / 6 = 2.67 m s⁻¹.",
+          "spokenText": "Soalan kei bat ini menguji keupayaan kamu mentafsir kawasan di bawah paksi masa pada graf halaju melawan masa. Hitung laju purata dan halaju purata robot tersebut dalam tempoh enam saat."
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 1",
+          "title": "Rumusan: Gerakan Linear, Graf & Jatuh Bebas",
+          "takeaways": [
+            "1 detik (50 Hz) = 0.02 s; masa perubahan halaju antara detik 1 ke detik ke-n ialah (n − 1) × 0.02 s; photogate menghapuskan geseran pita dengan kejituan 0.001 s.",
+            "Graf s–t (kecerunan = v), graf v–t (kecerunan = a, luas = s); kawasan di bawah paksi masa ditolak untuk sesaran bersih tetapi ditambah untuk jumlah jarak.",
+            "Jatuh bebas berlaku di bawah tindakan graviti sahaja (g = 9.81 m s⁻²); objek berbeza jisim jatuh serentak dalam vakum."
+          ],
+          "mnemonic": "SUVAT (pilih huruf yang tiada) | s-t (kecerunan=v) | v-t (kecerunan=a, luas=s) | Jatuh bebas g = −9.81.",
+          "examReminder": "Fokus SPM: Jangan lupa (n − 1) selang bagi pita detik, serta bezakan garis mendatar pada s–t (pegun) dengan v–t (halaju seragam).",
+          "nextLessonId": "fz4-2-2",
+          "nextLessonLabel": "Teruskan ke 2.4–2.5 · Inersia & Keabadian Momentum",
+          "spokenText": "Syabas kerana menamatkan pelajaran pertama bab dua. Kamu kini menguasai pengiraan pita detik lima puluh hertz, empat rumus gerakan seragam, terjemahan graf serta konsep jatuh bebas. Seterusnya, kita akan mengkaji sifat inersia dan prinsip keabadian momentum.",
+          "image": {
+            "src": "images/fizik/fz4-2-1-c12.webp",
+            "alt": "Rumusan: Gerakan Linear, Graf & Jatuh Bebas",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz4-2-2",
+      "code": "2.4–2.5",
+      "title": "Inersia, Hukum Newton Pertama & Keabadian Momentum",
+      "shortTitle": "Inersia & Momentum",
+      "pages": "m.s. 52–63",
+      "sp": "SP 2.4.1 – 2.5.2",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Duit Syiling Tidak Terikut Kadbod dan Tangki Lori Perlu Berpetak?",
+          "diagramType": "f4-b02-inersia-neraca",
+          "diagramCaption": "Rajah 2.4: Aktiviti 2.6 sentap kadbod serta Eksperimen 2.2 Neraca Inersia yang membuktikan hubungan T² berkadar terus dengan jisim m.",
+          "hook": "Apabila anda menyentap kadbod di atas gelas dengan pantas, duit syiling jatuh lurus ke dalam gelas seolah-olah enggan bergerak! Sifat degil jirim inilah yang turut menghumban penumpang bas ke hadapan semasa brek mendadak dan menggerakkan roket melalui prinsip keabadian momentum.",
+          "objectives": [
+            "Menyatakan konsep inersia melalui Hukum Gerakan Newton Pertama serta menerangkan kesan inersia dalam kehidupan harian.",
+            "Menghuraikan Eksperimen 2.2 Neraca Inersia (graf T² melawan m) dan kegunaannya di Stesen Angkasa Antarabangsa (ISS).",
+            "Mengaplikasikan Prinsip Keabadian Momentum bagi perlanggaran kenyal, perlanggaran tak kenyal dan letupan."
+          ],
+          "spokenText": "Selamat kembali ke pelajaran kedua bab dua. Mengapakah syiling jatuh ke dalam gelas apabila kadbod disentap pantas, dan bagaimanakah angkasawan menimbang jisim badan mereka di angkasa tanpa graviti? Hari ini kita akan menguasai konsep inersia, eksperimen neraca inersia serta prinsip keabadian momentum.",
+          "image": {
+            "src": "images/fizik/fz4-2-2-c1.webp",
+            "alt": "Mengapa Duit Syiling Tidak Terikut Kadbod dan Tangki Lori Perlu Berpetak?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Inersia & Eksperimen 2.2",
+          "title": "Hukum Newton Pertama & Eksperimen 2.2 Neraca Inersia",
+          "facts": [
+            {
+              "lead": "Hukum Gerakan Newton Pertama:",
+              "text": "Sesuatu objek akan kekal dalam keadaan pegun atau terus bergerak dengan halaju malar dalam garis lurus jika tiada daya luar bertindak ke atasnya. Inersia ialah sifat jirim (BUKAN daya!) yang hanya bergantung kepada jisim m."
+            },
+            {
+              "lead": "Aktiviti 2.6 (Sentap Kadbod Pantas lwn Tarik Perlahan):",
+              "text": "Sentapan pantas memberi masa sentuhan terlalu singkat untuk daya geseran menggerakkan syiling, maka inersianya mengekalkannya pegun lalu jatuh ke dalam gelas."
+            },
+            {
+              "lead": "Eksperimen 2.2 Neraca Inersia (PM: Jisim m, PB: Tempoh T):",
+              "text": "Jisim plastisin 20.0 g–60.0 g diayunkan secara mengufuk; graf T² melawan m berbentuk garis lurus melalui asalan membuktikan semakin besar jisim, semakin besar inersia. Digunakan di ISS kerana tidak bergantung pada graviti!"
+            }
+          ],
+          "mnemonic": "Pantang larang SPM: Inersia BUKAN daya! Jangan tulis 'daya inersia menolak', tulis 'inersia cuba mengekalkan keadaan gerakan'.",
+          "spokenText": "Menurut hukum gerakan Newton pertama, sesuatu objek akan kekal pegun atau terus bergerak dengan halaju malar jika tiada daya luar bertindak. Ingat bahawa inersia ialah sifat semula jadi jirim dan bukan sejenis daya. Dalam eksperimen dua perpuluhan dua neraca inersia, plot tempoh kuasa dua melawan jisim plastisin menghasilkan garis lurus, membuktikan jisim lebih besar mempunyai inersia lebih besar.",
+          "image": {
+            "src": "images/fizik/fz4-2-2-c2.webp",
+            "alt": "Hukum Newton Pertama & Eksperimen 2.2 Neraca Inersia",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Momentum & Interaksi",
+          "title": "Dari Momentum Tunggal (p = mv) ke Prinsip Keabadian Momentum",
+          "chain": [
+            {
+              "step": "Momentum Objek Bergerak (p = mv)",
+              "text": "Setiap objek berjisim m dan berhalaju v memiliki momentum p = mv pada arah halajunya (unit S.I.: kg m s⁻¹ = N s)."
+            },
+            {
+              "step": "Tiada Daya Luar Bersih",
+              "text": "Semasa dua troli berlanggar atau meriam meletup, daya tindakan dan tindak balas bertindak sesama sendiri dalam sistem tertutup tanpa daya luar seperti geseran."
+            },
+            {
+              "step": "Jumlah Momentum Kekal Abadi",
+              "text": "Jumlah momentum sebelum perlanggaran (atau letupan) sentiasa sama dengan jumlah momentum selepas interaksi: m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂."
+            }
+          ],
+          "analogy": "Momentum seperti wang dalam akaun bersama dua rakan: selepas berlanggar, wang berpindah dari seorang ke seorang yang lain, tetapi jumlah baki mereka berdua tetap sama!",
+          "spokenText": "Semua objek bergerak mempunyai momentum hasil darab jisim dengan halajunya. Prinsip keabadian momentum menyatakan bahawa jumlah momentum sebelum interaksi adalah sama dengan jumlah momentum selepas interaksi sekiranya tiada daya luar bertindak. Prinsip ini terpakai bagi perlanggaran kenyal, perlanggaran tak kenyal serta letupan."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · 3 Jenis Interaksi Momentum",
+          "title": "Tiga Kategori Utama Prinsip Keabadian Momentum",
+          "diagramType": "f4-b02-tiga-interaksi-momentum",
+          "diagramCaption": "Rajah 2.5: Persamaan Prinsip Keabadian Momentum bagi perlanggaran kenyal, perlanggaran tak kenyal dan letupan.",
+          "clauses": [
+            {
+              "clause": "1. Perlanggaran Kenyal (Berpisah Selepas Hentaman):",
+              "text": "Kedua-dua objek bergerak secara berasingan selepas berlanggar: m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ (tenaga kinetik turut diabadikan)."
+            },
+            {
+              "clause": "2. Perlanggaran Tak Kenyal (Bercantum & Bergerak Bersama):",
+              "text": "Kedua-dua objek melekat menggunakan plastisin atau pin dan bergerak dengan halaju sepunya v: m₁u₁ + m₂u₂ = (m₁ + m₂)v."
+            },
+            {
+              "clause": "3. Letupan (Bermula daripada Pegun, u = 0):",
+              "text": "Jumlah momentum awal ialah 0, maka selepas letupan kedua-dua objek melantun ke arah bertentangan: 0 = m₁v₁ + m₂v₂ ⇒ m₁v₁ = −m₂v₂ (roket, senapang menyentak ke belakang)."
+            }
+          ],
+          "spokenText": "Terdapat tiga jenis interaksi momentum yang wajib dikuasai. Pertama, perlanggaran kenyal apabila kedua dua objek terpisah selepas berlanggar. Kedua, perlanggaran tak kenyal apabila kedua dua objek bercantum dan bergerak bersama dengan halaju sepunya vi. Ketiga, letupan dari keadaan pegun dengan jumlah momentum awal sifar, seperti roket menolak gas panas ke bawah untuk melonjak ke atas.",
+          "image": {
+            "src": "images/fizik/fz4-2-2-c4.webp",
+            "alt": "Tiga Kategori Utama Prinsip Keabadian Momentum",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mengira Halaju Sepunya dalam Perlanggaran Tak Kenyal",
+          "q": "Sebuah troli A berjisim 2 kg yang bergerak dengan halaju 5 m s⁻¹ ke kanan berlanggar secara tak kenyal dengan troli B berjisim 3 kg yang bergerak pada 1 m s⁻¹ ke arah bertentangan (ke kiri). Berapakah halaju sepunya mereka selepas bercantum?",
+          "options": [
+            "1.4 m s⁻¹ ke kanan",
+            "2.6 m s⁻¹ ke kanan",
+            "1.4 m s⁻¹ ke kiri",
+            "3.5 m s⁻¹ ke kanan"
+          ],
+          "answer": 0,
+          "explanation": "Ambil arah ke kanan sebagai (+), maka u₁ = +5 m s⁻¹ dan u₂ = −1 m s⁻¹. Menggunakan m₁u₁ + m₂u₂ = (m₁ + m₂)v: (2)(5) + (3)(−1) = (2 + 3)v ⇒ 10 − 3 = 5v ⇒ v = +1.4 m s⁻¹ (ke kanan).",
+          "spokenText": "Mari selesaikan pengiraan perlanggaran tak kenyal dengan arah bertentangan. Jangan lupa meletakkan tanda negatif pada halaju troli yang bergerak ke kiri sebelum mengira halaju sepunya mereka selepas bercantum."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Langkah Kawalan & Keselamatan",
+          "title": "Landasan Terpampas Geseran dan Aplikasi Keselamatan Inersia",
+          "clauses": [
+            {
+              "clause": "Landasan Terpampas Geseran (Aktiviti 2.11):",
+              "text": "Satu hujung landasan dicondongkan sedikit supaya komponen berat troli mengimbangi daya geseran, membolehkan troli bergerak pada halaju malar tanpa daya luar bersih."
+            },
+            {
+              "clause": "Pengubahsuaian Lori Tangki Minyak:",
+              "text": "Tangki minyak yang besar dibahagikan kepada beberapa ruang berasingan (berpetak) bagi mengurangkan kesan inersia cecair ke atas dinding tangki semasa lori memecut atau membrek."
+            },
+            {
+              "clause": "Langkah Berjaga-jaga Neraca Inersia (Kertas 3):",
+              "text": "Ulang bacaan masa 10 ayunan (t₁, t₂) untuk mencari t_purata, pastikan bilah gergaji berayun dalam satah mengufuk sahaja, dan guna amplitud ayunan yang kecil serta seragam."
+            }
+          ],
+          "mnemonic": "Kata kunci Aktiviti 2.11: 'Terpampas geseran' (komponen berat imbangi geseran) | Kata kunci Lori Tangki: 'Ruang berasingan kurangkan kesan inersia cecair'.",
+          "spokenText": "Dalam eksperimen momentum di makmal, landasan aluminium dicondongkan sedikit supaya berada dalam keadaan terpampas geseran agar tiada daya luar bersih mengganggu troli. Sementara itu, bagi soalan reka bentuk keselamatan lori tangki minyak, jawapan wajib ialah membahagikan tangki kepada beberapa ruang berasingan untuk mengurangkan kesan inersia cecair.",
+          "image": {
+            "src": "images/fizik/fz4-2-2-c6.webp",
+            "alt": "Landasan Terpampas Geseran dan Aplikasi Keselamatan Inersia",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Keselamatan & Makmal",
+          "title": "Perbandingan Aplikasi Inersia dan Terpampas Geseran",
+          "diagramType": "f4-b02-terpampas-geseran",
+          "diagramCaption": "Rajah 2.6: Prinsip landasan terpampas geseran (Aktiviti 2.11) dan tangki minyak berpetak untuk kawalan inersia.",
+          "columns": [
+            "Penumpang Bas & Lori Tangki",
+            "Hentaman Roket & Senapang (Letupan)"
+          ],
+          "rows": [
+            {
+              "aspect": "Konsep Utama Fizik",
+              "left": "Inersia & Hukum Gerakan Newton Pertama (menentang perubahan gerakan).",
+              "right": "Prinsip Keabadian Momentum (0 = m₁v₁ + m₂v₂)."
+            },
+            {
+              "aspect": "Situasi Tindak Balas",
+              "left": "Bas membrek mendadak -> penumpang terhumban ke hadapan kerana mengekalkan halaju asal.",
+              "right": "Gas ekzos panas ditolak ke bawah -> roket mendapat momentum sama magnitud ke atas."
+            },
+            {
+              "aspect": "Ciri Keselamatan / Kejituan",
+              "left": "Tali pinggang keledar, sandaran kepala dan petak tangki berasingan.",
+              "right": "Senapang berjisim jauh lebih besar daripada peluru mengalami halaju sentakan yang lebih kecil."
+            }
+          ],
+          "analogy": "Inersia menerangkan mengapa penumpang ke hadapan apabila bas berhenti, manakala keabadian momentum menerangkan mengapa bot bergerak ke belakang apabila anda melompat ke jeti.",
+          "spokenText": "Jadual perbandingan pada kad tujuh memisahkan situasi inersia daripada situasi letupan momentum. Apabila bas berhenti secara tiba tiba, inersia mengekalkan gerakan penumpang ke hadapan. Sebaliknya, apabila kamu melompat dari sampan ke jeti, sampan bergerak ke belakang demi mengekalkan jumlah momentum sifar."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Aplikasi Harian Inersia",
+          "title": "Lima Situasi Harian Inersia dan Cara Menjelaskannya dengan Tepat",
+          "facts": [
+            {
+              "lead": "Mengeringkan Payung & Sos Tomato:",
+              "text": "Apabila payung dipusing lalu diberhentikan mendadak, titisan air terus bergerak keluar mengikut inersia gerakannya; begitu juga sos tomato yang mengalir keluar apabila botol digerakkan ke bawah lalu berhenti tiba-tiba."
+            },
+            {
+              "lead": "Mengetatkan Kepala Tukul & Sumo:",
+              "text": "Hujung pemegang tukul diketuk ke lantai supaya kepala tukul berjisim besar mengekalkan gerakan ke bawah lalu mengetat; ahli gusti sumo menambah jisim badan untuk membesarkan inersia."
+            }
+          ],
+          "mnemonic": "Struktur ayat SPM Inersia: '[Objek] mempunyai inersia yang cuba mengekalkan keadaan [pegun / bergerak ke hadapan]'.",
+          "spokenText": "Banyak fenomena harian dijelaskan oleh inersia seperti mengeluarkan sos dari botol, memutar payung basah dan mengetatkan kepala tukul yang longgar. Apabila menjawab soalan esei tentang situasi ini, pastikan kamu menulis objek tersebut mempunyai inersia yang cuba mengekalkan keadaan pegun atau gerakan asalnya.",
+          "image": {
+            "src": "images/fizik/fz4-2-2-c8.webp",
+            "alt": "Lima Situasi Harian Inersia dan Cara Menjelaskannya dengan Tepat",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menilai Prinsip Roket dan Prinsip Neraca Inersia",
+          "q": "Mengapakah neraca inersia (bilah gergaji berayun) sesuai digunakan oleh angkasawan di Stesen Angkasa Antarabangsa (ISS) berbanding neraca spring?",
+          "options": [
+            "Kerana tempoh ayunan neraca inersia bergantung kepada jisim dan tidak bergantung kepada graviti",
+            "Kerana neraca spring hanya boleh menyukat jisim dalam unit Newton",
+            "Kerana tarikan graviti di ISS adalah enam kali ganda lebih kuat daripada Bumi",
+            "Kerana bilah gergaji menghasilkan daya geseran yang menyingkirkan jisim"
+          ],
+          "answer": 0,
+          "explanation": "Di dalam orbit (keadaan sifar graviti ketara), neraca spring tidak berfungsi kerana tiada berat ketara, sedangkan tempoh ayunan neraca inersia bergantung kepada jisim (inersia) semata-mata.",
+          "spokenText": "Mengapakah angkasawan di stesen angkasa antarabangsa menggunakan neraca inersia berbanding penimbang biasa atau neraca spring untuk memantau jisim badan mereka?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Pengiraan Letupan & Penjelasan Prinsip Roket Air (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Sebuah senapang berjisim 4.0 kg menembak sebutir peluru berjisim 0.02 kg pada halaju 400 m s⁻¹ ke kanan. (a) Nyatakan prinsip fizik yang terlibat. (b) Hitung halaju sentakan senapang ke kiri. (c) Terangkan mengapa seorang pemburu menekan pangkal senapang rapat ke bahunya. [4 markah]",
+          "steps": [
+            {
+              "code": "P1",
+              "label": "Prinsip Fizik:",
+              "text": "Prinsip Keabadian Momentum (interaksi jenis letupan daripada keadaan pegun)."
+            },
+            {
+              "code": "K1",
+              "label": "Persamaan Letupan:",
+              "text": "0 = m₁v₁ + m₂v₂ ⇒ 0 = (4.0)v₁ + (0.02)(400)."
+            },
+            {
+              "code": "K2",
+              "label": "Halaju Sentakan:",
+              "text": "4.0 v₁ = −8.0 ⇒ v₁ = −2.0 m s⁻¹ (2.0 m s⁻¹ ke kiri)."
+            },
+            {
+              "code": "I1",
+              "label": "Kesan Jisim Gabungan:",
+              "text": "Menekan senapang ke bahu menambah jisim berkesan sistem supaya halaju sentakan lebih kecil dan kurang mencederakan bahu."
+            }
+          ],
+          "tip": "Tanda negatif dalam jawapan akhir (v₁ = −2.0 m s⁻¹) menunjukkan arah sentakan berlawanan dengan arah peluru.",
+          "spokenText": "Dalam soalan letupan seperti tembakan senapang atau pelancaran roket, sentiasa mulakan dengan jumlah momentum awal bersamaan sifar. Apabila peluru bergerak ke kanan dengan momentum positif lapan kilogram meter per saat, senapang akan menyentak ke kiri dengan halaju dua meter per saat."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Merekabentuk Pengubahsuaian Keselamatan Lori Tangki",
+          "q": "Sebuah lori tangki air berkapasiti 15 000 liter mengalami kesukaran berhenti dan hampir terbabas apabila membrek di lampu isyarat. Cadangan pengubahsuaian manakah yang paling tepat berasaskan konsep inersia?",
+          "options": [
+            "Membina satu ruang tangki tunggal yang lebih panjang supaya air mengalir bebas",
+            "Membahagikan ruang tangki kepada beberapa petak kecil berasingan untuk mengurangkan kesan inersia air ke atas dinding tangki",
+            "Menukar cecair kepada isipadu dua kali ganda lebih berat supaya geseran tayar berkurang",
+            "Memasang tayar yang sangat licin supaya lori mudah menggelongsor ke hadapan"
+          ],
+          "answer": 1,
+          "explanation": "Membahagikan tangki kepada beberapa petak berasingan mengurangkan jisim cecair yang bergelombang serentak dalam setiap petak, sekali gus mengurangkan kesan inersia ke atas dinding tangki semasa brek atau memecut.",
+          "spokenText": "Soalan kei bat ini mengaitkan reka bentuk lori tangki dengan konsep inersia. Antara cadangan berikut, pengubahsuaian manakah yang paling berkesan untuk mengurangkan hentaman cecair semasa lori membrek?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 2",
+          "title": "Rumusan: Inersia & Prinsip Keabadian Momentum",
+          "takeaways": [
+            "Inersia (Hukum Newton I) ialah sifat jirim menentang perubahan gerakan dan hanya bergantung kepada jisim m (Eksperimen 2.2: graf T² melawan m garis lurus).",
+            "Prinsip Keabadian Momentum: m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ jika tiada daya luar bersih (guna landasan terpampas geseran dalam makmal).",
+            "Ingat tiga kes: Kenyal (berpisah), Tak Kenyal (bercantum: (m₁+m₂)v) dan Letupan (0 = m₁v₁ + m₂v₂), dengan arah berlawanan bertanda negatif (−)."
+          ],
+          "mnemonic": "Inersia = Sifat Jisim (BUKAN daya) | Momentum p = mv | Sebelum = Selepas (arah kiri negatif).",
+          "examReminder": "Fokus SPM: Jangan tulis 'daya inersia'; ingat petak tangki lori kurangkan kesan inersia cecair, dan sentiasa semak tanda negatif halaju berlawanan.",
+          "nextLessonId": "fz4-2-3",
+          "nextLessonLabel": "Teruskan ke 2.6–2.8 · Daya F = ma, Impuls & Berat W = mg",
+          "spokenText": "Tahniah kerana menamatkan pelajaran kedua bab dua. Kamu telah memahami konsep inersia, eksperimen neraca inersia serta aplikasi prinsip keabadian momentum dalam perlanggaran dan letupan. Pada pelajaran terakhir bab dua, kita akan mempelajari hukum Newton kedua, daya impuls, keselamatan kenderaan serta berat.",
+          "image": {
+            "src": "images/fizik/fz4-2-2-c12.webp",
+            "alt": "Rumusan: Inersia & Prinsip Keabadian Momentum",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz4-2-3",
+      "code": "2.6–2.8",
+      "title": "Daya (F = ma), Impuls, Keselamatan Kenderaan & Berat (W = mg)",
+      "shortTitle": "Daya, Impuls & Berat",
+      "pages": "m.s. 64–73",
+      "sp": "SP 2.6.1 – 2.8.1",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Bahagian Hadapan Kereta Direka Mudah Remuk untuk Menyelamatkan Nyawa?",
+          "diagramType": "f4-b02-hukum-newton-2",
+          "diagramCaption": "Rajah 2.7: Hubungan graf a melawan F dan a melawan 1/m (Aktiviti 2.13) yang menerbitkan Hukum Newton Kedua F = ma.",
+          "hook": "Jika kereta dibuat daripada keluli keras yang langsung tidak kemik ketika kemalangan, penumpangnya akan menerima hentaman maut! Sebaliknya, zon mudah remuk dan beg udara memanjangkan masa hentaman hanya beberapa milisaat untuk menyelamatkan nyawa. Apakah matematik di sebaliknya?",
+          "objectives": [
+            "Menerangkan Hukum Gerakan Newton Kedua (F = ma) serta mengira pecutan apabila melibatkan daya bersih dan geseran.",
+            "Membezakan impuls (J = Ft = mv − mu) daripada daya impuls (F = (mv − mu)/t) dalam situasi pemendekan dan pemanjangan masa impak.",
+            "Menghuraikan berat (W = mg) dan kekuatan medan graviti (g = W/m) serta membezakan jisim daripada berat di Bumi dan Bulan."
+          ],
+          "spokenText": "Selamat datang ke pelajaran terakhir bab dua. Mengapakah jurutera kenderaan sengaja mereka bentuk bahagian hadapan kereta supaya mudah remuk ketika kemalangan? Hari ini kita akan menghubungkan hukum Newton kedua, konsep impuls dan daya impuls untuk keselamatan kenderaan, serta membezakan berat daripada jisim.",
+          "image": {
+            "src": "images/fizik/fz4-2-3-c1.webp",
+            "alt": "Mengapa Bahagian Hadapan Kereta Direka Mudah Remuk untuk Menyelamatkan Nyawa?",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Hukum Newton II (F = ma)",
+          "title": "Aktiviti Tali Kenyal 2.13 dan Terbitan Hukum Gerakan Newton Kedua",
+          "facts": [
+            {
+              "lead": "Dapatan Aktiviti 2.13 (Tali Kenyal):",
+              "text": "(A) Menarik 1 troli dengan 1, 2 dan 3 tali kenyal (jisim malar) menghasilkan graf a melawan F garis lurus melalui asalan (a ∝ F). (B) Menarik 1, 2 dan 3 troli dengan 2 tali kenyal menghasilkan a ∝ 1/m."
+            },
+            {
+              "lead": "Pernyataan Hukum Newton Kedua:",
+              "text": "Kadar perubahan momentum berkadar terus dengan daya bersih dan bertindak pada arah tindakan daya: F ∝ m(v − u)/t ⇒ F = kma. Kerana 1 N = k(1 kg)(1 m s⁻²), maka k = 1 dan F = ma."
+            },
+            {
+              "lead": "Perangkap Daya Geseran:",
+              "text": "Jika soalan menyatakan daya geseran, sentiasa kira Daya Bersih dahulu: F_bersih = F_enjin − F_geseran sebelum menggantikan ke dalam F_bersih = ma."
+            }
+          ],
+          "mnemonic": "Jangan terus masuk F_enjin ke dalam F = ma! Tolak geseran dahulu: F_bersih = F_tujahan − F_geseran = ma.",
+          "spokenText": "Hukum gerakan Newton kedua menyatakan bahawa kadar perubahan momentum berkadar terus dengan daya bersih dan bertindak pada arah daya tersebut. Daripada aktiviti tali kenyal, pecutan berkadar terus dengan daya dan berkadar songsang dengan jisim, menghasilkan rumus ef bersamaan em ei. Sentiasa tolak daya geseran terlebih dahulu untuk mendapat daya bersih.",
+          "image": {
+            "src": "images/fizik/fz4-2-3-c2.webp",
+            "alt": "Aktiviti Tali Kenyal 2.13 dan Terbitan Hukum Gerakan Newton Kedua",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Impuls & Hukum Newton III",
+          "title": "Bagaimana Masa Impak Mengawal Kekuatan Daya Impuls?",
+          "chain": [
+            {
+              "step": "Hukum Newton Ketiga & Impuls (J = Ft = mv − mu)",
+              "text": "Setiap daya tindakan ada daya tindak balas sama magnitud tetapi bertentangan arah; perubahan momentum (mv − mu) yang terhasil bersamaan impuls Ft (unit N s)."
+            },
+            {
+              "step": "Masa Impak Singkat (t kecil) -> Daya Impuls Besar",
+              "text": "Dalam F = (mv − mu)/t, apabila masa hentaman t dipendekkan (seperti alu menumbuk batu lesung atau penukul keluli mengetuk paku), daya impuls F menjadi sangat besar."
+            },
+            {
+              "step": "Masa Impak Panjang (t besar) -> Daya Impuls Kecil",
+              "text": "Apabila masa impak t dipanjangkan (zon mudah remuk, beg udara, membengkokkan lutut, tilam tebal), daya impuls F dikurangkan untuk mengelakkan kecederaan."
+            }
+          ],
+          "analogy": "Menangkap bola kriket yang laju dengan menarik tangan ke belakang seperti memberi masa tambahan kepada bola untuk berhenti perlahan-lahan supaya tapak tangan tidak sakit.",
+          "spokenText": "Impuls ialah perubahan momentum yang bersamaan hasil darab daya dengan masa sentuhan. Oleh sebab daya impuls berkadar songsang dengan masa impak, masa sentuhan yang sangat singkat seperti penukul keluli mengetuk paku menghasilkan daya impuls yang amat besar. Sebaliknya, memanjangkan masa impak seperti beg udara dan membengkokkan lutut mengecilkan daya impuls."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Aplikasi Impuls & Keselamatan",
+          "title": "Aplikasi Harian Impuls, Ikut Lajak dan Ciri Keselamatan Kenderaan",
+          "diagramType": "f4-b02-impuls-keselamatan",
+          "diagramCaption": "Rajah 2.8: Kawalan masa impak t untuk membesarkan atau mengecilkan daya impuls dalam kehidupan harian dan keselamatan kenderaan.",
+          "clauses": [
+            {
+              "clause": "Memendekkan Masa Impak (t kecil -> F besar):",
+              "text": "Lesung dan alu daripada batu keras menghancurkan cili; penukul keluli mengetuk paku; ahli silat atau karate memecahkan kayu dengan pukulan pantas."
+            },
+            {
+              "clause": "Memanjangkan Masa Impak (t besar -> F kecil):",
+              "text": "Zon mudah remuk hadapan/belakang, bampar lembut, beg udara, tali pinggang keledar, atlet membengkokkan lutut semasa mendarat serta tilam tebal lompat tinggi."
+            },
+            {
+              "clause": "Tindakan Ikut Lajak (Memaksimumkan Impuls J = Ft):",
+              "text": "Pemain bola sepak, tenis dan golf melakukan ayunan ikut lajak supaya masa sentuhan t dengan bola bertambah bagi daya F tetap, lalu memberikan impuls serta halaju bola maksimum."
+            }
+          ],
+          "spokenText": "Dalam peperiksaan kertas dua, apabila menjelaskan fungsi zon mudah remuk, beg udara atau membengkokkan lutut, wajib nyatakan dua kata kunci penting iaitu memanjangkan masa impak untuk mengurangkan daya impuls. Sebaliknya, tindakan ikut lajak dalam sukan bola sepak atau golf memanjangkan masa sentuhan supaya impuls menjadi maksimum.",
+          "image": {
+            "src": "images/fizik/fz4-2-3-c4.webp",
+            "alt": "Aplikasi Harian Impuls, Ikut Lajak dan Ciri Keselamatan Kenderaan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mengira Daya Impuls dengan Perubahan Arah Pantulan",
+          "q": "Sebiji bola tenis berjisim 0.06 kg bergerak ke kanan dengan halaju 20 m s⁻¹ lalu dipukul oleh raket sehingga memantul ke kiri pada 30 m s⁻¹ dalam masa sentuhan 0.01 s. Berapakah magnitud daya impuls ke atas bola?",
+          "options": [
+            "60 N",
+            "180 N",
+            "300 N",
+            "500 N"
+          ],
+          "answer": 2,
+          "explanation": "Ambil ke kanan sebagai (+), maka u = +20 m s⁻¹ dan v = −30 m s⁻¹. Perubahan momentum: mv − mu = 0.06(−30) − 0.06(20) = −1.8 − 1.2 = −3.0 N s. Magnitud daya impuls F = |−3.0| / 0.01 = 300 N.",
+          "spokenText": "Hati hati dengan soalan bola memantul ke arah bertentangan! Jangan lupa memasukkan tanda negatif bagi halaju pantulan ke kiri sebelum membahagi dengan masa sentuhan kosong perpuluhan kosong satu saat."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Berat W = mg & Medan Graviti",
+          "title": "Berat (W = mg) dan Kekuatan Medan Graviti (g = W/m)",
+          "clauses": [
+            {
+              "clause": "Takrif Kekuatan Medan Graviti (g):",
+              "text": "Daya graviti yang bertindak per unit jisim, g = W / m dalam unit N kg⁻¹ (sama nilai numerikal dengan pecutan graviti 9.81 m s⁻² di permukaan Bumi)."
+            },
+            {
+              "clause": "Maksud 9.81 N kg⁻¹:",
+              "text": "Setiap 1 kg jisim sesuatu objek yang berada di permukaan Bumi mengalami daya tarikan graviti sebanyak 9.81 N ke arah pusat Bumi."
+            },
+            {
+              "clause": "Sut Angkasawan di Bumi lwn di Bulan (g_Bulan = 1/6 g_Bumi):",
+              "text": "Sut berjisim 81.65 kg mempunyai berat di Bumi W = 81.65 × 9.81 = 800.99 N. Di Bulan, jisimnya tetap 81.65 kg tetapi beratnya menyusut kepada 1/6 × 800.99 = 133.50 N!"
+            }
+          ],
+          "mnemonic": "Unit g: Medan Graviti = N kg⁻¹ | Pecutan Graviti = m s⁻² (Nilai sama = 9.81 di Bumi, 1/6 daripadanya di Bulan).",
+          "spokenText": "Berat ialah daya tarikan graviti ke atas sesuatu objek dalam unit newton, manakala kekuatan medan graviti ditakrifkan sebagai daya graviti per unit jisim dalam unit newton per kilogram. Di permukaan Bumi, setiap satu kilogram jisim ditarik dengan daya sembilan perpuluhan lapan satu newton. Di Bulan, kekuatan medan gravitinya hanya satu per enam daripada Bumi.",
+          "image": {
+            "src": "images/fizik/fz4-2-3-c6.webp",
+            "alt": "Berat (W = mg) dan Kekuatan Medan Graviti (g = W/m)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Jisim & Berat",
+          "title": "Perbandingan Lengkap Jisim dengan Berat serta Impuls dengan Daya Impuls",
+          "diagramType": "f4-b02-jisim-vs-berat",
+          "diagramCaption": "Rajah 2.9: Perbezaan sifat fizikal, unit S.I., alat ukur dan kesan lokasi antara jisim dengan berat.",
+          "columns": [
+            "Jisim (m) & Impuls (J)",
+            "Berat (W = mg) & Daya Impuls (F)"
+          ],
+          "rows": [
+            {
+              "aspect": "Sifat & Unit S.I. Jisim vs Berat",
+              "left": "Jisim: Skalar, unit kg (mengukur kuantiti jirim & inersia).",
+              "right": "Berat: Vektor, unit N (daya graviti bertindak ke pusat planet)."
+            },
+            {
+              "aspect": "Perubahan Lokasi (Bumi vs Bulan)",
+              "left": "Jisim kekal TETAP di Bumi, Bulan dan angkasa lepas.",
+              "right": "Berat BERUBAH mengikut g (1/6 di Bulan berbanding Bumi)."
+            },
+            {
+              "aspect": "Beza Impuls vs Daya Impuls",
+              "left": "Impuls J = mv − mu = Ft (unit N s atau kg m s⁻¹).",
+              "right": "Daya Impuls F = (mv − mu) / t (unit N, bergantung kepada t)."
+            }
+          ],
+          "analogy": "Jisim seperti jumlah barang di dalam beg sekolah anda (tetap sama di mana-mana), manakala berat seperti betapa kuat tangan anda ditarik ke bawah apabila membawanya di Bumi berbanding di Bulan.",
+          "spokenText": "Jadual perbandingan pada kad tujuh meringkaskan dua pasangan istilah yang kerap dikelirukan. Jisim kekal malar dalam unit kilogram di mana jua, manakala berat berubah mengikut medan graviti dalam unit newton. Begitu juga, impuls bersamaan perubahan momentum dalam unit newton saat, manakala daya impuls ialah kadar perubahan momentum dalam unit newton."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Keselamatan Kenderaan SPM",
+          "title": "Ciri Keselamatan Kereta Moden: Menangani Inersia dan Daya Impuls",
+          "facts": [
+            {
+              "lead": "Beg Udara, Zon Mudah Remuk & Bampar:",
+              "text": "Berfungsi memanjangkan masa impak t semasa perlanggaran supaya daya impuls F yang bertindak ke atas penumpang menjadi lebih kecil."
+            },
+            {
+              "lead": "Tali Pinggang Keledar & Sandaran Kepala:",
+              "text": "Tali pinggang menahan penumpang daripada terhumban ke hadapan akibat inersia apabila brek; sandaran kepala menghalang kecederaan leher (whiplash) apabila kereta dilanggar dari belakang."
+            }
+          ],
+          "mnemonic": "Jangan campur aduk! Beg udara / Zon remuk = Masa impak & Daya impuls | Tali pinggang / Sandaran kepala = Inersia.",
+          "spokenText": "Dalam soalan reka bentuk keselamatan kenderaan, asingkan peranan setiap ciri dengan tepat. Zon mudah remuk dan beg udara memanjangkan masa impak untuk mengurangkan daya impuls. Tali pinggang keledar dan sandaran kepala pula menahan badan serta kepala daripada terhumban akibat inersia.",
+          "image": {
+            "src": "images/fizik/fz4-2-3-c8.webp",
+            "alt": "Ciri Keselamatan Kereta Moden: Menangani Inersia dan Daya Impuls",
+            "credit": "Wikimedia Commons (CC BY 2.0)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menghitung Daya Bersih Apabila Wujud Daya Geseran",
+          "q": "Sebuah kereta berjisim 1 200 kg memecut pada kadar 2.5 m s⁻² apabila enjin mengenakan daya tujahan ke hadapan sebanyak 3 800 N. Berapakah magnitud daya geseran yang menentang gerakan kereta itu?",
+          "options": [
+            "800 N",
+            "3 000 N",
+            "3 800 N",
+            "6 800 N"
+          ],
+          "answer": 0,
+          "explanation": "Daya bersih F_bersih = ma = 1 200 × 2.5 = 3 000 N. Kerana F_bersih = F_enjin − F_geseran, maka F_geseran = 3 800 − 3 000 = 800 N.",
+          "spokenText": "Hitung daya geseran yang menentang sebuah kereta berjisim seribu dua ratus kilogram jika daya tujahan enjinnya tiga ribu lapan ratus newton menghasilkan pecutan dua perpuluhan lima meter per saat kuasa dua."
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Penilaian Prestasi: Berat di Bulan & Konsep Impuls (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Sebuah kotak alat mempunyai berat 2.0 N di permukaan Bulan (g_Bulan = 1/6 g_Bumi, dengan g_Bumi = 9.81 N kg⁻¹). (a) Hitung berat kotak itu di permukaan Bumi dan jisimnya. (b) Terangkan mengapa seorang atlet lompat tinggi jatuh ke atas tilam yang tebal. [4 markah]",
+          "steps": [
+            {
+              "code": "W1",
+              "label": "Berat di Bumi:",
+              "text": "Kerana g_Bumi = 6 × g_Bulan, maka W_Bumi = 6 × 2.0 N = 12.0 N."
+            },
+            {
+              "code": "M1",
+              "label": "Jisim Kotak:",
+              "text": "m = W_Bumi / g_Bumi = 12.0 / 9.81 = 1.22 kg."
+            },
+            {
+              "code": "I1",
+              "label": "Faktor Masa Impak:",
+              "text": "Tilam tebal yang lembut memanjangkan masa impak t semasa atlet mendarat."
+            },
+            {
+              "code": "I2",
+              "label": "Kesan Daya Impuls:",
+              "text": "Mengikut F = (mv − mu)/t, masa impak yang panjang mengurangkan daya impuls F ke atas badan atlet lalu mengelakkan kecederaan."
+            }
+          ],
+          "tip": "Untuk soalan tilam tebal, beg udara atau membengkokkan lutut, skema pemarkahan sentiasa memberi 1 markah bagi 'memanjangkan masa impak' dan 1 markah bagi 'mengurangkan daya impuls'.",
+          "spokenText": "Dalam soalan dua bahagian ini, oleh sebab medan graviti di Bumi enam kali lebih besar daripada Bulan, berat kotak di Bumi ialah dua belas newton dan jisimnya ialah satu perpuluhan dua dua kilogram. Bagi bahagian tilam tebal pula, nyatakan dengan jelas tilam memanjangkan masa impak untuk mengurangkan daya impuls."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menilai Dua Ciri Berbeza pada Keselamatan Penumpang",
+          "q": "Dalam satu ujian kemalangan kereta yang dilengkapi zon mudah remuk dan beg udara berbanding kereta rangka tegar tanpa beg udara pada kelajuan sama, kuantiti manakah yang SAMA bagi kedua-dua kes bagi patung ujian berjisim tetap?",
+          "options": [
+            "Daya impuls ke atas patung ujian kerana kelajuan hentaman sama",
+            "Masa impak perlanggaran kerana jarak hentian kereta tidak berubah",
+            "Impuls (perubahan momentum) ke atas patung ujian kerana jisim dan perubahan halajunya adalah sama",
+            "Risiko kecederaan kepala kerana kedua-duanya memakai tayar getah"
+          ],
+          "answer": 2,
+          "explanation": "Kedua-dua patung bermula pada halaju awal u yang sama dan berhenti pada v = 0, jadi perubahan momentum (impuls J = mv − mu) adalah SAMA. Zon mudah remuk dan beg udara hanya memanjangkan masa t untuk mengecilkan daya impuls F = J/t.",
+          "spokenText": "Soalan kei bat terakhir bab dua ini menguji perbezaan halus antara impuls dengan daya impuls. Bagi dua kereta berlainan yang melanggar dinding dari kelajuan yang sama sehingga berhenti, kuantiti manakah yang kekal sama bagi kedua dua kes?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Bab 2",
+          "title": "Rumusan Lengkap Bab 2: Daya dan Gerakan I",
+          "takeaways": [
+            "Gerakan Linear: Pita detik 50 Hz (0.02 s), 4 rumus SUVAT, kecerunan & luas graf s–t/v–t/a–t, dan jatuh bebas (g = 9.81 m s⁻²).",
+            "Inersia (Hukum Newton I: sifat jirim bergantung kepada jisim m) dan Keabadian Momentum (kenyal, tak kenyal, letupan).",
+            "Hukum Newton II (F_bersih = ma), Impuls (J = Ft = mv − mu), Daya Impuls (F = (mv − mu)/t; t besar -> F kecil) serta Berat (W = mg, berubah ikut g)."
+          ],
+          "mnemonic": "SUVAT & Graf -> Inersia (m) -> Momentum (mv) -> F = ma -> Impuls (t panjang, F kecil) -> Berat (mg).",
+          "examReminder": "Fokus SPM Bab 2: Tolak geseran untuk F_bersih, bezakan masa (n−1) detik, letak tanda (−) arah kiri/bawah, dan kunci 'panjangkan masa impak untuk kurangkan daya impuls'.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Latih Tubi KSSM Fizik T4 Bab 2",
+          "spokenText": "Tahniah kerana menamatkan keseluruhan bab dua mengenai daya dan gerakan satu. Kamu kini menguasai gerakan linear, pita detik, graf gerakan, jatuh bebas, inersia, keabadian momentum, daya, impuls serta berat. Teruskan berlatih menggunakan set soalan interaktif untuk memantapkan pencapaian es pi em kamu.",
+          "image": {
+            "src": "images/fizik/fz4-2-3-c12.webp",
+            "alt": "Rumusan Lengkap Bab 2: Daya dan Gerakan I",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

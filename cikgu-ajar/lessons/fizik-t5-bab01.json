@@ -1,0 +1,862 @@
+{
+  "chapterId": "fizik-t5-bab01",
+  "form": 5,
+  "subject": "Fizik",
+  "subjectCode": "4531",
+  "bab": 1,
+  "title": "Daya dan Gerakan II",
+  "pages": "2-35",
+  "spRange": "SP 1.1.1 – 1.4.4",
+  "summary": "Kuasai penentuan daya paduan secara vektor dan aplikasi Hukum Gerakan Newton Kedua (F = ma) pada lif serta sistem troli-takal, leraian daya pada satah condong dan mesin rumput, keseimbangan daya melalui segi tiga daya tertutup, serta kekenyalan, Hukum Hooke (F = kx), tenaga keupayaan kenyal (Ep = ½kx²) dan susunan spring sesiri serta selari.",
+  "practiceUrl": "../nota-interaktif/fizik-t5-bab01/",
+  "lessons": [
+    {
+      "id": "fz5-1-1",
+      "code": "1.1–1.2",
+      "title": "Daya Paduan (F = ma) & Leraian Daya",
+      "shortTitle": "Daya Paduan & Leraian Daya",
+      "pages": "m.s. 2–17",
+      "sp": "SP 1.1.1 – 1.2.2",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Penimbang Terasa Lebih Berat Saat Lif Mula Naik?",
+          "diagramType": "f5-b01-daya-paduan",
+          "diagramCaption": "Rajah 1.1: Penentuan daya paduan bagi daya selari, daya berserenjang (Teorem Pythagoras) dan kaedah segi empat selari daya.",
+          "hook": "Pernahkah kamu berdiri di atas penimbang berat badan di dalam lif yang tiba-tiba memecut ke atas, lalu melihat jarum bacaan melonjak lebih tinggi walaupun jisim badan kamu tidak berubah?",
+          "objectives": [
+            "Menentukan magnitud dan arah daya paduan menggunakan kaedah garis lurus, segi tiga daya dan segi empat selari daya.",
+            "Mengaplikasikan rumus daya paduan F = ma untuk menganalisis gerakan lif dan sistem troli-takal.",
+            "Meleraikan satu daya tunggal kepada komponen mengufuk (Fx) dan menegak (Fy) termasuk pada satah condong dan mesin rumput."
+          ],
+          "spokenText": "Selamat datang ke kelas Fizik tingkatan lima bab satu mengenai daya dan gerakan dua. Pernahkah kamu berdiri di atas penimbang di dalam lif yang baru mula memecut ke atas lalu melihat bacaan menjadi lebih berat walaupun jisim badan tetap sama? Kejadian ini berlaku kerana daya paduan bukan sifar sedang bertindak ke atas kamu. Hari ini kita akan menguasai daya paduan dan leraian daya.",
+          "image": {
+            "src": "images/fizik/fz5-1-1-c1.webp",
+            "alt": "Mengapa Penimbang Terasa Lebih Berat Saat Lif Mula Naik?",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          },
+          "video": {
+            "src": "video/fizik/fz5-1-1.mp4",
+            "poster": "images/fizik/fz5-1-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Konsep Daya Paduan",
+          "title": "Menghitung Daya Paduan Secara Vektor",
+          "facts": [
+            {
+              "lead": "Takrif Daya Paduan:",
+              "text": "Satu daya tunggal yang mewakili hasil tambah secara vektor bagi dua atau lebih daya yang bertindak serentak pada sesuatu objek."
+            },
+            {
+              "lead": "Daya Selari & Berserenjang:",
+              "text": "Jika searah, F = F₁ + F₂; jika berlawanan arah, F = F₁ − F₂; jika berserenjang (90°), guna Teorem Pythagoras F = √(Fx² + Fy²) dan arah tan θ = Fy / Fx."
+            },
+            {
+              "lead": "Daya Bersudut (Meja Daya Vektor):",
+              "text": "Bagi dua daya pada sudut θ selain 90°, magnitud dan arah ditentukan melalui lukisan berskala segi tiga daya (hujung ke pangkal) atau segi empat selari daya."
+            }
+          ],
+          "mnemonic": "Sama arah TAMBAH, berlawanan TOLAK, sudut tepat PYTHAGORAS, sudut lain LUKIS SEGI EMPAT SELARI.",
+          "spokenText": "Daya paduan ialah satu daya tunggal yang mewakili hasil tambah secara vektor bagi dua atau lebih daya yang bertindak serentak. Apabila dua daya bertindak pada arah yang sama, kita terus menjumlahkan kedua duanya. Jika arahnya berlawanan, kita menolak nilai daya yang lebih kecil daripada yang lebih besar. Bagi dua daya yang berserenjang pada sudut sembilan puluh darjah, magnitud daya paduan dicari menggunakan teorem Pythagoras manakala bagi sudut lain kita melukis segi empat selari daya.",
+          "image": {
+            "src": "images/fizik/fz5-1-1-c2.webp",
+            "alt": "Menghitung Daya Paduan Secara Vektor",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Kesan Daya Paduan",
+          "title": "Bagaimana Daya Paduan Mengubah Keadaan Gerakan (F = ma)",
+          "chain": [
+            {
+              "step": "Daya Paduan Sifar (F = 0)",
+              "text": "Menurut Hukum Gerakan Newton Pertama, objek kekal pegun atau terus bergerak pada halaju seragam (pecutan a = 0)."
+            },
+            {
+              "step": "Daya Paduan Bukan Sifar (F ≠ 0)",
+              "text": "Menurut Hukum Gerakan Newton Kedua (F = ma), objek akan memecut (a > 0) pada arah daya paduan jika F searah gerakan, atau menyahpecut jika F berlawanan."
+            },
+            {
+              "step": "Sistem Troli & Takal",
+              "text": "Jika beban m₂ menarik troli berjisim m₁ di atas landasan licin, daya paduan ialah berat m₂g, tetapi jumlah jisim bergerak ialah (m₁ + m₂), maka a = m₂g / (m₁ + m₂)."
+            }
+          ],
+          "analogy": "Bayangkan dua bot tunda menarik sebuah kapal kargo: semakin kecil sudut antara dua tali tunda, semakin besar komponen daya searah dan semakin laju kapal memecut.",
+          "spokenText": "Apabila daya paduan ialah sifar, suatu objek akan kekal pegun atau bergerak dengan halaju malar kerana pecutannya sifar. Sebaliknya, apabila wujud daya paduan bukan sifar, objek akan mengalami pecutan mengikut hukum Newton kedua iaitu daya sama dengan jisim darab pecutan. Dalam sistem troli dan takal di atas landasan licin, pastikan kamu membahagikan daya tarikan dengan jumlah jisim kedua dua objek yang bergerak bersama sama."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Analisis Penimbang Lif",
+          "title": "Tiga Kes Bacaan Penimbang (Tindak Balas Normal, R) di Dalam Lif",
+          "diagramType": "f5-b01-penimbang-lif",
+          "diagramCaption": "Rajah 1.2: Perbandingan bacaan penimbang R apabila lif pegun/halaju malar, memecut ke atas dan memecut ke bawah.",
+          "clauses": [
+            {
+              "clause": "Kes 1 — Lif Pegun atau Halaju Seragam (a = 0):",
+              "text": "Daya paduan ialah sifar, maka daya tindak balas normal R = mg. Penimbang menunjukkan berat sebenar penumpang."
+            },
+            {
+              "clause": "Kes 2 — Lif Memecut ke Atas (+a) atau Menyahpecut ke Bawah:",
+              "text": "Daya paduan ke atas: R − mg = ma, jadi R = mg + ma. Penimbang menunjukkan bacaan LEBIH BESAR daripada berat sebenar."
+            },
+            {
+              "clause": "Kes 3 — Lif Memecut ke Bawah (+a) atau Menyahpecut ke Atas:",
+              "text": "Daya paduan ke bawah: mg − R = ma, jadi R = mg − ma. Penimbang menunjukkan bacaan LEBIH KECIL (jika kabel putus, a = g dan R = 0 — sifar berat ketara)."
+            }
+          ],
+          "mnemonic": "Arah pecutan tentukan daya yang MENANG: pecut ke ATAS maka R menang (R = mg + ma); pecut ke BAWAH maka berat mg menang (R = mg − ma).",
+          "spokenText": "Mari fahami tiga kes penimbang di dalam lif. Apabila lif pegun atau bergerak dengan halaju seragam, pecutannya sifar maka tindak balas normal ar sama dengan berat sebenar. Apabila lif memecut ke atas, daya normal ke atas mengatasi berat menyebabkan bacaan penimbang bertambah iaitu berat ditambah jisim darab pecutan. Sebaliknya, apabila lif memecut ke bawah, berat mengatasi daya normal menjadikan bacaan penimbang lebih ringan daripada biasa.",
+          "image": {
+            "src": "images/fizik/fz5-1-1-c4.webp",
+            "alt": "Tiga Kes Bacaan Penimbang (Tindak Balas Normal, R) di Dalam Lif",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Menghitung Bacaan Penimbang di Dalam Lif",
+          "q": "Seorang pelajar berjisim 50 kg berdiri di atas penimbang di dalam lif yang sedang memecut ke atas pada kadar 2.0 m s⁻². Berapakah bacaan penimbang itu? [Gunakan g = 9.81 m s⁻²]",
+          "options": [
+            "390.5 N",
+            "490.5 N",
+            "590.5 N",
+            "690.5 N"
+          ],
+          "answer": 2,
+          "explanation": "Apabila lif memecut ke atas, daya paduan ke atas ialah R − mg = ma. Maka R = m(g + a) = 50 × (9.81 + 2.0) = 50 × 11.81 = 590.5 N.",
+          "spokenText": "Uji kefahaman kamu. Seorang pelajar berjisim lima puluh kilogram berdiri di atas penimbang di dalam lif yang sedang memecut ke atas dengan pecutan dua meter per saat kuasa dua. Berapakah bacaan penimbang tersebut dalam unit Newton?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Leraian Daya & Satah Condong",
+          "title": "Memecahkan Satu Daya kepada Dua Komponen Berserenjang",
+          "clauses": [
+            {
+              "clause": "Rumus Asas Leraian Daya (Sudut θ dengan Paksi Mengufuk):",
+              "text": "Komponen mengufuk Fx = F kos θ (bersebelahan sudut θ) dan komponen menegak Fy = F sin θ (bertentangan sudut θ)."
+            },
+            {
+              "clause": "Berat di Atas Satah Condong Bersudut θ:",
+              "text": "Berat W = mg dileraikan kepada komponen selari satah (mg sin θ, menarik objek ke bawah cerun) dan komponen serenjang satah (mg kos θ, diimbangi tindak balas normal R)."
+            },
+            {
+              "clause": "Pecutan di Atas Satah Condong:",
+              "text": "Pada satah licin tanpa geseran, daya paduan = mg sin θ, jadi a = g sin θ. Jika terdapat daya geseran f, maka F_paduan = mg sin θ − f = ma."
+            }
+          ],
+          "mnemonic": "Kunci Trigonometri: Sisi yang MENGEPIT sudut θ guna KOS (kos θ); sisi yang TIDAK mengepit sudut θ guna SIN (sin θ).",
+          "spokenText": "Leraian daya ialah proses memecahkan satu daya tunggal kepada dua komponen berserenjang iaitu komponen mengufuk dan komponen menegak. Jika sudut teta diukur dari paksi mengufuk, komponen mengufuk ialah daya darab kosinus teta manakala komponen menegak ialah daya darab sinus teta. Bagi jasad di atas satah condong bersudut teta pula, berat jasad terlerai menjadi komponen selari cerun iaitu berat darab sinus teta serta komponen serenjang cerun iaitu berat darab kosinus teta.",
+          "image": {
+            "src": "images/fizik/fz5-1-1-c6.webp",
+            "alt": "Memecahkan Satu Daya kepada Dua Komponen Berserenjang",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Tolak vs Tarik",
+          "title": "Mengapa Menarik Mesin Rumput Lebih Ringan Daripada Menolaknya?",
+          "diagramType": "f5-b01-leraian-satah",
+          "diagramCaption": "Rajah 1.3: Leraian berat pada satah condong dan perbandingan arah komponen menegak Fy ketika menolak berbanding menarik mesin rumput.",
+          "columns": [
+            "Menolak Mesin Rumput (Daya ke Bawah)",
+            "Menarik Mesin Rumput (Daya ke Atas)"
+          ],
+          "rows": [
+            {
+              "aspect": "Komponen Mengufuk (Fx)",
+              "left": "F kos θ ke hadapan — menggerakkan mesin ke hadapan.",
+              "right": "F kos θ ke hadapan — menggerakkan mesin ke hadapan."
+            },
+            {
+              "aspect": "Arah Komponen Menegak (Fy)",
+              "left": "F sin θ menghala KE BAWAH (menekan tanah).",
+              "right": "F sin θ menghala KE ATAS (mengangkat sedikit mesin)."
+            },
+            {
+              "aspect": "Jumlah Daya ke Bawah & Geseran",
+              "left": "Daya normal R = mg + F sin θ → geseran lebih BESAR, lebih sukar digerakkan.",
+              "right": "Daya normal R = mg − F sin θ → geseran lebih KECIL, lebih mudah digerakkan."
+            }
+          ],
+          "analogy": "Menarik beg beroda terasa lebih ringan daripada menolaknya ke hadapan kerana tarikan serong ke atas membantu mengurangkan tekanan tayar ke lantai.",
+          "spokenText": "Perbandingan antara menolak dengan menarik mesin rumput sering disoal dalam peperiksaan es pi em. Walaupun kedua dua kaedah menghasilkan komponen mengufuk daya darab kosinus teta untuk bergerak ke hadapan, arah komponen menegaknya berbeza. Semasa menolak, komponen menegak menghala ke bawah lalu menambah daya normal serta geseran dengan rumput. Sebaliknya semasa menarik, komponen menegak menghala ke atas lalu mengurangkan geseran dan memudahkan pergerakan."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Satah Condong",
+          "title": "Elakkan Kesilapan Lazim Sudut pada Satah Condong dan Paksi Tegak",
+          "facts": [
+            {
+              "lead": "Semak Kedudukan Sudut θ:",
+              "text": "Jangan hafal Fx = F kos θ secara membuta tuli! Jika sudut θ diberi berbanding paksi MENEGAK, maka Fy = F kos θ dan Fx = F sin θ."
+            },
+            {
+              "lead": "Keselamatan Pendaratan & Troli:",
+              "text": "Semakin besar sudut kecondongan satah condong θ, semakin besar komponen selari mg sin θ dan semakin tinggi pecutan menuruni cerun."
+            }
+          ],
+          "mnemonic": "Sentiasa periksa sudut θ melekat pada garisan mana — garisan itulah yang mendapat 'KOS'.",
+          "spokenText": "Berhati hati dengan perangkap sudut dalam soalan leraian daya. Ramai calon menghafal bahawa komponen mengufuk sentiasa menggunakan kosinus. Jika soalan memberikan sudut berbanding garis menegak, maka komponen menegaklah yang mengepit sudut dan menggunakan kosinus teta manakala komponen mengufuk menggunakan sinus teta. Selain itu, ingat bahawa pada satah condong licin, pecutan blok tidak bergantung pada jisimnya.",
+          "image": {
+            "src": "images/fizik/fz5-1-1-c8.webp",
+            "alt": "Elakkan Kesilapan Lazim Sudut pada Satah Condong dan Paksi Tegak",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menghitung Komponen Daya pada Kotak",
+          "q": "Sebuah kotak ditarik di atas lantai mengufuk menggunakan tali bertegangan 80 N pada sudut 30° di atas garis mengufuk. Berapakah magnitud komponen daya mengufuk yang menarik kotak ke hadapan?",
+          "options": [
+            "40.0 N",
+            "56.6 N",
+            "69.3 N",
+            "80.0 N"
+          ],
+          "answer": 2,
+          "explanation": "Oleh sebab sudut 30° diukur daripada garis mengufuk, komponen mengufuk ialah Fx = F kos 30° = 80 × 0.866 = 69.3 N (manakala komponen menegak Fy = 80 sin 30° = 40.0 N).",
+          "spokenText": "Mari cuba soalan pengiraan ringkas ini. Sebuah kotak ditarik di atas lantai mengufuk dengan daya lapan puluh Newton pada sudut tiga puluh darjah di atas garis mengufuk. Berapakah magnitud komponen daya mengufuk yang menggerakkan kotak itu ke hadapan?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Satah Condong dengan Daya Geseran (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Sebuah blok berjisim 4.0 kg diletakkan di atas satah condong bersudut 30° dengan mengufuk. Daya geseran yang bertindak menentang gerakan ke bawah ialah 6.0 N. Hitung (a) komponen berat selari satah condong, dan (b) pecutan blok menuruni satah condong. [g = 9.81 m s⁻²] [4 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Komponen Berat Selari:",
+              "text": "Wx = mg sin θ = 4.0 × 9.81 × sin 30° = 19.62 N."
+            },
+            {
+              "code": "F2",
+              "label": "Daya Paduan Menuruni Cerun:",
+              "text": "F_paduan = Wx − f = 19.62 − 6.0 = 13.62 N."
+            },
+            {
+              "code": "K1",
+              "label": "Gunakan F_paduan = ma:",
+              "text": "13.62 = 4.0 × a."
+            },
+            {
+              "code": "J1",
+              "label": "Nilai & Unit Akhir:",
+              "text": "a = 13.62 / 4.0 = 3.41 m s⁻²."
+            }
+          ],
+          "tip": "Jangan lupa menolak daya geseran f daripada mg sin θ sebelum membahagi dengan jisim m untuk memperoleh pecutan a.",
+          "spokenText": "Dalam bengkel kertas dua ini, perhatikan langkah penyelesaian berstruktur untuk satah condong yang mempunyai geseran. Pertama, hitung komponen berat selari satah menggunakan jisim darab graviti darab sinus tiga puluh darjah. Kedua, tolak daya geseran untuk memperoleh daya paduan bersih. Akhir sekali, bahagikan daya paduan dengan jisim blok untuk mendapat pecutan dengan unit yang betul."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menilai Kesan Sudut Tali Tunda Kapal Kargo",
+          "q": "Dua buah bot tunda menarik sebuah kapal kargo dengan daya T yang sama besar. Mengapakah sudut antara kedua-dua tali tunda perlu dikekalkan kecil supaya kapal bergerak lebih berkesan?",
+          "options": [
+            "Kerana sudut yang kecil menghapuskan semua rintangan air di hadapan kapal",
+            "Kerana komponen daya mengufuk (2T kos θ) lebih besar dan kurang komponen daya yang saling membatal ke sisi",
+            "Kerana ketegangan tali meningkat secara mendadak apabila sudut menjadi sifar",
+            "Kerana berat kapal berkurang apabila ditarik pada sudut yang sempit"
+          ],
+          "answer": 1,
+          "explanation": "Apabila sudut antara dua tali kecil, nilai kos θ menghampiri 1. Oleh itu komponen daya searah pergerakan (2T kos θ) menjadi maksimum manakala komponen serenjang yang saling membatal (T sin θ) menjadi minimum.",
+          "spokenText": "Soalan kei bat ini menguji aplikasi vektor. Mengapakah dua buah bot tunda mengekalkan sudut yang kecil antara dua tali ketika menarik sebuah kapal kargo supaya daya paduannya lebih berkesan?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 1",
+          "title": "Rumusan: Daya Paduan & Leraian Daya",
+          "takeaways": [
+            "Daya paduan F = hasil tambah vektor daya: searah ditambah, berlawanan ditolak, berserenjang guna √(Fx² + Fy²), bersudut guna segi empat selari daya.",
+            "Penimbang lif: pecut ke atas R = mg + ma (lebih berat); pecut ke bawah R = mg − ma (lebih ringan); pegun/halaju seragam R = mg.",
+            "Leraian daya pada satah condong: selari cerun = mg sin θ, serenjang cerun = mg kos θ; menarik mesin rumput mengurangkan geseran berbanding menolak."
+          ],
+          "mnemonic": "Mengepit sudut guna KOS, pecut atas R tambah ma, tarik mesin angkat beban kurangkan geseran.",
+          "examReminder": "Fokus SPM: Sentiasa lukis gambar rajah jasad bebas (anak panah lengkap) sebelum menulis persamaan daya paduan F = ma.",
+          "nextLessonId": "fz5-1-2",
+          "nextLessonLabel": "Teruskan ke 1.3 · Keseimbangan Daya & Segi Tiga Tertutup",
+          "spokenText": "Tahniah kerana menamatkan pelajaran pertama. Kamu telah mempelajari cara mencari daya paduan, menganalisis bacaan penimbang di dalam lif, serta meleraikan daya pada satah condong dan mesin rumput. Seterusnya, kita akan mengkaji keadaan keseimbangan daya dan segi tiga daya tertutup.",
+          "image": {
+            "src": "images/fizik/fz5-1-1-c12.webp",
+            "alt": "Rumusan: Daya Paduan & Leraian Daya",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz5-1-2",
+      "code": "1.3",
+      "title": "Keseimbangan Daya & Segi Tiga Daya Tertutup",
+      "shortTitle": "Keseimbangan Daya",
+      "pages": "m.s. 18–23",
+      "sp": "SP 1.3.1 – 1.3.3",
+      "durationMin": 7,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Tali Gantungan Terlalu Tegang Mudah Putus?",
+          "diagramType": "f5-b01-segitiga-tertutup",
+          "diagramCaption": "Rajah 1.4: Tiga daya dalam keseimbangan (F paduan = 0) membentuk segi tiga daya tertutup mengikut arah pusingan berturutan.",
+          "hook": "Sebuah lampu isyarat berat tergantung pegun di tengah jalan raya. Walaupun tiga daya bertindak serentak ke atasnya, ia langsung tidak bergerak — dan jika kabel digantung terlalu mendatar, kabel itu boleh putus!",
+          "objectives": [
+            "Menerangkan syarat objek berada dalam keadaan keseimbangan daya (daya paduan = 0).",
+            "Melakar segi tiga daya tertutup bagi tiga daya yang berada dalam keseimbangan.",
+            "Menyelesaikan masalah keseimbangan tiga daya menggunakan kaedah leraian daya atau segi tiga daya berskala."
+          ],
+          "spokenText": "Selamat kembali ke pelajaran kedua bab satu mengenai keseimbangan daya. Bayangkan sebuah lampu isyarat berat yang tergantung pegun di tengah simpang jalan. Walaupun ditarik oleh graviti dan dua kabel besi, lampu itu langsung tidak bergerak kerana semua daya berada dalam keadaan seimbang. Hari ini kita akan belajar cara melakar segi tiga daya tertutup dan mengira ketegangan tali.",
+          "image": {
+            "src": "images/fizik/fz5-1-2-c1.webp",
+            "alt": "Mengapa Tali Gantungan Terlalu Tegang Mudah Putus?",
+            "credit": "Wikimedia Commons (CC BY 2.0)"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Syarat Keseimbangan",
+          "title": "Apa Maksud Objek Berada Dalam Keseimbangan Daya?",
+          "facts": [
+            {
+              "lead": "Takrif Keseimbangan Daya:",
+              "text": "Keadaan apabila daya paduan yang bertindak ke atas sesuatu objek adalah SIFAR (F_paduan = 0), menjadikan pecutan objek sifar (a = 0)."
+            },
+            {
+              "lead": "Dua Situasi Gerakan:",
+              "text": "Objek dalam keseimbangan daya tidak semestinya pegun! Ia boleh sama ada pegun (v = 0) ATAU bergerak dengan halaju seragam dalam garis lurus."
+            },
+            {
+              "lead": "Ciri Segi Tiga Daya Tertutup:",
+              "text": "Apabila tiga daya sesatah berada dalam keseimbangan, lukisan vektor hujung-ke-pangkal mengikut arah pusingan berturutan akan kembali tepat ke titik permulaan membentuk segi tiga tertutup."
+            }
+          ],
+          "mnemonic": "Keseimbangan = F_paduan SIFAR = Segi tiga TERTUTUP (anak panah kejar-mengejar satu arah pusingan).",
+          "spokenText": "Sesuatu objek berada dalam keseimbangan daya apabila daya paduan yang bertindak ke atasnya ialah sifar. Ini bermaksud objek itu sama ada berada dalam keadaan pegun atau bergerak dengan halaju seragam tanpa pecutan. Apabila tiga daya berada dalam keseimbangan, ketiga tiga vektor daya tersebut apabila disambungkan dari hujung ke pangkal mengikut arah pusingan berturutan akan membentuk sebuah segi tiga daya tertutup.",
+          "image": {
+            "src": "images/fizik/fz5-1-2-c2.webp",
+            "alt": "Apa Maksud Objek Berada Dalam Keseimbangan Daya?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Kesan Sudut Gantungan",
+          "title": "Mengapa Tali Mendatar Memerlukan Ketegangan Lebih Tinggi?",
+          "chain": [
+            {
+              "step": "Syarat Imbang Menegak",
+              "text": "Bagi poster atau lampu berberat W yang digantung simetri oleh dua tali bersudut θ dengan mengufuk, jumlah komponen menegak ialah 2T sin θ = W."
+            },
+            {
+              "step": "Sudut θ Diperkecilkan (Lebih Mendatar)",
+              "text": "Apabila sudut θ semakin kecil, nilai sin θ juga semakin mengecil."
+            },
+            {
+              "step": "Ketegangan T Melonjak",
+              "text": "Kerana T = W / (2 sin θ), penyebut yang kecil menyebabkan ketegangan tali T meningkat secara mendadak sehingga tali boleh putus!"
+            }
+          ],
+          "analogy": "Sama seperti menggalas beg berat dengan dua tali bahu terbuka terlalu luas ke tepi berbanding lurus ke atas — semakin landai sudut tali, semakin besar tegangan yang perlu ditanggung.",
+          "spokenText": "Mari fahami sebab tali yang digantung terlalu mendatar mudah putus. Apabila objek seberat dabeliu digantung simetri dengan dua tali bersudut teta daripada garis mengufuk, komponen menegak kedua dua tali mesti mengimbangi berat objek. Apabila sudut teta menjadi semakin kecil, nilai sinus teta turut mengecil lalu memaksa ketegangan tali melonjak tinggi untuk menampung berat yang sama."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Contoh Gantungan Simetri",
+          "title": "Analisis Kuantitatif Bingkai Gambar 12 N (Aktiviti 1.7 KSSM)",
+          "diagramType": "f5-b01-gantungan-simetri",
+          "diagramCaption": "Rajah 1.5: Bingkai gambar 12.0 N yang tergantung pegun dengan dua tali bersudut 35° pada garis mengufuk.",
+          "clauses": [
+            {
+              "clause": "Langkah 1 — Kenal Pasti 3 Daya Seimbang:",
+              "text": "Berat bingkai W = 12.0 N ke bawah, ketegangan tali kiri T₁ dan ketegangan tali kanan T₂ (kerana simetri, T₁ = T₂ = T)."
+            },
+            {
+              "clause": "Langkah 2 — Keseimbangan Mengufuk (ΣFx = 0):",
+              "text": "T kos 35° ke kiri mengimbangi T kos 35° ke kanan secara tepat."
+            },
+            {
+              "clause": "Langkah 3 — Keseimbangan Menegak (ΣFy = 0):",
+              "text": "2 T sin 35° = W = 12.0 N, maka T = 12.0 / (2 × sin 35°) = 10.46 N."
+            }
+          ],
+          "mnemonic": "Simetri bermakna sudut kiri = sudut kanan dan T₁ = T₂; terus guna 2T sin θ = W jika θ diukur daripada garis mengufuk.",
+          "spokenText": "Perhatikan contoh buku teks bagi bingkai gambar seberat dua belas Newton yang digantung secara simetri dengan sudut tiga puluh lima darjah daripada garis mengufuk. Oleh sebab susunan adalah simetri, kedua dua tali mempunyai ketegangan yang sama. Komponen mengufuk saling membatal manakala jumlah dua komponen menegak mengimbangi berat. Dengan membahagikan dua belas Newton dengan dua kali sinus tiga puluh lima darjah, ketegangan setiap tali ialah sepuluh perpuluhan empat enam Newton.",
+          "image": {
+            "src": "images/fizik/fz5-1-2-c4.webp",
+            "alt": "Analisis Kuantitatif Bingkai Gambar 12 N (Aktiviti 1.7 KSSM)",
+            "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Syarat Segi Tiga Daya Tertutup",
+          "q": "Antara rajah segi tiga daya berikut, yang manakah betul mewakili tiga daya P, Q dan R yang berada dalam keadaan keseimbangan?",
+          "options": [
+            "Anak panah P, Q dan R dilukis berturutan dari hujung ke pangkal membentuk segi tiga tertutup mengikut satu arah pusingan",
+            "Anak panah P dan Q bertemu kepala dengan kepala pada bucu yang sama dengan R",
+            "Tiga anak panah dilukis keluar semuanya daripada satu titik bucu yang sama tanpa menutup segi tiga",
+            "Hasil tambah panjang dua sisi segi tiga kurang daripada panjang sisi ketiga"
+          ],
+          "answer": 0,
+          "explanation": "Bagi tiga daya yang seimbang (F_paduan = 0), vektor daya disusun dari hujung ke pangkal mengikut arah pusingan berturutan (sama ada kesemuanya ikut jam atau lawan jam) supaya membentuk segi tiga tertutup.",
+          "spokenText": "Uji kefahaman kamu tentang rajah vektor keseimbangan. Bagaimanakah susunan anak panah bagi tiga daya yang betul untuk membentuk segi tiga daya tertutup?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Kes Keseimbangan Asimetri",
+          "title": "Menyelesaikan Keseimbangan Apabila Sudut Tali Tidak Sama",
+          "clauses": [
+            {
+              "clause": "Kes Tidak Simetri (T₁ ≠ T₂):",
+              "text": "Jika satu tali bersudut 30° dan tali lain bersudut 60° (contohnya dua tali berserenjang 90° di antara satu sama lain), ketegangan T₁ dan T₂ tidak sama."
+            },
+            {
+              "clause": "Persamaan Mengufuk (ΣFx = 0):",
+              "text": "T₁ kos θ₁ = T₂ kos θ₂ (komponen ke kiri mesti sama dengan komponen ke kanan)."
+            },
+            {
+              "clause": "Persamaan Menegak (ΣFy = 0) atau Segi Tiga Tepat:",
+              "text": "T₁ sin θ₁ + T₂ sin θ₂ = W. Jika T₁ dan T₂ berserenjang (90°), segi tiga daya menjadi segi tiga bersudut tegak: T₁ = W sin θ₂ dan T₂ = W sin θ₁."
+            }
+          ],
+          "mnemonic": "Tali yang lebih CURAM (sudut dengan mengufuk lebih besar) sentiasa menanggung ketegangan yang lebih BESAR!",
+          "spokenText": "Bagaimana pula jika sudut kedua dua tali tidak sama? Dalam keadaan tidak simetri, ketegangan kedua dua tali adalah berbeza. Kita masih menggunakan dua syarat yang sama iaitu jumlah komponen mengufuk sama dengan sifar dan jumlah komponen menegak ke atas menyamai berat objek. Sebagai panduan semakan pantas, tali yang lebih curam atau lebih hampir menegak sentiasa menanggung ketegangan yang lebih besar.",
+          "image": {
+            "src": "images/fizik/fz5-1-2-c6.webp",
+            "alt": "Menyelesaikan Keseimbangan Apabila Sudut Tali Tidak Sama",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Dua Kaedah",
+          "title": "Kaedah Leraian Daya vs Kaedah Segi Tiga Daya Tertutup",
+          "diagramType": "f5-b01-kaedah-keseimbangan",
+          "diagramCaption": "Rajah 1.6: Perbandingan Kaedah Leraian Daya (paksi-x dan paksi-y) berbanding Kaedah Segi Tiga Daya Tertutup.",
+          "columns": [
+            "Kaedah Leraian Daya (ΣFx = 0, ΣFy = 0)",
+            "Kaedah Segi Tiga Daya Tertutup"
+          ],
+          "rows": [
+            {
+              "aspect": "Prinsip Kerja",
+              "left": "Meleraikan semua daya ke paksi mengufuk dan menegak lalu menyamakan daya bertentangan.",
+              "right": "Menyusun 3 vektor daya hujung-ke-pangkal membentuk segi tiga tertutup."
+            },
+            {
+              "aspect": "Alatan / Rumus Digunakan",
+              "left": "Trigonometri asas (sin θ, kos θ) dan persamaan serentak.",
+              "right": "Lukisan berskala (pembaris & jangka sudut) atau Hukum Sinus / Hukum Kosinus."
+            },
+            {
+              "aspect": "Situasi Paling Sesuai",
+              "left": "Blok di atas satah condong licin/kasar yang ditahan tali atau gantungan bersudut jelas.",
+              "right": "Tiga daya pada sudut sembarangan (bukan 90°) atau soalan melakar segi tiga daya."
+            }
+          ],
+          "analogy": "Leraian daya umpama menyusun perabot mengikut grid lantai utara-timur; segi tiga daya pula umpama mengikut peta kompas terus dari satu titik ke titik seterusnya hingga pulang ke tempat asal.",
+          "spokenText": "Terdapat dua kaedah utama untuk menyelesaikan masalah keseimbangan tiga daya. Kaedah leraian daya memecahkan semua daya kepada komponen mengufuk dan komponen menegak supaya jumlah daya bertentangan seimbang. Kaedah segi tiga daya pula melukis tiga vektor hujung ke pangkal mengikut skala atau menggunakan hukum sinus. Kedua duanya memberikan jawapan yang sama jika sudut dilabel dengan tepat."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Kesilapan Lazim Keseimbangan",
+          "title": "Tiga Kesilapan Calon Ketika Melakar Segi Tiga Daya",
+          "facts": [
+            {
+              "lead": "1. Arah Anak Panah Bertembung:",
+              "text": "Dalam segi tiga daya tertutup, anak panah tidak boleh bertemu kepala-dengan-kepala! Ketiga-tiga anak panah mesti berpusing seragam (sama ada ikut jam atau lawan jam)."
+            },
+            {
+              "lead": "2. Salah Kenal Pasti Sudut Dalaman:",
+              "text": "Semasa memindahkan vektor ke segi tiga tertutup, guna sifat garis selari dan sudut selang-seli supaya sudut dalam segi tiga tepat."
+            },
+            {
+              "lead": "3. Anggap Objek Bergerak Tidak Seimbang:",
+              "text": "Kapal terbang yang terbang pada ketinggian dan halaju malar tetap berada dalam keseimbangan daya (Daya Angkat = Berat, Daya Tujah = Seretan Udara)."
+            }
+          ],
+          "mnemonic": "Pegun ATAU halaju malar = keseimbangan; anak panah segi tiga MESTI kejar ekor satu arah!",
+          "spokenText": "Elakkan tiga kesilapan biasa ini semasa melakar segi tiga daya. Pertama, jangan biarkan dua anak panah bertemu hujung dengan hujung kerana ketiga tiga anak panah mesti berpusing mengikut satu arah yang sama. Kedua, berhati hati memindahkan sudut daripada gambar rajah asal ke segi tiga. Ketiga, ingat bahawa objek yang bergerak dengan halaju malar seperti kapal terbang mendatar juga berada dalam keseimbangan daya.",
+          "image": {
+            "src": "images/fizik/fz5-1-2-c8.webp",
+            "alt": "Tiga Kesilapan Calon Ketika Melakar Segi Tiga Daya",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menghitung Ketegangan Tali Simetri",
+          "q": "Satu beban seberat 20 N digantung pegun dengan dua tali yang sama dan setiap tali membentuk sudut 30° dengan palang mengufuk di atasnya. Berapakah ketegangan T pada setiap tali?",
+          "options": [
+            "10.0 N",
+            "11.5 N",
+            "20.0 N",
+            "40.0 N"
+          ],
+          "answer": 2,
+          "explanation": "Dalam keseimbangan menegak, 2T sin 30° = 20 N. Oleh sebab sin 30° = 0.5, maka 2T(0.5) = 20 N, memberikan T = 20.0 N.",
+          "spokenText": "Cuba hitung soalan ini. Satu beban seberat dua puluh Newton digantung pegun menggunakan dua tali sama pada sudut tiga puluh darjah daripada palang mengufuk. Berapakah nilai ketegangan setiap tali?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Keseimbangan Blok di Atas Satah Condong (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Sebuah kotak berberat 50 N diletakkan pegun di atas satah condong licin bersudut 30° dengan mengufuk, ditahan oleh seutas tali yang ditarik selari dengan permukaan satah condong. (a) Nyatakan tiga daya yang bertindak ke atas kotak. (b) Hitung ketegangan tali T dan tindak balas normal R. [4 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Tiga Daya Seimbang:",
+              "text": "Berat kotak W (50 N menegak ke bawah), ketegangan tali T (selari ke atas satah) dan tindak balas normal R (serenjang satah)."
+            },
+            {
+              "code": "K1",
+              "label": "Imbang Selari Satah:",
+              "text": "T = W sin 30° = 50 × 0.5 = 25.0 N."
+            },
+            {
+              "code": "K2",
+              "label": "Imbang Serenjang Satah:",
+              "text": "R = W kos 30° = 50 × 0.866 = 43.3 N."
+            },
+            {
+              "code": "J1",
+              "label": "Semakan Segi Tiga Daya:",
+              "text": "Oleh sebab T berserenjang dengan R, √(25.0² + 43.3²) = 50.0 N = W (segi tiga bersudut tegak tertutup)."
+            }
+          ],
+          "tip": "Apabila tali selari dengan satah condong, T dan R sentiasa bersudut 90° antara satu sama lain — memudahkan semakan jawapan dengan Teorem Pythagoras!",
+          "spokenText": "Bagi soalan keseimbangan kotak di atas satah condong licin, mula mula senaraikan ketiga tiga daya yang bertindak iaitu berat, ketegangan tali, dan tindak balas normal. Kemudian seimbangkan daya selari satah untuk mendapat ketegangan tali iaitu berat darab sinus tiga puluh darjah, serta seimbangkan daya serenjang satah untuk mendapat tindak balas normal iaitu berat darab kosinus tiga puluh darjah."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Memilih Reka Bentuk Kabel Gantungan Jambatan atau Lampu",
+          "q": "Mengapakah kabel keluli yang memegang lampu isyarat berat di simpang jalan dipasang pada sudut yang lebih besar (lebih condong ke atas) dan bukannya tegang mendatar sepenuhnya?",
+          "options": [
+            "Untuk membolehkan angin memusingkan lampu isyarat dengan lebih mudah",
+            "Kerana sudut yang lebih besar meningkatkan komponen menegak daya ketegangan (T sin θ), sekali gus mengurangkan ketegangan T yang diperlukan supaya kabel tidak putus",
+            "Kerana berat lampu isyarat berkurang apabila kabel dipasang lebih tinggi",
+            "Untuk menghapuskan tindakan graviti ke atas lampu isyarat tersebut"
+          ],
+          "answer": 1,
+          "explanation": "Daripada T = W / (2 sin θ), semakin besar sudut θ dengan garis mengufuk, semakin besar nilai sin θ dan semakin kecil ketegangan T pada kabel. Kabel mendatar (θ = 0°) memerlukan daya infiniti dan mustahil dicapai!",
+          "spokenText": "Soalan kei bat ini menguji penaakulan kejuruteraan. Mengapakah jurutera memasang kabel gantungan lampu isyarat pada sudut yang lebih besar dan bukannya tegang mendatar sepenuhnya?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 2",
+          "title": "Rumusan: Keseimbangan Daya & Segi Tiga Tertutup",
+          "takeaways": [
+            "Keseimbangan daya bermaksud F_paduan = 0 dan pecutan a = 0 (objek pegun atau bergerak dengan halaju seragam dalam garis lurus).",
+            "Tiga daya seimbang membentuk segi tiga daya tertutup dengan anak panah mengikut arah pusingan berturutan.",
+            "Penyelesaian boleh dibuat melalui leraian daya (ΣFx = 0, ΣFy = 0) atau lukisan berskala/trigonometri segi tiga daya."
+          ],
+          "mnemonic": "Seimbang = F sifar, Segi tiga tertutup satu arah pusingan, sudut kecil tali makin tegang!",
+          "examReminder": "Fokus SPM: Ketika melukis segi tiga daya, pastikan panjang garis berkadar dengan magnitud daya dan anak panah tidak bertembung.",
+          "nextLessonId": "fz5-1-3",
+          "nextLessonLabel": "Teruskan ke 1.4 · Kekenyalan, Hukum Hooke & Susunan Spring",
+          "spokenText": "Syabas kerana menamatkan pelajaran kedua bab satu. Kamu kini memahami syarat keseimbangan daya serta cara melakar segi tiga daya tertutup dan menghitung ketegangan tali. Dalam pelajaran terakhir bab ini, kita akan meneroka kekenyalan, hukum Hooke, dan susunan spring.",
+          "image": {
+            "src": "images/fizik/fz5-1-2-c12.webp",
+            "alt": "Rumusan: Keseimbangan Daya & Segi Tiga Tertutup",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz5-1-3",
+      "code": "1.4",
+      "title": "Kekenyalan, Hukum Hooke & Susunan Spring",
+      "shortTitle": "Kekenyalan & Hukum Hooke",
+      "pages": "m.s. 24–33",
+      "sp": "SP 1.4.1 – 1.4.4",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bagaimana Penyerap Hentak Motosikal Menampung Beban Berganda?",
+          "diagramType": "f5-b01-graf-hooke",
+          "diagramCaption": "Rajah 1.7: Graf daya F melawan pemanjangan spring x menunjukkan Hukum Hooke, pemalar spring k (kecerunan) dan tenaga keupayaan kenyal Ep (luas bawah graf).",
+          "hook": "Apabila dua penumpang menaiki motosikal berbanding seorang, spring penyerap hentak mampat dengan tepat — tetapi jika diregang melampaui hadnya, spring itu rosak kekal. Apakah hukum fizik di sebaliknya?",
+          "objectives": [
+            "Menyatakan definisi kekenyalan dan Hukum Hooke (F = kx) berserta maksud had kenyal.",
+            "Mentafsir graf F melawan x untuk menentukan pemalar spring k (kecerunan) dan tenaga keupayaan kenyal Ep = ½Fx = ½kx² (luas bawah graf).",
+            "Menghuraikan empat faktor yang mempengaruhi pemalar spring k serta membandingkan susunan spring sesiri dan selari."
+          ],
+          "spokenText": "Selamat datang ke pelajaran ketiga bab satu mengenai kekenyalan. Pernahkah kamu perhatikan spring penyerap hentak pada motosikal atau neraca spring di makmal? Apabila beban ditambah, spring memanjang secara sekata sehinggalah mencapai satu had tertentu. Hari ini kita akan mengkaji hukum Hooke, tenaga keupayaan kenyal, dan kesan susunan spring.",
+          "image": {
+            "src": "images/fizik/fz5-1-3-c1.webp",
+            "alt": "Bagaimana Penyerap Hentak Motosikal Menampung Beban Berganda?",
+            "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Kekenyalan & Hukum Hooke",
+          "title": "Sifat Kekenyalan Bahan & Pernyataan Hukum Hooke",
+          "facts": [
+            {
+              "lead": "Takrif Kekenyalan:",
+              "text": "Sifat bahan yang membolehkan sesuatu objek kembali kepada bentuk dan saiz asalnya selepas daya yang bertindak ke atasnya dialihkan."
+            },
+            {
+              "lead": "Pernyataan Hukum Hooke:",
+              "text": "Pemanjangan spring, x adalah berkadar terus dengan daya regangan, F yang bertindak ke atasnya selagi had kenyal tidak dilebihi (F = kx)."
+            },
+            {
+              "lead": "Had Kenyal & Eksperimen 1.1:",
+              "text": "Jika beban melebihi had kenyal, spring mengalami ubah bentuk kekal dan tidak kembali ke panjang asal apabila beban ditanggalkan."
+            }
+          ],
+          "mnemonic": "Hukum Hooke: F = kx (x = panjang baharu tolak panjang asal l₀ — BUKAN panjang penuh spring!).",
+          "spokenText": "Kekenyalan ialah kebolehan sesuatu bahan kembali kepada bentuk dan saiz asalnya selepas daya yang bertindak dialihkan. Hukum Hooke menyatakan bahawa pemanjangan spring berkadar terus dengan daya yang dikenakan selagi had kenyal tidak dilebihi. Rumus asasnya ialah daya sama dengan pemalar spring darab pemanjangan. Pastikan kamu mengira pemanjangan sebagai panjang baharu tolak panjang asal spring.",
+          "image": {
+            "src": "images/fizik/fz5-1-3-c2.webp",
+            "alt": "Sifat Kekenyalan Bahan & Pernyataan Hukum Hooke",
+            "credit": "Wikimedia Commons (CC0)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Graf F-x & Tenaga Kenyal",
+          "title": "Dari Kecerunan dan Luas Graf F-x ke Rumus Tenaga Keupayaan Kenyal",
+          "chain": [
+            {
+              "step": "Kecerunan Graf F melawan x",
+              "text": "Garis lurus melalui asalan (0,0) memberikan kecerunan k = F / x (unit N m⁻¹ atau N cm⁻¹). Nilai k besar bermaksud spring lebih keras."
+            },
+            {
+              "step": "Kerja Dilakukan Meregang Spring",
+              "text": "Oleh sebab daya bertambah secara linear dari 0 ke F, kerja = daya purata × pemanjangan = ½ F x."
+            },
+            {
+              "step": "Tenaga Keupayaan Kenyal (Ep)",
+              "text": "Luas segi tiga di bawah graf F melawan x bersamaan Ep = ½ F x. Menggantikan F = kx menghasilkan Ep = ½ k x² (dalam unit Joule apabila x dalam meter)."
+            }
+          ],
+          "analogy": "Menarik spring yang keras (k besar) menyimpan lebih banyak tenaga kenyal seperti menarik tali busur pemanah — semakin jauh ditarik (x²), semakin laju anak panah meluncur!",
+          "spokenText": "Graf daya melawan pemanjangan menghasilkan dua maklumat penting dalam peperiksaan. Pertama, kecerunan garis lurus ialah pemalar spring kei yang menunjukkan kekerasan spring. Kedua, luas segi tiga di bawah graf ialah tenaga keupayaan kenyal yang tersimpan di dalam spring, iaitu setengah darab daya darab pemanjangan atau setengah darab pemalar spring darab pemanjangan kuasa dua."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Empat Faktor Kekerasan Spring",
+          "title": "Empat Faktor yang Mempengaruhi Nilai Pemalar Spring (k)",
+          "clauses": [
+            {
+              "clause": "1. Jenis Bahan Spring:",
+              "text": "Spring keluli mempunyai nilai k lebih besar (lebih keras) berbanding spring kuprum yang berdimensi sama."
+            },
+            {
+              "clause": "2. Panjang Asal Spring (l):",
+              "text": "Spring yang lebih PENDEK mempunyai pemalar spring k lebih besar (lebih sukar diregang) berbanding spring yang lebih panjang."
+            },
+            {
+              "clause": "3. Diameter Gegelung Spring (D) & 4. Ketebalan Dawai (d):",
+              "text": "Diameter gegelung yang lebih KECIL (sempit) dan dawai yang lebih TEBAL menghasilkan spring lebih keras dengan nilai k yang lebih besar."
+            }
+          ],
+          "mnemonic": "Untuk spring PALING KERAS (k besar): Bahan KELULI, Panjang PENDEK, Diameter gegelung KECIL, Dawai TEBAL.",
+          "spokenText": "Terdapat empat faktor yang menentukan nilai pemalar spring kei. Pertama ialah jenis bahan, di mana keluli lebih keras daripada kuprum. Kedua ialah panjang asal spring, kerana spring yang lebih pendek lebih sukar diregangkan. Ketiga ialah diameter gegelung spring yang lebih sempit memberi nilai pemalar lebih tinggi. Keempat ialah ketebalan dawai, iaitu dawai yang lebih tebal menghasilkan spring lebih keras.",
+          "image": {
+            "src": "images/fizik/fz5-1-3-c4.webp",
+            "alt": "Empat Faktor yang Mempengaruhi Nilai Pemalar Spring (k)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Menghitung Pemanjangan Spring & Tenaga Kenyal",
+          "q": "Panjang asal sebatang spring ialah 12.0 cm. Apabila digantung beban 6.0 N, panjangnya menjadi 15.0 cm. Berapakah tenaga keupayaan kenyal yang tersimpan di dalam spring itu?",
+          "options": [
+            "0.09 J",
+            "0.45 J",
+            "0.90 J",
+            "9.00 J"
+          ],
+          "answer": 0,
+          "explanation": "Pemanjangan x = 15.0 − 12.0 = 3.0 cm = 0.03 m. Maka Ep = ½ F x = ½ × 6.0 × 0.03 = 0.09 J. (Perangkap lazim: lupa menukar cm kepada meter atau menggunakan panjang penuh 15 cm!).",
+          "spokenText": "Uji kemahiran pengiraan kamu. Panjang asal sebatang spring ialah dua belas sentimeter dan memanjang kepada lima belas sentimeter apabila digantung beban enam Newton. Berapakah tenaga keupayaan kenyal yang tersimpan dalam unit Joule?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Memilih Spring Untuk Aplikasi",
+          "title": "Menentukan Spring Terbaik Dalam Reka Bentuk Kejuruteraan (Faktor k)",
+          "diagramType": "f5-b01-faktor-spring",
+          "diagramCaption": "Rajah 1.8: Jadual ringkas empat faktor yang meningkatkan atau mengurangkan pemalar spring k.",
+          "clauses": [
+            {
+              "clause": "Penyerap Hentak Kereta / Motosikal:",
+              "text": "Memerlukan nilai k yang BESAR supaya mampu menampung beban berat tanpa termampat habis (keluli, dawai tebal, diameter spring kecil, gegelung lebih rapat)."
+            },
+            {
+              "clause": "Neraca Spring Makmal (Kepekaan Tinggi):",
+              "text": "Memerlukan nilai k yang KECIL supaya beban kecil menghasilkan pemanjangan x yang jelas dan mudah dibaca pada skala."
+            },
+            {
+              "clause": "Langkah Kawalan Eksperimen 1.1:",
+              "text": "Gunakan jarum peniti sebagai penunjuk pada pembaris meter dan pastikan aras mata berserenjang dengan skala untuk mengelakkan ralat paralaks."
+            }
+          ],
+          "mnemonic": "Beban berat (kenderaan) pilih k BESAR; ukuran jitu sensitif (neraca kecil) pilih k KECIL.",
+          "spokenText": "Pemahaman empat faktor pemalar spring amat berguna untuk soalan reka bentuk kejuruteraan kertas dua. Untuk penyerap hentak kenderaan yang menampung beban besar, kita memilih spring keluli berdawai tebal dan berdiameter gegelung kecil supaya kekerasannya tinggi. Sebaliknya, neraca spring yang mengukur jisim kecil memerlukan spring lembut supaya pemanjangan lebih ketara.",
+          "image": {
+            "src": "images/fizik/fz5-1-3-c6.webp",
+            "alt": "Menentukan Spring Terbaik Dalam Reka Bentuk Kejuruteraan (Faktor k)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Susunan Spring",
+          "title": "Susunan Spring Serupa Secara Sesiri vs Selari (Beban F)",
+          "diagramType": "f5-b01-susunan-spring",
+          "diagramCaption": "Rajah 1.9: Perbandingan dua spring serupa yang disusun secara sesiri berbanding selari apabila menampung beban F yang sama.",
+          "columns": [
+            "Susunan Sesiri (n Spring Serupa)",
+            "Susunan Selari (n Spring Serupa)"
+          ],
+          "rows": [
+            {
+              "aspect": "Daya pada Setiap Spring",
+              "left": "Setiap spring menanggung daya penuh F (F_spring = F).",
+              "right": "Beban F dikongsi sama rata: setiap spring menanggung F / n."
+            },
+            {
+              "aspect": "Jumlah Pemanjangan Sistem",
+              "left": "Semua pemanjangan dijumlahkan: x_jumlah = n x (bagi 2 spring: 2x).",
+              "right": "Pemanjangan setiap spring berkurang: x_jumlah = x / n (bagi 2 spring: x / 2)."
+            },
+            {
+              "aspect": "Pemalar Spring Berkesan (k_berkesan)",
+              "left": "k_berkesan = k / n (sistem menjadi lebih LEMBUT).",
+              "right": "k_berkesan = n k (sistem menjadi lebih KERAS & stabil)."
+            }
+          ],
+          "analogy": "Dua orang mengangkat meja bersama (selari) berkongsi beban separuh seorang; dua gelang getah diikat memanjang (sesiri) meregang dua kali ganda lebih panjang!",
+          "spokenText": "Jadual ini membandingkan susunan sesiri dengan susunan selari bagi dua spring yang serupa. Dalam susunan sesiri, setiap spring menanggung daya penuh beban menyebabkan jumlah pemanjangan menjadi dua kali ganda dan sistem menjadi lebih lembut. Sebaliknya, dalam susunan selari, beban dibahagi sama rata antara kedua dua spring menyebabkan pemanjangan hanya separuh dan sistem menjadi dua kali ganda lebih keras."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Pengiraan Spring",
+          "title": "Jangan Keliru Antara Panjang Penuh dengan Pemanjangan (x)",
+          "facts": [
+            {
+              "lead": "Perangkap 1 — Panjang Penuh vs x:",
+              "text": "Jika spring 50 mm memanjang 6 mm bagi beban 12 N secara tunggal, maka 2 spring selari memanjang 6 / 2 = 3 mm sahaja; jumlah panjang baharu = 50 + 3 = 53 mm."
+            },
+            {
+              "lead": "Perangkap 2 — Unit dalam Rumus Ep:",
+              "text": "Untuk mengira tenaga keupayaan kenyal Ep dalam unit Joule (J), pemanjangan x MESTI ditukar daripada cm atau mm kepada meter (m)!"
+            }
+          ],
+          "mnemonic": "Sentiasa cari x satu spring untuk 1 N atau beban diberi dahulu, barulah darab/bahagi untuk sesiri atau selari.",
+          "spokenText": "Awas dengan dua perangkap lazim dalam soalan susunan spring. Pertama, jangan tersalah membahagi panjang penuh spring dengan dua untuk susunan selari, kerana hanya pemanjangan eks sahaja yang dibahagi dua sebelum ditambah kembali kepada panjang asal. Kedua, sentiasa tukar unit sentimeter atau milimeter kepada meter apabila menghitung tenaga keupayaan kenyal dalam unit Joule.",
+          "image": {
+            "src": "images/fizik/fz5-1-3-c8.webp",
+            "alt": "Jangan Keliru Antara Panjang Penuh dengan Pemanjangan (x)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menghitung Panjang Sistem Spring Selari",
+          "q": "Sebatang spring asal berukuran 10.0 cm memanjang kepada 14.0 cm apabila digantung beban 8.0 N. Jika dua batang spring yang serupa disusun secara SELARI untuk menampung beban 16.0 N, berapakah jumlah panjang sistem spring itu?",
+          "options": [
+            "12.0 cm",
+            "14.0 cm",
+            "18.0 cm",
+            "28.0 cm"
+          ],
+          "answer": 1,
+          "explanation": "Untuk 1 spring: x = 14.0 − 10.0 = 4.0 cm bagi 8.0 N. Bagi 2 spring selari menampung 16.0 N, setiap spring menanggung 16.0 / 2 = 8.0 N, maka pemanjangan sistem kekal 4.0 cm. Panjang akhir = 10.0 + 4.0 = 14.0 cm.",
+          "spokenText": "Mari uji pemahaman kamu tentang susunan spring selari. Sebatang spring berpanjang asal sepuluh sentimeter memanjang kepada empat belas sentimeter apabila digantung lapan Newton. Jika dua spring serupa disusun selari menampung enam belas Newton, berapakah panjang akhir sistem itu?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Graf Hukum Hooke & Tenaga Kenyal (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Sebatang spring diregang oleh daya 12 N sehingga mengalami pemanjangan 0.06 m (masih mematuhi Hukum Hooke). Hitung (a) pemalar spring k, dan (b) tenaga keupayaan kenyal tersimpan apabila pemanjangan ialah 0.08 m. [4 markah]",
+          "steps": [
+            {
+              "code": "K1",
+              "label": "Pemalar Spring k:",
+              "text": "k = F / x = 12 / 0.06 = 200 N m⁻¹."
+            },
+            {
+              "code": "F1",
+              "label": "Rumus Tenaga Kenyal:",
+              "text": "Ep = ½ k x² (atau kira F baharu = 200 × 0.08 = 16 N dahulu lalu Ep = ½ F x)."
+            },
+            {
+              "code": "K2",
+              "label": "Gantian Nilai (x = 0.08 m):",
+              "text": "Ep = ½ × 200 × (0.08)² = 100 × 0.0064."
+            },
+            {
+              "code": "J1",
+              "label": "Jawapan Akhir:",
+              "text": "Ep = 0.64 J."
+            }
+          ],
+          "tip": "Apabila pemanjangan berubah dari 0.06 m kepada 0.08 m, JANGAN guna daya lama 12 N di dalam ½Fx — gunakan ½kx² atau cari daya baharu dahulu!",
+          "spokenText": "Perhatikan langkah penyelesaian soalan kertas dua ini. Langkah pertama ialah mencari pemalar spring kei dengan membahagikan daya dua belas Newton dengan pemanjangan sifar perpuluhan sifar enam meter. Seterusnya, apabila pemanjangan berubah kepada sifar perpuluhan sifar lapan meter, gunakan rumus setengah darab pemalar spring darab pemanjangan baharu kuasa dua untuk mendapat tenaga keupayaan kenyal dalam unit Joule."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Memilih Spring Terbaik Untuk Kereta Berprestasi Tinggi",
+          "q": "Seorang jurutera perlu mereka bentuk sistem suspensi kereta lumba yang sangat stabil dan kurang melantun apabila melalui selekoh tajam. Gabungan ciri spring manakah paling sesuai?",
+          "options": [
+            "Spring kuprum panjang, diameter gegelung besar dan dawai nipis disusun sesiri",
+            "Spring keluli pendek, diameter gegelung kecil dan dawai tebal disusun selari",
+            "Spring kuprum pendek dengan dawai nipis disusun sesiri",
+            "Spring keluli panjang dengan diameter gegelung besar disusun sesiri"
+          ],
+          "answer": 1,
+          "explanation": "Suspensi kereta lumba memerlukan pemalar spring berkesan k yang tinggi supaya tegar dan stabil: bahan keluli, panjang pendek, diameter gegelung kecil, dawai tebal, dan susunan selari (k_berkesan = nk).",
+          "spokenText": "Soalan kei bat terakhir bab satu menguji pilihan reka bentuk kejuruteraan. Apakah gabungan ciri dan susunan spring yang paling sesuai untuk sistem suspensi kereta lumba yang tegar dan stabil?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 3 & Bab 1",
+          "title": "Rumusan: Kekenyalan, Hukum Hooke & Susunan Spring",
+          "takeaways": [
+            "Hukum Hooke (F = kx) sah sehingga had kenyal; kecerunan graf F–x ialah k dan luas bawah graf ialah tenaga keupayaan kenyal Ep = ½Fx = ½kx².",
+            "Pemalar spring k bertambah apabila bahan lebih keras (keluli), spring lebih pendek, diameter gegelung lebih kecil dan dawai lebih tebal.",
+            "Susunan sesiri melembutkan sistem (x = nx, k_eff = k/n); susunan selari mengeraskan sistem (x = x/n, k_eff = nk)."
+          ],
+          "mnemonic": "F = kx, Luas = ½kx², Sesiri lembut (2x), Selari keras (x/2).",
+          "examReminder": "Fokus SPM Bab 1: Semak unit meter untuk Ep (Joule), dan bezakan leraian daya satah condong dengan keseimbangan segi tiga tertutup!",
+          "nextLessonId": null,
+          "nextLessonLabel": "Teruskan ke Latih Tubi Interaktif Bab 1",
+          "spokenText": "Tahniah kerana berjaya menamatkan kesemua tiga pelajaran dalam bab satu mengenai daya dan gerakan dua. Kamu telah menguasai daya paduan, leraian daya, keseimbangan segi tiga daya tertutup, hukum Hooke, serta susunan spring. Teruskan ke nota interaktif untuk menguji kemahiran kamu dengan latihan bertingkat.",
+          "image": {
+            "src": "images/fizik/fz5-1-3-c12.webp",
+            "alt": "Rumusan: Kekenyalan, Hukum Hooke & Susunan Spring",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

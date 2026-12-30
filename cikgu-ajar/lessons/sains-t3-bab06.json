@@ -1,0 +1,1055 @@
+{
+  "chapterId": "sains-t3-bab06",
+  "form": 3,
+  "subject": "Sains",
+  "subjectCode": "55",
+  "bab": 6,
+  "title": "Keelektrikan dan Kemagnetan",
+  "textbookRef": "Buku Teks KSSM Sains Tingkatan 3",
+  "pages": "m.s. 160–205",
+  "spRange": "SP 6.1.1 – 6.4.3",
+  "summary": "Kuasai penjanaan elektrik, arus terus vs ulang-alik, transformer, penghantaran Rangkaian Grid Nasional serta pengiraan kos tenaga dan keselamatan pendawaian rumah.",
+  "practiceUrl": "../flashcard/",
+  "lessons": [
+    {
+      "id": "sn3-6-1",
+      "code": "6.1",
+      "shortTitle": "Penjanaan Elektrik",
+      "title": "Penjanaan Tenaga Elektrik — Sumber Boleh Baharu vs Tidak Boleh Baharu & Generator",
+      "pages": "m.s. 162–176",
+      "sp": "SP 6.1.1 – 6.1.4",
+      "durationMin": 9,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bagaimana Putaran Turbin Air Menghasilkan Elektrik Di Lampu Bilik Kamu?",
+          "hook": "Setiap kali kamu memetik suis lampu, arus elektrik mengalir serta-merta dari stesen jana kuasa puluhan kilometer jauhnya. Di sebalik semua stesen hidro, angin atau gas asli, terdapat satu prinsip magis elektromagnet yang sama: gerakan magnet dan gegelung dawai.",
+          "objectives": [
+            "Mengelaskan sumber tenaga kepada sumber boleh baharu dan tidak boleh baharu berserta kesan alam sekitarnya.",
+            "Menerangkan mekanisme penjanaan arus aruhan oleh penjana apabila gegelung memotong garis medan magnet.",
+            "Membezakan ciri Arus Terus (AT) dengan Arus Ulang-alik (AU) melalui paparan Osiloskop Sinar Katod (OSK)."
+          ],
+          "spokenText": "Selamat datang ke kelas Sains tingkatan tiga bab enam iaitu Keelektrikan dan Kemagnetan. Pernahkah kamu terfikir bagaimana air empangan yang jatuh atau angin yang bertiup mampu menyalakan beribu ribu lampu di bandar? Rahsianya ialah penjana elektrik yang memutarkan gegelung di dalam medan magnet. Dalam pelajaran ini, kita juga akan membandingkan sumber tenaga serta paparan arus pada skrin osiloskop.",
+          "video": {
+            "src": "video/sains/sn3-6-1.mp4",
+            "poster": "images/sains/sn3-6-1-poster.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Sumber & Penjana",
+          "title": "Sumber Tenaga Boleh Baharu vs Tidak Boleh Baharu & Prinsip Penjana",
+          "diagramType": "s3-b06-penjana-kuasa",
+          "diagramCaption": "Rajah 6.1: Penjana menghasilkan arus aruhan apabila gegelung dawai berputar memotong garis medan magnet di antara kutub magnet.",
+          "facts": [
+            {
+              "lead": "Sumber Tenaga:",
+              "text": "Sumber boleh baharu (hidro, suria, angin, biojisim, ombak, geoterma) sentiasa diganti semula secara berterusan; sumber tidak boleh baharu (arang batu, petroleum, gas asli, nuklear) terhad dan boleh habis."
+            },
+            {
+              "lead": "Prinsip Penjana (Generator):",
+              "text": "Tenaga kinetik memutarkan turbin dan gegelung dawai supaya memotong garis medan magnet, lalu menghasilkan arus elektrik aruhan."
+            }
+          ],
+          "spokenText": "Perhatikan rajah pada kad dua. Sumber tenaga terbahagi kepada dua kumpulan utama. Sumber boleh baharu seperti hidro, suria dan angin tidak akan kehabisan dan kurang mencemarkan udara, manakala bahan api fosil seperti arang batu dan gas asli terhad serta membebaskan gas rumah hijau. Hampir semua stesen jana kuasa menggunakan turbin untuk memutarkan gegelung memotong garis medan magnet bagi menjana elektrik."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Aruhan Elektromagnet",
+          "title": "Syarat Terhasilnya Arus Aruhan Dalam Gegelung",
+          "chain": [
+            {
+              "step": "Gerakan Relatif",
+              "text": "Sama ada gegelung dawai digerakkan merentasi medan magnet atau magnet digerakkan masuk dan keluar dari gegelung solenoid."
+            },
+            {
+              "step": "Pemotongan Garis Medan",
+              "text": "Apabila garis medan magnet dipotong, satu arus aruhan terhasil dan jarum galvanometer terpesong."
+            },
+            {
+              "step": "Tiada Gerakan = Sifar",
+              "text": "Jika magnet dan gegelung pegun tanpa gerakan relatif, tiada pemotongan garis medan berlaku dan jarum galvanometer kekal pada sifar."
+            }
+          ],
+          "analogy": "Garis medan magnet ibarat tali halus yang tidak kelihatan; arus hanya terhasil ketika dawai bergerak memotong tali tersebut, bukan ketika diam.",
+          "spokenText": "Satu fakta paling penting dalam aruhan elektromagnet ialah arus elektrik hanya terhasil selagi terdapat gerakan relatif antara dawai dengan magnet. Sama ada dawai bergerak memotong garis medan magnet ataupun magnet bergerak keluar masuk gegelung, jarum galvanometer akan terpesong. Sebaliknya, jika kedua duanya berhenti bergerak walaupun diletakkan sangat rapat, jarum galvanometer terus kembali kepada sifar."
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 4 · Paparan Skrin OSK",
+          "title": "Arus Terus (AT) vs Arus Ulang-alik (AU) Pada Osiloskop",
+          "diagramType": "s3-b06-osk-at-au",
+          "diagramCaption": "Rajah 6.2: Pada skrin OSK apabila dasar masa dihidupkan, Arus Terus memaparkan garis lurus mendatar manakala Arus Ulang-alik memaparkan gelombang sinus.",
+          "columns": [
+            "Arus Terus (AT / DC)",
+            "Arus Ulang-alik (AU / AC)"
+          ],
+          "rows": [
+            {
+              "aspect": "Arah Pengaliran",
+              "left": "Mengalir dalam satu arah sahaja.",
+              "right": "Arah pengaliran sentiasa bertukar secara berkala."
+            },
+            {
+              "aspect": "Surihan OSK (Dasar Masa Hidup)",
+              "left": "Satu garis lurus mendatar di atas atau di bawah paksi sifar.",
+              "right": "Bentuk gelombang sinus berulang (bukit dan lembah)."
+            },
+            {
+              "aspect": "Contoh Sumber",
+              "left": "Sel kering, bateri kereta, akumulator, sel suria.",
+              "right": "Penjana stesen jana kuasa (Malaysia membekalkan 240 V, 50 Hz)."
+            }
+          ],
+          "spokenText": "Teliti paparan skrin osiloskop sinar katod pada kad empat. Arus terus mengalir sehala sahaja seperti arus daripada bateri atau sel suria. Apabila suis dasar masa dihidupkan, skrin memaparkan satu garis lurus mendatar yang tetap. Sebaliknya, arus ulang alik daripada stesen jana kuasa bertukar arah secara berkala, menghasilkan bentuk gelombang sinus yang naik dan turun merentasi garis sifar.",
+          "image": {
+            "src": "images/sains/sn3-6-1-c4.webp",
+            "alt": "Arus Terus (AT) vs Arus Ulang-alik (AU) Pada Osiloskop",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham Awal",
+          "title": "Menguji Syarat Penghasilan Arus Aruhan",
+          "q": "Apakah yang ditunjukkan oleh jarum galvanometer apabila sebatang magnet bar dipegang pegun tanpa bergerak di dalam gegelung dawai?",
+          "options": [
+            "Jarum terpesong maksimum ke kanan secara berterusan",
+            "Jarum bergetar ke kiri dan ke kanan dengan laju",
+            "Jarum berada tepat pada tanda sifar kerana tiada garis medan magnet dipotong",
+            "Jarum menunjukkan bacaan arus terus yang semakin meningkat"
+          ],
+          "answer": 2,
+          "explanation": "Arus aruhan hanya terhasil apabila terdapat gerakan relatif yang memotong garis medan magnet. Jika magnet dipegang pegun, tiada pemotongan berlaku maka tiada arus dijana.",
+          "spokenText": "Mari semak konsep asas aruhan elektromagnet. Bayangkan kamu memasukkan magnet bar ke dalam gegelung dawai, kemudian memegangnya diam tidak bergerak. Apakah yang berlaku pada jarum galvanometer ketika magnet itu diam?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Memahami Pelarasan OSK",
+          "title": "Apa Berlaku Jika Suis Dasar Masa OSK Dimatikan?",
+          "clauses": [
+            {
+              "clause": "Dasar Masa DIMATIKAN:",
+              "text": "Bintik cahaya tidak bergerak melintang: Arus Terus hanya menunjukkan satu titik pegun di atas atau bawah pusat, manakala Arus Ulang-alik menunjukkan satu garis menegak."
+            },
+            {
+              "clause": "Gandaan-Y & Dasar Masa:",
+              "text": "Gandaan-Y menentukan ketinggian (voltan puncak) surihan, manakala dasar masa menentukan kekerapan gelombang mendatar (tempoh dan frekuensi)."
+            }
+          ],
+          "spokenText": "Selain mengenal bentuk gelombang asas, pelajar cemerlang juga tahu fungsi dua tombol utama pada osiloskop. Tombol gandaan wai mengawal skala paksi menegak untuk mengukur magnitud voltan. Tombol dasar masa pula mengawal pergerakan bintik cahaya secara melintang. Jika dasar masa dimatikan, arus ulang alik hanya kelihatan sebagai satu garis lurus menegak yang naik turun di tengah skrin.",
+          "image": {
+            "src": "images/sains/sn3-6-1-c6.webp",
+            "alt": "Apa Berlaku Jika Suis Dasar Masa OSK Dimatikan?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 7 · Penjana Tanpa Bahan Api Fosil",
+          "title": "Bagaimana Sel Suria Berbeza Daripada Stesen Turbin?",
+          "facts": [
+            {
+              "lead": "Sel Suria (Fotovolta):",
+              "text": "Menukar tenaga cahaya matahari terus kepada tenaga elektrik dalam bentuk Arus Terus (AT) tanpa sebarang bahagian berputar atau turbin."
+            },
+            {
+              "lead": "Stesen Terma & Hidro:",
+              "text": "Menggunakan stim panas daripada pembakaran bahan api atau tenaga keupayaan air untuk memutarkan turbin dan penjana bagi menghasilkan Arus Ulang-alik (AU)."
+            }
+          ],
+          "spokenText": "Perhatikan perbezaan menarik antara panel suria di bumbung rumah dengan stesen jana kuasa hidroelektrik. Stesen hidroelektrik, angin dan arang batu kesemuanya memerlukan turbin yang berputar untuk menggerakkan penjana lalu menghasilkan arus ulang alik. Sebaliknya, panel sel suria menukarkan cahaya matahari secara terus kepada arus elektrik tanpa sebarang turbin berputar dan menghasilkan arus terus."
+        },
+        {
+          "type": "profile",
+          "tag": "Kad 8 · Keselamatan Bekalan Kuasa",
+          "title": "Kelebihan Dan Cabaran Tenaga Boleh Baharu Di Malaysia",
+          "meta": [
+            {
+              "label": "Potensi Malaysia",
+              "value": "Empangan hidro (Bakun, Kenyir) & ladang solar"
+            },
+            {
+              "label": "Cabaran Utama",
+              "value": "Kos pemasangan awal tinggi & bergantung cuaca"
+            }
+          ],
+          "facts": [
+            {
+              "lead": "Mengurangkan Karbon:",
+              "text": "Tenaga hidro dan suria tidak membebaskan gas karbon dioksida atau sulfur dioksida semasa beroperasi, sekali gus mengurangkan pemanasan global."
+            },
+            {
+              "lead": "Perlu Gabungan Sumber:",
+              "text": "Gabungan sumber boleh baharu bersama penyimpanan bateri memastikan bekalan elektrik kekal stabil walaupun pada hari mendung atau waktu malam."
+            }
+          ],
+          "spokenText": "Malaysia mempunyai kelebihan semula jadi yang besar bagi tenaga boleh baharu, khususnya empangan hidroelektrik dan ladang solar sepanjang tahun. Namun pembinaan empangan memerlukan kawasan hutan yang luas dan tenaga suria pula bergantung kepada keadaan cuaca. Oleh sebab itu, negara menggunakan gabungan pelbagai sumber tenaga sambil membangunkan teknologi bateri simpanan.",
+          "image": {
+            "src": "images/sains/sn3-6-1-c8.webp",
+            "alt": "Kelebihan Dan Cabaran Tenaga Boleh Baharu Di Malaysia",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham Surihan OSK",
+          "title": "Membaca Surihan Osiloskop Sinar Katod",
+          "q": "Satu surihan pada skrin OSK menunjukkan satu garis lurus mendatar dua petak di atas garisan tengah apabila dasar masa dihidupkan. Sumber elektrik manakah yang disambungkan kepada OSK itu?",
+          "options": [
+            "Penjana arus ulang-alik sebuah stesen jana kuasa",
+            "Transformer injak turun yang disambung kepada soket dinding",
+            "Sebuah bateri atau sel kering yang membekalkan arus terus",
+            "Dinamo basikal yang dipusingkan pada kelajuan berubah-ubah"
+          ],
+          "answer": 2,
+          "explanation": "Garis lurus mendatar menunjukkan voltan adalah malar dan arah arus tidak bertukar, iaitu ciri Arus Terus (AT) yang dibekalkan oleh sel kering atau bateri.",
+          "spokenText": "Cuba tafsir surihan skrin osiloskop ini. Apabila dasar masa dihidupkan, skrin memaparkan satu garisan lurus mendatar yang tetap di atas garis sifar. Sumber tenaga manakah yang menghasilkan paparan tersebut?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Cara Meningkatkan Magnitud Arus Aruhan Penjana",
+          "marks": "Bahagian B · 4 Markah",
+          "question": "Nyatakan perubahan tenaga di stesen jana kuasa hidroelektrik serta tiga cara untuk meningkatkan magnitud arus aruhan yang dihasilkan oleh sebuah penjana ringkas. [4 markah]",
+          "steps": [
+            {
+              "code": "F",
+              "label": "Perubahan Tenaga:",
+              "text": "Tenaga keupayaan graviti (air empangan) -> tenaga kinetik (air mengalir & turbin) -> tenaga elektrik."
+            },
+            {
+              "code": "H",
+              "label": "Cara 1 — Kelajuan:",
+              "text": "Memutarkan gegelung atau menggerakkan magnet dengan lebih laju supaya garis medan dipotong lebih cepat."
+            },
+            {
+              "code": "H",
+              "label": "Cara 2 — Medan Magnet:",
+              "text": "Menggunakan magnet yang lebih kuat atau menambahkan bilangan lilitan gegelung dawai."
+            },
+            {
+              "code": "C",
+              "label": "Cara 3 — Teras Besi:",
+              "text": "Memasukkan teras besi lembut ke dalam gegelung untuk menumpukan garis medan magnet."
+            }
+          ],
+          "tip": "Tiga faktor utama meningkatkan arus aruhan mudah diingat: Laju gerakan, Bilangan lilitan gegelung, dan Kekuatan magnet!",
+          "spokenText": "Soalan mengenai perubahan tenaga di stesen jana kuasa dan cara meningkatkan arus aruhan sangat popular dalam Kertas Dua. Mulakan dengan menulis rantaian tenaga keupayaan kepada kinetik kepada elektrik. Kemudian berikan tiga faktor jelas iaitu menggerakkan magnet lebih laju, menggunakan magnet lebih kuat dan menambah bilangan lilitan gegelung dawai."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Mengaitkan Dinamik Dinamo Basikal Dengan Skrin OSK",
+          "q": "Seorang penunggang basikal yang menggunakan dinamo menyambungkannya kepada OSK. Apabila beliau mengayuh dengan lebih laju, apakah perubahan yang dilihat pada gelombang sinus di skrin OSK?",
+          "options": [
+            "Gelombang menjadi semakin tinggi (amplitud bertambah) dan lebih rapat (frekuensi bertambah)",
+            "Gelombang bertukar menjadi garis lurus mendatar di paksi sifar",
+            "Gelombang menjadi semakin rendah dan semakin jarang",
+            "Arah gelombang hilang terus kerana arus menjadi arus terus"
+          ],
+          "answer": 0,
+          "explanation": "Kayuhan lebih laju memutarkan magnet dinamo dengan lebih pantas, meningkatkan kadar pemotongan medan magnet. Ini menghasilkan voltan puncak lebih tinggi (amplitud bertambah) dan lebih banyak kitaran sesaat (frekuensi bertambah).",
+          "spokenText": "Soalan kemahiran berfikir aras tinggi ini menggabungkan konsep penjana dengan skrin osiloskop. Apabila penunggang basikal mengayuh lebih laju supaya dinamo berputar pantas, bagaimanakah rupa gelombang arus ulang alik di skrin?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan & Jambatan",
+          "title": "Rumusan 6.1: Dari Penjanaan Ke Pengubahan Voltan",
+          "takeaways": [
+            "Sumber boleh baharu (hidro, suria, angin) boleh diganti semula dan mesra alam berbanding bahan api fosil yang terhad.",
+            "Arus aruhan terhasil hanya apabila terdapat gerakan relatif yang memotong garis medan magnet.",
+            "OSK membezakan Arus Terus (garis mendatar) daripada Arus Ulang-alik (gelombang sinus)."
+          ],
+          "mnemonic": "AT = Satu Arah = Garis Lurus | AU = Ulang-Alik = Gelombang Sinus.",
+          "examReminder": "Fokus Peperiksaan: Fahami perubahan bentuk tenaga bagi setiap jenis stesen jana kuasa serta fungsi tombol gandaan-Y dan dasar masa OSK.",
+          "nextLessonId": "sn3-6-2",
+          "nextLessonLabel": "Sambung 6.2: Transformer Injak Naik & Turun",
+          "spokenText": "Syabas! Kamu sudah faham bagaimana tenaga elektrik dijana oleh penjana arus ulang alik serta perbezaannya dengan arus terus pada osiloskop. Tetapi stesen jana kuasa menghasilkan voltan puluhan ribu volt, sedangkan telefon pintar hanya perlukan beberapa volt sahaja. Bagaimanakah voltan ini diubah dengan cekap? Jom teruskan ke pelajaran enam perpuluhan dua tentang transformer.",
+          "image": {
+            "src": "images/sains/sn3-6-1-c12.webp",
+            "alt": "Rumusan 6.1: Dari Penjanaan Ke Pengubahan Voltan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sn3-6-2",
+      "code": "6.2",
+      "shortTitle": "Transformer",
+      "title": "Transformer Injak Naik & Injak Turun",
+      "pages": "m.s. 177–183",
+      "sp": "SP 6.2.1 – 6.2.3",
+      "durationMin": 8,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Pengecas Telefon Kamu Mempunyai Kotak Kecil Yang Agak Berat?",
+          "hook": "Soket dinding rumah kita membekalkan 240 volt yang boleh merosakkan bateri telefon pintar jika disalur terus. Di dalam kepala pengecas itu tersembunyi sebuah transformer kecil yang menurunkan voltan tinggi tersebut kepada sekitar 5 hingga 12 volt dengan selamat.",
+          "objectives": [
+            "Mengenal pasti struktur binaan transformer serta fungsi teras besi lembut berlamina.",
+            "Membezakan transformer injak naik daripada transformer injak turun berdasarkan bilangan lilitan dan voltan.",
+            "Menggunakan formula nisbah transformer untuk mengira voltan atau bilangan lilitan gegelung."
+          ],
+          "spokenText": "Selamat datang ke pelajaran enam perpuluhan dua tentang transformer. Pernahkah kamu terfikir mengapa pengecas telefon pintar boleh menurunkan voltan dinding yang sangat tinggi kepada voltan rendah tanpa membakar telefon kamu? Alat yang melakukan tugas hebat ini ialah transformer. Hari ini kita akan membedah struktur transformer, jenis injak naik dan injak turun serta pengiraannya.",
+          "video": {
+            "src": "video/sains/sn3-6-2.mp4",
+            "poster": "images/sains/sn3-6-2-poster.webp"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 2 · Binaan & Jenis Transformer",
+          "title": "Transformer Injak Naik vs Transformer Injak Turun",
+          "diagramType": "s3-b06-transformer-jenis",
+          "diagramCaption": "Rajah 6.3: Transformer terdiri daripada teras besi lembut berlamina yang dililit gegelung primer dan gegelung sekunder, dan hanya beroperasi menggunakan Arus Ulang-alik.",
+          "columns": [
+            "Transformer Injak Naik",
+            "Transformer Injak Turun"
+          ],
+          "rows": [
+            {
+              "aspect": "Bilangan Lilitan",
+              "left": "Lilitan sekunder (Ns) LEBIH BANYAK daripada primer (Np).",
+              "right": "Lilitan sekunder (Ns) KURANG daripada primer (Np)."
+            },
+            {
+              "aspect": "Perubahan Voltan",
+              "left": "Voltan output (Vs) lebih tinggi daripada voltan input (Vp).",
+              "right": "Voltan output (Vs) lebih rendah daripada voltan input (Vp)."
+            },
+            {
+              "aspect": "Kegunaan Lazim",
+              "left": "Stesen jana kuasa untuk menaikkan voltan penghantaran grid.",
+              "right": "Pengecas telefon, komputer riba dan pencawang elektrik rumah."
+            }
+          ],
+          "mnemonic": "Tengok gegelung SEKUNDER: Sekunder Lebih Banyak = Injak NAIK | Sekunder Kurang = Injak TURUN!",
+          "spokenText": "Perhatikan rajah dua jenis transformer pada papan. Setiap transformer asas mempunyai dua gegelung dawai berpenebat yang dililit pada teras besi lembut berlamina. Jika gegelung sekunder mempunyai lebih banyak lilitan berbanding gegelung primer, voltan output akan dinaikkan dan ia dipanggil transformer injak naik. Jika lilitan sekunder lebih sedikit, voltan diturunkan dan dipanggil injak turun."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Mengapa AU Sahaja?",
+          "title": "Bagaimana Transformer Berfungsi & Mengapa Gagal Dengan Bateri AT?",
+          "chain": [
+            {
+              "step": "Langkah 1 — Input AU",
+              "text": "Arus ulang-alik yang mengalir dalam gegelung primer menghasilkan medan magnet yang sentiasa berubah arah dan kekuatan."
+            },
+            {
+              "step": "Langkah 2 — Aruhan Sekunder",
+              "text": "Medan magnet berubah-ubah melalui teras besi lembut memotong gegelung sekunder lalu mengaruh voltan dan arus ulang-alik output."
+            },
+            {
+              "step": "Kegagalan Input AT",
+              "text": "Arus terus dari bateri menghasilkan medan magnet malar yang tidak berubah; tiada pemotongan medan berlaku maka voltan output adalah sifar."
+            }
+          ],
+          "analogy": "Binaan primer dan sekunder tidak bersentuhan secara fizikal; tenaga dihantar melalui jambatan medan magnet yang bergetar oleh arus ulang-alik.",
+          "spokenText": "Satu soalan kegemaran pemeriksa ialah mengapa transformer hanya berfungsi dengan arus ulang alik dan gagal apabila disambung kepada bateri arus terus. Sebabnya ialah arus ulang alik mencipta medan magnet yang sentiasa berubah ubah arah untuk memotong gegelung sekunder. Jika bateri arus terus disambungkan, medan magnet menjadi pegun, maka tiada arus aruhan dapat terhasil di sebelah sekunder."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Formula & Pengiraan",
+          "title": "Mengira Voltan Atau Bilangan Lilitan Dengan Formula Transformer",
+          "diagramType": "s3-b06-formula-transformer",
+          "diagramCaption": "Rajah 6.4: Nisbah voltan primer kepada voltan sekunder adalah sama dengan nisbah bilangan lilitan primer kepada bilangan lilitan sekunder.",
+          "clauses": [
+            {
+              "clause": "Persamaan Nisbah:",
+              "text": "Vp / Vs = Np / Ns. Semakin banyak lilitan gegelung sekunder berbanding primer, semakin besar voltan outputnya."
+            },
+            {
+              "clause": "Contoh Pantas:",
+              "text": "Jika Vp = 240 V, Np = 1200 dan Ns = 60, maka 240 / Vs = 1200 / 60 = 20, memberi Vs = 240 / 20 = 12 V."
+            }
+          ],
+          "spokenText": "Teliti formula transformer unggul pada kad empat. Nisbah voltan primer kepada voltan sekunder adalah sama dengan nisbah bilangan lilitan primer kepada bilangan lilitan sekunder. Cara paling mudah menyemak jawapan pengiraan kamu ialah melihat jenis transformer dahulu. Jika lilitan sekunder lebih kecil, jawapan voltan sekunder mesti lebih kecil daripada voltan input.",
+          "image": {
+            "src": "images/sains/sn3-6-2-c4.webp",
+            "alt": "Mengira Voltan Atau Bilangan Lilitan Dengan Formula Transformer",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham Awal",
+          "title": "Mengenal Pasti Jenis Transformer Daripada Lilitan",
+          "q": "Sebuah transformer mempunyai 400 lilitan pada gegelung primer dan 1600 lilitan pada gegelung sekunder. Jika inputnya ialah 12 V AU, apakah jenis transformer dan nilai voltan outputnya?",
+          "options": [
+            "Transformer injak turun; output 3 V",
+            "Transformer injak naik; output 48 V",
+            "Transformer injak naik; output 12 V",
+            "Transformer injak turun; output 48 V"
+          ],
+          "answer": 1,
+          "explanation": "Bilangan lilitan sekunder (1600) lebih banyak daripada primer (400) sebanyak 4 kali ganda, maka ia ialah transformer injak naik dan voltan output meningkat 4 kali ganda kepada 12 × 4 = 48 V.",
+          "spokenText": "Cuba selesaikan pengiraan mudah ini. Sebuah transformer mempunyai empat ratus lilitan primer dan seribu enam ratus lilitan sekunder dengan input dua belas volt arus ulang alik. Apakah jenis transformer ini dan berapakah voltan outputnya?"
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Rahsia Teras Besi Berlamina",
+          "title": "Mengapa Teras Transformer Dibuat Daripada Kepingan Besi Lembut Berlamina?",
+          "facts": [
+            {
+              "lead": "Mengapa Besi Lembut:",
+              "text": "Besi lembut mudah dimagnetkan dan dinyahmagnetkan dengan pantas apabila arah arus ulang-alik bertukar 50 kali sesaat."
+            },
+            {
+              "lead": "Mengapa Berlamina (Kepingan Nipis):",
+              "text": "Lapisan nipis yang berpenebat mengurangkan pembentukan arus pusar di dalam teras supaya transformer tidak cepat panas dan kehilangan tenaga dikurangkan."
+            }
+          ],
+          "spokenText": "Mengapakah teras transformer tidak dibuat daripada sebongkah keluli padu? Terdapat dua ciri kejuruteraan penting di sini. Pertama, bahan besi lembut dipilih kerana ia mudah dimagnetkan serta dinyahmagnetkan dengan sangat pantas mengikut kekerapan arus ulang alik. Kedua, teras dibina daripada kepingan nipis berlapis atau berlamina bagi mengurangkan arus pusar yang membazirkan tenaga sebagai haba.",
+          "image": {
+            "src": "images/sains/sn3-6-2-c6.webp",
+            "alt": "Mengapa Teras Transformer Dibuat Daripada Kepingan Besi Lembut Berlamina?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 7 · Kecekapan Transformer",
+          "title": "Mengapa Transformer Sebenar Sedikit Panas Semasa Digunakan?",
+          "facts": [
+            {
+              "lead": "Punca Kehilangan Tenaga:",
+              "text": "Dalam dunia nyata, sebahagian kecil tenaga elektrik hilang menjadi haba akibat rintangan dawai kuprum, arus pusar dalam teras dan kebocoran fluks magnet."
+            },
+            {
+              "lead": "Dawai Kuprum Tebal:",
+              "text": "Penggunaan dawai kuprum yang lebih tebal mengurangkan rintangan elektrik supaya kecekapan transformer menghampiri 100%."
+            }
+          ],
+          "spokenText": "Pernahkah kamu menyentuh kepala pengecas komputer riba dan merasakannya sedikit suam? Walaupun formula buku teks mengandaikan transformer unggul tanpa kehilangan tenaga, transformer sebenar masih kehilangan sedikit tenaga kepada haba disebabkan rintangan dawai dan arus pusar. Sebab itulah dawai kuprum berketebalan baik digunakan bagi mengurangkan rintangan serta meningkatkan kecekapan."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 8 · Aplikasi Peralatan Rumah",
+          "title": "Di Manakah Transformer Tersembunyi Di Rumah Kita?",
+          "clauses": [
+            {
+              "clause": "Transformer Injak Turun:",
+              "text": "Digunakan dalam pengecas telefon pintar, loceng pintu elektrik, televisyen dan penyesuai konsol permainan untuk menurunkan 240 V kepada 5 V–18 V."
+            },
+            {
+              "clause": "Transformer Injak Naik:",
+              "text": "Digunakan di dalam ketuhar gelombang mikro dan mesin sinar-X hospital untuk menaikkan voltan sehingga ribuan volt."
+            }
+          ],
+          "spokenText": "Transformer bukan hanya berada di luar rumah pada pencawang elektrik, malah terdapat di dalam banyak perkakas harian. Pengecas telefon, komputer riba dan loceng pintu elektrik mengandungi transformer injak turun untuk keselamatan peranti elektronik voltan rendah. Sebaliknya, ketuhar gelombang mikro dan mesin sinar eks di hospital memerlukan transformer injak naik untuk menjana voltan ribuan volt.",
+          "image": {
+            "src": "images/sains/sn3-6-2-c8.webp",
+            "alt": "Di Manakah Transformer Tersembunyi Di Rumah Kita?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham Mekanisme",
+          "title": "Menguji Kefahaman Input Arus Terus",
+          "q": "Seorang pelajar menyambungkan gegelung primer sebuah transformer injak naik kepada sel kering 9 V (AT) dan meletakkan mentol pada gegelung sekunder. Apakah yang diperhatikan pada mentol itu?",
+          "options": [
+            "Mentol menyala sangat terang sepanjang masa",
+            "Mentol tidak menyala kerana arus terus tidak menghasilkan perubahan medan magnet untuk mengaruh voltan sekunder",
+            "Mentol meletup kerana voltan dinaikkan serta-merta",
+            "Mentol berkelip-kelip dengan frekuensi 50 Hz"
+          ],
+          "answer": 1,
+          "explanation": "Arus terus dari sel kering menghasilkan medan magnet yang tetap dan tidak berubah. Tanpa perubahan medan magnet yang memotong gegelung sekunder, tiada arus aruhan terhasil dan mentol tidak menyala.",
+          "spokenText": "Uji pemahaman kamu tentang syarat kerja transformer. Jika gegelung primer disambungkan kepada bateri sembilan volt yang membekalkan arus terus, apakah yang berlaku kepada mentol pada gegelung sekunder?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Pengiraan & Ciri Transformer",
+          "marks": "Bahagian B · 4 Markah",
+          "question": "Sebuah penyesuai komputer riba menurunkan voltan 240 V kepada 20 V menggunakan gegelung primer berbilang 2400 lilitan. Hitung bilangan lilitan gegelung sekunder dan nyatakan dua ciri teras transformer yang cekap. [4 markah]",
+          "steps": [
+            {
+              "code": "F",
+              "label": "Guna Formula:",
+              "text": "Vp / Vs = Np / Ns, maka 240 / 20 = 2400 / Ns."
+            },
+            {
+              "code": "H",
+              "label": "Pengiraan Ns:",
+              "text": "12 = 2400 / Ns, jadi Ns = 2400 / 12 = 200 lilitan."
+            },
+            {
+              "code": "C",
+              "label": "Ciri Teras 1:",
+              "text": "Diperbuat daripada besi lembut supaya mudah dimagnetkan dan dinyahmagnetkan."
+            },
+            {
+              "code": "C",
+              "label": "Ciri Teras 2:",
+              "text": "Berbentuk kepingan nipis berlamina untuk mengurangkan arus pusar dan kehilangan tenaga haba."
+            }
+          ],
+          "tip": "Sentiasa semak logik jawapan akhir: voltan turun dari 240 V ke 20 V, jadi bilangan lilitan juga mesti turun dari 2400 ke 200 lilitan!",
+          "spokenText": "Teliti langkah penyelesaian soalan pengiraan transformer untuk empat markah ini. Mulakan dengan menulis formula nisbah voltan sama dengan nisbah lilitan. Gantikan nilai yang diberi dan selesaikan dengan teliti untuk mendapat dua ratus lilitan. Kemudian tambahkan dua ciri teras iaitu besi lembut mudah dimagnetkan serta kepingan berlamina untuk mengurangkan arus pusar."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Memilih Lilitan Untuk Sistem Keselamatan Pagar",
+          "q": "Sebuah rumah ingin menukar lampu taman daripada bekalan utama 240 V kepada sistem selamat 12 V menggunakan gegelung primer 1000 lilitan. Berapakah bilangan lilitan gegelung sekunder yang mesti dipilih serta bahan terasnya?",
+          "options": [
+            "20 000 lilitan pada teras keluli padu",
+            "50 lilitan pada teras besi lembut berlamina",
+            "200 lilitan pada teras plastik berlamina",
+            "50 lilitan pada teras kuprum padu"
+          ],
+          "answer": 1,
+          "explanation": "Voltan turun 20 kali ganda (240 V / 12 V = 20), maka lilitan sekunder ialah 1000 / 20 = 50 lilitan, dililit pada teras besi lembut berlamina untuk kecekapan tinggi.",
+          "spokenText": "Untuk soalan kemahiran berfikir aras tinggi ini, kamu perlu mereka bentuk transformer penurun voltan daripada dua ratus empat puluh volt kepada dua belas volt menggunakan seribu lilitan primer. Berapakah lilitan sekunder dan bahan teras yang paling tepat?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan & Jambatan",
+          "title": "Rumusan 6.2: Transformer Sebagai Pengubah Voltan Grid",
+          "takeaways": [
+            "Transformer injak naik mempunyai Ns > Np (Vs > Vp), manakala injak turun mempunyai Ns < Np (Vs < Vp).",
+            "Transformer hanya beroperasi dengan Arus Ulang-alik (AU) melalui formula Vp / Vs = Np / Ns.",
+            "Teras besi lembut berlamina dan dawai kuprum tebal memaksimumkan kecekapan dengan mengurangkan arus pusar serta haba."
+          ],
+          "mnemonic": "Formula Emas: Voltan Atas / Voltan Bawah = Lilitan Atas / Lilitan Bawah (Vp/Vs = Np/Ns).",
+          "examReminder": "Fokus Peperiksaan: Ingat dua sebab penggunaan besi lembut berlamina (mudah dimagnetkan + kurangkan arus pusar).",
+          "nextLessonId": "sn3-6-3",
+          "nextLessonLabel": "Sambung 6.3: Rangkaian Grid Nasional",
+          "spokenText": "Hebat! Kamu sudah menguasai fungsi transformer serta cara mengira bilangan lilitannya. Sekarang, mengapa pula stesen jana kuasa perlu menaikkan voltan ke ratusan ribu volt sebelum menghantar elektrik merentas negeri, kemudian menurunkannya semula di kawasan perumahan? Jawapannya ada dalam pelajaran enam perpuluhan tiga tentang Rangkaian Grid Nasional.",
+          "image": {
+            "src": "images/sains/sn3-6-2-c12.webp",
+            "alt": "Rumusan 6.2: Transformer Sebagai Pengubah Voltan Grid",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sn3-6-3",
+      "code": "6.3",
+      "shortTitle": "Grid Nasional",
+      "title": "Penghantaran & Pengagihan Rangkaian Grid Nasional",
+      "pages": "m.s. 184–190",
+      "sp": "SP 6.3.1 – 6.3.4",
+      "durationMin": 8,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Menara Pilon Elektrik Membawa Voltan Sehingga 500 000 Volt?",
+          "hook": "Pernahkah kamu melihat menara pilon keluli tinggi merentasi lebuh raya dengan kabel bervoltan ratusan ribu volt? Walaupun rumah kita hanya perlukan 240 volt, menaikkan voltan tinggi di kabel penghantaran ialah strategi pintar menjimatkan jutaan ringgit tenaga yang terbuang.",
+          "objectives": [
+            "Menjejak aliran tenaga elektrik dari stesen jana kuasa melalui Rangkaian Grid Nasional hingga ke pengguna.",
+            "Menjelaskan sebab voltan dinaikkan amat tinggi semasa penghantaran jarak jauh.",
+            "Membezakan sistem pendawaian satu fasa untuk rumah dengan tiga fasa untuk industri."
+          ],
+          "spokenText": "Selamat datang ke pelajaran enam perpuluhan tiga tentang penghantaran dan pengagihan tenaga elektrik melalui Rangkaian Grid Nasional. Pernahkah kamu tertanya mengapa tenaga elektrik dari empangan di pedalaman perlu dinaikkan voltannya sehingga ratusan ribu volt di menara pilon, sebelum diturunkan semula di bandar? Mari kita ikuti perjalanan lengkap arus elektrik ke rumah kita.",
+          "video": {
+            "src": "video/sains/sn3-6-3.mp4",
+            "poster": "images/sains/sn3-6-3-poster.webp"
+          }
+        },
+        {
+          "type": "timeline",
+          "tag": "Kad 2 · Peta Grid Nasional",
+          "title": "Peringkat Penghantaran & Pengagihan Tenaga Elektrik Malaysia",
+          "diagramType": "s3-b06-grid-nasional",
+          "diagramCaption": "Rajah 6.5: Aliran tenaga elektrik dari stesen jana kuasa melalui stesen transformer injak naik, Rangkaian Grid Nasional dan pencawang injak turun.",
+          "events": [
+            {
+              "year": "Stesen Jana Kuasa",
+              "label": "11 kV atau 25 kV",
+              "detail": "Penjana elektrik menghasilkan arus ulang-alik pada voltan sederhana."
+            },
+            {
+              "year": "Injak Naik",
+              "label": "132 kV / 275 kV / 500 kV",
+              "detail": "Stesen transformer injak naik melonjakkan voltan sebelum memasuki kabel pilon."
+            },
+            {
+              "year": "Grid Nasional",
+              "label": "Rangkaian Penghantaran",
+              "detail": "Menghubungkan stesen jana kuasa seluruh Semenanjung agar bekalan sentiasa stabil."
+            },
+            {
+              "year": "Pencawang Turun",
+              "label": "33 kV -> 11 kV -> 415 V / 240 V",
+              "detail": "Transformer injak turun merendahkan voltan secara berperingkat mengikut jenis pengguna."
+            }
+          ],
+          "spokenText": "Ikuti aliran pada rajah Rangkaian Grid Nasional di skrin. Tenaga elektrik dijana di stesen pada sekitar sebelas hingga dua puluh lima kilovolt. Seterusnya stesen transformer injak naik melonjakkan voltan itu sehingga seratus tiga puluh dua, dua ratus tujuh puluh lima atau lima ratus kilovolt melalui menara pilon grid. Akhirnya di pencawang, transformer injak turun merendahkannya kepada empat ratus lima belas atau dua ratus empat puluh volt."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Sains Voltan Tinggi",
+          "title": "Mengapa Voltan Dinaikkan Setinggi Mungkin Ketika Penghantaran?",
+          "chain": [
+            {
+              "step": "Punca — Jarak Jauh",
+              "text": "Kabel penghantaran sepanjang ratusan kilometer mempunyai rintangan elektrik yang menyebabkan kabel menjadi panas apabila arus besar mengalir."
+            },
+            {
+              "step": "Mekanisme Injak Naik",
+              "text": "Untuk jumlah kuasa yang sama, menaikkan voltan kepada nilai sangat tinggi mengecilkan magnitud arus elektrik dalam kabel."
+            },
+            {
+              "step": "Kesan Penjimatan",
+              "text": "Arus yang kecil mengurangkan kehilangan tenaga elektrik sebagai haba secara mendadak dan membolehkan kabel lebih ringan digunakan."
+            }
+          ],
+          "analogy": "Ibarat menghantar sejumlah air melalui paip sempit pada tekanan tinggi supaya kehilangan bocor sepanjang perjalanan menjadi minimum.",
+          "spokenText": "Mengapakah kabel pilon membawa voltan ratusan kilovolt dan bukannya dua ratus empat puluh volt terus dari stesen? Untuk menghantar kuasa elektrik yang sama besar, menaikkan voltan akan menurunkan magnitud arus yang mengalir melalui kabel. Apabila arus menjadi kecil, kehilangan tenaga sebagai haba akibat rintangan kabel panjang berkurangan dengan amat ketara."
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 4 · Satu Fasa vs Tiga Fasa",
+          "title": "Pendawaian Satu Fasa (Rumah) vs Tiga Fasa (Industri)",
+          "diagramType": "s3-b06-fasa-pendawaian",
+          "diagramCaption": "Rajah 6.6: Rumah kediaman menggunakan bekalan satu fasa 240 V manakala kilang dan bangunan komersial besar menggunakan tiga fasa 415 V.",
+          "columns": [
+            "Pendawaian Satu Fasa",
+            "Pendawaian Tiga Fasa"
+          ],
+          "rows": [
+            {
+              "aspect": "Voltan Bekalan",
+              "left": "240 V (satu wayar hidup dan satu wayar neutral).",
+              "right": "415 V (tiga wayar hidup dan satu wayar neutral)."
+            },
+            {
+              "aspect": "Lokasi Kegunaan",
+              "left": "Rumah kediaman biasa dan kedai kecil.",
+              "right": "Kilang perindustrian, hospital dan bangunan komersial besar."
+            },
+            {
+              "aspect": "Keupayaan Beban",
+              "left": "Menampung perkakas kuasa ringan atau sederhana (kurang daripada 10 kW).",
+              "right": "Menampung mesin berat, lif dan sistem penyaman udara berpusat."
+            }
+          ],
+          "spokenText": "Setelah voltan diturunkan oleh pencawang bahagian, ia diagihkan mengikut keperluan pengguna seperti dalam jadual kad empat. Rumah kediaman biasa menerima pendawaian satu fasa dua ratus empat puluh volt yang mempunyai satu wayar hidup dan satu wayar neutral. Sebaliknya, kilang dan bangunan besar menerima pendawaian tiga fasa empat ratus lima belas volt bagi menggerakkan mesin berat.",
+          "image": {
+            "src": "images/sains/sn3-6-3-c4.webp",
+            "alt": "Pendawaian Satu Fasa (Rumah) vs Tiga Fasa (Industri)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham Awal",
+          "title": "Menguji Tujuan Transformer Injak Naik Di Grid",
+          "q": "Apakah tujuan utama penggunaan transformer injak naik di stesen jana kuasa sebelum tenaga elektrik dihantar melalui Rangkaian Grid Nasional?",
+          "options": [
+            "Menambahkan arus elektrik supaya lampu di rumah menyala lebih terang",
+            "Menaikkan voltan supaya arus dalam kabel menjadi kecil dan kehilangan tenaga haba dapat dikurangkan",
+            "Menukarkan arus ulang-alik kepada arus terus sebelum memasuki kabel",
+            "Meningkatkan rintangan kabel kuprum supaya kabel tidak berkarat"
+          ],
+          "answer": 1,
+          "explanation": "Apabila voltan dinaikkan kepada ratusan kilovolt, arus yang mengalir dalam kabel menjadi kecil. Arus yang kecil mengurangkan pemanasan kabel dan meminimumkan kehilangan tenaga haba sepanjang penghantaran jarak jauh.",
+          "spokenText": "Mari semak konsep teras Rangkaian Grid Nasional. Mengapakah stesen jana kuasa menaikkan voltan sehingga ratusan ribu volt sebelum menghantar tenaga elektrik melalui kabel pilon jarak jauh?"
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Kelebihan Rangkaian Grid",
+          "title": "Mengapa Semua Stesen Jana Kuasa Disambung Dalam Satu Grid?",
+          "facts": [
+            {
+              "lead": "Bekalan Berterusan:",
+              "text": "Jika satu stesen jana kuasa rosak atau diselenggara, stesen lain dalam rangkaian grid boleh mengambil alih bekalan dengan serta-merta tanpa gangguan besar."
+            },
+            {
+              "lead": "Pengagihan Fleksibel:",
+              "text": "Tenaga dari kawasan kurang permintaan pada waktu tertentu dapat disalurkan ke bandar sibuk semasa waktu puncak tanpa membazir."
+            }
+          ],
+          "spokenText": "Selain mengurangkan kehilangan haba, mengapakah semua stesen jana kuasa di seluruh negara disambungkan ke dalam satu jaringan grid bersepadu? Bayangkan jika hanya ada satu stesen untuk satu bandar dan penjananya rosak, seluruh bandar akan bergelap. Dengan Rangkaian Grid Nasional, stesen lain di negeri berhampiran dapat menyalurkan kuasa gantian secara automatik apabila berlakunya kerosakan atau waktu puncak.",
+          "image": {
+            "src": "images/sains/sn3-6-3-c6.webp",
+            "alt": "Mengapa Semua Stesen Jana Kuasa Disambung Dalam Satu Grid?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "document",
+          "tag": "Kad 7 · Pencawang Mengikut Pengguna",
+          "title": "Pembahagian Voltan Dari Pencawang Bahagian Ke Pengguna",
+          "clauses": [
+            {
+              "clause": "Industri Berat (33 kV):",
+              "text": "Kilang keluli dan pengangkutan rel elektrik menerima bekalan terus daripada pencawang masuk utama pada voltan tinggi."
+            },
+            {
+              "clause": "Industri Ringan & Rumah:",
+              "text": "Kawasan perkilangan ringan menerima 11 kV atau 415 V, manakala pencawang tempatan menurunkan voltan ke 240 V bagi rumah kediaman."
+            }
+          ],
+          "spokenText": "Pencawang elektrik di seluruh bandar tidak menurunkan voltan secara mendadak sekali gus, sebaliknya secara berperingkat mengikut jenis pengguna. Kilang keluli dan sistem rel menerima bekalan tiga puluh tiga kilovolt, manakala kilang ringan mendapat sebelas kilovolt atau empat ratus lima belas volt. Akhir sekali, pencawang perumahan menurunkan voltan ke paras selamat dua ratus empat puluh volt untuk rumah kita."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Laluan Ke Papan Agihan Rumah",
+          "title": "Dari Tiang Elektrik Ke Soket Dinding Di Rumah",
+          "facts": [
+            {
+              "lead": "Meter Elektrik:",
+              "text": "Kabel bekalan memasuki rumah melalui fius utama dan meter elektrik yang merekodkan jumlah unit tenaga digunakan setiap bulan."
+            },
+            {
+              "lead": "Litar Pencahayaan vs Kuasa:",
+              "text": "Dari papan agihan, elektrik diagihkan secara selari kepada litar lampu (arus rendah) dan litar soket kuasa (arus lebih tinggi)."
+            }
+          ],
+          "spokenText": "Apabila kabel bekalan dua ratus empat puluh volt tiba di rumah, ia melalui meter elektrik dahulu sebelum masuk ke kotak papan agihan pengguna. Di dalam kotak papan agihan, laluan elektrik dipecahkan secara selari kepada litar pencahayaan untuk lampu dan kipas, serta litar kuasa untuk soket peti sejuk dan penyaman udara supaya kerosakan satu litar tidak mematikan seluruh rumah.",
+          "image": {
+            "src": "images/sains/sn3-6-3-c8.webp",
+            "alt": "Dari Tiang Elektrik Ke Soket Dinding Di Rumah",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham Agihan Pengguna",
+          "title": "Memilih Sistem Pendawaian Yang Tepat",
+          "q": "Sebuah kilang memproses plastik baharu memasang beberapa mesin pengacuan berkuasa tinggi yang memerlukan bekalan 415 V. Sistem pendawaian manakah yang mesti dipasang di kilang tersebut?",
+          "options": [
+            "Pendawaian satu fasa dengan satu wayar hidup",
+            "Pendawaian tiga fasa yang mempunyai tiga wayar hidup dan satu wayar neutral",
+            "Pendawaian arus terus menggunakan bateri kereta bersiri",
+            "Pendawaian tanpa wayar bumi untuk mengurangkan arus"
+          ],
+          "answer": 1,
+          "explanation": "Mesin perindustrian berat yang memerlukan bekalan 415 V menggunakan sistem pendawaian tiga fasa yang membekalkan tiga wayar hidup dan satu wayar neutral.",
+          "spokenText": "Uji pemahaman kamu tentang pengagihan kepada pengguna. Sebuah kilang baharu perlu mengendalikan mesin besar bervoltan empat ratus lima belas volt. Sistem pendawaian manakah yang sesuai untuk kilang ini?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjelaskan Kepentingan Grid Nasional & Transformer",
+          "marks": "Bahagian B · 4 Markah",
+          "question": "Terangkan mengapa stesen transformer injak naik dan injak turun diperlukan dalam sistem penghantaran tenaga elektrik dari stesen jana kuasa ke rumah kediaman. [4 markah]",
+          "steps": [
+            {
+              "code": "F",
+              "label": "Peranan Injak Naik:",
+              "text": "Transformer injak naik menaikkan voltan di stesen jana kuasa ke 132 kV–500 kV sebelum dihantar melalui grid."
+            },
+            {
+              "code": "H",
+              "label": "Sebab Injak Naik:",
+              "text": "Voltan tinggi mengurangkan arus dalam kabel supaya kehilangan tenaga sebagai haba semasa penghantaran jauh diminimumkan."
+            },
+            {
+              "code": "F",
+              "label": "Peranan Injak Turun:",
+              "text": "Transformer injak turun di pencawang merendahkan voltan secara berperingkat hingga 240 V sebelum masuk ke rumah."
+            },
+            {
+              "code": "H",
+              "label": "Sebab Injak Turun:",
+              "text": "Memastikan voltan selamat digunakan oleh perkakas elektrik rumah serta mengelakkan kerosakan peralatan."
+            }
+          ],
+          "tip": "Pastikan kedua-dua jenis transformer diterangkan dengan jelas: injak naik = kurang arus/kurang haba; injak turun = selamat untuk perkakas pengguna.",
+          "spokenText": "Apabila menjawab soalan peranan kedua dua transformer dalam sistem Grid Nasional untuk empat markah, bahagikan jawapan kepada dua pasangan isi. Pertama, nyatakan transformer injak naik menaikkan voltan untuk mengecilkan arus dan mengurangkan kehilangan haba dalam kabel. Kedua, nyatakan transformer injak turun merendahkan voltan kepada dua ratus empat puluh volt agar selamat bagi perkakas rumah."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menganalisis Kesan Kegagalan Satu Stesen Jana Kuasa",
+          "q": "Semasa ribut petir, sebuah stesen jana kuasa di utara Semenanjung terpaksa dihentikan sementara bagi kerja pembaikan. Mengapakah bandar berhampiran masih menerima bekalan elektrik yang stabil?",
+          "options": [
+            "Kerana semua rumah menyimpan bekalan elektrik dalam meter masing-masing",
+            "Kerana stesen lain dalam Rangkaian Grid Nasional menyalurkan tenaga gantian ke kawasan tersebut secara serta-merta",
+            "Kerana transformer injak turun boleh mencipta tenaga elektrik sendiri tanpa penjana",
+            "Kerana kabel grid menukar arus ulang-alik menjadi tenaga keupayaan"
+          ],
+          "answer": 1,
+          "explanation": "Kelebihan utama Rangkaian Grid Nasional ialah saling hubungan antara semua stesen jana kuasa; apabila satu stesen tergendala, stesen lain menampung beban kawasan itu dengan pantas.",
+          "spokenText": "Fikirkan situasi kecemasan pada kad sebelas. Jika sebuah stesen jana kuasa terpaksa ditutup sementara untuk dibaiki, mengapakah penduduk di bandar berdekatan masih boleh menikmati bekalan elektrik tanpa terputus?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan & Jambatan",
+          "title": "Rumusan 6.3: Grid Pintar Menuju Keselamatan Rumah",
+          "takeaways": [
+            "Penghantaran elektrik bermula di stesen jana kuasa -> transformer injak naik (132–500 kV) -> Grid Nasional -> pencawang injak turun -> pengguna.",
+            "Voltan tinggi mengecilkan arus dalam kabel untuk mengurangkan kehilangan tenaga haba dan menjamin bekalan berterusan.",
+            "Rumah menggunakan pendawaian satu fasa (240 V) manakala industri berat menggunakan tiga fasa (415 V)."
+          ],
+          "mnemonic": "Stesen -> Injak Naik (Kurang Haba) -> Grid -> Injak Turun (Selamat) -> Rumah 240 V / Kilang 415 V!",
+          "examReminder": "Fokus Peperiksaan: Sentiasa kaitkan voltan penghantaran tinggi dengan pengurangan arus dan pengurangan kehilangan haba dalam kabel.",
+          "nextLessonId": "sn3-6-4",
+          "nextLessonLabel": "Sambung 6.4: Kos Elektrik, Fius & Palam 3-Pin",
+          "spokenText": "Syabas! Kini kamu sudah tahu bagaimana elektrik menempuh perjalanan beratus kilometer melalui Rangkaian Grid Nasional sebelum tiba di kotak agihan rumah pada dua ratus empat puluh volt. Pada pelajaran terakhir bab ini, kita akan belajar cara melindungi keluarga melalui pendawaian palam tiga pin dan fius serta cara mengira bil elektrik bulanan.",
+          "image": {
+            "src": "images/sains/sn3-6-3-c12.webp",
+            "alt": "Rumusan 6.3: Grid Pintar Menuju Keselamatan Rumah",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sn3-6-4",
+      "code": "6.4",
+      "shortTitle": "Kos, Fius & Palam 3-Pin",
+      "title": "Pengiraan Kos Elektrik, Fius & Keselamatan Pendawaian Tiga Pin",
+      "pages": "m.s. 191–202",
+      "sp": "SP 6.3.3 – 6.4.3",
+      "durationMin": 9,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Cerek Elektrik Perlukan Palam 3-Pin Dengan Fius Tetapi Pengecas Kecil Guna 2-Pin?",
+          "hook": "Perhatikan perkakas dapur seperti cerek elektrik, seterika dan ketuhar yang berbadan logam atau berkuasa tinggi: semuanya wajib menggunakan palam tiga pin yang dilengkapi fius dan wayar bumi. Ia bukan sekadar reka bentuk, tetapi benteng nyawa daripada renjatan elektrik dan kebakaran.",
+          "objectives": [
+            "Mengenal pasti kod warna dan fungsi wayar hidup, neutral dan bumi dalam palam tiga pin serta fungsi MCB dan ELCB.",
+            "Menghitung arus kendalian untuk memilih kadaran fius yang tepat bagi perkakas elektrik.",
+            "Mengira tenaga elektrik dalam unit kWj, kos bil elektrik serta kecekapan tenaga perkakas."
+          ],
+          "spokenText": "Selamat datang ke pelajaran terakhir bab enam tentang keselamatan pendawaian rumah dan pengiraan kos elektrik. Pernahkah kamu membuka palam tiga pin dan melihat tiga wayar berwarna perang, biru serta kuning hijau bersama sekeping fius kecil? Setiap bahagian itu direka untuk menyelamatkan nyawa daripada litar pintas dan renjatan. Hari ini kita juga akan belajar mengira kos bil elektrik bulanan.",
+          "video": {
+            "src": "video/sains/sn3-6-4.mp4",
+            "poster": "images/sains/sn3-6-4-poster.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Anatomi Palam 3-Pin",
+          "title": "Kod Warna Wayar & Peranti Keselamatan Rumah",
+          "diagramType": "s3-b06-palam-tiga-pin",
+          "diagramCaption": "Rajah 6.7: Palam 3-pin menyambungkan fius pada wayar hidup (perang), manakala MCB dan ELCB di papan agihan melindungi keseluruhan litar rumah.",
+          "facts": [
+            {
+              "lead": "Kod Warna & Fungsi Wayar:",
+              "text": "Wayar Hidup (Perang, 240 V) membawa arus ke perkakas; Wayar Neutral (Biru, 0 V) melengkapkan litar balik; Wayar Bumi (Belang Kuning-Hijau) menyalurkan arus bocor terus ke bumi."
+            },
+            {
+              "lead": "Peranti Keselamatan:",
+              "text": "Fius sentiasa dipasang pada wayar hidup; MCB memutuskan litar bila arus berlebihan; ELCB/RCCB memutuskan litar serta-merta apabila mengesan kebocoran arus ke bumi."
+            }
+          ],
+          "mnemonic": "Ingat warna Palam: PERANG = Hidup (Panas/Bahaya) | BIRU = Neutral (Tenang) | KUNING-HIJAU = Bumi (Tanah & Tumbuhan).",
+          "spokenText": "Teliti rajah palam tiga pin dan peranti keselamatan pada kad dua. Wayar berwarna perang ialah wayar hidup bervoltan dua ratus empat puluh volt dan mesti disambung kepada fius. Wayar biru ialah wayar neutral untuk melengkapkan litar balik ke pencawang, manakala wayar belang kuning hijau ialah wayar bumi yang mengalirkan arus bocor dari badan logam terus ke tanah agar pengguna tidak terkena renjatan."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Cara Fius & ELCB Melindungi",
+          "title": "Apa Berlaku Apabila Wayar Hidup Tersentuh Badan Logam Cerek?",
+          "chain": [
+            {
+              "step": "Punca — Kerosakan Penebat",
+              "text": "Wayar hidup yang terkelupas menyentuh rangka logam cerek elektrik yang sepatutnya tidak berarus."
+            },
+            {
+              "step": "Tindakan Wayar Bumi",
+              "text": "Arus bocor mengalir melalui wayar bumi berintangan sangat rendah ke bumi, bukan melalui badan manusia yang menyentuhnya."
+            },
+            {
+              "step": "Pemutusan Fius / ELCB",
+              "text": "Arus lonjakan meleburkan dawai fius atau mengaktifkan ELCB supaya bekalan elektrik terputus serta-merta."
+            }
+          ],
+          "spokenText": "Bagaimana wayar bumi dan fius bekerjasama menyelamatkan nyawa kamu? Jika penebat wayar hidup rosak lalu menyentuh badan logam mesin basuh atau cerek, arus bocor yang besar akan mencari jalan paling mudah ke tanah melalui wayar bumi. Lonjakan arus ini serta merta meleburkan dawai fius di dalam palam atau memicu pemutus litar bocor ke bumi bagi memutuskan bekalan."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Formula Tenaga, Kos & Fius",
+          "title": "Mengira Tenaga (kWj), Kos Bil & Memilih Kadaran Fius",
+          "diagramType": "s3-b06-kos-fius",
+          "diagramCaption": "Rajah 6.8: Tenaga elektrik dikira dalam unit kilowatt-jam (kWj) untuk bil, manakala kadaran fius dipilih sedikit lebih tinggi daripada arus normal I = P / V.",
+          "clauses": [
+            {
+              "clause": "Tenaga & Kos Bil:",
+              "text": "Tukar kuasa W ke kW (bahagi 1000). Tenaga E (kWj) = P (kW) × t (jam). Kos = Tenaga (kWj) × Kadar tarif seunit."
+            },
+            {
+              "clause": "Memilih Kadaran Fius:",
+              "text": "Kira arus normal I = Kuasa (P) / Voltan (V). Pilih kadaran fius piawai (1 A, 2 A, 3 A, 5 A, 10 A, 13 A) yang SEDIKIT LEBIH TINGGI daripada nilai I."
+            }
+          ],
+          "spokenText": "Kad empat memaparkan dua pengiraan wajib kuasai dalam peperiksaan. Pertama, untuk mengira bil elektrik, tukar unit kuasa watt kepada kilowatt dengan membahagi seribu, lalu darab dengan masa dalam jam untuk mendapat kilowatt jam sebelum didarab kadar tarif. Kedua, untuk memilih kadaran fius, bahagikan kuasa dengan voltan untuk mendapat arus normal, kemudian pilih fius piawai yang sedikit lebih tinggi daripada arus itu.",
+          "image": {
+            "src": "images/sains/sn3-6-4-c4.webp",
+            "alt": "Mengira Tenaga (kWj), Kos Bil & Memilih Kadaran Fius",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham Fius",
+          "title": "Memilih Kadaran Fius Cerek Elektrik",
+          "q": "Sebuah cerek elektrik dilabelkan 2000 W, 240 V. Antara kadaran fius piawai berikut (3 A, 5 A, 10 A, 13 A), manakah yang paling sesuai dipasang di dalam palam tiga pinnya?",
+          "options": [
+            "3 A kerana paling kecil dan selamat",
+            "5 A kerana lebih hampir kepada voltan 240 V",
+            "10 A kerana arus normal ialah 8.33 A dan 10 A sedikit lebih tinggi daripada arus tersebut",
+            "30 A supaya fius tidak akan pernah melebur"
+          ],
+          "answer": 2,
+          "explanation": "Arus normal I = P / V = 2000 / 240 = 8.33 A. Fius 3 A atau 5 A akan terus melebur apabila cerek dihidupkan, manakala 10 A membenarkan arus 8.33 A mengalir dan melebur jika arus rosak melebihi 10 A.",
+          "spokenText": "Sekarang uji kemahiran kamu memilih kadaran fius. Sebuah cerek elektrik berkuasa dua ribu watt beroperasi pada voltan dua ratus empat puluh volt. Hitung arus normalnya dahulu, kemudian pilih kadaran fius piawai yang paling tepat."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Mengira Kos Penggunaan Harian",
+          "title": "Contoh Pengiraan Bil Penyaman Udara Sebulan",
+          "facts": [
+            {
+              "lead": "Langkah 1 — Tenaga Sebulan:",
+              "text": "Sebuah penyaman udara 1500 W (1.5 kW) dipasang 4 jam sehari selama 30 hari: E = 1.5 kW × (4 × 30 jam) = 1.5 × 120 = 180 kWj."
+            },
+            {
+              "lead": "Langkah 2 — Jumlah Kos:",
+              "text": "Jika kadar tarif ialah RM 0.25 per kWj, maka Kos = 180 × RM 0.25 = RM 45.00 sebulan."
+            }
+          ],
+          "analogy": "Unit kWj yang tertulis pada bil TNB sebenarnya ialah unit tenaga elektrik, bukan kuasa; lebih lama alat berkuasa tinggi dibuka, lebih banyak unit kWj dicaj.",
+          "spokenText": "Mari lihat contoh pengiraan kos bil elektrik bagi sebuah penyaman udara berkuasa seribu lima ratus watt yang dipasang empat jam sehari selama tiga puluh hari. Langkah pertama, tukar kuasa kepada satu perpuluhan lima kilowatt. Langkah kedua, darab dengan seratus dua puluh jam jumlah masa untuk mendapat seratus lapan puluh kilowatt jam. Akhir sekali, darab dengan kadar tarif untuk memperoleh jumlah kos dalam ringgit.",
+          "image": {
+            "src": "images/sains/sn3-6-4-c6.webp",
+            "alt": "Contoh Pengiraan Bil Penyaman Udara Sebulan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Fius vs Pemutus Litar MCB",
+          "title": "Perbandingan Fius Katrij Dengan Pemutus Litar Miniatur (MCB)",
+          "columns": [
+            "Fius Katrij (Dalam Palam)",
+            "Pemutus Litar MCB (Papan Agihan)"
+          ],
+          "rows": [
+            {
+              "aspect": "Prinsip Kerja",
+              "left": "Dawai halus bertakat lebur rendah melebur apabila arus melebihi had.",
+              "right": "Suis elektromagnetik terpelantik turun secara automatik apabila arus berlebihan."
+            },
+            {
+              "aspect": "Selepas Rosak Diatasi",
+              "left": "Mesti diganti dengan fius baharu yang sama kadarannya.",
+              "right": "Boleh dihidupkan semula dengan menolak suis ke atas tanpa penggantian."
+            },
+            {
+              "aspect": "Lokasi Pemasangan",
+              "left": "Di dalam palam tiga pin pada wayar hidup.",
+              "right": "Di dalam kotak papan agihan pengguna rumah."
+            }
+          ],
+          "spokenText": "Apakah perbezaan antara fius katrij di dalam palam dengan pemutus litar miniatur di papan agihan dinding? Dawai halus di dalam fius akan melebur sekali sahaja apabila arus melebihi kadaran, jadi ia wajib ditukar dengan fius baharu yang sama nilainya. Sebaliknya, pemutus litar miniatur menggunakan mekanisme elektromagnet yang terpelantik automatik dan boleh ditolak naik semula selepas kerosakan dibaiki."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 8 · Kecekapan Tenaga & Bangunan Hijau",
+          "title": "Mengira Kecekapan Tenaga & Label Cekap Tenaga 5 Bintang",
+          "clauses": [
+            {
+              "clause": "Formula Kecekapan:",
+              "text": "Kecekapan (%) = (Tenaga output berguna / Tenaga input dibekalkan) × 100%. Lampu LED jauh lebih cekap daripada mentol filamen yang membazirkan haba."
+            },
+            {
+              "clause": "Label Cekap Tenaga:",
+              "text": "Memilih peralatan bertaraf 5 bintang serta mempraktikkan bangunan hijau (pencahayaan semula jadi & pengudaraan baik) mengurangkan bil elektrik dan karbon."
+            }
+          ],
+          "spokenText": "Penggunaan tenaga yang cekap bermaksud menghasilkan kerja berguna yang maksimum dengan pembaziran haba yang minimum. Sebagai contoh, mentol diod pemancar cahaya menukarkan hampir semua tenaga input kepada cahaya terang, tidak seperti mentol filamen lama yang menjadi amat panas. Mengira peratus kecekapan tenaga membantu kita memilih perkakas berlabel lima bintang yang lebih jimat elektrik.",
+          "image": {
+            "src": "images/sains/sn3-6-4-c8.webp",
+            "alt": "Mengira Kecekapan Tenaga & Label Cekap Tenaga 5 Bintang",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham Kos & Kecekapan",
+          "title": "Menghitung Tenaga Dan Kos Penggunaan Seterika",
+          "q": "Sebuah seterika elektrik 1200 W digunakan selama 2 jam sehari selama 10 hari. Jika kadar tarif elektrik ialah RM 0.30 bagi setiap kWj, berapakah jumlah kos penggunaannya?",
+          "options": [
+            "RM 3.60",
+            "RM 7.20",
+            "RM 24.00",
+            "RM 72.00"
+          ],
+          "answer": 1,
+          "explanation": "Kuasa P = 1200 / 1000 = 1.2 kW. Jumlah masa t = 2 × 10 = 20 jam. Tenaga E = 1.2 × 20 = 24 kWj. Jumlah kos = 24 × RM 0.30 = RM 7.20.",
+          "spokenText": "Sekarang cuba hitung bil tenaga elektrik bagi sebuah seterika berkuasa seribu dua ratus watt yang digunakan dua jam sehari selama sepuluh hari pada kadar tarif tiga puluh sen seunit. Ingat untuk menukar watt kepada kilowatt terlebih dahulu."
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menyelesaikan Isu Keselamatan Pendawaian & Palam",
+          "marks": "Bahagian B · 4 Markah",
+          "question": "Aiman menyambung empat perkakas berkuasa tinggi pada satu soket dinding menggunakan penyesuai berganda, lalu penyesuai itu berbau hangit. Terangkan bahaya amalan tersebut serta cara mengatasinya dengan selamat. [4 markah]",
+          "steps": [
+            {
+              "code": "F",
+              "label": "Masalah Beban Lampau:",
+              "text": "Menyambung terlalu banyak perkakas berkuasa tinggi pada satu soket menarik arus keseluruhan yang sangat besar (beban lampau)."
+            },
+            {
+              "code": "H",
+              "label": "Kesan Fizikal:",
+              "text": "Arus tinggi memanaskan kabel dan penyesuai, mencairkan penebat lalu berisiko mencetuskan litar pintas dan kebakaran."
+            },
+            {
+              "code": "C",
+              "label": "Langkah Selamat 1:",
+              "text": "Agihkan perkakas berkuasa tinggi kepada soket dinding berasingan dan elakkan penggunaan penyesuai berganda secara berlebihan."
+            },
+            {
+              "code": "C",
+              "label": "Langkah Selamat 2:",
+              "text": "Pastikan setiap palam tiga pin dipasang fius berpadanan serta kotak agihan dilengkapi MCB dan ELCB yang berfungsi."
+            }
+          ],
+          "tip": "Gunakan istilah tepat buku teks: 'beban lampau' (terlalu banyak alat pada satu soket) dan 'litar pintas' (wayar hidup bersentuh terus dengan neutral tanpa beban).",
+          "spokenText": "Soalan keselamatan elektrik ini kerap diuji dalam bahagian kemahiran hidup sains. Apabila terlalu banyak peralatan berkuasa tinggi dipasang pada satu soket menggunakan penyesuai berganda, ia menyebabkan beban lampau yang menarik arus sangat tinggi. Haba melampau mencairkan penebat kabel lalu mencetuskan kebakaran. Cadangkan pengagihan soket berasingan serta penggunaan fius dan pemutus litar."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menilai Kesalahan Pendawaian Palam Tiga Pin",
+          "q": "Semasa memeriksa sebuah palam tiga pin, seorang juruteknik mendapati wayar hidup berwarna perang disambung terus ke pin tanpa melalui fius, manakala wayar bumi tidak disambungkan. Apakah risiko paling berbahaya kepada pengguna?",
+          "options": [
+            "Perkakas akan beroperasi pada kecekapan lebih daripada seratus peratus",
+            "Jika berlaku kebocoran arus ke badan logam perkakas, arus tidak disalur ke bumi dan fius gagal memutuskan bekalan, menyebabkan renjatan maut",
+            "Bil elektrik bulanan akan turun menjadi sifar secara automatik",
+            "Wayar neutral akan bertukar warna menjadi kuning-hijau"
+          ],
+          "answer": 1,
+          "explanation": "Tanpa wayar bumi dan tanpa fius pada wayar hidup, arus bocor daripada wayar hidup pada rangka logam tidak mempunyai laluan ke tanah dan bekalan tidak diputuskan, menjadikan pengguna berisiko tinggi terkena renjatan elektrik.",
+          "spokenText": "Soalan kemahiran berfikir aras tinggi terakhir ini menguji kefahaman fungsi serentak fius dan wayar bumi. Jika palam tiga pin disambung secara cuai tanpa fius pada wayar hidup serta tanpa wayar bumi, apakah bahaya besar yang menanti pengguna?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Bab 6",
+          "title": "Rumusan 6.4 & Penutup Bab Keelektrikan Dan Kemagnetan",
+          "takeaways": [
+            "Palam 3-pin: Hidup (Perang, 240 V + Fius), Neutral (Biru, 0 V), Bumi (Kuning-Hijau); rumah dilindungi oleh Fius, MCB dan ELCB.",
+            "Kadaran fius piawai (1 A, 2 A, 3 A, 5 A, 10 A, 13 A) dipilih sedikit lebih tinggi daripada arus normal I = P / V.",
+            "Tenaga E (kWj) = P (kW) × t (jam), Kos = E × Tarif, dan Kecekapan (%) = (E output / E input) × 100%."
+          ],
+          "mnemonic": "3 Formula Wajib Bab 6: Vp/Vs = Np/Ns  |  I = P/V (Pilih Fius)  |  E = P(kW) × t(jam) (Kira Bil).",
+          "examReminder": "Fokus Peperiksaan: Sentiasa tukarkan Watt kepada kilowatt (÷ 1000) dan minit kepada jam (÷ 60) sebelum mengira kos elektrik!",
+          "nextLessonId": null,
+          "nextLessonLabel": "Tamat Bab 6 · Latih Tubi KSSM",
+          "spokenText": "Tahniah! Kamu telah menamatkan keseluruhan Bab Enam tentang Keelektrikan dan Kemagnetan dengan cemerlang. Dari prinsip penjana elektrik dan transformer hinggalah Rangkaian Grid Nasional, keselamatan palam tiga pin serta pengiraan kos bil elektrik, semuanya kini dalam genggaman kamu. Teruskan membuat latihan pengukuhan untuk menggapai markah tertinggi dalam peperiksaan.",
+          "image": {
+            "src": "images/sains/sn3-6-4-c12.webp",
+            "alt": "Rumusan 6.4 & Penutup Bab Keelektrikan Dan Kemagnetan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

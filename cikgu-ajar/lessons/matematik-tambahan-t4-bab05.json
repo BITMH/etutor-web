@@ -1,0 +1,317 @@
+{
+  "chapterId": "matematik-tambahan-t4-bab05",
+  "form": 4,
+  "subject": "Matematik Tambahan",
+  "bab": 5,
+  "title": "Janjang",
+  "textbookRef": "Buku Teks KSSM Matematik Tambahan Tingkatan 4 (m.s. 128–149)",
+  "practiceUrl": "../kssm/tingkatan-4/matematik-tambahan/bab-5/",
+  "lessons": [
+    {
+      "id": "amt4-5-1",
+      "code": "5.1",
+      "title": "Janjang Aritmetik (Tn, Sn & Beza Sepunya d)",
+      "shortTitle": "Janjang Aritmetik",
+      "pages": "m.s. 128–138",
+      "sp": "SP 5.1.1 – 5.1.4",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Susunan Kerusi Auditorium dan Sarang Lebah Membentuk Pola Tetap?",
+          "hook": "Jika baris pertama auditorium mempunyai 15 kerusi, baris kedua 19 kerusi dan baris ketiga 23 kerusi, setiap baris bertambah sebanyak pemalar tetap +4! Itulah Janjang Aritmetik — mari kuasai rumus sebutan ke-n dan hasil tambah Sₙ.",
+          "objectives": [
+            "Mengenal pasti suatu jujukan sebagai janjang aritmetik dengan menyemak beza sepunya d yang tetap.",
+            "Menerbit dan menggunakan rumus sebutan ke-n, Tₙ = a + (n - 1)d serta menyelesaikan tiga sebutan berturutan.",
+            "Menghitung hasil tambah n sebutan pertama Sₙ dan menggunakan hubungan emas Tₙ = Sₙ - Sₙ₋₁."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tambahan Tingkatan Empat, Bab Lima. Hari ini kita belajar lima perpuluhan satu mengikut buku teks muka surat seratus dua puluh lapan hingga seratus tiga puluh lapan mengenai Janjang Aritmetik. Mari kita kuasai konsep beza sepunya di, rumus sebutan ke en serta hasil tambah es en."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Rumus Janjang Aritmetik: d, Tₙ, Sₙ & Tₙ = Sₙ - Sₙ₋₁",
+          "diagramType": "am-ap-series",
+          "diagramCaption": "Rajah 5.1: Janjang Aritmetik mempunyai beza sepunya d = Tₙ - Tₙ₋₁, rumus sebutan ke-n Tₙ = a + (n - 1)d, hasil tambah Sₙ = n/2 [2a + (n - 1)d] atau n/2 (a + l), serta Tₙ = Sₙ - Sₙ₋₁.",
+          "formulaBox": "d = T₂ - T₁   |   Tₙ = a + (n - 1)d   |   Sₙ = (n/2)[2a + (n - 1)d] = (n/2)(a + l)   |   Tₙ = Sₙ - Sₙ₋₁",
+          "diagramSpoken": "Perhatikan rajah rumus janjang aritmetik pada kad dua. Di bahagian atas ialah takrif beza sepunya di iaitu sebutan ke en tolak sebutan sebelumnya. Di sebelah kiri ialah rumus sebutan ke en bersamaan ei tambah kurungan en tolak satu darab di, serta hubungan ti en sama dengan es en tolak es en tolak satu. Di sebelah kanan pula ialah dua bentuk rumus hasil tambah es en.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan teras janjang aritmetik. Pertama, uji sekurang kurangnya dua pasangan beza berturutan untuk membuktikan beza sepunya malar. Kedua, rumus sebutan ke en memerlukan sebutan pertama ei dan beza sepunya di. Ketiga, pilih rumus hasil tambah mengikut maklumat beza sepunya atau sebutan terakhir el. Keempat, untuk jumlah julat sebutan tengah, tolak es sebelum sebutan mula.",
+          "concepts": [
+            {
+              "term": "Ujian Beza Sepunya d",
+              "desc": "Jujukan ialah JA hanya jika d = T₂ - T₁ = T₃ - T₂ (uji sekurang-kurangnya dua pasangan!). Nilai d boleh positif, negatif, surd atau algebra."
+            },
+            {
+              "term": "Sebutan Ke-n (Tₙ) & 3 Sebutan",
+              "desc": "Tₙ = a + (n - 1)d. Jika x, y, z ialah 3 sebutan berturutan dalam JA, gunakan y - x = z - y (atau 2y = x + z)."
+            },
+            {
+              "term": "Dua Rumus Hasil Tambah (Sₙ)",
+              "desc": "Guna Sₙ = (n/2)[2a + (n - 1)d] apabila d diberi, atau Sₙ = (n/2)(a + l) apabila sebutan terakhir l = Tₙ diketahui."
+            },
+            {
+              "term": "Hubungan Tₙ = Sₙ - Sₙ₋₁",
+              "desc": "T₁ = a = S₁, dan bagi n ≥ 2, Tₙ = Sₙ - Sₙ₋₁. Jumlah daripada Tₘ hingga Tₖ ialah Sₖ - Sₘ₋₁ (cth. T₅ hingga T₁₀ = S₁₀ - S₄)."
+            }
+          ],
+          "spokenText": "Teliti rajah dan empat konsep janjang aritmetik di zon dua. Perangkap paling popular dalam peperiksaan ialah apabila diminta mencari hasil tambah daripada sebutan kelima hingga sebutan kesepuluh: jangan tolak es lima, sebaliknya tolak es empat daripada es sepuluh supaya sebutan kelima kekal termasuk."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 3–7: Tₙ, Bilangan Sebutan n & Sₙ Serentak",
+          "examples": [
+            {
+              "title": "Contoh 3 & 4 (m.s. 131): Cari T₁₅ dan Bilangan Sebutan n",
+              "problem": "(a) Cari sebutan ke-15 bagi JA -4, 2, 8, ...  (b) Diberi JA dengan a = -6, d = 11 dan Tₙ = 126, cari nilai n.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kenal pasti a dan d bagi (a)",
+                  "math": "a = -4,  d = 2 - (-4) = 6",
+                  "note": "Semak T₃ - T₂ = 8 - 2 = 6 (sama)."
+                },
+                {
+                  "label": "Langkah 2 — Hitung T₁₅ bagi (a)",
+                  "math": "T₁₅ = -4 + (15 - 1)(6) = -4 + 84 = 80",
+                  "note": "Ganti n = 15 ke dalam rumus Tₙ = a + (n - 1)d."
+                },
+                {
+                  "label": "Langkah 3 — Selesaikan Tₙ = 126 bagi (b)",
+                  "math": "-6 + (n - 1)(11) = 126  ⇒  11(n - 1) = 132  ⇒  n - 1 = 12  ⇒  n = 13",
+                  "note": "Pastikan n ialah integer positif."
+                }
+              ],
+              "answer": "(a) T₁₅ = 80   (b) n = 13",
+              "spokenText": "Pada kad empat, kita laksanakan Contoh Tiga dan Empat buku teks. Bagi jujukan negatif empat, dua, lapan, nilai ei ialah negatif empat dan di ialah enam, lalu memberi sebutan kelima belas bersamaan lapan puluh. Untuk bahagian bi pula, gantikan sebutan ke en sama dengan seratus dua puluh enam untuk memperoleh en bersamaan tiga belas."
+            },
+            {
+              "title": "Contoh 7 (Buku Teks m.s. 134): Sₙ & Persamaan Serentak",
+              "problem": "Hasil tambah 10 sebutan pertama suatu JA ialah 230 dan hasil tambah 10 sebutan berikutnya ialah 630. Cari nilai a dan d.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bentuk persamaan daripada S₁₀ = 230",
+                  "math": "(10/2)[2a + 9d] = 230  ⇒  5(2a + 9d) = 230  ⇒  2a + 9d = 46  ... (1)",
+                  "note": "Permudahkan faktor 5 sebelum menyelesai serentak."
+                },
+                {
+                  "label": "Langkah 2 — Bentuk S₂₀ daripada jumlah 20 sebutan",
+                  "math": "S₂₀ = 230 + 630 = 860  ⇒  10(2a + 19d) = 860  ⇒  2a + 19d = 86  ... (2)",
+                  "note": "Awas: 10 sebutan berikutnya (T₁₁ hingga T₂₀) bermaksud S₂₀ - S₁₀ = 630!"
+                },
+                {
+                  "label": "Langkah 3 — Tolak (2) - (1) untuk cari d dan a",
+                  "math": "10d = 40  ⇒  d = 4;  ganti ke (1): 2a + 36 = 46  ⇒  a = 5",
+                  "note": "Semak: S₁₀ = 5[10 + 36] = 230 (tepat!)."
+                }
+              ],
+              "answer": "a = 5, d = 4",
+              "spokenText": "Kad lima membimbing Contoh Tujuh buku teks yang sangat kerap keluar dalam kertas dua. Hasil tambah sepuluh sebutan pertama ialah dua ratus tiga puluh, manakala sepuluh sebutan berikutnya ialah enam ratus tiga puluh, bermaksud hasil tambah dua puluh sebutan pertama ialah dua ratus tiga puluh tambah enam ratus tiga puluh iaitu lapan ratus enam puluh. Tolak kedua dua persamaan serentak untuk mendapat di sama dengan empat dan ei sama dengan lima."
+            }
+          ],
+          "spokenText": "Perhatikan langkah kerja di zon tiga. Apabila soalan menyebut sepuluh sebutan berikutnya atau sepuluh sebutan terakhir, sentiasa tulis jumlah penuhnya dalam sebutan es en sebelum membentuk persamaan serentak untuk ei dan di."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 5.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Tiga sebutan berturutan suatu janjang aritmetik ialah -2x - 1, 3x + 2 dan 9x + 3. Cari beza sepunya janjang ini.",
+              "options": [
+                "2",
+                "13",
+                "8",
+                "21"
+              ],
+              "answer": 1,
+              "explanation": "Samakan T₂ - T₁ = T₃ - T₂: (3x + 2) - (-2x - 1) = (9x + 3) - (3x + 2) ⇒ 5x + 3 = 6x + 1 ⇒ x = 2. Maka beza sepunya d = 5(2) + 3 = 13.",
+              "spokenText": "Soalan pertama pada kad enam menguji tiga sebutan berturutan janjang aritmetik. Tolakkan sebutan kedua dengan pertama dan samakan dengan sebutan ketiga tolak kedua untuk mencari nilai eks dahulu, kemudian gantikan eks kembali ke dalam ungkapan beza sepunya."
+            },
+            {
+              "q": "Hasil tambah n sebutan pertama suatu janjang aritmetik diberi oleh Sₙ = 2n² + 3n. Cari nilai sebutan ke-5 (T₅).",
+              "options": [
+                "65",
+                "44",
+                "21",
+                "25"
+              ],
+              "answer": 2,
+              "explanation": "Guna T₅ = S₅ - S₄ = [2(5²) + 3(5)] - [2(4²) + 3(4)] = (50 + 15) - (32 + 12) = 65 - 44 = 21.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, rumus es en diberi sebagai dua en kuasa dua tambah tiga en. Gunakan hubungan emas ti lima bersamaan es lima tolak es empat untuk terus mendapatkan nilai sebutan kelima tanpa perlu mencari ei dan di."
+            }
+          ],
+          "spokenText": "Masa untuk menguji penguasaan janjang aritmetik kamu di zon empat. Pastikan tanda negatif dalam kurungan dibuka dengan teliti semasa menolak ungkapan algebra."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 5.1 & Jambatan ke Janjang Geometri",
+          "takeaways": [
+            "Janjang Aritmetik mempunyai beza sepunya tetap d = T₂ - T₁ = T₃ - T₂ dan Tₙ = a + (n - 1)d.",
+            "Hasil tambah n sebutan pertama diberi oleh Sₙ = (n/2)[2a + (n - 1)d] atau Sₙ = (n/2)(a + l).",
+            "Jika ungkapan Sₙ diberi, terus cari sebutan melalui T₁ = S₁ dan Tₙ = Sₙ - Sₙ₋₁."
+          ],
+          "examReminder": "Untuk soalan 'cari sebutan pertama yang melebihi nilai K', selesaikan ketaksamaan Tₙ > K untuk n, kemudian bundarkan n KE ATAS kepada integer seterusnya!",
+          "nextLessonId": "amt4-5-2",
+          "nextLessonLabel": "Sambung Kelas 5.2: Janjang Geometri",
+          "spokenText": "Bagus! Kamu kini sudah mahir mengira beza sepunya, sebutan ke en dan hasil tambah bagi janjang aritmetik dalam lima perpuluhan satu. Jom teruskan ke Kelas lima perpuluhan dua untuk meneroka janjang geometri serta hasil tambah ketakterhinggaan."
+        }
+      }
+    },
+    {
+      "id": "amt4-5-2",
+      "code": "5.2",
+      "title": "Janjang Geometri (Tn, Sn & S_inf)",
+      "shortTitle": "Janjang Geometri",
+      "pages": "m.s. 139–149",
+      "sp": "SP 5.2.1 – 5.2.5",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Nombor Berganda Membentuk Siri Tak Terhingga Yang Menumpu?",
+          "hook": "Jika sehelai kertas dipotong menjadi 4 bahagian dan setiap bahagian dipotong lagi menjadi 4, bilangannya melonjak mengikut kuasa: 1, 4, 16, 64! Sebaliknya, jika setiap sebutan mengecil dengan nisbah |r| < 1 seperti 45, 9, 1.8, jumlahnya menumpu ke satu nilai tetap S∞!",
+          "objectives": [
+            "Mengenal pasti janjang geometri melalui nisbah sepunya r = T₂ / T₁ dan menghitung sebutan ke-n, Tₙ = arⁿ⁻¹.",
+            "Menghitung hasil tambah n sebutan pertama Sₙ menggunakan bentuk rumus berpenyebut positif.",
+            "Menentukan hasil tambah ketakterhinggaan S∞ = a/(1 - r) bagi |r| < 1 serta menukar perpuluhan berulang kepada pecahan."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Bab Lima, lima perpuluhan dua mengikut buku teks muka surat seratus tiga puluh sembilan hingga seratus empat puluh sembilan mengenai Janjang Geometri. Di sini kita akan menguasai nisbah sepunya ar, rumus ti en, rumus es en serta hasil tambah ketakterhinggaan es infiniti."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Rumus Janjang Geometri: r, Tₙ, Sₙ & S∞ (|r| < 1)",
+          "diagramType": "am-gp-series",
+          "diagramCaption": "Rajah 5.2: Janjang Geometri mempunyai nisbah sepunya r = Tₙ / Tₙ₋₁, Tₙ = arⁿ⁻¹, dua bentuk rumus Sₙ, dan hasil tambah ketakterhinggaan S∞ = a/(1 - r) apabila |r| < 1.",
+          "formulaBox": "r = T₂/T₁   |   Tₙ = arⁿ⁻¹   |   Sₙ = a(1 - rⁿ)/(1 - r) = a(rⁿ - 1)/(r - 1)   |   S∞ = a/(1 - r), |r| < 1",
+          "diagramSpoken": "Rajah pada kad dua merumuskan semua rumus teras janjang geometri. Nisbah sepunya ar ialah sebutan ke en dibahagi sebutan sebelumnya. Di sebelah kiri ialah sebutan ke en bersamaan ei darab ar kuasa en tolak satu, serta dua versi rumus hasil tambah es en. Di sebelah kanan pula ialah rumus hasil tambah ketakterhinggaan es infiniti yang hanya wujud apabila nilai mutlak ar kurang daripada satu.",
+          "conceptsSpoken": "Kad tiga menekankan empat panduan utama janjang geometri. Pertama, buktikan nisbah sepunya malar melalui hasil bahagi dua pasangan berturutan. Kedua, tiga sebutan berturutan memenuhi wai kuasa dua sama dengan eks darab zet. Ketiga, pilih penyebut satu tolak ar atau ar tolak satu agar sentiasa positif. Keempat, tukar perpuluhan berulang dengan memisahkan bahagian tidak berulang dahulu.",
+          "concepts": [
+            {
+              "term": "Nisbah Sepunya r & 3 Sebutan",
+              "desc": "r = T₂ / T₁ = T₃ / T₂ (pemalar, r ≠ 0, 1). Bagi 3 sebutan berturutan x, y, z dalam JG, gunakan y/x = z/y atau y² = xz."
+            },
+            {
+              "term": "Sebutan Ke-n (Tₙ = arⁿ⁻¹)",
+              "desc": "Guna kurungan bagi r negatif! Cth. jika a = 4, r = -5, maka T₅ = 4(-5)⁴ = 4(+625) = +2 500."
+            },
+            {
+              "term": "Pilihan Rumus Sₙ (Penyebut Positif)",
+              "desc": "Guna a(1 - rⁿ)/(1 - r) apabila |r| < 1, dan a(rⁿ - 1)/(r - 1) apabila |r| > 1. Guna log₁₀ untuk mencari nilai n."
+            },
+            {
+              "term": "Ketakterhinggaan S∞ (|r| < 1)",
+              "desc": "Apabila -1 < r < 1 (r ≠ 0), rⁿ → 0 apabila n → ∞, maka S∞ = a/(1 - r). Digunakan juga untuk menukar perpuluhan berulang."
+            }
+          ],
+          "spokenText": "Perhatikan perbandingan rumus di zon dua. Sentiasa semak syarat nilai mutlak ar kurang daripada satu sebelum menggunakan rumus hasil tambah ketakterhinggaan. Jika nisbah sepunya melebihi satu atau kurang daripada negatif satu, siri itu mencapah dan hasil tambah ketakterhinggaannya tidak wujud."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 11, 14 & 18: Tₙ, Sₙ dan Perpuluhan Berulang",
+          "examples": [
+            {
+              "title": "Contoh 11 & 14 (m.s. 141, 144): T₅ Berselang Tanda & Cari n daripada Sₙ",
+              "problem": "(a) Cari r dan T₅ bagi JG 4, -20, 100, -500, ...  (b) Cari nilai n bagi siri 1 + 5 + 25 + ... apabila Sₙ = 3 906.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kira r dan T₅ bagi (a)",
+                  "math": "r = -20 / 4 = -5;   T₅ = 4(-5)⁵⁻¹ = 4(-5)⁴ = 4(625) = 2 500",
+                  "note": "Kuasa genap bagi r negatif menghasilkan nilai positif."
+                },
+                {
+                  "label": "Langkah 2 — Ganti ke dalam rumus Sₙ bagi (b)",
+                  "math": "a = 1, r = 5:   1(5ⁿ - 1) / (5 - 1) = 3 906  ⇒  5ⁿ - 1 = 15 624",
+                  "note": "Darab kedua-dua belah dengan 4 dahulu."
+                },
+                {
+                  "label": "Langkah 3 — Selesaikan 5ⁿ = 15 625 dengan log atau indeks",
+                  "math": "5ⁿ = 15 625 = 5⁶  (atau n = log 15 625 / log 5)  ⇒  n = 6",
+                  "note": "Kedua-dua kaedah indeks dan logaritma memberi n = 6."
+                }
+              ],
+              "answer": "(a) r = -5, T₅ = 2 500   (b) n = 6",
+              "spokenText": "Pada kad empat, kita laksanakan Contoh Sebelas dan Empat Belas buku teks. Untuk jujukan empat, negatif dua puluh, seratus, nisbah sepunyanya ialah negatif lima dan sebutan kelima menjadi positif dua ribu lima ratus. Bagi siri satu tambah lima tambah dua puluh lima, hasil tambah tiga ribu sembilan ratus enam menghasilkan lima kuasa en sama dengan lima belas ribu enam ratus dua puluh lima, iaitu en bersamaan enam."
+            },
+            {
+              "title": "Contoh 18 (Buku Teks m.s. 147): Perpuluhan Berulang ke Pecahan",
+              "problem": "Ungkapkan perpuluhan berulang 0.56363... dalam bentuk hasil tambah ketakterhinggaan JG, lalu tulis sebagai pecahan termudah.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Pisahkan bahagian tak berulang (0.5)",
+                  "math": "0.56363... = 0.5 + (0.063 + 0.00063 + 0.0000063 + ...)",
+                  "note": "Hanya digit '63' berulang; 0.5 = 1/2 tidak termasuk dalam JG."
+                },
+                {
+                  "label": "Langkah 2 — Kira S∞ bagi siri berulang (a = 0.063, r = 0.01)",
+                  "math": "S∞ = 0.063 / (1 - 0.01) = 0.063 / 0.99 = 63 / 990 = 7 / 110",
+                  "note": "Setiap sebutan berikutnya mengecil 1/100 kali ganda (r = 0.01)."
+                },
+                {
+                  "label": "Langkah 3 — Jumlahkan kedua-dua pecahan",
+                  "math": "1/2 + 7/110 = 55/110 + 7/110 = 62/110 = 31/55",
+                  "note": "Semak dengan kalkulator: 31 ÷ 55 = 0.5636363..."
+                }
+              ],
+              "answer": "31 / 55",
+              "spokenText": "Kad lima membimbing Contoh Lapan Belas menukar perpuluhan berulang sifar perpuluhan lima enam tiga enam tiga kepada pecahan termudah. Asingkan sifar perpuluhan lima dahulu kerana hanya enam tiga yang berulang. Siri janjang geometri bermula dengan ei sama dengan sifar perpuluhan kosong enam tiga dan ar sama dengan sifar perpuluhan kosong satu memberi tujuh per seratus sepuluh, lalu dijumlahkan dengan satu per dua menjadi tiga puluh satu per lima puluh lima."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh di zon tiga. Apabila menukar perpuluhan berulang kepada pecahan, perhatikan digit mana yang sebenarnya berulang sebelum menentukan sebutan pertama ei dan nisbah sepunya ar."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 5.2 & Aplikasi JG",
+          "checks": [
+            {
+              "q": "Sebutan ke-3 suatu janjang geometri ialah 30 dan hasil tambah sebutan ke-3 dan ke-4 ialah 45. Cari hasil tambah ketakterhinggaannya. (Latihan Pengukuhan Bab 5)",
+              "options": [
+                "120",
+                "240",
+                "180",
+                "480"
+              ],
+              "answer": 1,
+              "explanation": "T₃ = 30 dan T₃ + T₄ = 45 ⇒ T₄ = 15. Maka r = T₄/T₃ = 15/30 = 1/2. Seterusnya ar² = 30 ⇒ a(1/4) = 30 ⇒ a = 120. Jadi S∞ = 120 / (1 - 1/2) = 240.",
+              "spokenText": "Uji kefahaman kamu pada kad enam ini. Diberi sebutan ketiga ialah tiga puluh dan jumlah sebutan ketiga serta keempat ialah empat puluh lima, tolakkan untuk mendapat sebutan keempat dahulu. Seterusnya kira nisbah sepunya ar, cari sebutan pertama ei dan gunakan rumus es infiniti."
+            },
+            {
+              "q": "Tiga sebutan berturutan bagi suatu janjang geometri ialah x, 2x + 3 dan 10x - 3. Cari nilai-nilai x yang mungkin.",
+              "options": [
+                "x = -3 atau x = 1/2",
+                "x = 3 atau x = 1/2",
+                "x = 3 atau x = -1/2",
+                "x = 6 atau x = -1"
+              ],
+              "answer": 2,
+              "explanation": "Guna T₂/T₁ = T₃/T₂ ⇒ (2x + 3)² = x(10x - 3) ⇒ 4x² + 12x + 9 = 10x² - 3x ⇒ 6x² - 15x - 9 = 0 ⇒ 2x² - 5x - 3 = 0 ⇒ (2x + 1)(x - 3) = 0 ⇒ x = -1/2 atau x = 3.",
+              "spokenText": "Soalan kedua pada kad tujuh menguji tiga sebutan berturutan janjang geometri. Bentukkan persamaan kuasa dua daripada hasil bahagi sebutan kedua per pertama bersamaan sebutan ketiga per kedua, kemudian faktorkan untuk mendapatkan kedua dua nilai eks."
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan janjang geometri dalam zon empat ini untuk mengesahkan penguasaan kamu terhadap keseluruhan Bab Lima."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 5! Sedia Untuk Latihan Topikal",
+          "takeaways": [
+            "Janjang Geometri mempunyai nisbah sepunya tetap r = T₂ / T₁ dan Tₙ = arⁿ⁻¹.",
+            "Pilih rumus Sₙ dengan penyebut positif: a(1 - rⁿ)/(1 - r) bagi |r| < 1 atau a(rⁿ - 1)/(r - 1) bagi |r| > 1.",
+            "Hasil tambah ketakterhinggaan S∞ = a/(1 - r) hanya wujud apabila -1 < r < 1 (r ≠ 0), dan menukar perpuluhan berulang kepada pecahan."
+          ],
+          "examReminder": "Dalam soalan faedah kompaun bank (seperti simpanan selama 18 tahun dengan faedah 5% setahun), nilai selepas n tahun ialah P(1.05)ⁿ — gunakan kuasa n, BUKAN n - 1!",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Latihan Topikal Bab 5 Matematik Tambahan",
+          "spokenText": "Tahniah! Kamu telah menamatkan keseluruhan Bab Lima Janjang meliputi Janjang Aritmetik dan Janjang Geometri mengikut buku teks ka es es em. Sebagai langkah seterusnya, teruskan ke latihan topikal Bab Lima untuk mengukuhkan keyakinan menghadapi peperiksaan es pi em."
+        }
+      }
+    }
+  ]
+}

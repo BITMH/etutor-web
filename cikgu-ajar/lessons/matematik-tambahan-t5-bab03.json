@@ -1,0 +1,593 @@
+{
+  "chapterId": "matematik-tambahan-t5-bab03",
+  "form": 5,
+  "subject": "Matematik Tambahan",
+  "bab": 3,
+  "title": "Pengamiran",
+  "textbookRef": "Buku Teks KSSM Matematik Tambahan Tingkatan 5 (m.s. 80–117)",
+  "practiceUrl": "../kssm/tingkatan-5/matematik-tambahan/bab-3/",
+  "lessons": [
+    {
+      "id": "amt5-3-1",
+      "code": "3.1",
+      "title": "Pengamiran sebagai Songsangan Pembezaan",
+      "shortTitle": "Songsangan Pembezaan",
+      "pages": "m.s. 82–84",
+      "sp": "SP 3.1.1",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Memulihkan Fungsi Asal Daripada Kadar Perubahannya?",
+          "hook": "Tangki air kilang mengalir keluar pada kadar dV/dt = 5t + 2. Jika pembezaan mencari kadar perubahan daripada fungsi asal, pengamiran pula membalikkan proses itu untuk memulihkan fungsi asal (antiterbitan)!",
+          "objectives": [
+            "Menerangkan perkaitan antara pembezaan dengan pengamiran sebagai proses songsangan (antiterbitan).",
+            "Menentukan kamiran suatu fungsi terus daripada hasil pembezaan yang telah diketahui: d/dx[f(x)] = f'(x) ⇒ ∫f'(x)dx = f(x).",
+            "Menggunakan prinsip songsangan pembezaan bagi fungsi berganda atau berpekali dalam masalah kadar harian."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tambahan Tingkatan Lima, Bab Tiga, Pengamiran. Hari ini kita belajar tiga perpuluhan satu mengikut buku teks muka surat lapan puluh dua hingga lapan puluh empat. Mari kita teroka bagaimana pengamiran berfungsi sebagai operasi songsangan kepada pembezaan untuk memulihkan fungsi asal daripada kadar perubahannya."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Kitaran Songsangan Pembezaan & Pengamiran",
+          "diagramType": "am-int-reverse",
+          "diagramCaption": "Rajah 3.1: Pembezaan (d/dx) menukarkan y = f(x) kepada dy/dx = f'(x), manakala pengamiran (∫ dx) memulangkan semula f'(x) kepada f(x) + c.",
+          "formulaBox": "d/dx [f(x)] = f'(x)   ⇔   ∫ f'(x) dx = f(x) (+ c)   |   ∫ k f'(x) dx = k f(x)",
+          "diagramSpoken": "Perhatikan rajah kitaran anak panah pada kad dua. Anak panah atas menunjukkan proses pembezaan yang menukarkan fungsi wai sama dengan ef eks kepada fungsi kecerunan di wai per di eks. Anak panah bawah yang berpatah balik pula menunjukkan proses pengamiran yang memulangkan semula fungsi asal ef eks.",
+          "conceptsSpoken": "Kad tiga merumuskan empat idea asas songsangan pembezaan. Pertama, pengamiran membatalkan pembezaan seperti operasi songsang. Kedua, fungsi asal ef eks dinamakan antiterbitan bagi ef prima eks. Ketiga, jika kadar perubahan berganda dua kali, hasilnya turut berganda dua kali. Keempat, dalam soalan peperiksaan yang menyebut seterusnya, guna terus hasil bahagian pertama.",
+          "concepts": [
+            {
+              "term": "Operasi Songsangan (∫ ↔ d/dx)",
+              "desc": "Jika d/dx[F(x)] = f(x), maka secara songsangan kamiran bagi f(x) terhadap x ialah ∫ f(x) dx = F(x) (+ c)."
+            },
+            {
+              "term": "Istilah Antiterbitan",
+              "desc": "Fungsi asal f(x) ialah antiterbitan kepada fungsi kecerunan f'(x); tatatanda ∫ ... dx dibaca 'kamiran terhadap x'."
+            },
+            {
+              "term": "Kelinearan Pemalar k",
+              "desc": "Jika fungsi kadar didarabkan pemalar k seperti dK/dt = 2(48 000 − 300t²), kamirannya turut didarab k."
+            },
+            {
+              "term": "Kata Kunci 'Seterusnya' SPM",
+              "desc": "Apabila soalan meminta pembezaan di (a) dan menulis 'Seterusnya, cari ∫ ...', wajib guna songsangan terus tanpa mengamir dari awal."
+            }
+          ],
+          "spokenText": "Teliti rajah kitaran dan empat konsep pada zon dua. Kemahiran mengenal pasti hubungan songsangan ini sangat berharga dalam peperiksaan kerana banyak pecahan atau fungsi gubahan rumit hanya boleh dikamirkan dengan membalikkan hasil pembezaan yang baru sahaja kamu tunjukkan."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 1, 2 & Teknik Pintas Songsangan",
+          "examples": [
+            {
+              "title": "Contoh 1 & Contoh 2 (Buku Teks m.s. 83): Asas & Lombong Arang Batu",
+              "problem": "(a) Diberi d/dx(4x²) = 8x, cari ∫ 8x dx. (b) Jisim arang batu K = 48 000t − 100t³ mempunyai kadar 48 000 − 300t²; jika kadar berubah menjadi dK/dt = 96 000 − 600t², cari K pada t = 4.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Terbalikkan hasil pembezaan 4x²",
+                  "math": "Kerana d/dx(4x²) = 8x, maka ∫ 8x dx = 4x²",
+                  "note": "Operasi songsangan terus memulangkan ungkapan asal 4x²."
+                },
+                {
+                  "label": "Langkah 2 — Faktorkan 2 daripada kadar baharu & ganti t = 4",
+                  "math": "dK/dt = 2(48 000 − 300t²)  =>  K = 2(48 000t − 100t³) = 96 000t − 200t³",
+                  "note": "Pada t = 4: K = 96 000(4) − 200(64) = 371 200 tan."
+                }
+              ],
+              "answer": "(a) 4x²   (b) 371 200 tan",
+              "spokenText": "Pada kad empat, Contoh Satu dan Dua mempamerkan songsangan pembezaan secara langsung. Apabila pembezaan empat eks kuasa dua menghasilkan lapan eks, kamiran bagi lapan eks terus memulangkan empat eks kuasa dua. Dalam masalah lombong arang batu pula, faktorkan dua keluar daripada kadar baharu supaya jisim kei terus digandakan dua sebelum menggantikan masa ti sama dengan empat tahun."
+            },
+            {
+              "title": "Latihan Formatif 3.1 Q1 & Sumatif Q3 (m.s. 84 & 115): Soalan 'Seterusnya'",
+              "problem": "(a) Diberi y = 3(2x + 2)³ mempunyai dy/dx = 18(2x + 2)²; cari ∫ 18(2x + 2)² dx. (b) Jika diberi d/dx[(5x+2)/(2−3x)] = 16/(2−3x)², cari ∫ [8/(2−3x)²] dx.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Songsangkan terus dy/dx bagi fungsi gubahan",
+                  "math": "∫ 18(2x + 2)² dx = 3(2x + 2)³ + c",
+                  "note": "Tidak perlu kembangkan kurungan kuasa dua tersebut."
+                },
+                {
+                  "label": "Langkah 2 — Laraskan pemalar 8 berbanding 16",
+                  "math": "∫ [8 / (2−3x)²] dx = ½ ∫ [16 / (2−3x)²] dx = ½ [ (5x + 2) / (2 − 3x) ] + c",
+                  "note": "Faktorkan ½ di luar kamiran supaya ungkapan dalam kamiran sepadan."
+                }
+              ],
+              "answer": "(a) 3(2x + 2)³ + c   (b) (5x + 2) / [2(2 − 3x)] + c",
+              "spokenText": "Kad lima menunjukkan teknik melaras pekali bagi soalan songsangan. Untuk soalan ei, kamiran bagi lapan belas darab dua eks tambah dua kuasa dua terus kembali kepada fungsi asal tiga darab dua eks tambah dua kuasa tiga. Bagi soalan bi pula, apabila angka di pengangka ialah lapan iaitu separuh daripada enam belas, bawa keluar faktor setengah di hadapan kamiran sebelum memulangkan fungsi pecahan asal."
+            }
+          ],
+          "spokenText": "Perhatikan betapa pantasnya teknik pada zon tiga. Apabila melihat kamiran berbentuk pecahan rumit dalam peperiksaan, jangan cuba mengamirnya secara manual; semak bahagian sebelumnya dan sepadankan pemalarnya sahaja."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 3.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Diberi d/dx(5x³ + 4x) = 15x² + 4. Secara songsangan (tanpa pemalar), apakah ∫ (15x² + 4) dx? (Kendiri 3.1 Q1)",
+              "options": [
+                "15x³ + 4x",
+                "5x³ + 4x",
+                "30x",
+                "5x² + 4"
+              ],
+              "answer": 1,
+              "explanation": "Mengikut prinsip songsangan d/dx[f(x)] = f'(x) ⇒ ∫ f'(x) dx = f(x), maka ∫ (15x² + 4) dx = 5x³ + 4x.",
+              "spokenText": "Soalan pertama pada kad enam menguji kefahaman asas songsangan pembezaan daripada Latihan Kendiri tiga perpuluhan satu. Jika pembezaan lima eks kuasa tiga campur empat eks menghasilkan lima belas eks kuasa dua campur empat, apakah fungsi asal apabila kita mengamirkan lima belas eks kuasa dua campur empat?"
+            },
+            {
+              "q": "Diberi f(x) = 3x(2x + 1)² dan ∫ (12x² + 8x + 1) dx = a f(x). Apakah nilai pemalar a? (Formatif 3.1 Q4)",
+              "options": [
+                "3",
+                "1/3",
+                "1/4",
+                "2/3"
+              ],
+              "answer": 1,
+              "explanation": "Kembangkan f(x) = 3x(4x² + 4x + 1) = 12x³ + 12x² + 3x. Maka f'(x) = 36x² + 24x + 3 = 3(12x² + 8x + 1). Secara songsangan, ∫ (12x² + 8x + 1) dx = (1/3)f(x), jadi a = 1/3.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, kembangkan ef eks dahulu dan bezakannya terhadap eks untuk mencari ef prima eks. Bandingkan ef prima eks yang terhasil dengan ungkapan di dalam kamiran untuk menentukan nilai pemalar ei."
+            }
+          ],
+          "spokenText": "Kini masa untuk menyemak kefahaman kamu di zon empat. Sentiasa bezakan semula fungsi yang diberi apabila melihat hubungan songsangan bagi mengesan faktor pengali atau pembahagi."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 3.1 & Jambatan ke Kamiran Tak Tentu",
+          "takeaways": [
+            "Pengamiran ialah songsangan kepada pembezaan: jika d/dx[f(x)] = f'(x), maka ∫ f'(x) dx = f(x).",
+            "Fungsi f(x) dikenali sebagai antiterbitan kepada f'(x).",
+            "Jika pekali kamiran berbeza dengan faktor k daripada hasil pembezaan, darabkan antiterbitan dengan faktor pelarasan tersebut."
+          ],
+          "examReminder": "Dalam SPM, kata kunci 'Seterusnya, cari kamiran...' bermaksud WAJIB menggunakan identiti songsangan daripada bahagian soalan terdahulu — pengiraan cara biasa sering kali tidak dapat diselesaikan!",
+          "nextLessonId": "amt5-3-2",
+          "nextLessonLabel": "Sambung Kelas 3.2: Kamiran Tak Tentu & Pemalar c",
+          "spokenText": "Syabas, kamu sudah menguasai konsep pengamiran sebagai songsangan pembezaan dalam subtopik tiga perpuluhan satu. Dalam Kelas tiga perpuluhan dua seterusnya, kita akan mempelajari rumus rasmi kamiran tak tentu serta cara mencari nilai pemalar pengamiran si untuk membina persamaan lengkung."
+        }
+      }
+    },
+    {
+      "id": "amt5-3-2",
+      "code": "3.2",
+      "title": "Kamiran Tak Tentu & Pemalar c",
+      "shortTitle": "Kamiran Tak Tentu",
+      "pages": "m.s. 85–91",
+      "sp": "SP 3.2.1 – 3.2.4",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengapa Setiap Kamiran Tak Tentu Wajib Ada '+ c'?",
+          "hook": "Terbitan bagi y = x² + 1, y = x² − 5 dan y = x² + 99 semuanya sama iaitu 2x! Apabila mengamirkan 2x, pemalar c memulihkan seluruh keluarga lengkung selari sehingga koordinat satu titik (x, y) mengunci nilai c.",
+          "objectives": [
+            "Menentukan kamiran tak tentu bagi pemalar dan fungsi algebra ∫ axⁿ dx = [axⁿ⁺¹ / (n + 1)] + c (n ≠ −1).",
+            "Mengamirkan ungkapan berbentuk hasil darab/pecahan dengan mengembang dahulu dan bentuk linear (ax + b)ⁿ melalui kaedah penggantian.",
+            "Menentukan persamaan lengkung y = ∫(dy/dx)dx apabila diberi fungsi kecerunan dan satu titik pada lengkung."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke Kelas tiga perpuluhan dua mengikut buku teks muka surat lapan puluh lima hingga sembilan puluh satu. Dalam kelas ini, kita pelajari rumus kamiran tak tentu untuk kuasa eks kuasa en dan ungkapan linear kurungan kuasa en, serta peranan penting pemalar si dalam menentukan persamaan sesuatu lengkung."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Rumus Kamiran Tak Tentu & Penggantian (ax + b)ⁿ",
+          "diagramType": "am-indef-int",
+          "diagramCaption": "Rajah 3.2: Rumus kuasa asas menaikkan kuasa kepada n + 1 dan membahagi dengan (n + 1) untuk n ≠ −1. Bagi ungkapan linear (ax + b)ⁿ, wajib bahagi juga dengan pekali a.",
+          "formulaBox": "∫ axⁿ dx = axⁿ⁺¹/(n+1) + c  (n ≠ −1)   |   ∫ (ax+b)ⁿ dx = (ax+b)ⁿ⁺¹ / [a(n+1)] + c",
+          "diagramSpoken": "Perhatikan dua kotak rumus pada kad dua. Kotak kiri menunjukkan rumus kuasa asas iaitu tambah satu pada kuasa en lalu bahagi dengan kuasa baharu en tambah satu serta tambah pemalar si, dengan syarat en tidak sama dengan negatif satu. Kotak kanan pula ialah rumus penggantian bagi ungkapan linear kurungan berkuasa en yang perlu dibahagi dengan pekali ei dan en tambah satu.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan kamiran tak tentu. Pertama, kuasa bertambah satu lalu bahagi dengan kuasa baharu dan sentiasa tambah pemalar si. Kedua, tiada petua hasil darab atau hasil bahagi, jadi kembang atau tukar indeks dahulu. Ketiga, bentuk linear berkuasa membahagi juga dengan pekali eks. Keempat, ganti titik untuk mengunci nilai si.",
+          "concepts": [
+            {
+              "term": "Rumus Kuasa & '+ c'",
+              "desc": "∫ a dx = ax + c dan ∫ axⁿ dx = axⁿ⁺¹/(n + 1) + c (n ≠ −1). Satu pemalar c sudah memadai untuk seluruh ungkapan."
+            },
+            {
+              "term": "Kembang & Tukar Indeks Dahulu",
+              "desc": "Tiada petua hasil darab/bahagi untuk kamiran KSSM! Kembangkan (x−2)(x+6) atau tukar 1/x³ kepada x⁻³ sebelum mengamir."
+            },
+            {
+              "term": "Kaedah Gantian (ax + b)ⁿ",
+              "desc": "∫ (ax + b)ⁿ dx = (ax + b)ⁿ⁺¹ / [a(n + 1)] + c (hanya sah jika dalam kurungan ialah ungkapan LINEAR ax + b)."
+            },
+            {
+              "term": "Mencari Persamaan Lengkung",
+              "desc": "Kamirkan dy/dx untuk mendapat y + c, kemudian gantikan koordinat titik (x, y) untuk mencari c. Awas jika diberi kecerunan normal!"
+            }
+          ],
+          "spokenText": "Teliti rajah dan empat konsep pada zon dua. Ingat bahawa rumus gantian dengan membahagi pekali ei hanya sah apabila ungkapan di dalam kurungan berbentuk linear iaitu eks berkuasa satu sahaja. Jika ungkapan di dalam kurungan mempunyai eks kuasa dua, kembangkan dahulu sebelum mengamirkan sebutan demi sebutan."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 5, 6 & Kecerunan Normal ke Lengkung",
+          "examples": [
+            {
+              "title": "Contoh 5(c) & 6(b) (Buku Teks m.s. 87–89): Pecahan & Punca Kuasa",
+              "problem": "Cari kamiran tak tentu bagi (a) ∫ x²(3 + 1/x⁵) dx   dan   (b) ∫ √(5x + 2) dx.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kembang & tukar ke indeks negatif sebelum mengamir",
+                  "math": "∫ (3x² + x⁻³) dx = 3x³/3 + x⁻²/(−2) + c = x³ − 1/(2x²) + c",
+                  "note": "Kuasa −3 dinaikkan 1 menjadi −2 lalu dibahagi dengan −2."
+                },
+                {
+                  "label": "Langkah 2 — Tukar √(5x + 2) ke kuasa 1/2 & guna rumus (ax + b)ⁿ",
+                  "math": "∫ (5x + 2)^(1/2) dx = (5x + 2)^(3/2) / [5 × (3/2)] + c = (2/15)(5x + 2)^(3/2) + c",
+                  "note": "Membahagi dengan (5 × 3/2) = 15/2 bersamaan mendarab dengan 2/15."
+                }
+              ],
+              "answer": "(a) x³ − 1/(2x²) + c   (b) (2/15)(5x + 2)^(3/2) + c",
+              "spokenText": "Pada kad empat, kita selesaikan dua bentuk kamiran algebra yang kerap keluar. Untuk soalan ei, kembangkan eks kuasa dua darab tiga campur satu per eks kuasa lima menjadi tiga eks kuasa dua tambah eks kuasa negatif tiga, lalu naikkan kuasa satu tingkat untuk memperoleh eks kuasa tiga tolak satu per dua eks kuasa dua tambah si. Untuk soalan bi pula, bahagikan dengan lima darab tiga per dua untuk mendapat pekali dua per lima belas."
+            },
+            {
+              "title": "Formatif 3.2 Q6 (m.s. 91): Persamaan Lengkung daripada Kecerunan Normal",
+              "problem": "Kecerunan normal kepada suatu lengkung ialah 1 / (6x − 2) dan lengkung melalui titik (2, 2). Cari persamaan lengkung itu.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tukar kecerunan normal kepada dy/dx (m_T = −1/m_N)",
+                  "math": "dy/dx = −1 ÷ [1 / (6x − 2)] = −(6x − 2) = −6x + 2",
+                  "note": "Jangan terus kamirkan kecerunan normal!"
+                },
+                {
+                  "label": "Langkah 2 — Kamirkan dy/dx dengan pemalar c",
+                  "math": "y = ∫ (−6x + 2) dx = −3x² + 2x + c",
+                  "note": "Kamirkan −6x menjadi −6x²/2 = −3x² dan 2 menjadi 2x."
+                },
+                {
+                  "label": "Langkah 3 — Gantikan titik (2, 2) untuk mencari c",
+                  "math": "2 = −3(2)² + 2(2) + c  =>  2 = −12 + 4 + c  =>  c = 10  |  y = −3x² + 2x + 10",
+                  "note": "Tulis persamaan lengkap lengkung dengan nilai c = 10."
+                }
+              ],
+              "answer": "y = −3x² + 2x + 10",
+              "spokenText": "Kad lima membongkar satu perangkap klasik daripada Latihan Formatif tiga perpuluhan dua. Soalan memberi kecerunan normal, bukannya kecerunan tangen. Oleh itu, terbalikkan dan letak tanda negatif dahulu untuk memperoleh di wai per di eks bersamaan negatif enam eks tambah dua. Selepas mengamirkan kepada negatif tiga eks kuasa dua tambah dua eks tambah si, gantikan titik dua koma dua untuk mengunci nilai si sama dengan sepuluh."
+            }
+          ],
+          "spokenText": "Perhatikan langkah langkah pada zon tiga. Sentiasa pastikan ungkapan berada dalam bentuk jumlah sebutan indeks tunggal atau ungkapan linear kurungan kuasa en sebelum memulakan pengamiran, dan jangan sekali kali tertinggal pemalar pengamiran si."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 3.2 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Tentukan kamiran tak tentu bagi ∫ 3 / (5x − 3)⁶ dx. (Contoh 7)",
+              "options": [
+                "3 / [25(5x − 3)⁵] + c",
+                "-3 / [25(5x − 3)⁵] + c",
+                "-3 / [5(5x − 3)⁵] + c",
+                "-1 / [25(5x − 3)⁷] + c"
+              ],
+              "answer": 1,
+              "explanation": "Tulis sebagai ∫ 3(5x − 3)⁻⁶ dx = [3(5x − 3)⁻⁵] / [5(−5)] + c = −3 / [25(5x − 3)⁵] + c.",
+              "spokenText": "Soalan pertama pada kad enam menguji pengamiran pecahan linear berkuasa di penyebut. Naikkan lima eks tolak tiga kuasa enam ke pengangka sebagai kuasa negatif enam, kemudian naikkan kuasanya kepada negatif lima dan bahagi dengan pekali lima darab negatif lima."
+            },
+            {
+              "q": "Suatu lengkung mempunyai fungsi kecerunan dy/dx = 3x² − 8x dan melalui titik (1, −1). Apakah persamaan lengkung tersebut?",
+              "options": [
+                "y = x³ − 4x² − 2",
+                "y = x³ − 8x² + 6",
+                "y = x³ − 4x² + 2",
+                "y = 6x − 8"
+              ],
+              "answer": 2,
+              "explanation": "y = ∫ (3x² − 8x) dx = x³ − 4x² + c. Ganti (1, −1): −1 = 1³ − 4(1)² + c = −3 + c ⇒ c = 2. Jadi y = x³ − 4x² + 2.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, kamirkan fungsi kecerunan tiga eks kuasa dua tolak lapan eks untuk mendapat wai dalam sebutan eks dan pemalar si, kemudian gantikan koordinat satu koma negatif satu bagi menentukan nilai si."
+            }
+          ],
+          "spokenText": "Sekarang uji kefahaman kamu di zon empat. Berhati hati dengan tanda negatif apabila menaikkan kuasa indeks negatif serta semasa menggantikan koordinat titik untuk mencari pemalar si."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 3.2 & Jambatan ke Kamiran Tentu",
+          "takeaways": [
+            "∫ axⁿ dx = axⁿ⁺¹ / (n + 1) + c (n ≠ −1) dan ∫ (ax + b)ⁿ dx = (ax + b)ⁿ⁺¹ / [a(n + 1)] + c.",
+            "Kembangkan hasil darab dan tukar pecahan kepada indeks negatif sebelum mengamir.",
+            "Gantikan koordinat titik (x, y) ke dalam persamaan terkamir untuk mencari nilai pemalar c."
+          ],
+          "examReminder": "Dalam SPM, jangan tertinggal '+ c' pada jawapan akhir kamiran tak tentu — kehilangan '+ c' menyebabkan potongan markah! Juga semak sama ada soalan memberi kecerunan lengkung (dy/dx) atau kecerunan normal.",
+          "nextLessonId": "amt5-3-3",
+          "nextLessonLabel": "Sambung Kelas 3.3: Kamiran Tentu, Luas Rantau & Isi Padu Janaan",
+          "spokenText": "Bagus! Kamu kini menguasai kamiran tak tentu, kaedah gantian ungkapan linear dan pencarian pemalar si dalam subtopik tiga perpuluhan dua. Dalam Kelas tiga perpuluhan tiga seterusnya, kita akan memasukkan batas bawah dan batas atas ke dalam kamiran tentu untuk menghitung luas rantau serta isi padu bongkah kisaran."
+        }
+      }
+    },
+    {
+      "id": "amt5-3-3",
+      "code": "3.3",
+      "title": "Kamiran Tentu, Luas Rantau & Isi Padu Janaan",
+      "shortTitle": "Kamiran Tentu & Isi Padu",
+      "pages": "m.s. 92–110",
+      "sp": "SP 3.3.1 – 3.3.6",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Dari Jalur Riemann ke Luas Bawah Lengkung & Bongkah Kisaran 360°",
+          "hook": "Apabila bilangan jalur segi empat tepat di bawah lengkung menokok menuju ketakterhinggaan (δx → 0), jumlah luas jalur itu menumpu kepada kamiran tentu ∫_a^b y dx! Putarkan pula rantau itu 360° untuk menjana isi padu 3D.",
+          "objectives": [
+            "Menilai kamiran tentu ∫_a^b f(x) dx = g(b) − g(a) dan menggunakan lima sifat asas kamiran tentu.",
+            "Mengira luas rantau yang dibatasi lengkung dan paksi-x, paksi-y serta luas antara dua graf.",
+            "Menentukan isi padu janaan apabila sesuatu rantau dikisarkan 360° mengelilingi paksi-x atau paksi-y."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke Kelas tiga perpuluhan tiga mengikut buku teks muka surat sembilan puluh dua hingga seratus sepuluh. Hari ini kita pelajari kamiran tentu bersama lima sifat asasnya, cara mengira luas rantau pada paksi eks dan paksi wai serta isi padu janaan apabila rantau dikisarkan tiga ratus enam puluh darjah."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Kamiran Tentu, Luas Rantau & Isi Padu Kisaran",
+          "diagramType": "am-def-int-area",
+          "diagramCaption": "Rajah 3.3: Kamiran tentu menilai g(b) − g(a) antara batas a dan b. Luas paksi-x ialah ∫ y dx, luas paksi-y ialah ∫ x dy, dan isi padu kisaran 360° pada paksi-x ialah π ∫ y² dx.",
+          "formulaBox": "∫_a^b f(x) dx = g(b) − g(a)   |   Luas: ∫ y dx atau ∫ x dy   |   Isi Padu: π ∫ y² dx atau π ∫ x² dy",
+          "diagramSpoken": "Perhatikan graf lengkung dan kotak rumus pada kad dua. Luas rantau di antara lengkung dengan paksi eks dari batas ei hingga bi dihitung melalui kamiran wai di eks, manakala terhadap paksi wai menggunakan kamiran eks di wai. Untuk isi padu kisaran penuh pula, gunakan pi kamiran wai kuasa dua di eks pada paksi eks.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan emas kamiran tentu. Pertama, nilai kamiran tentu ialah ji bi tolak ji ei dan pemalar si terhapus. Kedua, terbalikkan batas menukar tanda positif kepada negatif. Ketiga, pecahkan kamiran jika rantau melintasi paksi dan ambil nilai positif untuk luas. Keempat, jangan lupa faktor pi dan kuasa dua bagi isi padu kisaran.",
+          "concepts": [
+            {
+              "term": "Penilaian & 5 Sifat Asas",
+              "desc": "∫_a^a f = 0; ∫_a^b f = −∫_b^a f; ∫_a^b kf = k∫_a^b f; ∫_a^b f + ∫_b^c f = ∫_a^c f; ∫ (f ± g) = ∫ f ± ∫ g."
+            },
+            {
+              "term": "Luas Paksi-x & Paksi-y",
+              "desc": "Paksi-x: ∫ y dx (bawah paksi-x bernilai −ve). Paksi-y: ∫ x dy (kiri paksi-y bernilai −ve). Pecah di pintasan paksi & ambil |nilai|!"
+            },
+            {
+              "term": "Luas Antara Dua Lengkung",
+              "desc": "Cari titik persilangan untuk batas [a, b], lalu kamirkan ∫_a^b (fungsi atas − fungsi bawah) dx (atau tolak luas segi tiga/trapezium)."
+            },
+            {
+              "term": "Isi Padu Kisaran 360°",
+              "desc": "Paksi-x: V = π ∫_a^b y² dx. Paksi-y: V = π ∫_c^d x² dy. Untuk kisaran 180°, darabkan hasil dengan ½."
+            }
+          ],
+          "spokenText": "Teliti rajah dan empat konsep pada zon dua. Jangan sekali kali mengamir terus merentas pintasan paksi apabila mencari luas kerana bahagian negatif di bawah paksi akan menolak bahagian positif di atas paksi. Sentiasa pecahkan kepada dua kamiran berasingan di titik pintasan."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 13, 15, 19 & Isi Padu Kisaran",
+          "examples": [
+            {
+              "title": "Contoh 13 & Contoh 15 (m.s. 95 & 98): Sifat Kamiran & Rantau Bawah Paksi",
+              "problem": "(a) Diberi ∫_2^5 f(x) dx = 12 dan ∫_2^5 [h f(x) − 3] dx = 51; cari h. (b) Cari jumlah luas di antara y = 2x² − 6x dengan paksi-x dari x = 0 hingga x = 6.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Asingkan pemalar −3 dalam kamiran tentu",
+                  "math": "h ∫_2^5 f(x) dx − ∫_2^5 3 dx = 51  =>  12h − [3x]_2^5 = 51  =>  12h − 9 = 51  =>  h = 5",
+                  "note": "Jangan lupa mengamirkan pemalar −3 menjadi −3x antara 2 dan 5."
+                },
+                {
+                  "label": "Langkah 2 — Cari pintasan-x & pecah kamiran [0, 3] + [3, 6]",
+                  "math": "2x(x − 3) = 0 => x = 3  |  ∫_0^3 (2x² − 6x) dx = −9 (Luas = 9)  |  ∫_3^6 (2x² − 6x) dx = 45",
+                  "note": "Jumlah Luas = |−9| + 45 = 54 unit²."
+                }
+              ],
+              "answer": "(a) h = 5   (b) 54 unit²",
+              "spokenText": "Pada kad empat, Contoh Tiga Belas mengingatkan kita supaya turut mengamirkan nombor pemalar tiga menjadi tiga eks apabila memisahkan ungkapan kamiran, memberi nilai hec sama dengan lima. Dalam Contoh Lima Belas pula, lengkung memintas paksi eks di eks bersamaan tiga, maka kita pecahkan kamiran dari sifar ke tiga yang bernilai negatif sembilan dengan tiga ke enam bernilai empat puluh lima untuk mendapat jumlah luas lima puluh empat unit persegi."
+            },
+            {
+              "title": "Contoh 19 (m.s. 103) & Kisaran y = √x pada Paksi-x",
+              "problem": "(a) Cari luas terkurung antara garis y = ½x + 6 dan lengkung y = ½x² + 3. (b) Cari isi padu kisaran 360° bagi y = √x dari x = 0 ke 4 pada paksi-x.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari persilangan & kamirkan (atas − bawah)",
+                  "math": "½x² + 3 = ½x + 6 => x² − x − 6 = 0 => x = −2, 3  |  L = ∫_{-2}^3 (½x − ½x² + 3) dx = 125/12",
+                  "note": "[x²/4 − x³/6 + 3x]_{-2}^3 = 27/4 − (−11/3) = 125/12 unit²."
+                },
+                {
+                  "label": "Langkah 2 — Guna V = π ∫ y² dx bagi y = √x dari x = 0 hingga 4",
+                  "math": "V = π ∫_0^4 (√x)² dx = π ∫_0^4 x dx = π [x² / 2]_0^4 = π(8 − 0) = 8π unit³",
+                  "note": "Kuasa dua bagi √x terus menjadi x sebelum dikamirkan."
+                }
+              ],
+              "answer": "(a) 125/12 unit²   (b) 8π unit³",
+              "spokenText": "Kad lima menunjukkan cara mencari luas antara garis dengan lengkung serta isi padu kisaran. Samakan dua persamaan untuk mendapat batas negatif dua dan tiga, lalu kamirkan garis atas tolak lengkung bawah bagi mendapat seratus dua puluh lima per dua belas. Untuk isi padu kisaran tiga ratus enam puluh darjah bagi wai sama dengan punca kuasa dua eks pula, kuasaduakan wai menjadi eks dahulu sebelum mengamirkan dari sifar ke empat bagi memperoleh lapan pi unit padu."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh pada zon tiga. Apabila mengira luas antara dua graf, sentiasa semak kedudukan graf di atas tolak graf di bawah; manakala untuk isi padu kisaran, pastikan fungsi telah dikuasaduakan dan didarab dengan pemalar pi."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 3.3 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Diberi ∫_0^4 f(x) dx = 4. Hitung nilai bagi ∫_0^2 f(x) dx − ∫_4^2 f(x) dx. (Sumatif Q5a)",
+              "options": [
+                "0",
+                "-4",
+                "4",
+                "8"
+              ],
+              "answer": 2,
+              "explanation": "Dengan sifat pembalikan batas: −∫_4^2 f(x) dx = +∫_2^4 f(x) dx. Maka ∫_0^2 f(x) dx + ∫_2^4 f(x) dx = ∫_0^4 f(x) dx = 4.",
+              "spokenText": "Soalan pertama pada kad enam menguji sifat pembalikan batas kamiran tentu. Perhatikan tanda tolak di hadapan kamiran dari empat hingga dua: apabila batas empat dan dua diterbalikkan, tanda tolak bertukar menjadi tambah dan dua selang itu bercantum daripada sifar hingga empat."
+            },
+            {
+              "q": "Rantau dibatasi oleh lengkung y + x² = 4, paksi-y dan garis y = 3 diputarkan 360° mengelilingi paksi-y. Hitung isi padu janaan dalam sebutan π. (Sumatif Q10c)",
+              "options": [
+                "π unit³",
+                "3π/2 unit³",
+                "9π/2 unit³",
+                "π/2 unit³"
+              ],
+              "answer": 3,
+              "explanation": "Lengkung memotong paksi-y di x = 0 ⇒ y = 4. Maka batas y ialah [3, 4] dan x² = 4 − y. V = π ∫_3^4 (4 − y) dy = π [4y − y²/2]_3^4 = π(8 − 7.5) = π/2 unit³.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, rantau tersebut diputarkan mengelilingi paksi wai, maka gunakan rumus pi kamiran eks kuasa dua di wai. Cari pintasan pada paksi wai apabila eks sama dengan sifar sebagai batas atas, ungkapkan eks kuasa dua sebagai empat tolak wai, dan kamirkan dari tiga hingga empat."
+            }
+          ],
+          "spokenText": "Kini masa untuk menyemak kefahaman kamu di zon empat. Sentiasa perhatikan paksi kisaran yang diminta serta pastikan batas kamiran sepadan dengan pemboleh ubah di dalam kamiran."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 3.3 & Jambatan ke Aplikasi Pengamiran",
+          "takeaways": [
+            "Kamiran tentu ∫_a^b f(x) dx = g(b) − g(a); membalikkan batas menukar tanda kamiran kepada negatif.",
+            "Luas di bawah paksi-x atau di kiri paksi-y mesti diasingkan pada pintasan dan diambil nilai positif.",
+            "Isi padu kisaran 360°: π ∫ y² dx (paksi-x) dan π ∫ x² dy (paksi-y)."
+          ],
+          "examReminder": "Dalam soalan isi padu janaan, calon kerap terlupa mengkuasaduakan fungsi (y² atau x²), tertinggal faktor π, atau terlupa membahagi 2 apabila soalan hanya meminta kisaran 180°!",
+          "nextLessonId": "amt5-3-4",
+          "nextLessonLabel": "Sambung Kelas 3.4: Aplikasi Pengamiran (KBAT)",
+          "spokenText": "Syabas! Kamu sudah menguasai kamiran tentu, luas rantau dan isi padu janaan dalam subtopik tiga perpuluhan tiga. Dalam Kelas tiga perpuluhan empat terakhir untuk bab ini, kita akan mempraktikkan pengamiran dalam masalah reka bentuk mangkuk parabola, biologi, pengisian kolam serta ekonomi."
+        }
+      }
+    },
+    {
+      "id": "amt5-3-4",
+      "code": "3.4",
+      "title": "Aplikasi Pengamiran (KBAT)",
+      "shortTitle": "Aplikasi Pengamiran",
+      "pages": "m.s. 111–113",
+      "sp": "SP 3.4.1",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mangkuk Parabola, Koloni Bakteria, Kolam Renang & Lebihan Ekonomi",
+          "hook": "Daripada mengira isi padu mangkuk seramik berbentuk parabola y = ax² sehingga mengira jumlah populasi bakteria daripada kadar pertumbuhannya dA/dt = 2t + 5, pengamiran menjawab masalah nyata pelbagai bidang!",
+          "objectives": [
+            "Memodelkan keratan rentas objek berbentuk parabola y = ax² untuk menghitung isi padu janaan kisaran.",
+            "Menentukan jumlah kuantiti bersih daripada fungsi kadar perubahan menggunakan kamiran tentu ∫_t₁^t₂ (dQ/dt) dt.",
+            "Menyelesaikan masalah bersepadu KBAT dalam kejuruteraan, bongkah berongga dan titik keseimbangan ekonomi."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas tiga perpuluhan empat, kelas penutup Bab Tiga Pengamiran mengikut buku teks muka surat seratus sebelas hingga seratus tiga belas. Hari ini kita teroka aplikasi sebenar pengamiran merentasi kejuruteraan mangkuk parabola, pertumbuhan biologi, pengisian kolam dan pasaran ekonomi."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Strategi Aplikasi Kejuruteraan, Biologi & Ekonomi",
+          "diagramType": "am-int-apps",
+          "diagramCaption": "Rajah 3.4: Strategi aplikasi pengamiran: guna ∫ (y_atas − y_bawah) dx untuk luas antara lengkung, ambil nilai mutlak untuk rantau bawah paksi-x, dan tolak rongga dalaman bagi isi padu kon atau mangkuk.",
+          "formulaBox": "ΔQ = ∫_t₁^t₂ (dQ/dt) dt   |   Lebihan Pengguna = ∫_0^x₀ d(x) dx − x₀y₀   |   V_berongga = V_luar − V_dalam",
+          "diagramSpoken": "Perhatikan tiga kotak strategi pada kad dua. Kotak atas mengingatkan rumus luas antara dua lengkung iaitu fungsi atas tolak fungsi bawah. Kotak merah di kiri mengingatkan nilai mutlak bagi rantau bawah paksi eks, manakala kotak hijau di kanan mengingatkan supaya menolak isi padu rongga seperti kon apabila mengira isi padu bongkah berongga.",
+          "conceptsSpoken": "Kad tiga merumuskan empat aplikasi utama pengamiran. Pertama, mangkuk parabola menggunakan koordinat bucu untuk mencari pemalar lengkung sebelum mengira kisaran paksi wai. Kedua, kamiran tentu kadar perubahan memberi jumlah pertambahan bersih. Ketiga, bongkah berongga menolak isi padu kon atau silinder dalaman. Keempat, lebihan pengguna dan pengeluar menggunakan titik keseimbangan.",
+          "concepts": [
+            {
+              "term": "Model Mangkuk Parabola (y = ax²)",
+              "desc": "Gantikan koordinat tepi mangkuk (jejari, kedalaman) ke dalam y = ax² untuk mencari a, lalu ungkapkan x² = y/a bagi kisaran paksi-y."
+            },
+            {
+              "term": "Kamiran Kadar = Jumlah Bersih",
+              "desc": "Jumlah pertambahan dari t₁ ke t₂ ialah ∫_t₁^t₂ (dQ/dt) dt; jika diberi nilai awal pada suatu masa t, guna kamiran tak tentu + c."
+            },
+            {
+              "term": "Bongkah Berongga / Kon",
+              "desc": "Apabila rantau terkurung oleh garis condong dan lengkung dikisarkan, tolakkan isi padu kon (⅓πr²h) atau silinder dalaman daripada lengkung luar."
+            },
+            {
+              "term": "Lebihan Pengguna & Pengeluar",
+              "desc": "Samakan keluk permintaan d(x) = penawaran s(x) untuk titik keseimbangan (x₀, y₀); Lebihan pengguna = ∫_0^x₀ d(x) dx − x₀y₀."
+            }
+          ],
+          "spokenText": "Teliti rajah dan empat aplikasi pada zon dua. Bezakan dengan jelas dua jenis soalan kadar: jika soalan meminta jumlah pertambahan dalam tempoh tertentu seperti lima jam pertama, guna kamiran tentu dari sifar ke lima; tetapi jika diberi nilai isi padu pada masa tertentu seperti ti sama dengan dua, kamirkan dengan pemalar si dahulu."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 24, 25 & Masalah Kolam Sumatif",
+          "examples": [
+            {
+              "title": "Contoh 24 & 25 (Buku Teks m.s. 111–112): Mangkuk & Koloni Bakteria",
+              "problem": "(a) Mangkuk parabola y = ax² berdiameter 12 cm dan dalam 2 cm; tunjukkan a = 1/18 dan cari isi padu dalam sebutan π. (b) Kadar luas bakteria dA/dt = 2t + 5; cari bilangan sel selepas 5 s (1 cm² = 10⁶ sel).",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari a = 1/18 dengan koordinat (6, 2) & isi padu paksi-y",
+                  "math": "2 = a(6)² => a = 1/18 => x² = 18y  |  V = π ∫_0^2 18y dy = π [9y²]_0^2 = 36π cm³",
+                  "note": "Diameter 12 cm bermaksud jejari x = 6 cm pada kedalaman y = 2 cm."
+                },
+                {
+                  "label": "Langkah 2 — Kamirkan kadar dA/dt dari t = 0 ke 5 s",
+                  "math": "A = ∫_0^5 (2t + 5) dt = [t² + 5t]_0^5 = 25 + 25 = 50 cm²  =>  Sel = 50 × 10⁶ = 5 × 10⁷",
+                  "note": "Darabkan luas 50 cm² dengan sejuta sel per sentimeter persegi."
+                }
+              ],
+              "answer": "(a) a = 1/18, V = 36π cm³   (b) 5 × 10⁷ sel",
+              "spokenText": "Pada kad empat, Contoh Dua Puluh Empat memodelkan mangkuk parabola berdiameter dua belas sentimeter iaitu berjejari enam sentimeter. Masukkan koordinat enam koma dua untuk mendapat nilai ei satu per lapan belas, lalu kamirkan pi lapan belas wai dari sifar hingga dua bagi memperoleh tiga puluh enam pi sentimeter padu. Dalam Contoh Dua Puluh Lima pula, kamiran kadar luas koloni bakteria dari sifar ke lima saat memberi lima puluh sentimeter persegi atau lima darab sepuluh kuasa tujuh sel."
+            },
+            {
+              "title": "Latihan Sumatif Q15 (m.s. 117): Kolam Renang Encik Razak",
+              "problem": "Kadar pengisian air kolam ialah dV/dt = 3t² + 14t (m³/jam) selama 5 jam dengan kedalaman sekata 1.2 m. Kos cat dasar ialah RM5/m². Cukupkah bajet RM1 000?",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung isi padu air V selepas 5 jam",
+                  "math": "V = ∫_0^5 (3t² + 14t) dt = [t³ + 7t²]_0^5 = 125 + 175 = 300 m³",
+                  "note": "Isi padu keseluruhan kolam ialah 300 meter padu."
+                },
+                {
+                  "label": "Langkah 2 — Bahagi dengan kedalaman 1.2 m untuk luas dasar",
+                  "math": "Luas dasar = Isi padu / Kedalaman = 300 / 1.2 = 250 m²",
+                  "note": "Kolam mempunyai keratan sekata: V = Luas dasar × tinggi."
+                },
+                {
+                  "label": "Langkah 3 — Bandingkan kos cat dengan bajet RM1 000",
+                  "math": "Kos cat = 250 × RM5 = RM1 250  (> RM1 000, maka bajet tidak mencukupi)",
+                  "note": "Nyatakan kesimpulan 'tidak mencukupi' secara jelas untuk markah penuh."
+                }
+              ],
+              "answer": "Kos cat = RM1 250; bajet RM1 000 tidak mencukupi.",
+              "spokenText": "Kad lima menyelesaikan soalan pengisian kolam renang daripada Latihan Sumatif. Kamirkan kadar pengisian air tiga ti kuasa dua tambah empat belas ti dari sifar hingga lima jam untuk mendapat isi padu tiga ratus meter padu. Bahagikan isi padu dengan kedalaman satu perpuluhan dua meter untuk memperoleh luas dasar dua ratus lima puluh meter persegi, menjadikan kos cat seribu dua ratus lima puluh ringgit dan melebihi bajet seribu ringgit."
+            }
+          ],
+          "spokenText": "Perhatikan langkah langkah penyelesaian bersepadu pada zon tiga. Dalam soalan kei bat berbentuk keputusan kewangan atau kapasiti, pastikan kamu tidak berhenti pada angka kos sahaja, sebaliknya tulis kesimpulan perbandingan sama ada mencukupi ataupun tidak."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 3.4 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Diberi dV/dt = 10t + 3 (cm³/s) dan apabila t = 2 s, isi padu V = 24 cm³. Hitung nilai V apabila t = 5 s. (Sumatif Q6)",
+              "options": [
+                "140 cm³",
+                "138 cm³",
+                "114 cm³",
+                "136 cm³"
+              ],
+              "answer": 1,
+              "explanation": "V = ∫ (10t + 3) dt = 5t² + 3t + c. Pada t = 2, 24 = 5(4) + 3(2) + c = 26 + c ⇒ c = −2. Maka pada t = 5, V = 5(25) + 3(5) − 2 = 125 + 15 − 2 = 138 cm³.",
+              "spokenText": "Soalan pertama pada kad enam menguji pencarian isi padu daripada kadar apabila diberi syarat awal pada ti sama dengan dua. Kamirkan sepuluh ti tambah tiga bersama pemalar si, cari nilai si daripada dua puluh empat sentimeter padu, kemudian gantikan ti bersamaan lima saat."
+            },
+            {
+              "q": "Lengkung permintaan d(x) = (x − 4)² dan penawaran s(x) = 3x² + 2x + 4 bersilang pada titik keseimbangan P(x₀, y₀). Apakah koordinat P dan nilai lebihan pengguna ∫_0^x₀ d(x) dx − x₀y₀? (Sumatif Q8)",
+              "options": [
+                "P(1, 9) dan 37/3",
+                "P(2, 4) dan 10/3",
+                "P(1, 9) dan 10/3",
+                "P(1, 9) dan 9/2"
+              ],
+              "answer": 2,
+              "explanation": "(x − 4)² = 3x² + 2x + 4 ⇒ x² − 8x + 16 = 3x² + 2x + 4 ⇒ x² + 5x − 6 = 0 ⇒ x₀ = 1 (kerana x ≥ 0), y₀ = 9. Lebihan pengguna = ∫_0^1 (x − 4)² dx − (1)(9) = [(x − 4)³/3]_0^1 − 9 = (−9 + 64/3) − 9 = 37/3 − 9 = 10/3.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, samakan persamaan permintaan dengan penawaran untuk mencari titik keseimbangan pi yang positif. Selepas itu, kamirkan fungsi permintaan dari sifar ke eks sifar dan tolakkan dengan hasil darab eks sifar bersama wai sifar bagi mendapat lebihan pengguna."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan semak faham di zon empat untuk memastikan kamu bersedia menghadapi soalan bersepadu pengamiran dalam kertas peperiksaan sebenar."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 3! Sedia Untuk Latihan Topikal Pengamiran",
+          "takeaways": [
+            "Dalam model parabola y = ax², gantikan separuh diameter sebagai nilai x untuk mencari pemalar a sebelum kisaran paksi-y.",
+            "Kamiran tentu kadar perubahan ∫_t₁^t₂ (dQ/dt) dt memberi jumlah perubahan bersih antara dua masa.",
+            "Anda telah menamatkan keseluruhan Bab 3 Pengamiran (3.1 hingga 3.4) mengikut buku teks KSSM!"
+          ],
+          "examReminder": "Untuk soalan parabola berbentuk diameter (cth. diameter 12 cm), sentiasa bahagi diameter dengan 2 untuk mendapat jejari x = 6 cm sebelum menggantikannya ke dalam y = ax²!",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Latihan Topikal Bab 3: Pengamiran",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua empat kelas dalam Bab Tiga Pengamiran daripada songsangan pembezaan, kamiran tak tentu, kamiran tentu dan isi padu janaan hingga aplikasi kei bat. Klik pautan latihan di bawah untuk menguji kemahiran kamu dengan soalan topikal es pi em."
+        }
+      }
+    }
+  ]
+}

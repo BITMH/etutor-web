@@ -1,0 +1,855 @@
+{
+  "chapterId": "fizik-t4-bab06",
+  "form": 4,
+  "subject": "Fizik",
+  "subjectCode": "4531",
+  "bab": 6,
+  "title": "Cahaya dan Optik",
+  "pages": "230-281",
+  "spRange": "SP 6.1.1 – 6.6.2",
+  "summary": "Kuasai pembiasan cahaya, indeks biasan n = c/v, Hukum Snell serta dalam nyata dan ketara (Eksperimen 6.1–6.2), pantulan dalam penuh (sin c = 1/n) dengan fenomena pelangi, logamaya, periskop prisma dan gentian optik, rajah sinar kanta cembung-cekung serta formula kanta nipis (1/f = 1/u + 1/v, m = v/u), peralatan optik mikroskop majmuk dan teleskop astronomi, serta cermin sfera KSSM Fizik Tingkatan 4.",
+  "practiceUrl": "../nota-interaktif/fizik-t4-bab06/",
+  "lessons": [
+    {
+      "id": "fz4-6-1",
+      "code": "6.1–6.2",
+      "title": "Pembiasan Cahaya, Hukum Snell, Dalam Ketara & Pantulan Dalam Penuh",
+      "shortTitle": "Pembiasan, Snell & Pantulan Dalam Penuh",
+      "pages": "m.s. 232–250",
+      "sp": "SP 6.1.1 – 6.2.4",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Kolam Nampak Cetek dan Jalan Raya Panas Nampak Seperti Berair?",
+          "diagramType": "f4-b06-pembiasan-snell",
+          "diagramCaption": "Rajah 6.3 & 6.6: Sinar cahaya dari udara ke kaca membengkok mendekati garis normal (r < i) mengikut Hukum Snell n1 sin θ1 = n2 sin θ2.",
+          "hook": "Sebiji duit syiling di dasar gelas kelihatan terapung lebih tinggi, manakala lopak air maya muncul di atas tar lebuh raya panas lalu lenyap apabila dihampiri. Semua ilusi optik ini dipandu oleh kelajuan cahaya dan pantulan dalam penuh.",
+          "objectives": [
+            "Menerangkan pembiasan cahaya mengikut ketumpatan optik serta mengira indeks biasan menggunakan n = c/v dan Hukum Snell.",
+            "Menghubungkan dalam nyata H dengan dalam ketara h (n = H/h) termasuk kaedah tanpa paralaks dalam Eksperimen 6.2.",
+            "Menghuraikan dua syarat pantulan dalam penuh (sin c = 1/n) serta aplikasi pelangi, logamaya, periskop prisma dan gentian optik."
+          ],
+          "spokenText": "Selamat datang ke kelas Fizik tingkatan empat bab enam tentang cahaya dan optik. Pernahkah kamu melihat dasar kolam renang kelihatan lebih cetek daripada kedalaman sebenar, atau melihat bayangan air berkilau di atas jalan tar yang panas terik? Hari ini kita akan membongkar rahsia pembiasan cahaya, Hukum Snell, dalam ketara, dan pantulan dalam penuh.",
+          "image": {
+            "src": "images/fizik/fz4-6-1-c1.webp",
+            "alt": "Mengapa Kolam Nampak Cetek dan Jalan Raya Panas Nampak Seperti Berair?",
+            "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+          },
+          "video": {
+            "src": "video/fizik/fz4-6-1.mp4",
+            "poster": "images/fizik/fz4-6-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Pembiasan & Hukum Snell",
+          "title": "Ketumpatan Optik, Indeks Biasan n dan Eksperimen 6.1",
+          "facts": [
+            {
+              "lead": "Pembiasan & Ketumpatan Optik:",
+              "text": "Cahaya merambat dari medium kurang tumpat optik ke lebih tumpat optik (udara -> kaca) akan perlahan dan membengkok MENDEKATI garis normal (r < i); sebaliknya dari lebih tumpat ke kurang tumpat, ia laju dan membengkok MENJAUHI normal (r > i)."
+            },
+            {
+              "lead": "Ketumpatan Optik ≠ Ketumpatan Jisim:",
+              "text": "Minyak zaitun mempunyai ketumpatan jisim lebih rendah daripada air dan terapung di atasnya, tetapi ketumpatan optik minyak (n = 1.46) lebih tinggi daripada air (n = 1.33)."
+            },
+            {
+              "lead": "Indeks Biasan & Hukum Snell (Jadual 6.1):",
+              "text": "n = c / v (dengan c = 3.0 × 10⁸ m s⁻¹) dan n1 sin θ1 = n2 sin θ2. Dalam Eksperimen 6.1 (i = 20° hingga 60°), kecerunan graf sin i melawan sin r bersamaan indeks biasan n."
+            }
+          ],
+          "mnemonic": "Kurang -> Lebih tumpat optik: Laju turun, Dekati normal (r < i) | n = c / v = sin i / sin r.",
+          "spokenText": "Pembiasan cahaya berlaku kerana perubahan halaju cahaya apabila melintasi medium berbeza ketumpatan optik. Dari udara ke kaca, laju cahaya berkurang lalu membengkok mendekati garis normal. Indeks biasan en ialah nisbah kelajuan cahaya dalam vakum kepada kelajuannya dalam medium. Menurut Hukum Snell, hasil darab en satu sinus teta satu menyamai en dua sinus teta dua.",
+          "image": {
+            "src": "images/fizik/fz4-6-1-c2.webp",
+            "alt": "Ketumpatan Optik, Indeks Biasan n dan Eksperimen 6.1",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Pantulan Dalam Penuh & Logamaya",
+          "title": "Mengapa Logamaya Terbentuk di Atas Jalan Raya Panas Terik?",
+          "chain": [
+            {
+              "step": "Perbezaan Suhu & Ketumpatan Optik Udara",
+              "text": "Lapisan udara berhampiran asfalt panas mempunyai ketumpatan optik paling RENDAH, manakala lapisan udara lebih sejuk di atas berketumpatan optik lebih TINGGI."
+            },
+            {
+              "step": "Pembiasan Menjauhi Normal Beransur-ansur",
+              "text": "Cahaya dari langit atau awan yang menuju ke bawah dibias menjauhi garis normal berulang kali sehingga sudut tuju i melebihi sudut genting c."
+            },
+            {
+              "step": "Pantulan Dalam Penuh ke Mata Pemerhati",
+              "text": "Cahaya mengalami pantulan dalam penuh ke atas menuju mata pemandu, menghasilkan ilusi imej langit di permukaan jalan seperti lopak air."
+            }
+          ],
+          "analogy": "Lapisan udara panas dekat jalan bertindak seperti cermin terbalik yang melantunkan imej langit ke mata pemandu.",
+          "spokenText": "Fenomena logamaya di jalan raya panas adalah gabungan pembiasan dan pantulan dalam penuh. Lapisan udara panas dekat jalan mempunyai ketumpatan optik lebih rendah daripada udara sejuk di atas. Cahaya langit yang turun dibias menjauhi normal berulang kali sehingga sudut tuju melebihi sudut genting, lalu terpantul penuh ke mata sebagai bayangan lopak air."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Dalam Nyata vs Dalam Ketara",
+          "title": "Formula Dalam Nyata (H), Dalam Ketara (h) & Eksperimen 6.2",
+          "diagramType": "f4-b06-dalam-nyata-ketara",
+          "diagramCaption": "Rajah 6.9 & 6.12: Cahaya dari objek dasar air dibias menjauhi normal di permukaan menghasilkan imej maya lebih cetek (h < H).",
+          "clauses": [
+            {
+              "clause": "Dalam Nyata (H) vs Dalam Ketara (h):",
+              "text": "Bagi pemerhati di udara melihat objek di dalam air atau kaca, sinar dibias menjauhi normal lalu membentuk imej maya lebih dekat ke permukaan (h < H), dengan indeks biasan n = H / h."
+            },
+            {
+              "clause": "Arah Pemerhatian Berbeza (Rajah 6.10):",
+              "text": "Sebaliknya, bagi penyelam di dalam air melihat jurulatih di udara, cahaya dibias mendekati garis normal sehingga imej jurulatih kelihatan lebih tinggi dan lebih jauh."
+            },
+            {
+              "clause": "Eksperimen 6.2 (Kaedah Tanpa Paralaks):",
+              "text": "Pin objek Po di dasar bikar air berjarak H, dan pin imej Pi di luar dilaraskan hingga segaris tanpa paralaks; dalam ketara h = H - y, dan kecerunan graf H melawan h memberikan indeks biasan n."
+            }
+          ],
+          "spokenText": "Apabila kita melihat ikan di dalam kolam dari udara, sinar cahaya dari ikan dibias menjauhi garis normal di permukaan air. Mata kita mengunjurkan sinar secara lurus lalu melihat imej maya ikan lebih cetek daripada kedalaman sebenar. Indeks biasan air ialah nisbah dalam nyata hech besar kepada dalam ketara hech kecil.",
+          "image": {
+            "src": "images/fizik/fz4-6-1-c4.webp",
+            "alt": "Formula Dalam Nyata (H), Dalam Ketara (h) & Eksperimen 6.2",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mengira Indeks Biasan daripada Kenaikan Ketara Syiling",
+          "q": "Sekeping duit syiling di dasar sebuah bikar berisi cecair X berjarak dalam nyata 14.0 cm kelihatan terangkat setinggi 4.0 cm apabila dilihat dari atas. Berapakah indeks biasan cecair X?",
+          "options": [
+            "1.25",
+            "1.40",
+            "1.75",
+            "3.50"
+          ],
+          "answer": 1,
+          "explanation": "Berhati-hati! Kenaikan ketara ialah 4.0 cm, maka dalam ketara h (jarak imej dari permukaan atas) = 14.0 - 4.0 = 10.0 cm. Oleh itu n = H / h = 14.0 / 10.0 = 1.40.",
+          "spokenText": "Hati hati dengan perangkap soalan dalam ketara ini. Syiling di dasar bikar sedalam empat belas sentimeter kelihatan terangkat sebanyak empat sentimeter. Tolak kenaikan itu untuk mencari jarak imej dari permukaan air sebelum membahagikannya."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Syarat PDP & Gentian Optik",
+          "title": "Dua Syarat Wajib Pantulan Dalam Penuh, Pelangi, Prisma & Gentian Optik",
+          "clauses": [
+            {
+              "clause": "2 Syarat Wajib Pantulan Dalam Penuh (PDP):",
+              "text": "(1) Cahaya mesti merambat dari medium LEBIH tumpat optik ke medium KURANG tumpat optik, DAN (2) Sudut tuju i mesti MELEBIHI sudut genting c (i > c), di mana sin c = 1 / n."
+            },
+            {
+              "clause": "Pelangi & Aktiviti 6.6:",
+              "text": "Sinar matahari memasuki titisan hujan (pembiasan & penyebaran), mengalami pantulan dalam penuh di dinding belakang titisan, lalu dibias keluar ke mata. Dalam aliran air melengkung, cecair indeks n lebih tinggi (minyak) mengecilkan c lalu menambah bilangan pantulan dalam penuh."
+            },
+            {
+              "clause": "Periskop Prisma & Gentian Optik:",
+              "text": "Prisma 45°–45°–90° memantul 100% cahaya kerana i = 45° > c kaca (≈ 42°). Gentian optik telekomunikasi dan endoskop pula mempunyai teras dalam berindeks biasan TINGGI dan penyalut luar berindeks biasan RENDAH."
+            }
+          ],
+          "mnemonic": "Gentian Optik: TERAS = n TINGGI (laju perlahan) | PENYALUT = n RENDAH (laju tinggi) | sin c = 1/n.",
+          "spokenText": "Pantulan dalam penuh hanya berlaku apabila dua syarat dipenuhi serentak: pertama, cahaya bergerak dari medium lebih tumpat optik ke kurang tumpat optik, dan kedua, sudut tuju melebihi sudut genting si dengan sinus si sama dengan satu per en. Dalam gentian optik, teras dalam mempunyai indeks biasan tinggi manakala penyalut luar mempunyai indeks biasan rendah.",
+          "image": {
+            "src": "images/fizik/fz4-6-1-c6.webp",
+            "alt": "Dua Syarat Wajib Pantulan Dalam Penuh, Pelangi, Prisma & Gentian Optik",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Sudut Genting",
+          "title": "Perbandingan Tiga Keadaan Sudut Tuju (i < c, i = c, i > c) & Aplikasi",
+          "diagramType": "f4-b06-pantulan-dalam-penuh",
+          "diagramCaption": "Rajah 6.19: Perlakuan sinar cahaya dalam blok kaca semi bulatan apabila sudut tuju i lebih kecil, sama dengan, atau lebih besar daripada sudut genting c.",
+          "columns": [
+            "i < c dan i = c (Pembiasan Masih Berlaku)",
+            "i > c (Pantulan Dalam Penuh 100%)"
+          ],
+          "rows": [
+            {
+              "aspect": "Laluan Sinar di Sempadan",
+              "left": "i < c: Sinar dibias menjauhi normal (pantulan lemah). i = c: Sinar biasan menyusuri sempadan pada sudut biasan r = 90°.",
+              "right": "Tiada sinar biasan langsung; 100% tenaga cahaya dipantulkan semula ke dalam medium lebih tumpat."
+            },
+            {
+              "aspect": "Kelebihan berbanding Cermin Biasa",
+              "left": "Sebahagian cahaya masih menembusi sempadan keluar ke udara.",
+              "right": "Pantulan 100% tanpa kehilangan keamatan dan bebas imej berganda seperti cermin bersalut perak."
+            },
+            {
+              "aspect": "Kesan Nilai Indeks Biasan n",
+              "left": "Kaca crown (n = 1.52) mempunyai sudut genting c = 41.1°.",
+              "right": "Intan (n = 2.42) mempunyai sudut genting sangat kecil (c = 24.4°), menjadikannya berkilau kuat!"
+            }
+          ],
+          "analogy": "Intan ibarat perangkap cahaya terbaik: sudut genting 24.4° yang sangat kecil memerangkap hampir semua cahaya memantul berulang kali sebelum keluar berkilauan.",
+          "spokenText": "Jadual pada kad tujuh membandingkan tiga keadaan sudut tuju cahaya menuju sempadan udara. Apabila sudut tuju kurang daripada sudut genting, cahaya masih terbias keluar. Apabila tepat pada sudut genting, sinar menyusur sempadan pada sudut sembilan puluh darjah. Apabila sudut tuju melebihi sudut genting, seratus peratus cahaya mengalami pantulan dalam penuh tanpa kehilangan keamatan."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Kesilapan Lazim Subtopik 6.1–6.2",
+          "title": "Dua Perangkap Utama Hukum Snell & Ciri Ketulan Intan",
+          "facts": [
+            {
+              "lead": "Graf r melawan i vs sin i melawan sin r (Eksperimen 6.1):",
+              "text": "Graf r melawan i menghasilkan lengkung (bukan berkadar terus), tetapi graf sin i pada paksi-y melawan sin r pada paksi-x menghasilkan garis lurus melalui asalan dengan kecerunan sama dengan indeks biasan n."
+            },
+            {
+              "lead": "Mengapa Cahaya Masuk Normal ke Sisi AB Periskop Prisma?",
+              "text": "Sinar memasuki muka AB pada sudut tuju 0° tanpa pembiasan, lalu tiba di permukaan miring AC pada sudut tuju 45° (> c kaca 42°) dan dipantul 90° menuju prisma bawah sebagai imej tegak sama saiz."
+            }
+          ],
+          "mnemonic": "Kecerunan sin i (y) vs sin r (x) = n | Sudut genting kecil = n tinggi (contoh intan c = 24.4°).",
+          "spokenText": "Jangan terperangkap dalam soalan grafik eksperimen enam perpuluhan satu. Graf sudut biasan melawan sudut tuju berbentuk lengkung, tetapi graf sinus ai melawan sinus ar ialah garis lurus melalui asalan dengan kecerunan bersamaan indeks biasan en. Bagi periskop prisma pula, cahaya masuk tegak pada sudut sifar darjah dan memantul penuh pada sudut empat puluh lima darjah.",
+          "image": {
+            "src": "images/fizik/fz4-6-1-c8.webp",
+            "alt": "Dua Perangkap Utama Hukum Snell & Ciri Ketulan Intan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menghitung Sudut Genting & Memilih Gentian Optik",
+          "q": "Suatu gentian kaca tulen mempunyai indeks biasan n = 1.60 di bahagian teras dalam dan dibalut dengan penyalut berindeks biasan lebih rendah. Berapakah sudut genting teras kaca tersebut terhadap udara (n = 1.00)?",
+          "options": [
+            "32.5°",
+            "38.7°",
+            "41.8°",
+            "51.3°"
+          ],
+          "answer": 1,
+          "explanation": "Menggunakan sin c = 1 / n = 1 / 1.60 = 0.625. Maka c = sin⁻¹(0.625) = 38.68° (≈ 38.7°).",
+          "spokenText": "Kira sudut genting bagi teras kaca gentian optik yang mempunyai indeks biasan satu perpuluhan enam kosong apabila bersempadan dengan udara. Gunakan rumus sinus sudut genting sama dengan satu per en."
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Reka Bentuk Gentian Optik & Hukum Snell (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Seorang jurutera telekomunikasi memilih gentian optik untuk menghantar data internet berkelajuan tinggi. (a) Nyatakan dua ciri struktur gentian optik yang memastikan pantulan dalam penuh berlaku sepanjang kabel. (b) Jika sinar cahaya dari udara memasuki blok kaca crown (n = 1.52) pada sudut tuju 40°, hitung sudut biasannya. [4 markah]",
+          "steps": [
+            {
+              "code": "G1",
+              "label": "Ketumpatan Optik Teras vs Penyalut:",
+              "text": "Teras dalam mesti mempunyai indeks biasan lebih TINGGI (lebih tumpat optik) daripada penyalut luar yang mempunyai indeks biasan lebih RENDAH."
+            },
+            {
+              "code": "G2",
+              "label": "Ketulenan & Kelenturan:",
+              "text": "Diperbuat daripada gentian kaca atau plastik sangat tulen dengan permukaan dalam licin serta lenturan tidak terlalu tajam supaya sudut tuju sentiasa melebihi sudut genting c."
+            },
+            {
+              "code": "H1",
+              "label": "Hukum Snell:",
+              "text": "n = sin i / sin r -> 1.52 = sin 40° / sin r."
+            },
+            {
+              "code": "H2",
+              "label": "Sudut Biasan r:",
+              "text": "sin r = 0.6428 / 1.52 = 0.4229, maka r = 25.0°."
+            }
+          ],
+          "tip": "Untuk soalan pengubahsuaian gentian optik, sentiasa tulis dengan jelas: 'indeks biasan teras > indeks biasan penyalut' dan 'sudut tuju > sudut genting'.",
+          "spokenText": "Dalam soalan rekabentuk gentian optik kertas dua, pastikan kamu menulis dengan tepat bahawa indeks biasan teras dalam mestilah lebih tinggi daripada indeks biasan penyalut luar, serta kabel tidak dibengkokkan terlalu tajam agar sudut tuju kekal melebihi sudut genting. Kemudian gunakan Hukum Snell untuk mencari sudut biasan."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Membandingkan Arah Pembengkokan antara Tiga Medium",
+          "q": "Sinar cahaya bergerak daripada air (n = 1.33) memasuki lapisan minyak zaitun (n = 1.46) pada sudut tuju 35° dan kemudian memasuki udara (n = 1.00). Bagaimana arah pembengkokan sinar itu pada kedua-dua sempadan?",
+          "options": [
+            "Menjauhi normal ke dalam minyak, kemudian mendekati normal ke udara",
+            "Mendekati normal ke dalam minyak (kerana n minyak > n air), kemudian menjauhi normal apabila keluar ke udara",
+            "Tidak membengkok di kedua-dua sempadan kerana minyak terapung di atas air",
+            "Mengalami pantulan dalam penuh serta-merta dari air ke minyak"
+          ],
+          "answer": 1,
+          "explanation": "Dari air (1.33) ke minyak (1.46), n meningkat jadi halaju berkurang dan sinar membengkok mendekati garis normal. Dari minyak (1.46) ke udara (1.00), n menurun jadi halaju bertambah dan sinar membengkok menjauhi garis normal.",
+          "spokenText": "Soalan kei bat ini menguji perbezaan ketumpatan optik dengan ketumpatan jisim. Apabila cahaya bergerak dari air ke minyak zaitun lalu keluar ke udara, bagaimanakah arah pembengkokan sinar berbanding garis normal pada setiap sempadan?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 1",
+          "title": "Rumusan: Pembiasan, Dalam Ketara & Pantulan Dalam Penuh",
+          "takeaways": [
+            "Indeks biasan n = c / v = (n2/n1) mengikut Hukum Snell n1 sin θ1 = n2 sin θ2; kurang ke lebih tumpat membias mendekati normal (r < i).",
+            "Dalam nyata H dan dalam ketara h dihubungkan melalui n = H / h (Eksperimen 6.2 kaedah tanpa paralaks).",
+            "Pantulan dalam penuh berlaku apabila cahaya dari medium lebih tumpat ke kurang tumpat dengan sudut tuju i > sudut genting c (sin c = 1/n); diaplikasikan dalam pelangi, logamaya, periskop prisma dan gentian optik."
+          ],
+          "mnemonic": "n = c/v = sin i / sin r = H / h = 1 / sin c.",
+          "examReminder": "Fokus SPM: Sentiasa tulis DUA syarat pantulan dalam penuh dan ingat teras gentian optik mempunyai n lebih tinggi daripada penyalut.",
+          "nextLessonId": "fz4-6-2",
+          "nextLessonLabel": "Teruskan ke 6.3–6.4 · Kanta, Rajah Sinar & Formula Kanta Nipis",
+          "spokenText": "Tahniah kerana telah menguasai separuh pertama bab enam tentang pembiasan dan pantulan dalam penuh. Ingat empat rumus indeks biasan yang saling berkait serta dua syarat pantulan dalam penuh. Dalam pelajaran seterusnya, kita akan melukis rajah sinar kanta cembung dan cekung serta mengira formula kanta nipis.",
+          "image": {
+            "src": "images/fizik/fz4-6-1-c12.webp",
+            "alt": "Rumusan: Pembiasan, Dalam Ketara & Pantulan Dalam Penuh",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz4-6-2",
+      "code": "6.3–6.4",
+      "title": "Kanta Cembung & Cekung, Rajah Sinar & Formula Kanta Nipis",
+      "shortTitle": "Kanta, Rajah Sinar & Formula Kanta",
+      "pages": "m.s. 251–262",
+      "sp": "SP 6.3.1 – 6.4.2",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Kanta Pembesar Boleh Membakar Kertas tetapi Kanta Cekung Tidak?",
+          "diagramType": "f4-b06-kanta-cembung-cekung",
+          "diagramCaption": "Rajah 6.26 & 6.27: Kanta cembung menumpukan sinar selari ke titik fokus nyata F (+f), manakala kanta cekung mencapahkan sinar seolah-olah dari fokus maya F (-f).",
+          "hook": "Letakkan objek jauh di hadapan kanta cembung dan imej terbalik terbentuk pada skrin; dekatkan kanta yang sama pada u < f dan ia menjadi kanta pembesar tegak. Bagaimanakah satu kanta cembung boleh menghasilkan kedua-dua sifat imej yang bertentangan ini?",
+          "objectives": [
+            "Membezakan kanta cembung (penumpu) dan kanta cekung (pencapah) serta tujuh istilah optik utama Jadual 6.5.",
+            "Melukis tiga sinar utama (Jadual 6.6) untuk menentukan ciri imej pada pelbagai jarak objek u (Jadual 6.7 & 6.8).",
+            "Menggunakan pembesaran linear m = v/u dan formula kanta nipis 1/f = 1/u + 1/v mengikut peraturan tanda Jadual 6.10."
+          ],
+          "spokenText": "Selamat kembali ke pelajaran kedua bab enam tentang kanta dan formula kanta nipis. Mengapakah kanta cembung dapat memfokus cahaya matahari untuk menyalakan kertas manakala kanta cekung mencapahkan cahaya? Bagaimana pula kedudukan objek menentukan sama ada imej yang terbentuk adalah nyata atau maya? Mari kita teroka rajah sinar dan pengiraan kanta.",
+          "image": {
+            "src": "images/fizik/fz4-6-2-c1.webp",
+            "alt": "Mengapa Kanta Pembesar Boleh Membakar Kertas tetapi Kanta Cekung Tidak?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Kanta & 7 Istilah Optik",
+          "title": "Sifat Penumpuan-Pencapahan & Tujuh Istilah Optik (Jadual 6.5)",
+          "facts": [
+            {
+              "lead": "Kanta Cembung (+f) vs Kanta Cekung (-f):",
+              "text": "Kanta cembung lebih tebal di tengah dan menumpukan sinar selari ke titik fokus nyata F (panjang fokus f boleh dianggar terus pada skrin putih menggunakan objek jauh di luar tingkap dalam Aktiviti 6.8); kanta cekung lebih nipis di tengah dan mempunyai F maya."
+            },
+            {
+              "lead": "7 Istilah Optik Jadual 6.5:",
+              "text": "Pusat optik O (sinar melaluinya tidak terbias), Paksi utama (garis lurus melalui O dan pusat kelengkungan), Paksi kanta (garis melalui O berserenjang paksi utama), Titik fokus F, Jarak objek u, Jarak imej v dan Panjang fokus f."
+            },
+            {
+              "lead": "Kaitan Ketebalan dengan Panjang Fokus:",
+              "text": "Semakin tebal (melengkung) suatu kanta cembung, semakin pendek panjang fokusnya f dan semakin tinggi kuasa pembiasannya."
+            }
+          ],
+          "mnemonic": "Objek jauh -> Sinar selari -> Imej tajam di skrin putih terus memberi panjang fokus f kanta cembung!",
+          "spokenText": "Kanta cembung berfungsi sebagai kanta penumpu dengan titik fokus nyata, manakala kanta cekung sebagai kanta pencapah dengan titik fokus maya. Pastikan kamu menguasai tujuh istilah optik termasuk pusat optik ou di mana sinar melaluinya lurus tanpa pembiasan, paksi utama, titik fokus ef, jarak objek yu, jarak imej vi, dan panjang fokus ef.",
+          "image": {
+            "src": "images/fizik/fz4-6-2-c2.webp",
+            "alt": "Sifat Penumpuan-Pencapahan & Tujuh Istilah Optik (Jadual 6.5)",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Zon Ciri Imej Kanta",
+          "title": "Bagaimana Jarak Objek u Mengawal Nyata atau Maya Imej Kanta Cembung?",
+          "chain": [
+            {
+              "step": "Apabila u > f (Objek di Luar Titik Fokus)",
+              "text": "Sinar cahaya yang dibiaskan bersilang di sebelah bertentangan kanta membentuk imej NYATA dan SONGSANG (diperkecil jika u > 2f, sama saiz jika u = 2f, diperbesar jika f < u < 2f)."
+            },
+            {
+              "step": "Apabila u = f (Objek Tepat di Titik Fokus)",
+              "text": "Sinar biasan keluar secara selari tidak bersilang, membentuk imej maya, tegak dan diperbesar di infiniti (lampu sorot)."
+            },
+            {
+              "step": "Apabila u < f (Kanta Pembesar)",
+              "text": "Sinar biasan mencapah di belakang kanta tetapi apabila diunjurkan ke belakang bersilang di sebelah sama objek, membentuk imej MAYA, TEGAK dan DIPERBESAR."
+            }
+          ],
+          "analogy": "Titik fokus F ialah garis sempadan penting: di sebelah luar F (u > f) imej nyata songsang; di sebelah dalam F (u < f) imej maya tegak diperbesar!",
+          "spokenText": "Kedudukan jarak objek yu berbanding panjang fokus ef menentukan ciri imej kanta cembung. Apabila jarak objek melebihi panjang fokus, sinar biasan bersilang di belakang kanta membentuk imej nyata dan songsang. Apabila objek diletakkan lebih dekat daripada panjang fokus seperti dalam kanta pembesar, imej yang terbentuk adalah maya, tegak dan diperbesar."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · 3 Sinar Utama & Pembesaran",
+          "title": "Melukis Rajah Sinar Kanta (Jadual 6.6) dan Pembesaran Linear",
+          "diagramType": "f4-b06-rajah-sinar-kanta",
+          "diagramCaption": "Rajah 6.31: Tiga sinar panduan kanta cembung bagi objek di antara F dan 2F menghasilkan imej nyata, songsang dan diperbesar pada v > 2F.",
+          "clauses": [
+            {
+              "clause": "3 Sinar Utama Kanta (Jadual 6.6):",
+              "text": "(1) Sinar selari paksi utama dibias melalui F (cembung) atau seolah-olah dari F (cekung); (2) Sinar melalui pusat optik O bergerak lurus tanpa terbias; (3) Sinar melalui F (cembung) atau menuju F (cekung) dibias selari paksi utama."
+            },
+            {
+              "clause": "Syarat Melukis Rajah Sinar:",
+              "text": "Hanya DUA daripada tiga sinar utama diperlukan bersilang untuk menanda kedudukan hujung imej; lukis garisan putus-putus bagi unjuran sinar maya dan imej maya."
+            },
+            {
+              "clause": "Pembesaran Linear (m):",
+              "text": "m = tinggi imej (hi) / tinggi objek (ho) = |v| / u. Nilai m > 1 bermakna imej diperbesar, m = 1 sama saiz (u = 2f), dan m < 1 diperkecil."
+            }
+          ],
+          "spokenText": "Untuk melukis rajah sinar kanta dengan kemas, kamu hanya perlukan persilangan dua daripada tiga sinar utama: sinar selari paksi utama yang dibias melalui titik fokus, dan sinar yang melalui pusat optik tanpa terbias. Pembesaran linear em ialah nisbah ketinggian imej kepada ketinggian objek, atau nilai mutlak jarak imej vi dibahagi jarak objek yu.",
+          "image": {
+            "src": "images/fizik/fz4-6-2-c4.webp",
+            "alt": "Melukis Rajah Sinar Kanta (Jadual 6.6) dan Pembesaran Linear",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Menentukan Ciri Imej dan Aplikasi Kanta Cembung",
+          "q": "Sebuah projektor slaid perlu membentuk imej yang nyata, songsang dan diperbesar di atas skrin putih daripada sekeping slaid kecil. Di zon manakah slaid (objek) mesti diletakkan berbanding kanta projektor berpanjang fokus f?",
+          "options": [
+            "u < f",
+            "f < u < 2f",
+            "u = 2f",
+            "u > 2f"
+          ],
+          "answer": 1,
+          "explanation": "Mengikut Jadual 6.7, objek yang diletakkan di antara F dan 2F (f < u < 2f) menghasilkan imej nyata, songsang dan diperbesar pada v > 2F, sesuai untuk projektor slaid.",
+          "spokenText": "Uji kefahaman enam zon kanta cembung kamu. Jika sebuah projektor perlu membentuk imej nyata, songsang dan diperbesar di atas skrin, di zon manakah objek perlu diletakkan?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Formula Kanta Nipis & Eksperimen 6.3",
+          "title": "Peraturan Tanda Jadual 6.10 & Pengesahan Eksperimen 6.3",
+          "clauses": [
+            {
+              "clause": "Formula Kanta Nipis:",
+              "text": "1 / f = 1 / u + 1 / v. Berhati-hati memasukkan tanda positif atau negatif bagi f dan v mengikut Jadual 6.10."
+            },
+            {
+              "clause": "Peraturan Tanda Jadual 6.10:",
+              "text": "Objek nyata u sentiasa (+); Kanta cembung f (+) manakala kanta cekung f (-); Imej nyata v (+) (sebelah bertentangan objek) manakala imej maya v (-) (sebelah sama dengan objek)."
+            },
+            {
+              "clause": "Eksperimen 6.3 (Graf 1/v melawan 1/u):",
+              "text": "Susun objek berlampung, kanta cembung dan skrin putih di atas bangku optik; plot graf 1/v melawan 1/u menghasilkan garis lurus bercerun -1 dengan kedua-dua pintasan paksi bersamaan 1/f."
+            }
+          ],
+          "mnemonic": "Cembung = +f | Cekung = -f | Nyata = +v | Maya = -v | Graf 1/v vs 1/u: Pintasan = 1/f.",
+          "spokenText": "Apabila mengira menggunakan formula kanta nipis satu per ef sama dengan satu per yu tambah satu per vi, kepatuhan pada peraturan tanda amat kritikal. Panjang fokus kanta cembung ialah positif dan kanta cekung ialah negatif. Jarak imej nyata adalah positif manakala imej maya bernilai negatif. Dalam eksperimen enam perpuluhan tiga, pintasan graf satu per vi melawan satu per yu memberikan satu per ef.",
+          "image": {
+            "src": "images/fizik/fz4-6-2-c6.webp",
+            "alt": "Peraturan Tanda Jadual 6.10 & Pengesahan Eksperimen 6.3",
+            "credit": "Wikimedia Commons (CC BY 2.0)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Kanta & Peraturan Tanda",
+          "title": "Perbandingan Ciri Imej Kanta Cembung dengan Kanta Cekung & Peraturan Tanda",
+          "diagramType": "f4-b06-peraturan-tanda",
+          "diagramCaption": "Jadual 6.7, 6.8 & 6.10: Peraturan tanda f, u dan v dalam formula kanta nipis serta julat pembesaran linear m = v/u.",
+          "columns": [
+            "Kanta Cembung (Penumpu, +f)",
+            "Kanta Cekung (Pencapah, -f)"
+          ],
+          "rows": [
+            {
+              "aspect": "Titik Fokus & Sifat Sinar",
+              "left": "Titik fokus nyata (+f); menumpukan sinar selari.",
+              "right": "Titik fokus maya (-f); mencapahkan sinar selari."
+            },
+            {
+              "aspect": "Ciri Imej yang Terbentuk",
+              "left": "Berubah mengikut u: nyata & songsang jika u > f; maya, tegak & diperbesar jika u < f.",
+              "right": "SENTIASA maya, tegak dan diperkecil (v < f) tanpa mengira jarak objek u."
+            },
+            {
+              "aspect": "Penggunaan Utama",
+              "left": "Kamera (u > 2f), projektor (f < u < 2f), kanta pembesar (u < f), cermin mata rabun dekat/jauh (rabun dekat guna cekung).",
+              "right": "Lubang intip pintu (peephole) dan cermin mata rabun jauh (miopia)."
+            }
+          ],
+          "analogy": "Kanta cembung penuh kejutan mengikut jarak u, manakala kanta cekung sangat konsisten: sentiasa maya, tegak dan diperkecil bagi semua jarak objek.",
+          "spokenText": "Jadual pada kad tujuh membandingkan keseluruhan tingkah laku kanta cembung dengan kanta cekung. Kanta cembung bertanda positif ef dan mengubah sifat imejnya bergantung pada jarak objek. Sebaliknya, kanta cekung bertanda negatif ef dan sentiasa menghasilkan imej maya, tegak dan diperkecil pada sebarang jarak objek, sesuai untuk lubang intip pintu dan cermin mata rabun jauh."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Kesilapan Lazim Pengiraan Kanta",
+          "title": "Tiga Perangkap Pengiraan Formula Kanta Nipis di SPM",
+          "facts": [
+            {
+              "lead": "Lupa Menukar Tanda Negatif Kanta Cekung:",
+              "text": "Jika soalan menyebut 'kanta cekung berpanjang fokus 15 cm', wajib masukkan f = -15 cm ke dalam rumus 1/f = 1/u + 1/v."
+            },
+            {
+              "lead": "Lupa Menyongsangkan Nilai Akhir 1/v:",
+              "text": "Selepas mengira 1/v = 1/10 - 1/15 = 1/30, pelajar kerap tertinggal langkah menyongsangkan pecahan untuk mendapat v = +30 cm!"
+            }
+          ],
+          "mnemonic": "Tiga semakan wajib: (1) Tanda ±f betul? (2) Sudah songsangkan 1/v menjadi v? (3) Unit u, v, f seragam (semua cm atau semua m)?",
+          "spokenText": "Elakkan tiga kesilapan lazim semasa mengira soalan kanta nipis. Pertama, sentiasa letakkan tanda negatif untuk panjang fokus kanta cekung. Kedua, jangan lupa menyongsangkan pecahan satu per vi pada langkah terakhir untuk mendapat jarak imej vi. Ketiga, pastikan jarak objek, jarak imej dan panjang fokus menggunakan unit yang seragam.",
+          "image": {
+            "src": "images/fizik/fz4-6-2-c8.webp",
+            "alt": "Tiga Perangkap Pengiraan Formula Kanta Nipis di SPM",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Mengira Kedudukan & Sifat Imej Kanta Cekung",
+          "q": "Satu objek diletakkan 30 cm di hadapan sebuah kanta cekung yang mempunyai panjang fokus 15 cm. Berapakah jarak imej v dan pembesaran linearnya m?",
+          "options": [
+            "v = +30 cm (nyata), m = 1.0",
+            "v = -10 cm (maya), m = 0.33",
+            "v = +10 cm (nyata), m = 0.33",
+            "v = -30 cm (maya), m = 1.0"
+          ],
+          "answer": 1,
+          "explanation": "Kanta cekung: f = -15 cm, u = +30 cm. 1/v = 1/f - 1/u = -1/15 - 1/30 = -3/30 = -1/10, maka v = -10 cm (imej maya di sebelah sama objek). Pembesaran m = |v|/u = 10/30 = 0.33.",
+          "spokenText": "Mari cuba pengiraan kanta cekung mengikut peraturan tanda. Objek diletakkan tiga puluh sentimeter di hadapan kanta cekung berpanjang fokus lima belas sentimeter. Jangan lupa masukkan tanda negatif pada panjang fokus dan hitung jarak imej serta pembesaran."
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Kanta Pembesar & Formula Kanta Nipis (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Seorang ahli gemologi menggunakan kanta cembung berpanjang fokus 10 cm untuk memerhati sebutir berlian yang diletakkan 6 cm di hadapan kanta. (a) Hitung jarak imej v dan pembesaran m. (b) Nyatakan tiga ciri imej yang diperhatikan. [4 markah]",
+          "steps": [
+            {
+              "code": "K1",
+              "label": "Gantikan ke Formula:",
+              "text": "f = +10 cm, u = +6 cm. 1/v = 1/10 - 1/6 = (3 - 5) / 30 = -2/30 = -1/15."
+            },
+            {
+              "code": "K2",
+              "label": "Jarak Imej & Pembesaran:",
+              "text": "v = -15 cm (tanda negatif menunjukkan imej maya); m = |v| / u = 15 / 6 = 2.5."
+            },
+            {
+              "code": "C1",
+              "label": "Ciri Imej 1 & 2:",
+              "text": "Imej ialah MAYA (kerana v negatif / u < f) dan TEGAK."
+            },
+            {
+              "code": "C2",
+              "label": "Ciri Imej 3:",
+              "text": "Imej ialah DIPERBESAR (2.5 kali ganda saiz asal)."
+            }
+          ],
+          "tip": "Dalam rumus pembesaran m = |v| / u, nilai m diambil sebagai magnitud positif, manakala nyata/maya dan tegak/songsang ditafsir daripada tanda v!",
+          "spokenText": "Dalam peperiksaan kertas dua, apabila jarak objek enam sentimeter kurang daripada panjang fokus sepuluh sentimeter, kanta cembung bertindak sebagai kanta pembesar. Pengiraan menghasilkan jarak imej negatif lima belas sentimeter dan pembesaran dua perpuluhan lima. Tanda negatif itu mengesahkan bahawa imej adalah maya, tegak dan diperbesar."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menentukan Panjang Fokus daripada Graf Eksperimen 6.3",
+          "q": "Dalam Eksperimen 6.3 menggunakan satu kanta cembung, murid memperoleh graf garis lurus 1/v melawan 1/u yang memintas paksi 1/v pada nilai 0.08 cm⁻¹. Berapakah panjang fokus f kanta itu?",
+          "options": [
+            "8.0 cm",
+            "12.5 cm",
+            "16.0 cm",
+            "25.0 cm"
+          ],
+          "answer": 1,
+          "explanation": "Apabila 1/u = 0, persamaan 1/v + 1/u = 1/f memberi pintasan 1/v = 1/f = 0.08 cm⁻¹. Oleh itu f = 1 / 0.08 = 12.5 cm.",
+          "spokenText": "Soalan kei bat ini menguji tafsiran graf eksperimen enam perpuluhan tiga. Jika pintasan pada paksi satu per vi bernilai sifar perpuluhan sifar lapan per sentimeter, bagaimanakah cara memperoleh panjang fokus kanta cembung tersebut?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 2",
+          "title": "Rumusan: Kanta Cembung-Cekung, Rajah Sinar & Formula Kanta Nipis",
+          "takeaways": [
+            "Kanta cembung (+f) menumpu sinar ke F nyata dan ciri imejnya bergantung pada u (u > f nyata songsang; u < f maya tegak diperbesar).",
+            "Kanta cekung (-f) mencapah sinar dari F maya dan sentiasa membentuk imej maya, tegak serta diperkecil bagi semua jarak objek u.",
+            "Formula kanta nipis 1/f = 1/u + 1/v dan pembesaran m = |v|/u; pintasan graf 1/v melawan 1/u ialah 1/f."
+          ],
+          "mnemonic": "1/f = 1/u + 1/v | m = v/u | +f Cembung, -f Cekung | +v Nyata, -v Maya.",
+          "examReminder": "Fokus SPM: Lukis 2 sinar utama tepat melalui O dan F dengan anak panah; semak tanda ± dalam pengiraan kanta.",
+          "nextLessonId": "fz4-6-3",
+          "nextLessonLabel": "Teruskan ke 6.5–6.6 · Peralatan Optik & Cermin Sfera",
+          "spokenText": "Tahniah kerana telah menguasai rajah sinar kanta cembung dan cekung serta pengiraan formula kanta nipis. Kamu kini bersedia beralih ke pelajaran penutup tingkatan empat iaitu gabungan dua kanta dalam mikroskop majmuk dan teleskop astronomi serta cermin sfera.",
+          "image": {
+            "src": "images/fizik/fz4-6-2-c12.webp",
+            "alt": "Rumusan: Kanta Cembung-Cekung, Rajah Sinar & Formula Kanta Nipis",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz4-6-3",
+      "code": "6.5–6.6",
+      "title": "Peralatan Optik (Mikroskop & Teleskop) & Cermin Sfera",
+      "shortTitle": "Mikroskop, Teleskop & Cermin Sfera",
+      "pages": "m.s. 263–278",
+      "sp": "SP 6.5.1 – 6.6.2",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bagaimana Dua Kanta Cembung Membuka Dunia Mikrob dan Planet Musytari?",
+          "diagramType": "f4-b06-mikroskop-majmuk",
+          "diagramCaption": "Rajah 6.39: Mikroskop majmuk menggunakan dua kanta cembung berkuasa tinggi (fo < fm, jarak L > fo + fm) untuk menggandakan pembesaran dua peringkat.",
+          "hook": "Pada tahun 1609, Galileo Galilei menggunakan gabungan dua kanta untuk mencerap empat bulan Musytari, manakala Antonie van Leeuwenhoek mencapai pembesaran 300 kali melihat bakteria. Mengapakah mikroskop dan teleskop menyusun dua kanta cembung secara berbeza?",
+          "objectives": [
+            "Menghuraikan prinsip kerja, kedudukan fokus dan ciri imej akhir mikroskop majmuk (L > fo + fm) serta teleskop astronomi (L = fo + fm, M = fo / fm).",
+            "Menerangkan peranan kanta bersaiz kecil dalam kamera telefon pintar dan CCTV terhadap had ketebalan peranti.",
+            "Membandingkan cermin cekung dengan cermin cembung dari segi tiga sinar pantulan, medan penglihatan dan aplikasi harian."
+          ],
+          "spokenText": "Selamat datang ke pelajaran penutup bab enam dan keseluruhan sukatan Fizik tingkatan empat. Hari ini kita akan mengkaji bagaimana dua kanta cembung digabungkan menjadi mikroskop majmuk untuk melihat sel halus dan teleskop astronomi untuk mencerap bintang, serta peranan kanta kecil kamera telefon pintar dan cermin sfera.",
+          "image": {
+            "src": "images/fizik/fz4-6-3-c1.webp",
+            "alt": "Bagaimana Dua Kanta Cembung Membuka Dunia Mikrob dan Planet Musytari?",
+            "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Mikroskop Majmuk & Kanta Mikro",
+          "title": "Operasi 2 Peringkat Mikroskop Majmuk serta Kanta Telefon Pintar",
+          "facts": [
+            {
+              "lead": "Mikroskop Majmuk (Rajah 6.39):",
+              "text": "Menggunakan dua kanta cembung berpanjang fokus pendek dengan fo < fm dan jarak antara kanta L > fo + fm. Objek diletakkan di antara fo dan 2fo supaya kanta objek membentuk I1 (nyata, songsang, diperbesar) di dalam panjang fokus kanta mata (u < fm)."
+            },
+            {
+              "lead": "Imej Akhir I2 Mikroskop:",
+              "text": "Kanta mata bertindak sebagai kanta pembesar yang menghasilkan imej akhir I2 bersifat MAYA, DIPERBESAR dan masih SONGSANG berbanding objek asal O."
+            },
+            {
+              "lead": "Kanta Telefon Pintar & CCTV (Rajah 6.41):",
+              "text": "Kanta cembung kecil membentuk imej nyata, songsang dan diperkecil di atas sensor kamera; jarak minimum antara sensor dengan kanta bersamaan panjang fokus f, yang mengehadkan ketebalan minimum telefon pintar."
+            }
+          ],
+          "mnemonic": "Mikroskop: fo pendek (< fm), L > fo + fm | I1 nyata songsang besar -> I2 maya songsang (vs O) lebih besar.",
+          "spokenText": "Dalam mikroskop majmuk, kedua dua kanta ialah kanta cembung berkuasa tinggi dengan panjang fokus kanta objek lebih pendek daripada kanta mata. Objek diletakkan antara ef ou dan dua ef ou untuk membentuk imej pertama yang nyata, songsang dan diperbesar. Kanta mata kemudian membesarkannya lagi menjadi imej akhir maya yang tetap songsang berbanding objek asal.",
+          "image": {
+            "src": "images/fizik/fz4-6-3-c2.webp",
+            "alt": "Operasi 2 Peringkat Mikroskop Majmuk serta Kanta Telefon Pintar",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Mengapa Imej Akhir Mikroskop Kekal Songsang?",
+          "title": "Jejak Orientasi I1 ke I2 dalam Mikroskop dan Teleskop",
+          "chain": [
+            {
+              "step": "Peringkat 1: Kanta Objek Songsangkan Imej",
+              "text": "Kanta objek membentuk imej pertengahan I1 yang songsang berbanding objek asal O."
+            },
+            {
+              "step": "Peringkat 2: Kanta Mata Bertindak Sebagai Pembesar",
+              "text": "I1 menjadi objek bagi kanta mata pada jarak kurang daripada fm, maka kanta mata mengekalkan orientasi I1 tanpa menyongsangkannya semula."
+            },
+            {
+              "step": "Hasil Akhir I2 Tetap Songsang",
+              "text": "Kerana I1 sudah pun songsang berbanding O, imej akhir I2 yang dilihat mata adalah maya, diperbesar dan kekal songsang berbanding objek O."
+            }
+          ],
+          "analogy": "Jika gambar sudah diterbalikkan sekali oleh kanta pertama, melihat gambar terbalik itu melalui kanta pembesar tetap menampakkan imej yang terbalik!",
+          "spokenText": "Satu soalan kefahaman yang kerap ditanya ialah mengapa imej akhir mikroskop majmuk masih songsang walaupun kanta mata bertindak sebagai kanta pembesar yang menghasilkan imej tegak. Jawapannya ialah kanta pembesar memang mengekalkan orientasi objeknya, tetapi objek bagi kanta mata itu ialah imej pertama yang sudah pun songsang berbanding spesimen asal."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Teleskop Astronomi",
+          "title": "Pelarasan Normal Teleskop Astronomi (L = fo + fm, M = fo / fm)",
+          "diagramType": "f4-b06-teleskop-astronomi",
+          "diagramCaption": "Rajah 6.40: Pada pelarasan normal teleskop astronomi, Fo bertindih dengan Fm (L = fo + fm) menghasilkan imej akhir I2 di infiniti.",
+          "clauses": [
+            {
+              "clause": "Pemilihan Kanta (fo > fm):",
+              "text": "Kanta objek mempunyai panjang fokus fo yang PANJANG dan diameter besar (mengumpul lebih banyak cahaya untuk imej lebih terang), manakala kanta mata mempunyai panjang fokus fm yang PENDEK."
+            },
+            {
+              "clause": "Pelarasan Normal (L = fo + fm):",
+              "text": "Sinar selari dari bintang jauh ditumpukan membentuk I1 (nyata, songsang, diperkecil) tepat di satah fokus bersama Fo = Fm; kanta mata seterusnya menghasilkan imej akhir I2 (maya, songsang, diperbesar) di infiniti."
+            },
+            {
+              "clause": "Pembesaran Teleskop (M = fo / fm):",
+              "text": "Untuk mendapatkan pembesaran lebih tinggi, pilih kanta objek ber-fo panjang dan kanta mata ber-fm pendek. Teleskop astronomi tidak sesuai untuk objek darat kerana imej akhirnya songsang."
+            }
+          ],
+          "spokenText": "Berbeza dengan mikroskop, teleskop astronomi menggunakan kanta objek berpanjang fokus panjang dan kanta mata berpanjang fokus pendek. Pada pelarasan normal, titik fokus kedua dua kanta bertindih sehingga panjang tiub sama dengan ef ou tambah ef em, menghasilkan imej akhir maya dan songsang di infiniti dengan pembesaran ef ou dibahagi ef em.",
+          "image": {
+            "src": "images/fizik/fz4-6-3-c4.webp",
+            "alt": "Pelarasan Normal Teleskop Astronomi (L = fo + fm, M = fo / fm)",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Memilih Kanta & Mengira Pembesaran Teleskop Astronomi",
+          "q": "Seorang murid mempunyai dua kanta cembung berpanjang fokus 80 cm dan 5 cm untuk membina teleskop astronomi pada pelarasan normal. Berapakah panjang tiub teleskop L dan pembesarannya M?",
+          "options": [
+            "L = 75 cm, M = 16 kali",
+            "L = 85 cm, M = 16 kali",
+            "L > 85 cm, M = 400 kali",
+            "L = 85 cm, M = 0.06 kali"
+          ],
+          "answer": 1,
+          "explanation": "Bagi teleskop, fo > fm jadi fo = 80 cm dan fm = 5 cm. Pada pelarasan normal, L = fo + fm = 80 + 5 = 85 cm, dan pembesaran M = fo / fm = 80 / 5 = 16 kali.",
+          "spokenText": "Mari uji pengiraan pelarasan normal teleskop astronomi. Diberi dua kanta cembung berpanjang fokus lapan puluh sentimeter dan lima sentimeter. Kenal pasti kanta objek dan kanta mata sebelum mengira panjang tiub dan pembesaran teleskop."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Cermin Sfera & 3 Sinar Pantulan",
+          "title": "Istilah Cermin Cekung-Cembung (6.6) & Medan Penglihatan",
+          "clauses": [
+            {
+              "clause": "Istilah Optik Cermin Sfera (Jadual 6.12):",
+              "text": "Kutub P (titik tengah permukaan cermin), Pusat kelengkungan C (pusat sfera berjarak jejari kelengkungan r = 2f dari P), dan Titik fokus F (nyata di hadapan cermin cekung; maya di belakang cermin cembung)."
+            },
+            {
+              "clause": "3 Sinar Utama Pantulan (Jadual 6.13):",
+              "text": "(1) Sinar melalui atau menuju C dipantul balik mengikut lintasan asal; (2) Sinar selari paksi utama dipantul melalui F (cekung) atau seolah-olah dari F (cembung); (3) Sinar melalui atau menuju F dipantul selari paksi utama."
+            },
+            {
+              "clause": "Kedudukan Imej & Medan Penglihatan:",
+              "text": "Bagi cermin sfera, imej NYATA terbentuk di HADAPAN cermin, manakala imej MAYA di BELAKANG cermin. Susunan keluasan medan penglihatan: Cermin Cembung > Cermin Satah > Cermin Cekung."
+            }
+          ],
+          "mnemonic": "r = 2f | Cermin: Nyata = HADAPAN, Maya = BELAKANG | Medan Luas: Cembung > Satah > Cekung.",
+          "spokenText": "Subtopik terakhir ialah cermin sfera iaitu cermin cekung dan cermin cembung yang mematuhi hukum pantulan dengan jejari kelengkungan bersamaan dua kali panjang fokus. Berbeza dengan kanta, bagi cermin sfera, imej nyata terbentuk di hadapan cermin manakala imej maya di belakang cermin. Dari segi keluasan medan penglihatan, cermin cembung adalah yang paling luas.",
+          "image": {
+            "src": "images/fizik/fz4-6-3-c6.webp",
+            "alt": "Istilah Cermin Cekung-Cembung (6.6) & Medan Penglihatan",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Cermin Cekung vs Cembung",
+          "title": "Perbandingan Ciri Imej & Aplikasi Cermin Cekung dengan Cermin Cembung",
+          "diagramType": "f4-b06-cermin-sfera",
+          "diagramCaption": "Rajah 6.43, 6.45 & 6.46: Cermin cekung menumpu sinar ke F nyata di hadapan, manakala cermin cembung memberi medan penglihatan luas dengan F maya di belakang.",
+          "columns": [
+            "Cermin Cekung (Penumpu Cahaya)",
+            "Cermin Cembung (Medan Penglihatan Luas)"
+          ],
+          "rows": [
+            {
+              "aspect": "Ciri Imej (Jadual 6.16–6.17)",
+              "left": "Berubah mengikut u: nyata & songsang jika u > f; maya, tegak & diperbesar di belakang cermin jika u < f.",
+              "right": "SENTIASA maya, tegak dan diperkecil di belakang cermin (v < f) bagi semua jarak objek u."
+            },
+            {
+              "aspect": "Aplikasi Pembesar / Pantulan Selari",
+              "left": "Cermin solek & cermin pergigian (u < f -> imej tegak diperbesar); pemantul lampu hadapan kereta (mentol di F -> alur selari jauh).",
+              "right": "Tiada kesan pembesaran; sebaliknya mengecilkan saiz imej untuk memuatkan pemandangan lebih luas."
+            },
+            {
+              "aspect": "Aplikasi Keselamatan & Pengawasan",
+              "left": "Tidak sesuai untuk pengawasan luas kerana medan penglihatan paling sempit.",
+              "right": "Cermin keselamatan selekoh jalan berbahaya, cermin pengawasan pasar raya, cermin pandang sisi & bintik buta kenderaan."
+            }
+          ],
+          "analogy": "Ingat pasangan kembar optik: Cermin Cekung berperangai seperti Kanta Cembung; Cermin Cembung berperangai seperti Kanta Cekung!",
+          "spokenText": "Jadual pada kad tujuh menunjukkan pasangan kembar dalam optik: ciri imej cermin cekung menyamai kanta cembung, manakala cermin cembung menyamai kanta cekung. Cermin cekung digunakan pada cermin gigi dan lampu hadapan kereta, manakala cermin cembung dipasang di selekoh jalan raya dan pasar raya kerana medan penglihatannya yang luas."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Banding Beza Mikroskop vs Teleskop",
+          "title": "Kunci Pembezaan Mikroskop Majmuk dengan Teleskop Astronomi di SPM",
+          "facts": [
+            {
+              "lead": "Panjang Fokus Kanta Objek vs Kanta Mata:",
+              "text": "Mikroskop majmuk: fo < fm (kedua-duanya pendek, berkuasa tinggi). Teleskop astronomi: fo > fm (kanta objek fo panjang dan berdiameter besar untuk cahaya terang)."
+            },
+            {
+              "lead": "Jarak Antara Dua Kanta (L) & Kedudukan I1:",
+              "text": "Dalam mikroskop, L > fo + fm dan I1 terbentuk di antara Fm dengan pusat optik kanta mata; dalam teleskop pelarasan normal, L = fo + fm dan I1 terbentuk tepat pada satah fokus bersama Fo = Fm."
+            }
+          ],
+          "mnemonic": "Mikroskop: fo < fm, L > fo + fm | Teleskop: fo > fm, L = fo + fm, M = fo / fm.",
+          "spokenText": "Jangan sesekali tertukar susunan kanta mikroskop dengan teleskop dalam peperiksaan. Mikroskop menggunakan dua kanta fokus pendek dengan panjang fokus kanta objek lebih kecil daripada kanta mata dan jarak pisahan melebihi hasil tambah kedua duanya. Teleskop pula menggunakan kanta objek berpanjang fokus panjang dan jarak pisahan tepat sama dengan hasil tambah kedua duanya.",
+          "image": {
+            "src": "images/fizik/fz4-6-3-c8.webp",
+            "alt": "Kunci Pembezaan Mikroskop Majmuk dengan Teleskop Astronomi di SPM",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Memilih Cermin Sfera & Kedudukan Mentol Lampu Kereta",
+          "q": "Di manakah filamen mentol lampu hadapan kereta mesti diletakkan di hadapan sebuah pemantul cermin cekung supaya alur cahaya yang dipantulkan keluar secara selari dan mengekalkan keamatan cahaya pada jarak jauh?",
+          "options": [
+            "Di antara kutub P dan titik fokus F",
+            "Tepat di titik fokus F cermin cekung",
+            "Di pusat kelengkungan C (u = 2f)",
+            "Di luar pusat kelengkungan C (u > 2f)"
+          ],
+          "answer": 1,
+          "explanation": "Mengikut sinar utama ketiga Jadual 6.13, sinar cahaya dari titik fokus F yang terkena cermin cekung akan dipantulkan sebagai alur cahaya selari dengan paksi utama pada jarak jauh.",
+          "spokenText": "Uji kefahaman kamu tentang aplikasi cermin cekung pada lampu hadapan kenderaan. Di manakah kedudukan tepat filamen mentol supaya cahaya dapat dipantul sebagai alur selari ke jarak yang jauh?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Soalan Modifikasi Teleskop Astronomi & Cermin Keselamatan (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Seorang ahli astronomi amatur mendapati imej planet yang dilihat melalui teleskopnya kelihatan malap dan kecil. Cadangkan dua pengubahsuaian terhadap kanta teleskop untuk memperoleh imej yang lebih terang dan lebih besar, beserta sebab fizik setiap cadangan. [4 markah]",
+          "steps": [
+            {
+              "code": "M1",
+              "label": "Cadangan Kecerahan (Diameter Kanta Objek):",
+              "text": "Gunakan kanta objek berdiameter atau bukaan lebih besar."
+            },
+            {
+              "code": "S1",
+              "label": "Sebab Kecerahan:",
+              "text": "Kanta berdiameter lebih besar dapat mengumpul lebih banyak cahaya daripada planet yang jauh lalu menghasilkan imej yang lebih terang."
+            },
+            {
+              "code": "M2",
+              "label": "Cadangan Pembesaran (fo panjang / fm pendek):",
+              "text": "Gunakan kanta objek berpanjang fokus fo lebih panjang atau kanta mata berpanjang fokus fm lebih pendek."
+            },
+            {
+              "code": "S2",
+              "label": "Sebab Pembesaran:",
+              "text": "Kerana pembesaran teleskop ialah M = fo / fm, nilai fo lebih besar atau fm lebih kecil akan meningkatkan kuasa pembesaran sudut imej."
+            }
+          ],
+          "tip": "Untuk soalan pengubahsuaian teleskop Kertas 2 Bahagian B atau C, pisahkan jelas antara faktor KECERAHAN (diameter kanta objek) dengan faktor PEMBESARAN (nisbah fo / fm)!",
+          "spokenText": "Apabila menjawab soalan modifikasi teleskop dalam kertas dua, bezakan dua perkara dengan jelas. Untuk menjadikan imej lebih terang, cadangkan kanta objek berdiameter lebih besar agar lebih banyak cahaya dapat dikumpulkan. Untuk menjadikan imej lebih besar pula, cadangkan kanta objek berpanjang fokus lebih panjang atau kanta mata berpanjang fokus lebih pendek mengikut nisbah pembesaran."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menilai Had Ketebalan Kamera Telefon Pintar & Cermin Cembung",
+          "q": "Mengapakah modul kamera telefon pintar memerlukan tonjolan minimum dan tidak boleh dibuat setipis sifar milimeter walaupun menggunakan kanta mikro berkuasa tinggi?",
+          "options": [
+            "Kerana sensor imej memerlukan panjang fokus minimum f (jarak kanta ke sensor ≈ f) untuk memfokuskan imej nyata daripada objek jauh",
+            "Kerana telefon pintar menggunakan cermin cembung yang membentuk imej di hadapan skrin",
+            "Kerana kanta telefon pintar ialah kanta cekung yang mencapahkan cahaya ke bateri",
+            "Kerana cahaya tidak mengalami pembiasan di dalam kanta plastik kecil"
+          ],
+          "answer": 0,
+          "explanation": "Kanta cembung kecil telefon pintar membentuk imej nyata di atas sensor pada jarak minimum bersamaan panjang fokus f (> 0), jadi ketebalan modul kamera terhad kepada panjang fokus f kanta tersebut.",
+          "spokenText": "Soalan kei bat penutup bab enam ini mengaitkan optik dengan teknologi telefon pintar harian kita. Mengapakah modul kamera telefon pintar mempunyai had ketebalan minimum dan tidak boleh ditiadakan tonjolannya secara mutlak?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Bab 6",
+          "title": "Rumusan Lengkap Bab 6: Cahaya dan Optik",
+          "takeaways": [
+            "6.1–6.2: n = c/v = sin i/sin r = H/h; pantulan dalam penuh berlaku dari medium tumpat ke kurang tumpat dengan i > c (sin c = 1/n).",
+            "6.3–6.4: Kanta cembung (+f) & cekung (-f); 1/f = 1/u + 1/v dengan peraturan tanda (+v nyata, -v maya) dan pembesaran m = |v|/u.",
+            "6.5–6.6: Mikroskop (fo < fm, L > fo + fm), Teleskop pelarasan normal (fo > fm, L = fo + fm, M = fo/fm); cermin cekung menyamai kanta cembung manakala cermin cembung memberi medan penglihatan paling luas."
+          ],
+          "mnemonic": "Mikroskop: fo < fm, L > fo + fm | Teleskop: fo > fm, L = fo + fm | Cermin Cembung = Medan Luas.",
+          "examReminder": "Fokus SPM Bab 6: Kuasai pembuktian graf Eksperimen 6.1–6.3, peraturan tanda kanta, dan perbezaan mikroskop, teleskop serta cermin sfera!",
+          "nextLessonId": null,
+          "nextLessonLabel": "Latih Tubi KSSM Fizik T4 Bab 6",
+          "spokenText": "Tahniah kerana telah menamatkan keseluruhan bab enam mengenai cahaya dan optik dengan jayanya. Kamu kini telah melengkapkan ketiga tiga bab penting Fizik tingkatan empat daripada haba, gelombang, hingga kepada cahaya dan optik. Teruskan ke latihan tubi interaktif untuk memantapkan persediaan peperiksaan es pi em kamu.",
+          "image": {
+            "src": "images/fizik/fz4-6-3-c12.webp",
+            "alt": "Rumusan Lengkap Bab 6: Cahaya dan Optik",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

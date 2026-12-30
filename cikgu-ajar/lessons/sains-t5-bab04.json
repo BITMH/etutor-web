@@ -1,0 +1,854 @@
+{
+  "chapterId": "sains-t5-bab04",
+  "form": 5,
+  "subject": "Sains",
+  "subjectCode": "55",
+  "bab": 4,
+  "title": "Kadar Tindak Balas",
+  "pages": "m.s. 114–143",
+  "spRange": "SP 4.1.1 – 4.3.2",
+  "summary": "Kuasai perbezaan tindak balas cepat dan perlahan, pengiraan kadar tindak balas purata serta kadar seketika melalui kecerunan tangen graf, lima faktor kadar tindak balas (suhu, kepekatan, saiz pepejal, mangkin dan tekanan gas) dalam Eksperimen 4.1–4.4, serta aplikasi harian, enzim, Proses Haber dan Proses Sentuh mengikut buku teks KSSM Sains Tingkatan 5.",
+  "practiceUrl": "../kssm/tingkatan-5/sains/bab-4/",
+  "lessons": [
+    {
+      "id": "sn5-4-1",
+      "code": "4.1–4.2",
+      "title": "Konsep Kadar Tindak Balas, Tindak Balas Cepat vs Perlahan, Kadar Purata & Tangen Graf",
+      "shortTitle": "Konsep Kadar, Purata & Tangen Graf",
+      "pages": "m.s. 116–126",
+      "sp": "SP 4.1.1 – 4.1.2",
+      "durationMin": 6,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Bunga Api Meletup Sekelip Mata Tetapi Besi Berkarat Bertahun?",
+          "diagramType": "s5-b04-lengkung-kadar",
+          "diagramCaption": "Rajah 4.1: Perbandingan kecuraman lengkung tindak balas cepat berbanding tindak balas perlahan serta rumus asas kadar tindak balas.",
+          "hook": "Nyalaan gas butana dan pemendakan kuning plumbum(II) iodida lengkap dalam beberapa saat, sedangkan pengaratan paku besi mengambil masa berminggu-minggu. Mengapakah kelajuan tindak balas kimia begitu berbeza?",
+          "objectives": [
+            "Membezakan tindak balas cepat dengan tindak balas perlahan berdasarkan masa dan kadar.",
+            "Mentakrifkan kadar tindak balas serta mengenal pasti perubahan kuantiti bahan dan hasil.",
+            "Menghitung kadar tindak balas purata dan menentukan kadar seketika melalui kecerunan tangen graf."
+          ],
+          "spokenText": "Selamat datang ke kelas Sains tingkatan lima bab empat mengenai Kadar Tindak Balas. Cuba bayangkan perbezaan nyalaan gas butana yang menyambar serta merta berbanding pagar besi yang berkarat secara beransur ansur. Kedua duanya ialah tindak balas kimia, namun kelajuannya amat berbeza. Dalam pelajaran ini, kamu akan menguasai perbezaan tindak balas cepat dan perlahan, pengiraan kadar purata serta cara mengira kadar seketika melalui kecerunan garis tangen pada graf.",
+          "image": {
+            "src": "images/sains/sn5-4-1-c1.webp",
+            "alt": "Mengapa Bunga Api Meletup Sekelip Mata Tetapi Besi Berkarat Bertahun?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn5-4-1.mp4",
+            "poster": "images/sains/sn5-4-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Fenomena Kelajuan Kimia",
+          "title": "Tindak Balas Cepat vs Tindak Balas Perlahan dalam Kehidupan",
+          "facts": [
+            {
+              "lead": "Tindak Balas Cepat (Kadar Tinggi, Masa Singkat):",
+              "text": "Berlaku serta-merta atau dalam masa singkat, seperti nyalaan gas butana, pembakaran petrol, logam kalium dengan air, letupan mercun, tindak balas Maillard pada roti bakar serta pemendakan kuning PbI2 daripada Pb(NO3)2 + KI."
+            },
+            {
+              "lead": "Tindak Balas Perlahan (Kadar Rendah, Masa Panjang):",
+              "text": "Mengambil masa berjam-jam hingga bertahun-tahun, seperti pengaratan besi di udara lembap, fotosintesis tumbuhan hijau, penapaian glukosa oleh yis dan hakisan batu kapur oleh hujan asid."
+            },
+            {
+              "lead": "Takrif Rasmi Kadar Tindak Balas (m.s. 118):",
+              "text": "Perubahan kuantiti bahan tindak balas atau hasil tindak balas per unit masa. Semasa tindak balas berlangsung, kuantiti bahan berkurang manakala kuantiti hasil bertambah."
+            }
+          ],
+          "analogy": "Tindak balas cepat umpama pelari pecut seratus meter yang menamatkan larian dalam beberapa saat, manakala tindak balas perlahan seperti pendaki maraton yang mengambil masa panjang untuk sampai ke garisan penamat.",
+          "spokenText": "Sesuatu tindak balas kimia menukarkan bahan tindak balas kepada hasil tindak balas pada kadar berlainan. Tindak balas cepat mempunyai kadar tinggi dan selesai dalam masa singkat, contohnya pembakaran butana, tindak balas Maillard pada roti bakar dan pemendakan kuning plumbum dua iodida. Tindak balas perlahan pula mengambil masa panjang seperti pengaratan besi, fotosintesis serta hakisan batu kapur. Kadar tindak balas ialah perubahan kuantiti bahan atau hasil per unit masa."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Perubahan Kuantiti & Graf",
+          "title": "Bagaimana Kuantiti Bahan dan Hasil Berubah Sepanjang Tindak Balas?",
+          "chain": [
+            {
+              "step": "Peringkat Awal",
+              "text": "Pada t = 0 s, kuantiti bahan tindak balas maksimum dan kuantiti hasil sifar. Kecerunan graf paling curam kerana perlanggaran paling kerap."
+            },
+            {
+              "step": "Pertengahan",
+              "text": "Kuantiti bahan semakin berkurang (cth. jisim pita Mg susut), manakala kuantiti hasil bertambah (cth. isi padu gas H2 naik atau mendakan PbI2 meninggi), menjadikan lengkung semakin landai."
+            },
+            {
+              "step": "Tindak Balas Lengkap",
+              "text": "Bahan penghad habis bertindak balas. Graf mendatar sepenuhnya (kecerunan = 0 cm^3 s^-1) dan tiada lagi pertambahan hasil walaupun masa terus berjalan."
+            }
+          ],
+          "mnemonic": "Ingat pola graf: Bahan MENURUN dari maksimum; Hasil MENAIK dari sifar dan MENDATAR apabila tindak balas lengkap!",
+          "spokenText": "Apabila tindak balas bermula pada masa sifar saat, kuantiti bahan berada pada paras tertinggi lalu berkurang secara berterusan apabila bertukar menjadi hasil. Sebaliknya, kuantiti hasil seperti isi padu gas hidrogen atau tinggi mendakan bertambah dari sifar sehingga mencapai nilai maksimum. Pada awal masa, lengkung graf paling curam menandakan kadar tertinggi, kemudian menjadi semakin landai sebelum mendatar apabila bahan habis bertindak balas."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Kaedah Pengiraan Graf",
+          "title": "Membezakan Kadar Purata Sela Masa, Keseluruhan dan Tangen",
+          "diagramType": "s5-b04-tangen-seketika",
+          "diagramCaption": "Rajah 4.2: Pengiraan kadar purata keseluruhan menggunakan masa tepat berhenti (180 s) serta segitiga kecerunan garis tangen untuk kadar seketika.",
+          "clauses": [
+            {
+              "clause": "Kadar Purata Keseluruhan (Rajah 4.5):",
+              "text": "Bahagi jumlah isi padu gas maksimum dengan MASA TEPAT tindak balas berhenti (contohnya 35.00 cm^3 / 180 s = 0.19 cm^3 s^-1, BUKAN dibahagi 360 s ketika graf sudah mendatar)."
+            },
+            {
+              "clause": "Kadar Purata Mengikut Sela Masa:",
+              "text": "Dalam minit pertama (0–60 s) = V60 / 60 s; dalam 2 minit pertama (0–120 s) = V120 / 120 s; dalam minit kedua (60–120 s) = (V120 - V60) / 60 s."
+            },
+            {
+              "clause": "Kadar Seketika pada Masa t (Rajah 4.8):",
+              "text": "Lukis garis lurus tangen menyentuh lengkung tepat pada titik t, bina segi tiga bersudut tegak dan kira kecerunan (V2 - V1) / (t2 - t1)."
+            }
+          ],
+          "spokenText": "Dalam peperiksaan, murid mesti bijak membezakan tiga jenis pengiraan kadar daripada graf. Pertama, kadar purata keseluruhan dikira dengan membahagikan jumlah hasil maksimum dengan masa tepat tindak balas berhenti, bukan masa akhir paksi graf yang mendatar. Kedua, kadar purata sela masa seperti minit kedua bermaksud tempoh antara enam puluh hingga seratus dua puluh saat. Ketiga, kadar seketika pada detik tertentu diperoleh melalui kecerunan garis tangen.",
+          "image": {
+            "src": "images/sains/sn5-4-1-c4.webp",
+            "alt": "Membezakan Kadar Purata Sela Masa, Keseluruhan dan Tangen",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham Satu",
+          "title": "Mengelak Perangkap Masa Lengkap dan Sela Masa",
+          "q": "Dalam satu eksperimen gas hidrogen, isi padu gas ialah 20.0 cm^3 pada 60 s, 30.0 cm^3 pada 120 s, dan kekal maksimum 35.0 cm^3 dari 180 s hingga 360 s. Berapakah kadar tindak balas purata keseluruhan?",
+          "options": [
+            "35.0 / 360 = 0.10 cm^3 s^-1",
+            "35.0 / 180 = 0.19 cm^3 s^-1",
+            "(35.0 - 20.0) / 120 = 0.13 cm^3 s^-1",
+            "35.0 / 60 = 0.58 cm^3 s^-1"
+          ],
+          "answer": 1,
+          "explanation": "Tindak balas berhenti menghasilkan gas pada 180 s (kekal 35.0 cm^3 selepas itu), maka kadar purata keseluruhan = 35.0 / 180 = 0.19 cm^3 s^-1.",
+          "spokenText": "Cuba elakkan perangkap graf ini. Jika isi padu gas hidrogen mencapai nilai maksimum tiga puluh lima sentimeter padu pada seratus lapan puluh saat dan terus mendatar hingga tiga ratus enam puluh saat, berapakah kadar tindak balas purata keseluruhan?"
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Contoh Pengiraan Buku Teks",
+          "title": "Analisis Data Pita Magnesium dan Jadual 4.1",
+          "facts": [
+            {
+              "lead": "Contoh Pita Magnesium (Rajah 4.4):",
+              "text": "Sebanyak 0.3 g pita magnesium bertindak balas lengkap dengan asid hidroklorik berlebihan dalam 30 s. Kadar tindak balas purata = 0.3 g / 30 s = 0.01 g s^-1."
+            },
+            {
+              "lead": "Contoh Serbuk Zink (Aktiviti m.s. 124):",
+              "text": "Sebanyak 1.3 g serbuk zink membebaskan 480 cm^3 gas H2 dalam 10 s. Jika soalan meminta unit cm^3 s^-1, kadar = 480 cm^3 / 10 s = 48.0 cm^3 s^-1."
+            },
+            {
+              "lead": "Jadual 4.1 (Penguraian H2O2 + MnO2):",
+              "text": "Gas O2 mencapai maksimum 40.00 cm^3 pada 210 s dan kekal 40.00 cm^3 pada 240 s serta 270 s. Kadar purata keseluruhan = 40.00 / 210 = 0.19 cm^3 s^-1, manakala kadar pada 240 s = 0.00 cm^3 s^-1."
+            }
+          ],
+          "mnemonic": "Sentiasa semak UNIT yang diminta dalam soalan: g s^-1 menggunakan perubahan jisim, manakala cm^3 s^-1 menggunakan isi padu gas!",
+          "spokenText": "Mari lihat contoh pengiraan rasmi daripada buku teks. Apabila sifar perpuluhan tiga gram pita magnesium habis bertindak balas dalam tiga puluh saat, kadar tindak balasnya ialah sifar perpuluhan sifar satu gram per saat. Bagi data jadual empat perpuluhan satu pula, gas oksigen mencapai empat puluh sentimeter padu pada dua ratus sepuluh saat dan kekal sama pada dua ratus empat puluh saat. Oleh itu, kadar seketika pada dua ratus empat puluh saat ialah sifar kerana graf sudah mendatar.",
+          "image": {
+            "src": "images/sains/sn5-4-1-c6.webp",
+            "alt": "Analisis Data Pita Magnesium dan Jadual 4.1",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Pengiraan Kadar",
+          "title": "Kadar Tindak Balas Purata vs Kadar Tindak Balas Seketika",
+          "columns": [
+            "Kadar Tindak Balas Purata",
+            "Kadar Tindak Balas Seketika"
+          ],
+          "rows": [
+            {
+              "aspect": "Definisi & Tempoh",
+              "left": "Nilai purata perubahan kuantiti merentasi satu sela masa (contohnya minit kedua) atau keseluruhan tindak balas.",
+              "right": "Kadar tepat yang berlaku pada satu detik masa tertentu sahaja (contohnya tepat pada t = 60 s)."
+            },
+            {
+              "aspect": "Kaedah Penentuan",
+              "left": "Perubahan kuantiti dalam tempoh tertentu dibahagi dengan panjang sela masa (V2 - V1) / (t2 - t1).",
+              "right": "Lukis garis lurus tangen menyentuh titik masa t pada lengkung dan hitung kecerunan segi tiga."
+            },
+            {
+              "aspect": "Unit & Nilai Trend",
+              "left": "Unit g s^-1 atau cm^3 s^-1; berkurang dari minit pertama ke minit seterusnya.",
+              "right": "Paling tinggi pada t = 0 s, menurun beransur-ansur dan menjadi 0.00 cm^3 s^-1 apabila graf mendatar."
+            }
+          ],
+          "mnemonic": "Purata guna SELA MASA (dari saat A ke saat B); Seketika guna SATU TITIK MASA melalui garis TANGEN!",
+          "spokenText": "Jangan keliru antara kadar purata dengan kadar seketika. Kadar purata sentiasa melibatkan sela tempoh masa, contohnya dalam dua minit pertama atau dalam minit kedua iaitu antara enam puluh hingga seratus dua puluh saat. Sebaliknya, kadar seketika merujuk kepada kelajuan pada satu detik masa tepat, contohnya pada enam puluh saat, dan mesti dikira dengan melukis garis lurus tangen menyentuh lengkung pada titik masa tersebut."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 8 · Mengapa Kadar Menurun?",
+          "title": "Mengapa Kecerunan Tangen Berkurang dari 60 s ke 120 s?",
+          "chain": [
+            {
+              "step": "Permulaan Tindak Balas",
+              "text": "Pada 60 s (Rajah 4.8), kepekatan asid hidroklorik dan jisim zink masih tinggi, menghasilkan kecerunan tangen lebih curam iaitu 0.25 cm^3 s^-1."
+            },
+            {
+              "step": "Bahan Semakin Berkurang",
+              "text": "Pada 120 s, kepekatan ion hidrogen dalam asid dan bilangan atom zink telah susut dengan ketara, menyebabkan perlanggaran zarah semakin jarang berlaku."
+            },
+            {
+              "step": "Tangen Semakin Landai",
+              "text": "Akibatnya kecerunan tangen menurun kepada 0.11 cm^3 s^-1 pada 120 s dan terus turun ke 0.00 cm^3 s^-1 apabila tindak balas tamat."
+            }
+          ],
+          "analogy": "Seperti buah kelapa di pokok yang banyak pada awalnya mudah dipetik dengan pantas, tetapi semakin berkurang baki buahnya, semakin lama masa diambil untuk memetik sebiji lagi.",
+          "spokenText": "Dalam rajah empat perpuluhan lapan bagi tindak balas zink dengan asid hidroklorik, kecerunan tangen pada enam puluh saat ialah sifar perpuluhan dua lima sentimeter padu per saat, tetapi turun kepada sifar perpuluhan satu satu pada seratus dua puluh saat. Mengapakah hal ini berlaku? Semakin masa berlalu, kepekatan asid dan jisim zink semakin berkurang, jadi zarah semakin jarang berlanggar sehingga tindak balas berhenti.",
+          "image": {
+            "src": "images/sains/sn5-4-1-c8.webp",
+            "alt": "Mengapa Kecerunan Tangen Berkurang dari 60 s ke 120 s?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham Dua",
+          "title": "Menentukan Kadar Pada Minit Kedua dan Sifat Seketika",
+          "q": "Berdasarkan bacaan isi padu gas CO2: 0 s = 0 cm^3, 60 s = 23.0 cm^3, 120 s = 37.5 cm^3, 180 s = 45.0 cm^3. Berapakah kadar purata dalam minit kedua dan kaedah mencari kadar pada t = 90 s?",
+          "options": [
+            "0.63 cm^3 s^-1; bahagi isi padu pada 90 s dengan 90 s",
+            "0.24 cm^3 s^-1; lukis tangen menyentuh lengkung pada t = 90 s dan kira kecerunannya",
+            "0.31 cm^3 s^-1; darabkan bacaan 120 s dengan 60 s",
+            "0.00 cm^3 s^-1; ambil bacaan mendatar selepas 180 s"
+          ],
+          "answer": 1,
+          "explanation": "Minit kedua ialah sela 60 s hingga 120 s: (37.5 - 23.0) / (120 - 60) = 14.5 / 60 = 0.24 cm^3 s^-1. Kadar pada masa tepat 90 s ialah kadar seketika menggunakan kecerunan garis tangen.",
+          "spokenText": "Jika gas ialah dua puluh tiga sentimeter padu pada enam puluh saat dan tiga puluh tujuh perpuluhan lima pada seratus dua puluh saat, berapakah kadar purata minit kedua dan kaedah mencari kadar pada sembilan puluh saat?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Jawapan Kertas 2",
+          "title": "Mentafsir Jadual Eksperimen dan Trend Kecerunan Graf",
+          "marks": "Bahagian B · Struktur (4 Markah)",
+          "question": "Jadual menunjukkan isi padu gas oksigen terkumpul bagi penguraian hidrogen peroksida dengan mangkin MnO2: t = 0 s (0 cm^3), 60 s (23.0 cm^3), 120 s (33.0 cm^3), 180 s (39.0 cm^3), 210 s (40.0 cm^3), 240 s (40.0 cm^3). Hitung kadar purata keseluruhan, nyatakan kadar pada 240 s dan terangkan perubahan kadar dari awal hingga akhir. [4 markah]",
+          "steps": [
+            {
+              "code": "K1",
+              "label": "Kadar Purata Keseluruhan:",
+              "text": "Tindak balas lengkap pada 210 s (40.0 cm^3). Kadar = 40.0 / 210 = 0.19 cm^3 s^-1."
+            },
+            {
+              "code": "K2",
+              "label": "Kadar pada 240 s:",
+              "text": "0.00 cm^3 s^-1 kerana lengkung graf mendatar dan tiada lagi gas terbebas."
+            },
+            {
+              "code": "F1",
+              "label": "Trend Perubahan Kadar:",
+              "text": "Kadar tindak balas paling tinggi pada permulaan dan semakin berkurang dengan masa."
+            },
+            {
+              "code": "H1",
+              "label": "Penerangan Saintifik:",
+              "text": "Kepekatan bahan tindak balas (hidrogen peroksida) semakin berkurang sehingga habis bertindak balas."
+            }
+          ],
+          "tip": "Jangan sekali-kali membahagi dengan bacaan terakhir jadual (240 s) jika bacaan sudah mendatar lebih awal pada 210 s!",
+          "spokenText": "Dalam soalan struktur kertas dua, semak waktu tepat bacaan berhenti meningkat sebelum mengira kadar purata keseluruhan. Bagi jadual penguraian hidrogen peroksida, gas berhenti bertambah pada dua ratus sepuluh saat, bukan dua ratus empat puluh saat. Nyatakan nilai kadar purata dengan unit tepat, nyatakan kadar pada dua ratus empat puluh saat ialah sifar, dan jelaskan bahawa kadar menurun kerana kepekatan bahan berkurang."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan Aplikasi",
+          "title": "Mengaitkan Keadaan Bahan dengan Kuantiti Boleh Diukur",
+          "q": "Antara kuantiti berikut, manakah PALING sesuai diukur untuk menentukan kadar tindak balas antara ketulan zink dengan asid nitrik cair?",
+          "options": [
+            "Pertambahan isi padu gas hidrogen yang terkumpul di dalam buret per unit masa",
+            "Pertambahan jisim ketulan zink yang tidak bertindak balas",
+            "Penurunan suhu bilik makmal menggunakan barometer",
+            "Pertambahan kepekatan asid nitrik sepanjang eksperimen"
+          ],
+          "answer": 0,
+          "explanation": "Tindak balas Zn + HNO3 cair membebaskan gas H2; maka pertambahan isi padu gas H2 terkumpul dalam buret per unit masa (cm^3 s^-1) atau pengurangan jisim zink paling sesuai disukat.",
+          "spokenText": "Soalan aplikasi terakhir untuk pelajaran ini. Apabila ketulan zink bertindak balas dengan asid nitrik cair, apakah perubahan kuantiti yang paling mudah dan sesuai diukur secara berterusan untuk menghitung kadar tindak balas tersebut?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran",
+          "title": "Rumusan 4.1–4.2: Konsep Kadar, Purata & Tangen",
+          "takeaways": [
+            "Tindak balas cepat (butana, pemendakan PbI2 kuning) lengkap dalam masa singkat; tindak balas perlahan (pengaratan besi, fotosintesis) mengambil masa panjang.",
+            "Kadar tindak balas ialah perubahan kuantiti bahan (berkurang) atau hasil (bertambah) per unit masa.",
+            "Kadar purata keseluruhan membahagi hasil maksimum dengan masa tepat graf mula mendatar; kadar seketika ialah kecerunan garis tangen pada masa tertentu."
+          ],
+          "mnemonic": "Ingat rumus tiga serangkai: Keseluruhan = V maks / t lengkap; Sela masa = beza V / beza t; Seketika = kecerunan tangen!",
+          "examReminder": "Fokus Peperiksaan: Bezakan frasa 'dalam 2 minit pertama' (bahagi 120 s) dengan 'dalam minit kedua' (bahagi 60 s).",
+          "nextLessonId": "sn5-4-2",
+          "nextLessonLabel": "Sambung 4.3–4.4: 5 Faktor Kadar & Eksperimen 4.1–4.4",
+          "spokenText": "Tahniah kerana berjaya menguasai konsep asas kadar tindak balas, perbezaan tindak balas cepat dengan perlahan serta pengiraan kadar purata dan tangen graf. Sentiasa berhati hati mengesan masa tepat graf mulai mendatar dan menyemak unit jawapan kamu. Dalam pelajaran seterusnya, kita akan meneroka lima faktor yang mempengaruhi kadar tindak balas beserta empat eksperimen wajib makmal.",
+          "image": {
+            "src": "images/sains/sn5-4-1-c12.webp",
+            "alt": "Rumusan 4.1–4.2: Konsep Kadar, Purata & Tangen",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sn5-4-2",
+      "code": "4.3–4.4",
+      "title": "Faktor Suhu, Kepekatan, Saiz Bahan Pepejal, Mangkin & Tekanan (Eksperimen 4.1–4.4)",
+      "shortTitle": "5 Faktor Kadar & Eksperimen 4.1–4.4",
+      "pages": "m.s. 127–135",
+      "sp": "SP 4.2.1",
+      "durationMin": 7,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Serbuk Marmar dan Suhu Panas Menggandakan Kelajuan Tindak Balas?",
+          "diagramType": "s5-b04-tanda-x",
+          "diagramCaption": "Rajah 4.3: Susunan Eksperimen 4.1 (Suhu) dan Eksperimen 4.2 (Kepekatan) menggunakan larutan Na2S2O3 + H2SO4 untuk mengaburkan tanda 'X'.",
+          "hook": "Ahli kimia boleh mempercepat tindak balas dengan mengubah lima faktor utama: Suhu, Kepekatan, Saiz pepejal, Mangkin dan Tekanan gas. Bagaimana setiap faktor ini memacu perlanggaran zarah?",
+          "objectives": [
+            "Menghuraikan lima faktor yang mempengaruhi kadar tindak balas berdasarkan teori perlanggaran zarah.",
+            "Menyatakan pemboleh ubah, definisi operasi serta analisis graf 1/masa bagi Eksperimen 4.1 dan 4.2.",
+            "Membandingkan kesan saiz pepejal (Eksperimen 4.3), mangkin (Eksperimen 4.4) dan tekanan gas."
+          ],
+          "spokenText": "Selamat kembali ke kelas Sains tingkatan lima bab empat. Dalam pelajaran kali ini, kita akan membongkar lima faktor yang mengawal kelajuan tindak balas kimia, iaitu suhu, kepekatan, saiz bahan pepejal, kehadiran mangkin dan tekanan gas. Kita juga akan meneliti empat eksperimen wajib makmal daripada ujian mendakan sulfur kuning yang mengaburkan tanda pangkah hingga pengumpulan gas menggunakan buret terbalik.",
+          "image": {
+            "src": "images/sains/sn5-4-2-c1.webp",
+            "alt": "Mengapa Serbuk Marmar dan Suhu Panas Menggandakan Kelajuan Tindak Balas?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn5-4-2.mp4",
+            "poster": "images/sains/sn5-4-2-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Eksperimen 4.1 & 4.2 (Tanda 'X')",
+          "title": "Faktor Suhu dan Kepekatan dalam Tindak Balas Natrium Tiosulfat",
+          "facts": [
+            {
+              "lead": "Eksperimen 4.1 (Kesan Suhu):",
+              "text": "50 cm^3 Na2S2O3 0.2 mol dm^-3 pada suhu berbeza (suhu bilik, 35 °C, 40 °C, 45 °C, 50 °C) + 5 cm^3 H2SO4 1 mol dm^-3 menghasilkan mendakan sulfur kuning yang mengaburkan tanda 'X' di bawah kelalang kon."
+            },
+            {
+              "lead": "Eksperimen 4.2 (Kesan Kepekatan):",
+              "text": "Suhu dimalarkan pada suhu bilik; kepekatan Na2S2O3 diubah (0.20, 0.16, 0.12, 0.08, 0.04 mol dm^-3) menggunakan air suling supaya jumlah isi padu larutan sentiasa kekal 50 cm^3."
+            },
+            {
+              "lead": "Definisi Secara Operasi & Hubungan 1/Masa:",
+              "text": "Kadar tindak balas = masa yang diambil untuk tanda 'X' tidak kelihatan (berkadar terus dengan 1/masa). Semakin tinggi suhu atau kepekatan, semakin singkat masa tanda 'X' hilang dan semakin tinggi nilai 1/masa."
+            }
+          ],
+          "mnemonic": "Ingat lima faktor dengan S-K-S-M-T: Suhu, Kepekatan, Saiz pepejal, Mangkin, Tekanan gas!",
+          "spokenText": "Dalam eksperimen empat perpuluhan satu dan empat perpuluhan dua, larutan natrium tiosulfat bertindak balas dengan asid sulfurik membentuk mendakan sulfur kuning yang menutup tanda pangkah di atas kertas putih. Pada suhu lebih tinggi, tenaga kinetik zarah bertambah menyebabkan pergerakan lebih pantas. Pada kepekatan lebih tinggi pula, bilangan zarah per unit isi padu bertambah. Kedua duanya memendekkan masa tanda pangkah hilang dan menaikkan nilai satu per masa."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Rantaian Sebab & Akibat Zarah",
+          "title": "Bagaimana Suhu dan Kepekatan Meningkatkan Perlanggaran Berkesan?",
+          "chain": [
+            {
+              "step": "Suhu Meningkat (30 °C -> 50 °C)",
+              "text": "Zarah menyerap tenaga haba lalu tenaga kinetik purata zarah meningkat dan bergerak lebih laju berbanding suhu bilik."
+            },
+            {
+              "step": "Kepekatan Tinggi (0.04 -> 0.20 M)",
+              "text": "Bilangan zarah ion tiosulfat per unit isi padu larutan lebih banyak dan padat dalam ruang yang sama."
+            },
+            {
+              "step": "Kadar Naik & Graf 1/Masa",
+              "text": "Frekuensi perlanggaran berkesan antara zarah meningkat, masa tanda 'X' kabur menjadi singkat dan graf suhu/kepekatan melawan 1/masa menaik."
+            }
+          ],
+          "analogy": "Bayangkan orang ramai berjalan pantas di koridor yang sesak: semakin laju mereka berjalan (suhu) dan semakin ramai orang dalam koridor (kepekatan), semakin kerap mereka bertembung!",
+          "spokenText": "Untuk mendapat markah penuh teori perlanggaran, huraikan rantaian lengkap. Apabila suhu dinaikkan, tenaga kinetik zarah bertambah menyebabkan zarah bergerak lebih laju dan meningkatkan frekuensi perlanggaran berkesan. Apabila kepekatan ditambah, bilangan zarah per unit isi padu meningkat lalu perlanggaran berlaku lebih kerap. Oleh sebab saiz kelalang kon dan isi padu campuran dimalarkan, kedalaman cecair di atas tanda pangkah sentiasa adil."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Faktor Saiz, Mangkin & Tekanan",
+          "title": "Eksperimen 4.3 (Marmar), Eksperimen 4.4 (Mangkin) & Tekanan Gas",
+          "diagramType": "s5-b04-faktor-zarah",
+          "diagramCaption": "Rajah 4.4: Peningkatan jumlah luas permukaan bagi serbuk marmar, laluan tenaga lebih rendah oleh mangkin CuSO4, serta pemampatan zarah gas oleh tekanan tinggi.",
+          "clauses": [
+            {
+              "clause": "Eksperimen 4.3 (Saiz Pepejal CaCO3 + HCl):",
+              "text": "2 g cebisan kecil marmar bertindak balas lebih cepat dengan 40 cm^3 HCl 0.1 M daripada ketulan besar kerana jumlah luas permukaan terdedah lebih besar, namun isi padu gas CO2 akhir tetap SAMA."
+            },
+            {
+              "clause": "Eksperimen 4.4 (Mangkin CuSO4 dalam Zn + HCl):",
+              "text": "Penambahan 5 cm^3 larutan CuSO4 0.5 M mempercepat pembebasan 30 cm^3 gas H2 tanpa mengubah jisim atau sifat kimia mangkin pada akhir tindak balas. Awas: jangan nyalakan gas H2 dalam buret kerana mudah meletup!"
+            },
+            {
+              "clause": "Faktor Ke-5: Tekanan Gas (m.s. 134):",
+              "text": "Tekanan HANYA mempengaruhi bahan tindak balas berkeadaan GAS (tiada kesan ketara pada pepejal atau cecair). Tekanan tinggi memampatkan gas supaya bilangan zarah gas per unit isi padu meningkat."
+            }
+          ],
+          "spokenText": "Tiga faktor seterusnya ialah saiz pepejal, kehadiran mangkin dan tekanan. Dalam eksperimen empat perpuluhan tiga, ketulan marmar yang dihancurkan lebih kecil mempunyai jumlah luas permukaan terdedah lebih besar, jadi gas karbon dioksida terkumpul lebih cepat walaupun isi padu akhir sama. Dalam eksperimen empat perpuluhan empat, mangkin kuprum dua sulfat mempercepat tindak balas zink dengan asid tanpa berubah secara kimia. Tekanan pula hanya mempengaruhi bahan berkeadaan gas.",
+          "image": {
+            "src": "images/sains/sn5-4-2-c4.webp",
+            "alt": "Eksperimen 4.3 (Marmar), Eksperimen 4.4 (Mangkin) & Tekanan Gas",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham Satu",
+          "title": "Mengawal Pemboleh Ubah Eksperimen 4.2",
+          "q": "Dalam Eksperimen 4.2 (kesan kepekatan Na2S2O3), mengapakah air suling ditambah kepada larutan natrium tiosulfat dan saiz kelalang kon mesti dimalarkan?",
+          "options": [
+            "Untuk memalarkan jumlah isi padu larutan dan ketebalan cecair di atas tanda 'X' bagi ujian adil",
+            "Untuk menaikkan suhu larutan supaya sulfur tidak mendak",
+            "Untuk membekalkan gas hidrogen tambahan ke dalam kelalang kon",
+            "Untuk melarutkan mangkin mangan(IV) oksida di dalam bikar"
+          ],
+          "answer": 0,
+          "explanation": "Menambah air suling menukar kepekatan Na2S2O3 sambil memalarkan jumlah isi padu (50 cm^3 + 5 cm^3), dan kelalang kon yang sama saiz memastikan kedalaman cecair di atas tanda 'X' adalah seragam.",
+          "spokenText": "Semak kefahaman kawalan pemboleh ubah kamu. Dalam eksperimen empat perpuluhan dua, mengapakah air suling perlu dicampurkan ke dalam natrium tiosulfat mengikut jadual pencairan serta saiz kelalang kon wajib dimalarkan?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Sifat Khas Mangkin & Keselamatan",
+          "title": "Peraturan Wajib Mangkin & Data Praktis Sumatif 4",
+          "clauses": [
+            {
+              "clause": "Tiga Sifat Wajib Mangkin:",
+              "text": "(1) Mengubah kadar tindak balas tanpa mengubah kuantiti hasil maksimum; (2) Jisim dan sifat kimia mangkin KEKAL SAMA pada akhir tindak balas; (3) Contoh lain: serbuk MnO2 mempercepat penguraian H2O2."
+            },
+            {
+              "clause": "Amaran Keselamatan Eksperimen 4.4 (m.s. 132):",
+              "text": "Gas hidrogen yang terhasil daripada Zn + HCl membentuk campuran mudah meletup dengan udara jika dinyalakan — JANGAN nyalakan gas di dalam buret!"
+            },
+            {
+              "clause": "Analisis Set I vs Set II (Praktis Sumatif 4):",
+              "text": "Set I (2 g ketulan marmar) lengkap pada 180 s (45.0 / 180 = 0.25 cm^3 s^-1); Set II (2 g serbuk marmar) lebih cepat dan lengkap pada 150 s (45.0 / 150 = 0.30 cm^3 s^-1), kedua-duanya mendatar pada 45.0 cm^3."
+            }
+          ],
+          "mnemonic": "Mangkin hanya menukar KECEPATAN dan LALUAN tindak balas — bukan menambah jisim produk maksimum!",
+          "spokenText": "Satu kesilapan lazim pelajar ialah menyangka mangkin atau serbuk halus boleh menggandakan isi padu gas akhir. Sebenarnya, jika jisim bahan tindak balas penghad dan isi padu asid adalah sama, jumlah gas maksimum yang terhasil tetap sama. Mangkin seperti kuprum dua sulfat atau mangan empat oksida hanya mempercepat tindak balas dan jisim kimianya kekal tidak berubah pada penghujung eksperimen. Sentiasa patuhi amaran keselamatan agar tidak menyalakan gas hidrogen dalam buret.",
+          "image": {
+            "src": "images/sains/sn5-4-2-c6.webp",
+            "alt": "Peraturan Wajib Mangkin & Data Praktis Sumatif 4",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Eksperimen Wajib",
+          "title": "Membandingkan Pemboleh Ubah Eksperimen 4.1, 4.2, 4.3 dan 4.4",
+          "columns": [
+            "Eksperimen 4.1 & 4.2 (Tanda 'X')",
+            "Eksperimen 4.3 & 4.4 (Buret Gas)"
+          ],
+          "rows": [
+            {
+              "aspect": "Dimanipulasikan",
+              "left": "Eksp. 4.1: Suhu Na2S2O3 (bilik–50 °C) | Eksp. 4.2: Kepekatan Na2S2O3 (0.04–0.20 M).",
+              "right": "Eksp. 4.3: Saiz marmar (ketulan vs cebisan) | Eksp. 4.4: Kehadiran mangkin CuSO4."
+            },
+            {
+              "aspect": "Bergerak Balas",
+              "left": "Masa yang diambil untuk tanda 'X' tidak kelihatan (kadar berkadar terus dengan 1/masa).",
+              "right": "Masa yang diambil untuk mengumpul 30.00 cm^3 gas CO2 (4.3) atau gas H2 (4.4)."
+            },
+            {
+              "aspect": "Dimalarkan",
+              "left": "Isi padu Na2S2O3 (50 cm^3), isi padu & kepekatan H2SO4 (5 cm^3, 1 M), saiz kelalang kon.",
+              "right": "Suhu, jisim pepejal (2 g), isi padu & kepekatan asid hidroklorik cair (40 cm^3, 0.1 M)."
+            }
+          ],
+          "mnemonic": "Tanda 'X' guna Na2S2O3 + H2SO4 (mendakan sulfur); Buret sesaran air guna marmar/zink + HCl!",
+          "spokenText": "Jadual ini membantu kamu membezakan empat eksperimen wajib dalam bab empat. Eksperimen empat perpuluhan satu dan dua mengukur masa tanda pangkah hilang akibat mendakan sulfur daripada natrium tiosulfat. Sebaliknya, eksperimen empat perpuluhan tiga dan empat menggunakan kelalang kon bersambung kepada buret terbalik berisi air untuk mengukur masa pengumpulan tiga puluh sentimeter padu gas karbon dioksida atau gas hidrogen."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Faktor Tekanan",
+          "title": "Mengapa Tekanan Tidak Memberi Kesan Pada Marmar dan Asid?",
+          "facts": [
+            {
+              "lead": "Syarat Wajib Faktor Tekanan:",
+              "text": "Tekanan hanya mempengaruhi kadar tindak balas apabila bahan tindak balas berkeadaan gas (Praktis Sumatif 4 No. 1b)."
+            },
+            {
+              "lead": "Mekanisme Molekul Gas:",
+              "text": "Peningkatan tekanan memampatkan isi padu gas menjadi lebih kecil supaya molekul gas lebih rapat per unit isi padu, lalu frekuensi perlanggaran berkesan bertambah."
+            },
+            {
+              "lead": "Mengapa Pepejal & Cecair Tidak Terjejas:",
+              "text": "Zarah pepejal dan cecair sudah tersusun rapat dan hampir tidak boleh dimampatkan, maka perubahan tekanan luar tidak mempengaruhi tindak balas CaCO3 dengan HCl."
+            }
+          ],
+          "analogy": "Menekan botol berisi cecair atau batu marmar tidak merapatkan zarahnya, tetapi menekan picagari berisi gas memampatkan molekul gas supaya lebih padat dan mudah berlanggar.",
+          "spokenText": "Soalan perangkap kegemaran pemeriksa ialah menguji kesan tekanan ke atas tindak balas pepejal dan cecair seperti ketulan marmar dalam asid hidroklorik. Jawapan yang tepat ialah tiada perubahan ketara kerana tekanan hanya mempengaruhi bahan tindak balas berkeadaan gas. Hanya gas yang boleh dimampatkan oleh tekanan tinggi supaya bilangan zarah gas per unit isi padu meningkat rapat.",
+          "image": {
+            "src": "images/sains/sn5-4-2-c8.webp",
+            "alt": "Mengapa Tekanan Tidak Memberi Kesan Pada Marmar dan Asid?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham Dua",
+          "title": "Membandingkan Lengkung Graf Ketulan vs Serbuk Marmar",
+          "q": "Set I menggunakan 2 g ketulan marmar besar manakala Set II menggunakan 2 g serbuk marmar halus bersama 40 cm^3 HCl 0.1 mol dm^-3 berlebihan. Bagaimanakah perbandingan kedua-dua lengkung graf isi padu gas CO2 melawan masa?",
+          "options": [
+            "Set II mempunyai kecerunan awal lebih curam dan mendatar lebih awal, tetapi isi padu gas maksimum akhir kedua-duanya adalah sama",
+            "Set II menghasilkan isi padu gas CO2 dua kali ganda lebih banyak berbanding Set I",
+            "Set I lebih curam kerana ketulan besar mempunyai jumlah luas permukaan lebih besar",
+            "Set II mempunyai kecerunan awal lebih landai dan lengkap jauh lebih lambat"
+          ],
+          "answer": 0,
+          "explanation": "Serbuk marmar mempunyai jumlah luas permukaan terdedah lebih besar (lebih curam dan lengkap lebih awal), manakala jisim CaCO3 sama (2 g) memastikan isi padu maksimum CO2 akhir kedua-dua set kekal sama.",
+          "spokenText": "Uji pemahaman graf eksperimen empat perpuluhan tiga. Apabila dua gram ketulan marmar dibandingkan dengan dua gram serbuk marmar halus dalam asid hidroklorik yang sama, bagaimanakah perbandingan kecerunan dan puncak maksimum kedua dua graf?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Jawapan Kertas 2",
+          "title": "Menjawab Soalan Reka Bentuk Eksperimen & Teori Perlanggaran",
+          "marks": "Bahagian C · Esei / Struktur (5 Markah)",
+          "question": "Berdasarkan Eksperimen 4.3, terangkan mengapa serbuk marmar mengambil masa lebih singkat daripada ketulan marmar besar untuk mengumpul 30 cm^3 gas CO2, dan nyatakan kesan penambahan mangkin CuSO4 ke atas jisim akhirnya dalam Eksperimen 4.4. [5 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Faktor Saiz:",
+              "text": "Serbuk marmar mempunyai saiz zarah yang lebih kecil berbanding ketulan marmar besar."
+            },
+            {
+              "code": "H1",
+              "label": "Luas Permukaan:",
+              "text": "Jumlah luas permukaan yang terdedah kepada asid hidroklorik adalah lebih besar (wajib guna frasa 'jumlah luas permukaan')."
+            },
+            {
+              "code": "H2",
+              "label": "Perlanggaran & Masa:",
+              "text": "Frekuensi perlanggaran berkesan antara zarah bertambah, maka kadar tindak balas lebih tinggi dan 30 cm^3 gas CO2 dikumpul lebih singkat."
+            },
+            {
+              "code": "F2",
+              "label": "Ciri Mangkin CuSO4:",
+              "text": "Kadar tindak balas Zn + HCl meningkat, manakala jisim dan sifat kimia mangkin CuSO4 kekal tidak berubah pada akhir tindak balas."
+            }
+          ],
+          "tip": "Dalam soalan saiz bahan pepejal, elakkan menulis 'luas permukaan besar' sahaja; sentiasa tulis kata kunci lengkap skema iaitu 'jumlah luas permukaan terdedah lebih besar'!",
+          "spokenText": "Untuk memperoleh markah penuh struktur kertas dua mengenai faktor saiz pepejal, pastikan kamu menulis kata kunci wajib iaitu jumlah luas permukaan yang terdedah adalah lebih besar. Susuli dengan peningkatan frekuensi perlanggaran berkesan serta masa pengumpulan gas yang lebih singkat. Bagi soalan mangkin pula, nyatakan bahawa sifat kimia dan jisim mangkin kekal sama pada akhir tindak balas."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan Aplikasi",
+          "title": "Menilai Kesan Lima Faktor dalam Situasi Sebenar",
+          "q": "Antara situasi berikut, manakah meningkatkan kadar tindak balas melalui peningkatan tekanan?",
+          "options": [
+            "Memampatkan campuran gas nitrogen dan gas hidrogen pada 200 atm dalam reaktor Proses Haber",
+            "Memanaskan larutan natrium tiosulfat daripada 30 °C kepada 50 °C di dalam kelalang kon",
+            "Menghancurkan ketulan batu kapur menjadi serbuk halus sebelum ditambah asid",
+            "Menambah 5 cm^3 larutan kuprum(II) sulfat ke dalam tindak balas zink dan asid cair"
+          ],
+          "answer": 0,
+          "explanation": "Faktor tekanan hanya berkesan ke atas bahan tindak balas berkeadaan gas, seperti mampatan gas N2 dan H2 pada tekanan tinggi 200 atm dalam Proses Haber.",
+          "spokenText": "Soalan aplikasi terakhir untuk bahagian faktor kadar. Antara empat situasi makmal dan industri berikut, manakah yang menggunakan faktor tekanan secara berkesan untuk mempercepat tindak balas kimia?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran",
+          "title": "Rumusan 4.3–4.4: 5 Faktor & Eksperimen 4.1–4.4",
+          "takeaways": [
+            "Lima faktor kadar tindak balas ialah Suhu, Kepekatan, Saiz pepejal, Mangkin dan Tekanan gas.",
+            "Suhu tinggi menaikkan tenaga kinetik zarah; kepekatan tinggi dan tekanan gas tinggi menaikkan bilangan zarah per unit isi padu; saiz kecil membesarkan jumlah luas permukaan terdedah.",
+            "Mangkin (CuSO4, MnO2) mempercepat kadar tindak balas dengan jisim serta sifat kimia kekal sama dan tidak menambah jumlah hasil maksimum."
+          ],
+          "mnemonic": "Kata kunci emas Kertas 2: Suhu = tenaga kinetik; Kepekatan/Tekanan = zarah per unit isi padu; Saiz = jumlah luas permukaan terdedah!",
+          "examReminder": "Fokus Peperiksaan: Hafal bahan dan definisi operasi Eksperimen 4.1–4.4 serta syarat faktor tekanan (gas sahaja).",
+          "nextLessonId": "sn5-4-3",
+          "nextLessonLabel": "Sambung 4.5–4.6: Aplikasi Harian, Enzim & Proses Haber / Sentuh",
+          "spokenText": "Syabas kerana menamatkan pelajaran lima faktor kadar tindak balas dan kesemua empat eksperimen wajib. Ingat kata kunci khusus bagi setiap faktor serta amalan mengawal pemboleh ubah dalam ujian tanda pangkah dan pengumpulan gas. Dalam pelajaran penutup bab empat nanti, kita akan melihat aplikasi harian, peranan enzim sebagai mangkin biologi serta Proses Haber dan Proses Sentuh.",
+          "image": {
+            "src": "images/sains/sn5-4-2-c12.webp",
+            "alt": "Rumusan 4.3–4.4: 5 Faktor & Eksperimen 4.1–4.4",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sn5-4-3",
+      "code": "4.5–4.6",
+      "title": "Aplikasi Harian, Enzim & Proses Industri (Proses Haber & Proses Sentuh)",
+      "shortTitle": "Aplikasi Harian, Enzim & Industri",
+      "pages": "m.s. 136–143",
+      "sp": "SP 4.3.1 – 4.3.2",
+      "durationMin": 6,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Dari Peti Sejuk Dapur Hingga Reaktor Ammonia dan Asid Sulfurik Dunia",
+          "diagramType": "s5-b04-enzim-harian",
+          "diagramCaption": "Rajah 4.5: Aplikasi konsep kadar tindak balas dalam peti sejuk, pemotongan makanan, periuk tekanan dan enzim serbuk pencuci biologi.",
+          "hook": "Setiap hari kita memanipulasi kadar tindak balas di dapur, dalam pencernaan badan dan dalam kilang kimia gergasi. Bagaimanakah suhu 40 °C, 450 °C dan tekanan 200 atm menyelamatkan makanan serta menghasilkan baja negara?",
+          "objectives": [
+            "Menghubungkaitkan aplikasi harian (peti sejuk, saiz makanan, periuk tekanan, arang) dengan faktor kadar tindak balas.",
+            "Menjelaskan peranan enzim pencernaan dan enzim serbuk pencuci biologi pada suhu optimum 40 °C.",
+            "Menyatakan persamaan serta syarat optimum suhu, tekanan dan mangkin bagi Proses Haber dan Proses Sentuh."
+          ],
+          "spokenText": "Selamat kembali ke pelajaran penutup Sains tingkatan lima bab empat. Konsep kadar tindak balas bukan terhad di makmal sekolah sahaja, malah digunakan setiap hari di dapur rumah, di dalam sistem pencernaan manusia dan di kilang industri kimia. Hari ini kita akan mengkaji aplikasi harian termasuk enzim pencuci biologi, serta dua proses industri utama iaitu Proses Haber dan Proses Sentuh.",
+          "image": {
+            "src": "images/sains/sn5-4-3-c1.webp",
+            "alt": "Dari Peti Sejuk Dapur Hingga Reaktor Ammonia dan Asid Sulfurik Dunia",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn5-4-3.mp4",
+            "poster": "images/sains/sn5-4-3-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Aplikasi Harian & Dapur",
+          "title": "Melambatkan Kerosakan Makanan vs Mempercepat Masakan & Pembakaran",
+          "facts": [
+            {
+              "lead": "Peti Sejuk (Faktor Suhu Rendah):",
+              "text": "Menurunkan suhu simpanan makanan supaya aktiviti bakteria dan tindak balas pereputan menjadi amat perlahan, memanjangkan tempoh kesegaran makanan."
+            },
+            {
+              "lead": "Potongan Kentang/Daging Kecil & Arang Kecil (Faktor Saiz):",
+              "text": "Memotong kentang atau daging kepada ketulan kecil serta menggunakan ketulan arang kecil membesarkan jumlah luas permukaan terdedah supaya makanan cepat masak dan arang cepat menyala."
+            },
+            {
+              "lead": "Periuk Tekanan Tinggi (Faktor Tekanan & Suhu):",
+              "text": "Meningkatkan tekanan wap di dalam periuk tertutup supaya takat didih air melebihi 100 °C, sekali gus memasak daging dan kekacang keras dengan lebih cepat."
+            }
+          ],
+          "analogy": "Peti sejuk menekan brek ke atas bakteria dengan kesejukan, manakala periuk tekanan dan pisau pemotong menekan pedal minyak haba dan luas permukaan untuk memasak pantas!",
+          "spokenText": "Dalam kehidupan harian, faktor kadar tindak balas diubah suai mengikut keperluan kita. Peti sejuk menurunkan suhu untuk melambatkan pertumbuhan bakteria yang merosakkan makanan. Sebaliknya, memotong daging atau kentang menjadi saiz kecil serta membakar arang bersaiz kecil membesarkan jumlah luas permukaan agar masakan dan pembakaran lebih cepat. Periuk tekanan pula menaikkan tekanan dan suhu untuk melembutkan makanan dengan segera."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Enzim Pencernaan & Serbuk Pencuci Biologi",
+          "title": "Bagaimana Enzim Bertindak Sebagai Mangkin Biologi pada Suhu 40 °C?",
+          "chain": [
+            {
+              "step": "Mangkin Biologi Tubuh",
+              "text": "Proses hidup dalam badan iaitu pencernaan makanan dipercepat oleh enzim pencernaan (seperti amilase, protease dan lipase) sebagai mangkin biologi pada suhu badan 37 °C."
+            },
+            {
+              "step": "Pencuci Biologi (40 °C)",
+              "text": "Serbuk pencuci biologi mengandungi enzim protease (mengurai kotoran protein/darah) dan lipase (mengurai lemak/minyak) yang bertindak optimum pada suhu suam 40 °C."
+            },
+            {
+              "step": "Larangan Air 100 °C & Sutera",
+              "text": "Air mendidih (100 °C) menyahasilkan (merosakkan) struktur protein enzim hingga tidak aktif, manakala sutera terdiri daripada gentian protein yang akan diuraikan oleh protease."
+            }
+          ],
+          "mnemonic": "Pencuci Biologi = Protease (urai Protein/darah) + Lipase (urai Lemak/minyak) pada 40 °C; JANGAN air mendidih, JANGAN kain sutera!",
+          "spokenText": "Di dalam tubuh badan kita, pencernaan makanan berlaku pantas kerana bantuan enzim pencernaan yang berfungsi sebagai mangkin biologi. Prinsip sama digunakan dalam serbuk pencuci biologi yang mengandungi enzim protease untuk mengurai kotoran protein dan enzim lipase untuk mengurai minyak pada suhu optimum empat puluh darjah Celsius. Namun air mendidih merosakkan enzim tersebut, manakala kain sutera akan rosak kerana diperbuat daripada protein."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Dua Proses Industri Terbesar",
+          "title": "Syarat Optimum Proses Haber (Ammonia) & Proses Sentuh (Asid Sulfurik)",
+          "diagramType": "s5-b04-haber-sentuh",
+          "diagramCaption": "Rajah 4.6: Perbandingan tindak balas kimia, mangkin, suhu dan tekanan optimum antara Proses Haber dengan Proses Sentuh.",
+          "clauses": [
+            {
+              "clause": "Proses Haber (Penghasilan Ammonia, NH3):",
+              "text": "Gas nitrogen dan hidrogen pada nisbah isi padu N2 : H2 = 1 : 3 bertindak balas berbalik (N2 + 3H2 <-> 2NH3) menggunakan suhu 450–550 °C, tekanan tinggi 200 atm dan mangkin serbuk ferum (Fe)."
+            },
+            {
+              "clause": "Proses Sentuh Peringkat 1 & 2 (SO2 -> SO3):",
+              "text": "Sulfur dibakar dalam udara (S + O2 -> SO2), kemudian 2SO2 + O2 -> 2SO3 menggunakan mangkin vanadium(V) oksida (V2O5), suhu 450 °C dan tekanan 1 atm."
+            },
+            {
+              "clause": "Proses Sentuh Peringkat 3 & 4 (Pembentukan Oleum):",
+              "text": "SO3 dilarutkan dalam H2SO4 pekat membentuk oleum (H2S2O7) untuk mengelakkan kabut asid berbahaya, sebelum dicairkan dengan air (H2S2O7 + H2O -> 2H2SO4)."
+            }
+          ],
+          "spokenText": "Dalam industri kimia, faktor suhu, tekanan dan mangkin digabungkan bagi memaksimumkan hasil dalam masa singkat. Proses Haber menggabungkan gas nitrogen dan hidrogen dalam nisbah satu kepada tiga menggunakan serbuk ferum sebagai mangkin pada suhu empat ratus lima puluh hingga lima ratus lima puluh darjah Celsius dan tekanan dua ratus atmosfera untuk menghasilkan ammonia. Proses Sentuh pula menggunakan mangkin vanadium lima oksida pada satu atmosfera untuk menghasilkan asid sulfurik melalui oleum.",
+          "image": {
+            "src": "images/sains/sn5-4-3-c4.webp",
+            "alt": "Syarat Optimum Proses Haber (Ammonia) & Proses Sentuh (Asid Sulfurik)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham Satu",
+          "title": "Kesalahan Penggunaan Serbuk Pencuci Biologi",
+          "q": "Mengapakah bungkusan serbuk pencuci biologi yang mengandungi enzim protease dan lipase melarang penggunaan air mendidih serta melarang mencuci pakaian sutera?",
+          "options": [
+            "Air mendidih menyahasilkan enzim sehingga gagal bertindak, manakala protease menguraikan gentian protein kain sutera",
+            "Air mendidih membekukan minyak pada pakaian manakala sutera meneutralkan lipase",
+            "Enzim bertukar menjadi asid sulfurik pekat pada suhu 100 °C dan melunturkan warna",
+            "Suhu 40 °C menyebabkan enzim terbakar menjadi gas ammonia dan sulfur dioksida"
+          ],
+          "answer": 0,
+          "explanation": "Enzim ialah molekul protein yang ternyahasli (rosak) pada suhu tinggi seperti air mendidih 100 °C, manakala kain sutera berasaskan protein akan dipecahkan oleh enzim protease.",
+          "spokenText": "Uji pemahaman aplikasi enzim harian kamu. Mengapakah arahan pada pek serbuk pencuci biologi berenzim melarang pengguna merendam pakaian di dalam air mendidih atau mencuci fabrik sutera?"
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Rahsia Oleum Proses Sentuh",
+          "title": "Mengapa Gas SO3 Tidak Terus Dilarutkan ke dalam Air?",
+          "facts": [
+            {
+              "lead": "Peringkat 3 Pembentukan Oleum (H2S2O7):",
+              "text": "Gas sulfur trioksida (SO3) dilarutkan ke dalam asid sulfurik pekat untuk membentuk cecair pekat bernama oleum (H2S2O7), sebelum dicairkan dengan air pada Peringkat 4."
+            },
+            {
+              "lead": "Sebab Keselamatan Kilang:",
+              "text": "Jika gas SO3 terus dicampurkan ke dalam air tulen, tindak balas terlalu cergas membebaskan haba tinggi dan menghasilkan kabut asid sulfurik yang sangat mengakis serta sukar dikondensasikan."
+            },
+            {
+              "lead": "Kegunaan Ammonia & Asid Sulfurik:",
+              "text": "Ammonia digunakan membuat baja bernitrogen (urea, ammonium sulfat) dan asid nitrik; asid sulfurik digunakan dalam bateri asid plumbum, baja, cat dan detergen."
+            }
+          ],
+          "mnemonic": "Hafal formula Oleum: H2S2O7 (SO3 + H2SO4 -> H2S2O7), dan jangan lupa syarat Sentuh = V2O5, 450 °C, 1 atm!",
+          "spokenText": "Satu fakta penting dalam Proses Sentuh ialah gas sulfur trioksida tidak terus dilarutkan ke dalam air kerana tindak balas itu membebaskan haba amat tinggi lalu membentuk kabut asid berbahaya. Sebaliknya, sulfur trioksida dilarutkan terlebih dahulu ke dalam asid sulfurik pekat untuk membentuk oleum sebelum dicairkan perlahan lahan dengan air. Asid sulfurik yang terhasil menjadi bahan asas baja, bateri kenderaan dan detergen.",
+          "image": {
+            "src": "images/sains/sn5-4-3-c6.webp",
+            "alt": "Mengapa Gas SO3 Tidak Terus Dilarutkan ke dalam Air?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Proses Industri",
+          "title": "Perbandingan Lengkap Proses Haber vs Proses Sentuh",
+          "columns": [
+            "Proses Haber (Ammonia)",
+            "Proses Sentuh (Asid Sulfurik)"
+          ],
+          "rows": [
+            {
+              "aspect": "Bahan Mentah & Hasil",
+              "left": "Gas N2 dan gas H2 (nisbah 1 : 3) menghasilkan gas ammonia (NH3).",
+              "right": "Sulfur, gas oksigen dan air menghasilkan asid sulfurik pekat (H2SO4) melalui oleum (H2S2O7)."
+            },
+            {
+              "aspect": "Suhu & Tekanan Optimum",
+              "left": "Suhu 450 °C – 550 °C dan tekanan tinggi 200 atm.",
+              "right": "Suhu 450 °C dan tekanan 1 atm (tekanan atmosfera biasa)."
+            },
+            {
+              "aspect": "Mangkin Digunakan",
+              "left": "Serbuk ferum (besi, Fe).",
+              "right": "Vanadium(V) oksida (V2O5)."
+            }
+          ],
+          "mnemonic": "Haber = Fe (Ferum), 200 atm, 450–550 °C; Sentuh = V2O5 (Vanadium), 1 atm, 450 °C!",
+          "spokenText": "Jangan sesekali tertukar antara syarat optimum Proses Haber dengan Proses Sentuh dalam peperiksaan. Proses Haber memerlukan tekanan amat tinggi iaitu dua ratus atmosfera dan mangkin serbuk besi bagi menukarkan gas nitrogen dan hidrogen kepada ammonia. Sebaliknya, Proses Sentuh hanya menggunakan tekanan satu atmosfera bersama mangkin vanadium lima oksida pada empat ratus lima puluh darjah Celsius."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 8 · Mengapa Suhu & Tekanan Industri Dioptimumkan?",
+          "title": "Keseimbangan Kos, Keselamatan dan Kadar dalam Kilang Kimia",
+          "chain": [
+            {
+              "step": "Pemilihan Suhu 450 °C",
+              "text": "Suhu terlalu rendah melambatkan tindak balas, manakala suhu terlampau tinggi memerlukan kos tenaga terlalu mahal. Suhu 450 °C memberikan kadar yang ekonomi bersama mangkin."
+            },
+            {
+              "step": "Tekanan Tinggi 200 atm (Haber)",
+              "text": "Kerana N2 dan H2 ialah gas, tekanan 200 atm memampatkan molekul gas supaya perlanggaran berkesan meningkat dan penghasilan ammonia lebih pantas."
+            },
+            {
+              "step": "Peranan Mangkin Fe & V2O5",
+              "text": "Mangkin mempercepat kadar tindak balas pada suhu sederhana tanpa habis digunakan, sekali gus menjimatkan bahan api dan kos pengeluaran kilang."
+            }
+          ],
+          "analogy": "Pengurus kilang memilih kelajuan optimum kereta di lebuh raya: terlalu perlahan merugikan masa, terlalu laju membazir minyak — gabungan mangkin dan suhu 450 °C memberi kecekapan terbaik!",
+          "spokenText": "Mengapakah kilang kimia tidak menggunakan suhu seribu darjah Celsius atau tekanan seribu atmosfera? Penggunaan suhu dan tekanan terlampau tinggi menaikkan kos tenaga serta risiko letupan reaktor. Oleh itu, ahli kimia memilih syarat optimum sekitar empat ratus lima puluh darjah Celsius bersama mangkin serbuk ferum atau vanadium lima oksida supaya tindak balas kekal pantas, selamat dan menguntungkan.",
+          "image": {
+            "src": "images/sains/sn5-4-3-c8.webp",
+            "alt": "Keseimbangan Kos, Keselamatan dan Kadar dalam Kilang Kimia",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham Dua",
+          "title": "Memadankan Syarat Proses Haber dan Proses Sentuh",
+          "q": "Apakah mangkin, suhu dan tekanan optimum yang digunakan dalam Proses Sentuh untuk menukarkan gas SO2 kepada SO3?",
+          "options": [
+            "Serbuk ferum, 450 °C – 550 °C, 200 atm",
+            "Vanadium(V) oksida (V2O5), 450 °C, 1 atm",
+            "Larutan kuprum(II) sulfat, 40 °C, 10 atm",
+            "Mangan(IV) oksida (MnO2), 100 °C, 200 atm"
+          ],
+          "answer": 1,
+          "explanation": "Proses Sentuh menukarkan 2SO2 + O2 kepada 2SO3 menggunakan mangkin vanadium(V) oksida (V2O5) pada suhu 450 °C dan tekanan 1 atm.",
+          "spokenText": "Semak hafalan syarat industri kamu sekarang. Apakah mangkin, suhu dan tekanan optimum yang diperlukan dalam peringkat kedua Proses Sentuh bagi menukarkan sulfur dioksida kepada sulfur trioksida?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Jawapan Kertas 2",
+          "title": "Menghubungkan Konsep Kadar dengan Proses Haber dan Aplikasi Harian",
+          "marks": "Bahagian B · Struktur (4 Markah)",
+          "question": "Proses Haber menghasilkan gas ammonia (NH3) daripada campuran gas nitrogen dan hidrogen. Nyatakan nisbah isi padu N2 : H2, mangkin dan tekanan optimum yang digunakan, serta berikan satu proses hidup manusia yang menggunakan mangkin biologi. [4 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Nisbah Isi Padu Gas:",
+              "text": "Campuran gas nitrogen dan gas hidrogen dalam nisbah isi padu N2 : H2 = 1 : 3."
+            },
+            {
+              "code": "F2",
+              "label": "Mangkin Proses Haber:",
+              "text": "Serbuk ferum (besi, Fe) pada suhu 450 °C – 550 °C."
+            },
+            {
+              "code": "F3",
+              "label": "Tekanan Optimum:",
+              "text": "200 atm kerana kedua-dua bahan tindak balas berkeadaan gas."
+            },
+            {
+              "code": "F4",
+              "label": "Proses Hidup & Enzim:",
+              "text": "Pencernaan makanan di dalam badan yang dipercepat oleh enzim pencernaan sebagai mangkin biologi."
+            }
+          ],
+          "tip": "Pastikan nisbah gas ditulis mengikut turutan tepat N2 : H2 = 1 : 3 (1 bahagian nitrogen kepada 3 bahagian hidrogen) berdasarkan persamaan N2 + 3H2 <-> 2NH3.",
+          "spokenText": "Apabila menjawab soalan Proses Haber dalam kertas dua, pastikan nisbah isi padu nitrogen kepada hidrogen ditulis tepat satu kepada tiga mengikut persamaan kimia seimbang. Nyatakan serbuk ferum sebagai mangkin serta tekanan dua ratus atmosfera. Jika soalan meminta proses hidup yang melibatkan kadar tindak balas, nyatakan pencernaan makanan oleh enzim pencernaan."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan Aplikasi",
+          "title": "Menjelaskan Fungsi Oleum dalam Proses Sentuh",
+          "q": "Apakah bahan perantaraan berformula H2S2O7 yang terbentuk apabila gas SO3 dilarutkan ke dalam asid sulfurik pekat pada Peringkat 3 Proses Sentuh?",
+          "options": [
+            "Ammonia",
+            "Oleum",
+            "Natrium tiosulfat",
+            "Asid nitrik"
+          ],
+          "answer": 1,
+          "explanation": "Pada Peringkat 3 Proses Sentuh, SO3 dilarutkan ke dalam H2SO4 pekat menghasilkan oleum (H2S2O7) sebelum dicairkan dengan air untuk membentuk dua molekul H2SO4.",
+          "spokenText": "Soalan terakhir bab empat. Apakah nama bahan perantaraan cecair pekat yang terhasil apabila gas sulfur trioksida dilarutkan ke dalam asid sulfurik pekat sebelum dicairkan dengan air?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran",
+          "title": "Rumusan 4.5–4.6: Aplikasi Harian, Enzim & Industri",
+          "takeaways": [
+            "Aplikasi harian: peti sejuk (suhu rendah lambatkan pereputan), potongan kentang/arang kecil (luas permukaan besar cepat masak/nyala), periuk tekanan (tekanan & suhu tinggi).",
+            "Enzim ialah mangkin biologi: enzim pencernaan mempercepat pencernaan; protease dan lipase dalam pencuci biologi optimum pada 40 °C (elak air mendidih & sutera).",
+            "Proses Haber (N2 + 3H2 -> 2NH3): serbuk Fe, 450–550 °C, 200 atm; Proses Sentuh (H2SO4 melalui oleum H2S2O7): V2O5, 450 °C, 1 atm."
+          ],
+          "mnemonic": "Haber = Fe + 200 atm + 450–550 °C; Sentuh = V2O5 + 1 atm + 450 °C + Oleum!",
+          "examReminder": "Fokus Peperiksaan: Kuasai pengiraan graf tangen/purata, Eksperimen 4.1–4.4 serta syarat optimum Proses Haber dan Proses Sentuh.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Latih Tubi KSSM Sains Tingkatan 5 Bab 4",
+          "spokenText": "Tahniah kerana berjaya menamatkan keseluruhan Bab empat Kadar Tindak Balas. Kamu telah menguasai graf purata dan tangen, lima faktor kadar dalam eksperimen makmal, peranan enzim serta proses industri Haber dan Sentuh. Teruskan kecemerlangan kamu dengan menjawab set latih tubi untuk memantapkan persediaan peperiksaan akhir nanti.",
+          "image": {
+            "src": "images/sains/sn5-4-3-c12.webp",
+            "alt": "Rumusan 4.5–4.6: Aplikasi Harian, Enzim & Industri",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

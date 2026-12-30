@@ -1,0 +1,317 @@
+{
+  "chapterId": "matematik-tambahan-t4-bab03",
+  "form": 4,
+  "subject": "Matematik Tambahan",
+  "bab": 3,
+  "title": "Sistem Persamaan",
+  "textbookRef": "Buku Teks KSSM Matematik Tambahan Tingkatan 4 (m.s. 70–84)",
+  "practiceUrl": "../kssm/tingkatan-4/matematik-tambahan/bab-3/",
+  "lessons": [
+    {
+      "id": "amt4-3-1",
+      "code": "3.1",
+      "title": "Sistem Persamaan Linear dalam Tiga Pemboleh Ubah",
+      "shortTitle": "Sistem Linear 3 Pemboleh Ubah",
+      "pages": "m.s. 70–78",
+      "sp": "SP 3.1.1 – 3.1.3",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Tiga Satah dalam Ruang 3D: Titik Tunggal, Garis Sepunya atau Selari?",
+          "hook": "Kampung Kebudayaan Monsopiad menjual 30 tiket bagi tiga jenis pakej berbeza dengan jumlah kutipan RM1 100. Untuk mencari bilangan setiap tiket serentak, kita memerlukan sistem persamaan linear dalam tiga pemboleh ubah ax + by + cz = d!",
+          "objectives": [
+            "Memerihalkan sistem persamaan linear dalam tiga pemboleh ubah sebagai persilangan tiga satah dalam ruang 3D.",
+            "Membezakan kes satu penyelesaian unik, penyelesaian tak terhingga (0 = 0) dan tiada penyelesaian (0 = k, k ≠ 0).",
+            "Menyelesaikan sistem tiga persamaan linear dan masalah harian dengan kaedah penghapusan atau penggantian."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tambahan Tingkatan Empat, Bab Tiga. Hari ini kita belajar subtopik tiga perpuluhan satu mengikut buku teks muka surat tujuh puluh hingga tujuh puluh lapan. Mari kita teroka geometri tiga satah dalam ruang tiga dimensi serta kaedah penghapusan dan penggantian bagi sistem tiga pemboleh ubah."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Strategi Penghapusan 3 Pemboleh Ubah & Tiga Kes Geometri Satah",
+          "diagramType": "am-linear-3var",
+          "diagramCaption": "Rajah 3.1: Strategi tiga langkah kaedah penghapusan: hapuskan satu pemboleh ubah daripada dua pasang persamaan untuk membentuk sistem 2×2, selesaikan dua nilai dahulu, kemudian ganti balik.",
+          "formulaBox": "ax + by + cz = d   |   0 = 0 (Tak Terhingga)   |   0 = k, k ≠ 0 (Tiada Penyelesaian)",
+          "diagramSpoken": "Rajah pada kad dua merumuskan tiga langkah teratur kaedah penghapusan bagi tiga pemboleh ubah eks, wai dan zed. Pertama, hapuskan satu huruf yang sama daripada dua pasangan persamaan. Kedua, selesaikan sistem dua pemboleh ubah yang tinggal. Ketiga, ganti balik kedua dua nilai ke dalam persamaan asal untuk mencari huruf ketiga.",
+          "conceptsSpoken": "Kad tiga meringkaskan empat konsep penting subtopik ini. Pertama, persamaan linear tiga pemboleh ubah berkuasa satu mewakili satah rata. Kedua, hasil sifar sama dengan sifar menandakan penyelesaian tak terhingga manakala sifar sama dengan pemalar bukan sifar bermaksud tiada penyelesaian. Ketiga, kurangkan sistem tiga kepada dua. Keempat, pilih penggantian jika persamaan sudah ringkas.",
+          "concepts": [
+            {
+              "term": "Tiga Satah dalam Ruang 3D",
+              "desc": "Persamaan ax + by + cz = d (kuasa pemboleh ubah ialah 1) mewakili satu satah. Satu penyelesaian unik bermaksud ketiga-tiga satah bersilang di tepat satu titik."
+            },
+            {
+              "term": "Kes Khas: 0 = 0 vs 0 = k",
+              "desc": "Jika penghapusan menghasilkan identiti 0 = 0, wujud penyelesaian tak terhingga (bersilang sepanjang satu garis). Jika terhasil 0 = k (k ≠ 0), sistem tiada penyelesaian."
+            },
+            {
+              "term": "Strategi Penghapusan 3 -> 2 -> 1",
+              "desc": "Pilih pemboleh ubah yang sama untuk dihapuskan daripada pasangan (1)&(2) serta pasangan (2)&(3) supaya tinggal sistem dua pemboleh ubah."
+            },
+            {
+              "term": "Strategi Penggantian Pantas",
+              "desc": "Jika satu persamaan hanya mempunyai dua huruf atau pekali 1, ungkapkan satu huruf dan gantikan ke dalam dua persamaan lain."
+            }
+          ],
+          "spokenText": "Teliti rajah strategi tiga langkah di zon dua. Kesilapan paling lazim ialah menghapuskan huruf berbeza pada pasangan pertama dan pasangan kedua, yang menyebabkan kamu masih terperangkap dengan tiga pemboleh ubah!"
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 2, 4 & 5: Penghapusan & Kes Khas",
+          "examples": [
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 74): Kaedah Penghapusan 3 Pemboleh Ubah",
+              "problem": "Selesaikan sistem persamaan linear berikut dengan kaedah penghapusan: (1) 4x - 3y + z = -10, (2) 2x + y + 3z = 0, (3) -x + 2y - 5z = 17.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hapuskan x daripada dua pasangan persamaan",
+                  "math": "(2)×2 - (1): 5y + 5z = 10 ...(4);   (2) + (3)×2: 5y - 7z = 34 ...(5)",
+                  "note": "Wajib hapuskan pemboleh ubah yang SAMA (x) daripada kedua-dua pasangan."
+                },
+                {
+                  "label": "Langkah 2 — Selesaikan sistem 2×2 bagi y dan z",
+                  "math": "(4) - (5): 12z = -24  =>  z = -2;   ganti ke (5): 5y - 7(-2) = 34  =>  y = 4",
+                  "note": "Tolak (5) daripada (4) terus menghapuskan y kerana pekalinya sama."
+                },
+                {
+                  "label": "Langkah 3 — Ganti balik y = 4 dan z = -2 ke dalam (1)",
+                  "math": "4x - 3(4) + (-2) = -10  =>  4x = 4  =>  x = 1",
+                  "note": "Semak dalam (2): 2(1) + 4 + 3(-2) = 0 (tepat!)."
+                }
+              ],
+              "answer": "x = 1, y = 4, z = -2",
+              "spokenText": "Pada kad empat, kita ikuti Contoh Dua daripada buku teks. Mula sekali, hapuskan pemboleh ubah eks daripada pasangan satu dan dua, serta pasangan dua dan tiga untuk membentuk dua persamaan dalam wai dan zed. Selepas itu, tolak kedua dua persamaan baharu tersebut untuk mendapat zed sama dengan negatif dua, diikuti wai sama dengan empat dan eks sama dengan satu."
+            },
+            {
+              "title": "Contoh 4 & 5 (Buku Teks m.s. 75–76): Kes Khas 0 = 12 & 0 = 0",
+              "problem": "Tentukan jenis penyelesaian bagi (a) x - y + 3z = 3, -2x + 2y - 6z = 6, y - 5z = -3 dan (b) 3x + 5y - 2z = 13, -5x - 2y - 4z = 20, -14x - 17y + 2z = -19.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hapus x dalam pasangan pertama bagi (a)",
+                  "math": "(1)×2 + (2): (2x - 2y + 6z) + (-2x + 2y - 6z) = 6 + 6  =>  0 = 12",
+                  "note": "Pernyataan palsu 0 = 12 menunjukkan satah selari dan sistem tiada penyelesaian."
+                },
+                {
+                  "label": "Langkah 2 — Hapus z dalam (b) daripada dua pasangan",
+                  "math": "(1)×2 - (2): 11x + 12y = 6 ...(4);   (1) + (3): -11x - 12y = -6 ...(5)",
+                  "note": "Kedua-dua persamaan (4) dan (5) berkadaran dengan tanda bertentangan."
+                },
+                {
+                  "label": "Langkah 3 — Tambah (4) dan (5) dalam (b)",
+                  "math": "11x + 12y + (-11x - 12y) = 6 + (-6)  =>  0 = 0",
+                  "note": "Identiti benar 0 = 0 menunjukkan sistem mempunyai penyelesaian tak terhingga."
+                }
+              ],
+              "answer": "(a) Tiada penyelesaian (0 = 12)   (b) Penyelesaian tak terhingga (0 = 0)",
+              "spokenText": "Kad lima menunjukkan cara mengenali dua kes khas dalam buku teks. Dalam bahagian ei, kesemua huruf terhapus dan meninggalkan pernyataan palsu sifar sama dengan dua belas, bermakna sistem tiada penyelesaian. Dalam bahagian bi pula, hasil akhir ialah identiti benar sifar sama dengan sifar yang menandakan penyelesaian tak terhingga."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh pada papan putih zon tiga. Sentiasa semak semula jawapan akhir anda dengan menggantikan ketiga tiga nilai eks, wai dan zed ke dalam salah satu persamaan asal."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 3.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Jika langkah penghapusan suatu sistem persamaan linear tiga pemboleh ubah menghasilkan persamaan 0 = 7, apakah kesimpulan yang tepat?",
+              "options": [
+                "Sistem mempunyai satu penyelesaian unik pada asalan",
+                "Sistem mempunyai penyelesaian tak terhingga",
+                "Sistem tiada penyelesaian kerana satah tidak bersilang pada titik sepunya",
+                "Pengiraan algebra perlu diulang dari awal kerana pemboleh ubah hilang"
+              ],
+              "answer": 2,
+              "explanation": "Persamaan mustahil 0 = 7 (bentuk 0 = k dengan k ≠ 0) menunjukkan satah tidak mempunyai titik persilangan sepunya, maka sistem tiada penyelesaian.",
+              "spokenText": "Soalan kad enam menguji tafsiran algebra kes khas. Ingat perbezaan antara identiti sifar sama dengan sifar dengan pernyataan palsu sifar sama dengan tujuh sebelum memilih kesimpulan yang betul."
+            },
+            {
+              "q": "Diberi sistem persamaan linear: x + y + z = 3, x + z = 2, dan 2x + y + z = 5. Apakah nilai bagi x, y dan z? (Latihan Intensif 3.1 Q2a)",
+              "options": [
+                "x = 2, y = 1, z = 0",
+                "x = 1, y = 2, z = 0",
+                "x = 2, y = 0, z = 1",
+                "x = 3, y = 1, z = -1"
+              ],
+              "answer": 0,
+              "explanation": "Tolak (2) daripada (1): (x + y + z) - (x + z) = 3 - 2 => y = 1. Tolak (1) daripada (3): x = 2. Ganti ke (2): 2 + z = 2 => z = 0.",
+              "spokenText": "Dalam soalan kad tujuh ini, perhatikan persamaan kedua tidak mempunyai huruf wai. Tolak persamaan kedua daripada persamaan pertama untuk terus mendapat nilai wai, dan tolak persamaan pertama daripada persamaan ketiga untuk terus mendapat nilai eks."
+            }
+          ],
+          "spokenText": "Kini masa untuk menguji kefahaman subtopik tiga perpuluhan satu di zon empat. Pilih pasangan persamaan yang paling ringkas untuk menjimatkan masa pengiraan."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 3.1 & Jambatan Serentak Tak Linear",
+          "takeaways": [
+            "Sentiasa hapuskan pemboleh ubah yang SAMA daripada dua pasangan persamaan supaya turun menjadi sistem 2×2.",
+            "Hasil 0 = 0 bermaksud penyelesaian tak terhingga; hasil 0 = k (k ≠ 0) bermaksud tiada penyelesaian.",
+            "Sentiasa semak jawapan (x, y, z) dengan menggantikannya ke dalam ketiga-tiga persamaan asal."
+          ],
+          "examReminder": "Dalam soalan SPM berayat (seperti tiket atau harga barang), tulis dahulu definisi pemboleh ubah x, y, z dengan jelas sebelum membentuk tiga persamaan linear.",
+          "nextLessonId": "amt4-3-2",
+          "nextLessonLabel": "Sambung Kelas 3.2: Persamaan Serentak Linear & Tak Linear",
+          "spokenText": "Syabas! Kamu telah menguasai sistem persamaan linear tiga pemboleh ubah dalam subtopik tiga perpuluhan satu. Klik ke Kelas tiga perpuluhan dua seterusnya untuk menguasai topik wajib Kertas Dua iaitu persamaan serentak linear dan tak linear."
+        }
+      }
+    },
+    {
+      "id": "amt4-3-2",
+      "code": "3.2",
+      "title": "Persamaan Serentak Linear dan Tak Linear",
+      "shortTitle": "Serentak Tak Linear",
+      "pages": "m.s. 79–84",
+      "sp": "SP 3.2.1 – 3.2.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Persilangan Garis Lurus & Lengkung: Kuasai Kertas 2 SPM",
+          "hook": "Soalan persamaan serentak linear dan tak linear ialah kegemaran tetap Kertas 2 SPM! Secara geometri, penyelesaiannya ialah titik persilangan antara satu garis lurus dengan satu lengkung seperti bulatan, parabola atau hiperbola.",
+          "objectives": [
+            "Menyelesaikan persamaan serentak yang melibatkan satu persamaan linear dan satu persamaan tak linear dengan kaedah penggantian atau penghapusan.",
+            "Menentukan koordinat titik persilangan antara garis lurus dengan lengkung menggunakan perwakilan algebra atau graf.",
+            "Menyelesaikan masalah kehidupan sebenar seperti ukuran geometri segi empat tepat dan prisma menggunakan persamaan serentak."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas tiga perpuluhan dua mengikut buku teks muka surat tujuh puluh sembilan hingga lapan puluh empat. Inilah salah satu soalan wajib dalam Kertas Dua es pi em. Mari kita kuasai teknik penggantian daripada persamaan linear ke dalam persamaan tak linear dengan tepat dan kemas."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Strategi Penggantian Linear ke Tak Linear & Masalah Geometri",
+          "diagramType": "am-simul-nonlinear",
+          "diagramCaption": "Rajah 3.2: Penyelesaian persamaan serentak linear dan tak linear mewakili titik persilangan antara garis lurus dengan lengkung. Gunakan kaedah penggantian dari persamaan linear ke persamaan tak linear.",
+          "formulaBox": "Linear (ungkap x atau y)  -->  Ganti ke Tak Linear  -->  Selesai Kuadratik (Faktor / Rumus)  -->  Ganti Balik",
+          "diagramSpoken": "Rajah pada kad dua memaparkan satu garis lurus memotong satu bulatan pada dua titik merah. Setiap titik persilangan itu mewakili satu pasangan nilai eks dan wai yang memuaskan kedua dua persamaan serentak tersebut.",
+          "conceptsSpoken": "Kad tiga merumuskan empat langkah emas persamaan serentak. Pertama, mulakan daripada persamaan linear dan pilih huruf paling mudah sebagai perkara rumus. Kedua, gantikan ke dalam persamaan tak linear untuk membentuk kuadratik. Ketiga, guna pemfaktoran atau rumus kuadratik. Keempat, wajib ganti balik untuk mencari pasangan setiap nilai.",
+          "concepts": [
+            {
+              "term": "Mulakan Dari Persamaan Linear",
+              "desc": "Pilih pemboleh ubah berpekali 1 (atau paling mudah) dalam persamaan linear untuk dijadikan perkara rumus supaya tidak menghasilkan pecahan rumit."
+            },
+            {
+              "term": "Ganti ke Persamaan Tak Linear",
+              "desc": "Gantikan ungkapan tersebut ke dalam persamaan tak linear dan susun kepada bentuk am kuadratik ax² + bx + c = 0."
+            },
+            {
+              "term": "Faktor atau Rumus Kuadratik",
+              "desc": "Jika persamaan kuadratik tidak boleh difaktorkan secara tepat, gunakan rumus [-b ± √(b² - 4ac)] / 2a mengikut tempat perpuluhan diminta."
+            },
+            {
+              "term": "Wajib Ganti Balik & Pasangkan",
+              "desc": "Selepas mendapat dua nilai x (atau y), wajib ganti balik ke persamaan linear untuk mencari pasangan masing-masing, lalu abaikan nilai negatif bagi ukuran fizikal."
+            }
+          ],
+          "spokenText": "Teliti rajah persilangan dan aliran empat langkah di zon dua. Sentiasa jadikan huruf berpekali satu dalam persamaan linear sebagai perkara rumus terlebih dahulu supaya langkah kembangan menjadi mudah dan bebas kesilapan pecahan."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 7 & Latih Diri 3.5: Penggantian & Aplikasi",
+          "examples": [
+            {
+              "title": "Contoh 7 (Buku Teks m.s. 80): Kaedah Penggantian (Pemfaktoran)",
+              "problem": "Selesaikan persamaan serentak berikut dengan kaedah penggantian: 2x + y = 4 dan y² + 5 = 4x.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Ungkapkan x daripada persamaan linear 2x + y = 4",
+                  "math": "2x = 4 - y  =>  x = (4 - y)/2   (atau 4x = 8 - 2y)",
+                  "note": "Ganti terus ke dalam 4x memudahkan penghapusan pecahan."
+                },
+                {
+                  "label": "Langkah 2 — Ganti ke persamaan tak linear y² + 5 = 4x",
+                  "math": "y² + 5 = 8 - 2y  =>  y² + 2y - 3 = 0  =>  (y + 3)(y - 1) = 0",
+                  "note": "Diperoleh dua nilai iaitu y = -3 atau y = 1."
+                },
+                {
+                  "label": "Langkah 3 — Ganti balik ke dalam persamaan linear x = (4 - y)/2",
+                  "math": "y = -3 => x = 7/2;   y = 1 => x = 3/2",
+                  "note": "Tulis jawapan secara berpasangan yang tepat."
+                }
+              ],
+              "answer": "x = 7/2, y = -3  dan  x = 3/2, y = 1",
+              "spokenText": "Pada kad empat, lihat Contoh Tujuh buku teks bagi dua eks tambah wai sama dengan empat dan wai kuasa dua tambah lima sama dengan empat eks. Daripada persamaan linear, dua eks sama dengan empat tolak wai, jadi empat eks ialah lapan tolak dua wai. Gantikan ke dalam persamaan tak linear untuk memfaktorkan wai sama dengan negatif tiga atau satu, lalu ganti balik mencari pasangan eks."
+            },
+            {
+              "title": "Latih Diri 3.5 Q1 (Buku Teks m.s. 84): Masalah Segi Empat Tepat",
+              "problem": "Audy memotong sekeping papan berbentuk segi empat tepat dengan luas 72 cm² dan perimeter 34 cm. Hitung panjang dan lebar papan tersebut.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bentuk persamaan linear (perimeter) & tak linear (luas)",
+                  "math": "2x + 2y = 34 => y = 17 - x ...(1);   xy = 72 ...(2)",
+                  "note": "Katakan panjang = x cm dan lebar = y cm."
+                },
+                {
+                  "label": "Langkah 2 — Ganti (1) ke dalam (2) dan selesai kuadratik",
+                  "math": "x(17 - x) = 72  =>  x² - 17x + 72 = 0  =>  (x - 8)(x - 9) = 0",
+                  "note": "Diperoleh x = 8 atau x = 9."
+                },
+                {
+                  "label": "Langkah 3 — Cari pasangan y dan nyatakan ukuran papan",
+                  "math": "Jika x = 9, y = 17 - 9 = 8;   jika x = 8, y = 9",
+                  "note": "Maka panjang papan ialah 9 cm dan lebarnya ialah 8 cm."
+                }
+              ],
+              "answer": "Panjang = 9 cm, lebar = 8 cm",
+              "spokenText": "Kad lima membimbing penyelesaian masalah berayat daripada Latih Diri tiga perpuluhan lima. Gunakan maklumat perimeter tiga puluh empat sentimeter untuk membina persamaan linear wai sama dengan tujuh belas tolak eks, dan luas tujuh puluh dua sebagai persamaan tak linear eks darab wai sama dengan tujuh puluh dua. Faktorkan persamaan kuadratik untuk mendapat ukuran sembilan sentimeter dan lapan sentimeter."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh pada papan putih zon tiga. Pastikan setiap nilai yang ditemui pada langkah kuadratik diganti semula ke dalam persamaan linear, bukan ke dalam persamaan tak linear, supaya tidak muncul punca palsu."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 3.2 & Bab 3",
+          "checks": [
+            {
+              "q": "Tentukan titik-titik persilangan bagi persamaan serentak x + y - 4 = 0 dan x² - y² - 2xy = 2. (Latih Diri 3.4 Q1f)",
+              "options": [
+                "(3, 1) dan (-3, 7)",
+                "(3, -1) dan (-3, -7)",
+                "(1, 3) dan (7, -3)",
+                "(2, 2) dan (-2, 6)"
+              ],
+              "answer": 0,
+              "explanation": "Daripada persamaan linear, y = 4 - x. Ganti ke persamaan tak linear: x² - (4 - x)² - 2x(4 - x) = 2 => x² - (16 - 8x + x²) - 8x + 2x² = 2 => 2x² - 18 = 0 => x² = 9 => x = 3 atau -3. Maka y = 1 atau 7, iaitu (3, 1) dan (-3, 7).",
+              "spokenText": "Soalan kad enam menguji kecekapan kaedah penggantian. Ungkapkan wai sama dengan empat tolak eks daripada persamaan linear, gantikan ke dalam persamaan tak linear dengan berhati hati apabila mengembangkan kurungan negatif, kemudian cari pasangan koordinat bagi kedua dua nilai eks."
+            },
+            {
+              "q": "Diberi (-2, 2) ialah satu penyelesaian bagi persamaan serentak x + (1/2)y = h/2 dan 1/x + 2/y = k. Apakah nilai h dan k? (Latihan Intensif 3.2 Q3)",
+              "options": [
+                "h = -2, k = 1/2",
+                "h = 2, k = 1/2",
+                "h = -1, k = 3/2",
+                "h = -2, k = -1/2"
+              ],
+              "answer": 0,
+              "explanation": "Ganti x = -2 dan y = 2: -2 + (1/2)(2) = h/2 => -1 = h/2 => h = -2. Bagi persamaan kedua: 1/(-2) + 2/2 = k => -1/2 + 1 = 1/2 => k = 1/2.",
+              "spokenText": "Dalam soalan kad tujuh ini, gantikan terus koordinat negatif dua koma dua ke dalam kedua dua persamaan kerana ia adalah penyelesaian yang sah, lalu tentukan nilai pemalar hec dan kei dengan tepat."
+            }
+          ],
+          "spokenText": "Cuba jawab dua soalan terakhir dalam zon empat untuk mengesahkan penguasaan persamaan serentak sebelum menutup Bab Tiga."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 3! Sedia Untuk Ujian Topikal SPM",
+          "takeaways": [
+            "Sentiasa pilih pemboleh ubah paling ringkas dari persamaan linear dan ganti ke dalam persamaan tak linear.",
+            "Gunakan rumus kuadratik jika persamaan kuadratik tidak boleh difaktorkan secara tepat, dan beri jawapan berpasangan.",
+            "Anda telah menamatkan keseluruhan Bab 3 Sistem Persamaan (3.1 dan 3.2) mengikut buku teks KSSM Matematik Tambahan Tingkatan 4!"
+          ],
+          "examReminder": "Dalam SPM Kertas 2, sekiranya soalan menyebut 'berikan jawapan betul kepada tiga tempat perpuluhan', itu petanda besar persamaan kuadratik anda wajib diselesaikan menggunakan rumus kuadratik!",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Ujian Topikal Bab 3 (Matematik Tambahan T4)",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan keseluruhan Bab Tiga Sistem Persamaan daripada tiga pemboleh ubah hingga persamaan serentak linear dan tak linear. Sebagai langkah seterusnya, buka halaman Ujian Topikal Bab Tiga untuk menguji kecekapan menjawab soalan Kertas Dua bersama Cikgu ei ai."
+        }
+      }
+    }
+  ]
+}

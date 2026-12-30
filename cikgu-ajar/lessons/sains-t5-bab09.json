@@ -1,0 +1,860 @@
+{
+  "chapterId": "sains-t5-bab09",
+  "form": 5,
+  "subject": "Sains",
+  "subjectCode": "55",
+  "bab": 9,
+  "title": "Teknologi Angkasa Lepas",
+  "pages": "m.s. 242–263",
+  "spRange": "SP 9.1.1 – 9.2.1",
+  "summary": "Kuasai lima jenis orbit satelit (LEO, MEO, HEO, GSO, GEO) berserta bentuk orbitnya, titik apogi dan perigi serta hubungan ketinggian dengan halaju, pemindahan terus vs Orbit Pindah Hohmann, kenderaan pelancar ELV vs RLV, Stesen Angkasa Antarabangsa (ISS), sifar graviti, space junk, serta Sistem Penentu Sejagat (GPS) termasuk format koordinat DMS dan DD mengikut buku teks KSSM Sains Tingkatan 5.",
+  "practiceUrl": "../kssm/tingkatan-5/sains/bab-9/",
+  "lessons": [
+    {
+      "id": "sn5-9-1",
+      "code": "9.1–9.2",
+      "title": "Satelit, Lima Jenis Orbit Mengelilingi Bumi, Apogi, Perigi & Halaju Satelit",
+      "shortTitle": "5 Jenis Orbit, Apogi/Perigi & Halaju",
+      "pages": "m.s. 243–248",
+      "sp": "SP 9.1.1 – 9.1.3",
+      "durationMin": 6,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapakah Satelit MEASAT Kekal Pegun Di Langit Malaysia Tetapi ISS Bergerak Pantas?",
+          "diagramType": "s5-b09-lima-orbit",
+          "diagramCaption": "Rajah 9.1: Lima kelas orbit mengelilingi Bumi iaitu LEO, MEO, HEO, GSO dan GEO beserta altitud dan bentuk orbitnya.",
+          "hook": "Bulan ialah satelit semula jadi Bumi, manakala manusia melancarkan ribuan satelit buatan daripada satelit penderiaan jauh di orbit rendah hinggalah MEASAT di orbit geopegun!",
+          "objectives": [
+            "Mengenal pasti lima jenis orbit satelit (LEO, MEO, HEO, GSO dan GEO) mengikut ketinggian serta bentuk orbitnya.",
+            "Menentukan kedudukan apogi (halaju minimum) dan perigi (halaju maksimum) dalam orbit berbentuk elips.",
+            "Menerangkan hubungan antara ketinggian orbit dengan halaju satelit serta kesan jika halaju terlalu rendah atau terlalu tinggi."
+          ],
+          "spokenText": "Selamat datang ke bab sembilan Sains tingkatan lima iaitu Teknologi Angkasa Lepas. Pernahkah kamu terfikir mengapa piring televisyen di bumbung rumah tidak perlu berpusing mengejar satelit Miaset, sedangkan stesen angkasa antarabangsa melintas langit kita belasan kali sehari? Rahsianya terletak pada ketinggian dan bentuk lima kelas orbit satelit. Mari kenali setiap orbit, apogi, perigi dan halaju satelit.",
+          "image": {
+            "src": "images/sains/sn5-9-1-c1.webp",
+            "alt": "Mengapakah Satelit MEASAT Kekal Pegun Di Langit Malaysia Tetapi ISS Bergerak Pantas?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn5-9-1.mp4",
+            "poster": "images/sains/sn5-9-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Satelit Malaysia & 5 Orbit",
+          "title": "Satelit Malaysia dan Lima Kelas Orbit (Rajah 9.1–9.2)",
+          "facts": [
+            {
+              "lead": "Satelit Buatan Malaysia:",
+              "text": "Satelit komunikasi MEASAT beroperasi di orbit GEO (turut digunakan dalam demonstrasi rangkaian 5G global), manakala satelit penderiaan jauh TiungSAT-1 dan RazakSAT mengorbit di zon LEO."
+            },
+            {
+              "lead": "LEO, MEO dan HEO:",
+              "text": "LEO (180–2 000 km: ISS, Hubble; bulatan atau elips), MEO (2 000–35 780 km: satelit navigasi GPS pada ~20 000 km; elips) dan HEO (>= 35 780 km: elips sangat memanjang untuk memantau kutub)."
+            },
+            {
+              "lead": "GSO vs GEO (Kedua-duanya 35 786 km, Tempoh 24 Jam):",
+              "text": "GEO berada tepat di atas satah khatulistiwa berbentuk bulatan sempurna sehingga kelihatan pegun; GSO mempunyai sudut kecondongan terhadap satah khatulistiwa (bulatan atau elips)."
+            }
+          ],
+          "mnemonic": "Bentuk Orbit Rajah 9.2: GEO = Bulatan sempurna sahaja | MEO & HEO = Elips | LEO & GSO = Bulatan sempurna atau elips!",
+          "spokenText": "Malaysia turut menyertai teknologi angkasa melalui satelit komunikasi Miaset untuk penyiaran serta rangkaian lima ji, di samping TiungSAT satu dan RazakSAT di orbit rendah. Mengikut rajah sembilan perpuluhan satu, terdapat lima kelas orbit iaitu orbit rendah bumi, orbit sederhana bumi, orbit tinggi bumi, orbit geosegerak dan orbit geopegun. Hanya orbit geopegun kekal tepat di atas satah khatulistiwa."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Beza GEO dan GSO",
+          "title": "Mengapakah Piring Parabola di Bumbung Rumah Sentiasa Menghala Tetap ke Satelit GEO?",
+          "chain": [
+            {
+              "step": "Satah Khatulistiwa (0 Darjah)",
+              "text": "Satelit Orbit Geopegun (GEO) bergerak mengelilingi Bumi tepat di atas garisan khatulistiwa mengikut arah putaran Bumi."
+            },
+            {
+              "step": "Tempoh Orbit Sepadan (24 Jam)",
+              "text": "Pada altitud 35 786 km, satu pusingan lengkap mengambil masa tepat 24 jam, iaitu sama dengan tempoh putaran Bumi pada paksinya."
+            },
+            {
+              "step": "Kelihatan Pegun Dari Bumi",
+              "text": "Satelit kekal berada di atas lokasi tetap di permukaan Bumi, berbeza dengan satelit GSO yang condong dan kelihatan berayun ke utara serta selatan."
+            }
+          ],
+          "analogy": "Dua pelari berlari mengikut pusingan bulatan pada tempoh pusingan tepat 24 jam sentiasa kekal selari bertentangan antara satu sama lain!",
+          "spokenText": "Mengapakah satelit komunikasi seperti Miaset dipilih untuk ditempatkan dalam orbit geopegun berbanding orbit geosegerak? Walaupun kedua duanya berada pada ketinggian yang sama dan melengkapkan satu pusingan dalam dua puluh empat jam, orbit geopegun berbentuk bulatan sempurna tepat di atas satah khatulistiwa. Kesannya, satelit kelihatan pegun di langit supaya piring penerima di rumah tidak perlu dilaraskan semula."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 4 · Apogi, Perigi & Halaju",
+          "title": "Apogi, Perigi (Rajah 9.3) & Hubungan Ketinggian dengan Halaju Satelit",
+          "diagramType": "s5-b09-apogi-perigi-halaju",
+          "diagramCaption": "Rajah 9.2: Kedudukan Perigi (paling dekat, laju maksimum) dan Apogi (paling jauh, laju minimum) serta hubungan songsang ketinggian dengan halaju satelit.",
+          "facts": [
+            {
+              "lead": "Apogi (Jauh) vs Perigi (Dekat):",
+              "text": "Dalam orbit elips, Bumi terletak di satu fokus elips bukan di tengah simetri. Perigi ialah titik paling hampir dengan Bumi (graviti terkuat -> laju MAKSIMUM), manakala Apogi ialah titik paling jauh (graviti lemah -> laju MINIMUM)."
+            },
+            {
+              "lead": "Hubungan Ketinggian dengan Halaju (Rajah 9.4 & Aktiviti 9.2):",
+              "text": "Semakin tinggi orbit satelit, semakin rendah halaju satelit untuk kekal dalam orbit kerana daya tarikan graviti berkurang apabila altitud meningkat (LEO ~7.8 km/s -> MEO ~3.87 km/s -> GEO ~3.07 km/s)."
+            },
+            {
+              "lead": "Bijak Fikir (Jika Halaju Luar Julat, m.s. 248):",
+              "text": "Jika halaju terlalu rendah, tarikan graviti menarik satelit jatuh dan terbakar dalam atmosfera; jika halaju terlalu tinggi, satelit terlepas daripada graviti Bumi ke angkasa atau ke orbit lebih tinggi."
+            }
+          ],
+          "mnemonic": "APOGI = Away / Jauh (Laju MIN) | PERIGI = Pinggir Bumi / Dekat (Laju MAKS)!",
+          "spokenText": "Bagi satelit dalam orbit berbentuk elips, Bumi berada berdekatan satu fokus elips dan bukannya di tengah. Titik yang paling hampir dengan Bumi ialah perigi di mana tarikan graviti paling kuat, maka satelit memecut paling laju. Titik yang paling jauh ialah apogi di mana halajunya paling perlahan. Secara umum, semakin tinggi orbit sesuatu satelit, semakin rendah halajunya kerana daya tarikan graviti Bumi semakin berkurang.",
+          "image": {
+            "src": "images/sains/sn5-9-1-c4.webp",
+            "alt": "Apogi, Perigi (Rajah 9.3) & Hubungan Ketinggian dengan Halaju Satelit",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham Satu",
+          "title": "Mengenal Pasti Lima Kelas Orbit Satelit",
+          "q": "Jadual menunjukkan empat satelit: P pada 400 km (ISS), Q pada 20 000 km (GPS), R pada 35 786 km di satah khatulistiwa (MEASAT), dan S dalam elips memanjang melebihi 35 780 km. Apakah padanan betul?",
+          "options": [
+            "P = MEO, Q = LEO, R = GSO, S = GEO",
+            "P = LEO, Q = MEO, R = GEO, S = HEO",
+            "P = LEO, Q = HEO, R = GSO, S = MEO",
+            "P = GEO, Q = MEO, R = LEO, S = HEO"
+          ],
+          "answer": 1,
+          "explanation": "P (400 km) ialah Orbit Rendah Bumi (LEO); Q (20 000 km) ialah Orbit Sederhana Bumi (MEO); R (35 786 km di satah khatulistiwa) ialah Orbit Geopegun (GEO); dan S (elips >= 35 780 km) ialah Orbit Tinggi Bumi (HEO).",
+          "spokenText": "Mari uji pengecaman lima kelas orbit satelit. Satelit pertama pada empat ratus kilometer, kedua pada dua puluh ribu kilometer, ketiga di khatulistiwa tiga puluh lima ribu kilometer dan keempat elips memanjang. Apakah padanannya?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Jadual Rujukan Orbit",
+          "title": "Ringkasan Altitud, Bentuk & Contoh Satelit Mengikut DSKP",
+          "clauses": [
+            {
+              "clause": "Orbit Rendah (LEO: 180 – 2 000 km):",
+              "text": "Bentuk bulatan atau elips; menempatkan Stesen Angkasa Antarabangsa (ISS), Teleskop Hubble, TiungSAT-1 dan RazakSAT untuk imej resolusi tinggi."
+            },
+            {
+              "clause": "Orbit Sederhana (MEO: 2 000 – 35 780 km) & Tinggi (HEO: >= 35 780 km):",
+              "text": "MEO berbentuk elips (buruj satelit navigasi GPS dan GLONASS); HEO berbentuk elips amat memanjang bagi liputan lama di rantau kutub."
+            },
+            {
+              "clause": "Orbit Geopegun (GEO) & Geosegerak (GSO) (35 786 km):",
+              "text": "Kedua-duanya bertempoh orbit 24 jam; GEO berbentuk bulatan sempurna di satah khatulistiwa (MEASAT), manakala GSO mempunyai kecondongan satah (bulatan atau elips)."
+            }
+          ],
+          "spokenText": "Untuk memudahkan ulang kaji, pastikan kamu menghafal sempadan nombor rasmi dalam rajah sembilan perpuluhan satu. Orbit rendah bumi bermula dari seratus lapan puluh hingga dua ribu kilometer. Orbit sederhana bumi pula dari dua ribu hingga tiga puluh lima ribu tujuh ratus lapan puluh kilometer bagi satelit navigasi. Orbit tinggi bumi melebihi paras tersebut, manakala orbit geopegun dan geosegerak tepat pada tiga puluh lima ribu tujuh ratus lapan puluh enam kilometer.",
+          "image": {
+            "src": "images/sains/sn5-9-1-c6.webp",
+            "alt": "Ringkasan Altitud, Bentuk & Contoh Satelit Mengikut DSKP",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Kritikal",
+          "title": "Perbandingan Kedudukan Perigi vs Apogi Dalam Orbit Elips",
+          "columns": [
+            "Perigi (Titik Terdekat)",
+            "Apogi (Titik Terjauh)"
+          ],
+          "rows": [
+            {
+              "aspect": "Jarak Dari Bumi",
+              "left": "Paling dekat dengan pusat planet atau Bumi.",
+              "right": "Paling jauh daripada planet atau bintang yang dikelilingi."
+            },
+            {
+              "aspect": "Kekuatan Graviti",
+              "left": "Daya tarikan graviti Bumi paling kuat.",
+              "right": "Daya tarikan graviti Bumi paling lemah."
+            },
+            {
+              "aspect": "Halaju Satelit",
+              "left": "Mencapai halaju MAKSIMUM supaya tidak ditarik jatuh ke Bumi.",
+              "right": "Berada pada halaju MINIMUM (paling perlahan, sesuai untuk pemantauan HEO di atas sasaran)."
+            }
+          ],
+          "analogy": "Melukis jawapan Praktis Formatif 9.1 S2: Letakkan Bumi pada SATU sisi fokus elips dekat Perigi dan jauh dari Apogi, BUKAN di tengah!",
+          "spokenText": "Pelajar sering terlupa meletakkan kedudukan Bumi dengan tepat semasa melukis gambar rajah orbit elips dalam peperiksaan. Bumi tidak diletakkan di tengah simetri elips, sebaliknya berada di satu titik fokus yang berdekatan dengan perigi. Oleh sebab perigi lebih dekat dengan Bumi, tarikan graviti paling kuat menyebabkan satelit bergerak paling laju di situ dan paling perlahan apabila sampai ke apogi."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 8 · Kesan Halaju Tidak Stabil",
+          "title": "Apa Berlaku Jika Halaju Satelit Terlalu Rendah atau Terlalu Tinggi?",
+          "chain": [
+            {
+              "step": "Keseimbangan Orbit Stabil",
+              "text": "Satelit kekal mengorbit Bumi apabila halaju tangennya mengimbangi daya tarikan graviti pada ketinggian tertentu."
+            },
+            {
+              "step": "Halaju Merosot Terlalu Rendah",
+              "text": "Daya tarikan graviti mengatasi inertia pergerakan satelit lalu menarik satelit jatuh menjunam dan terbakar oleh geseran atmosfera Bumi."
+            },
+            {
+              "step": "Halaju Melonjak Terlalu Tinggi",
+              "text": "Satelit tidak lagi dapat dikekalkan pada orbit asal lalu terlepas keluar daripada tarikan graviti Bumi ke angkasa lepas atau beralih ke orbit lebih tinggi."
+            }
+          ],
+          "mnemonic": "Terlalu perlahan = Jatuh terbakar | Terlalu laju = Terlepas ke angkasa lepas!",
+          "spokenText": "Mengapakah setiap satelit wajib dilepaskan pada halaju yang tepat mengikut ketinggian orbitnya? Pergerakan satelit yang stabil bergantung pada keseimbangan antara halaju tangen dengan tarikan graviti Bumi. Jika halaju satelit berkurang terlalu rendah, daya graviti menariknya jatuh terbakar di dalam atmosfera. Sebaliknya, jika halaju menjadi terlalu tinggi, satelit itu terlepas jauh ke angkasa lepas.",
+          "image": {
+            "src": "images/sains/sn5-9-1-c8.webp",
+            "alt": "Apa Berlaku Jika Halaju Satelit Terlalu Rendah atau Terlalu Tinggi?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham Dua",
+          "title": "Menganalisis Hubungan Altitud dan Halaju",
+          "q": "Satelit X mengorbit di LEO (400 km), Satelit Y di MEO (20 000 km) dan Satelit Z di GEO (35 786 km). Manakah susunan kelajuan dan kesan jika laju Satelit X jatuh mendadak?",
+          "options": [
+            "Z paling laju dan X paling perlahan; X akan meluncur keluar ke angkasa",
+            "X paling laju, diikuti Y, dan Z paling perlahan; jika laju X terlalu rendah, ia ditarik graviti jatuh ke Bumi",
+            "Ketiga-tiga satelit bergerak pada halaju yang sama kerana mengelilingi Bumi",
+            "Y paling laju kerana berada di tengah-tengah antara LEO dan GEO"
+          ],
+          "answer": 1,
+          "explanation": "Semakin tinggi orbit satelit, semakin rendah halaju orbit kerana tarikan graviti berkurang (halaju X > Y > Z). Jika laju X jatuh terlalu rendah, graviti menariknya jatuh terbakar di atmosfera.",
+          "spokenText": "Uji analisis jadual aktiviti sembilan perpuluhan dua! Antara tiga satelit yang berada pada ketinggian empat ratus kilometer, dua puluh ribu kilometer dan orbit geopegun, satelit manakah paling laju dan apakah kesannya jika halaju itu jatuh mendadak?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2 SPM",
+          "title": "Menjawab Soalan Hubungan Ketinggian Orbit & Halaju Satelit",
+          "marks": "Bahagian B · Struktur (3 Markah)",
+          "question": "(a) Nyatakan hubungan antara ketinggian orbit satelit dengan halaju satelit untuk kekal dalam orbit, berserta sebabnya. [2 markah] (b) Bezakan Orbit Geopegun (GEO) daripada Orbit Geosegerak (GSO). [1 markah]",
+          "steps": [
+            {
+              "code": "F",
+              "label": "(a) Hubungan Langsung:",
+              "text": "Semakin tinggi orbit satelit, semakin rendah halaju satelit yang diperlukan untuk kekal bergerak dalam orbitnya."
+            },
+            {
+              "code": "H",
+              "label": "(a) Inferens / Sebab:",
+              "text": "Kerana daya tarikan graviti terhadap satelit semakin berkurang apabila ketinggian orbit meningkat."
+            },
+            {
+              "code": "C",
+              "label": "(b) Beza GEO vs GSO:",
+              "text": "Orbit GEO berada tepat pada satah khatulistiwa (0 darjah, kelihatan pegun), manakala orbit GSO mempunyai sudut kecondongan terhadap satah khatulistiwa."
+            }
+          ],
+          "tip": "Untuk soalan hubungan dalam Bahagian B Sains SPM, sentiasa nyatakan perkataan 'Semakin ..., semakin ...' dan sambungkan dengan sebab kekuatan daya tarikan graviti.",
+          "spokenText": "Mari lihat skema jawapan tepat bagi soalan struktur praktis formatif sembilan perpuluhan satu. Untuk menyatakan hubungan ketinggian orbit dengan halaju satelit, gunakan struktur ayat semakin tinggi orbit satelit, semakin rendah halaju satelit kerana daya tarikan graviti berkurang apabila ketinggian meningkat. Untuk membezakan dua orbit geopegun dan geosegerak, nyatakan bahawa hanya geopegun berada tepat di satah khatulistiwa tanpa kecondongan."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Memilih Titik Fokus & Ciri Apogi/Perigi",
+          "q": "Sebuah satelit penyelidikan kutub mengorbit Bumi di zon HEO yang berbentuk elips sangat memanjang. Di manakah satelit itu menghabiskan masa paling lama untuk memantau kawasan kutub?",
+          "options": [
+            "Di kedudukan Perigi kerana halaju satelit adalah maksimum",
+            "Di kedudukan Apogi kerana jarak terjauh menyebabkan halaju satelit paling perlahan (minimum)",
+            "Di kedudukan GEO kerana bentuknya bulatan sempurna di khatulistiwa",
+            "Tepat di pusat elips kerana graviti Bumi sifar"
+          ],
+          "answer": 1,
+          "explanation": "Di titik Apogi (paling jauh daripada Bumi), tarikan graviti paling lemah menyebabkan halaju satelit berada pada tahap minimum, membolehkannya meluangkan masa yang panjang memantau kawasan sasaran di bawahnya.",
+          "spokenText": "Fikirkan aplikasi orbit elips tinggi bagi pemantauan kutub! Mengapakah satelit pemantauan kutub lebih banyak meluangkan masa di atas kawasan sasaran apabila melintasi kedudukan apogi berbanding kedudukan perigi?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran",
+          "title": "Rumusan 9.1–9.2: Lima Orbit, Apogi/Perigi & Halaju Satelit",
+          "takeaways": [
+            "Lima jenis orbit mengikut altitud: LEO (180–2 000 km), MEO (2 000–35 780 km), HEO (>= 35 780 km), serta GSO dan GEO (35 786 km, tempoh 24 jam).",
+            "GEO berbentuk bulatan sempurna di satah khatulistiwa (kelihatan pegun, cth. MEASAT), manakala GSO mempunyai sudut kecondongan.",
+            "Dalam orbit elips, halaju maksimum berlaku di Perigi (terdekat) dan minimum di Apogi (terjauh); semakin tinggi orbit, semakin rendah halaju satelit."
+          ],
+          "mnemonic": "LEO-MEO-HEO-GSO-GEO | Perigi = Dekat & Laju Maks | Apogi = Jauh & Laju Min!",
+          "examReminder": "Fokus Peperiksaan: Pastikan kamu hafal altitud tepat 180–2 000 km, 2 000–35 780 km dan 35 786 km serta bentuk setiap orbit.",
+          "nextLessonId": "sn5-9-2",
+          "nextLessonLabel": "Sambung 9.3–9.4: Pelancaran ELV/RLV, Orbit Hohmann, ISS & Space Junk",
+          "spokenText": "Tahniah kerana berjaya menguasai lima kelas orbit satelit, perbezaan orbit geopegun dengan geosegerak serta konsep apogi, perigi dan hubungan ketinggian dengan halaju satelit. Pastikan kamu mengingati contoh satelit negara kita seperti Miaset dan RazakSAT. Pada pelajaran seterusnya, kita akan mengkaji cara roket melancarkan satelit, stesen angkasa antarabangsa serta bahaya bahan buangan angkasa.",
+          "image": {
+            "src": "images/sains/sn5-9-1-c12.webp",
+            "alt": "Rumusan 9.1–9.2: Lima Orbit, Apogi/Perigi & Halaju Satelit",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sn5-9-2",
+      "code": "9.3–9.4",
+      "title": "Pelancaran Satelit (ELV vs RLV), Orbit Pindah Hohmann, ISS & Sifar Graviti",
+      "shortTitle": "ELV vs RLV, Hohmann, ISS & Space Junk",
+      "pages": "m.s. 248–253",
+      "sp": "SP 9.1.4 – 9.1.7",
+      "durationMin": 6,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bagaimana Roket Mendarat Semula Tegak dan Angkasawan Terapung di ISS?",
+          "diagramType": "s5-b09-pindah-hohmann",
+          "diagramCaption": "Rajah 9.3: Orbit Pindah Hohmann (dua nyalaan enjin melalui laluan elips jimat bahan api) serta perbandingan pelancar ELV dengan RLV.",
+          "hook": "Dahulu setiap roket dibuang ke lautan selepas sekali pelancaran; kini penggalak RLV mendarat semula manakala satelit dibawa ke orbit tinggi melalui jambatan elips Hohmann!",
+          "objectives": [
+            "Membandingkan kaedah pemindahan secara terus dengan Orbit Pindah Hohmann (Rajah 9.5).",
+            "Membezakan kenderaan pelancar sekali guna (ELV) dengan kenderaan pelancar guna semula (RLV) serta kesannya terhadap kos dan space junk.",
+            "Menghuraikan peranan ISS, keadaan sifar graviti, pengiraan kekerapan orbit ISS sehari dan ancaman bahan buangan angkasa (space junk)."
+          ],
+          "spokenText": "Selamat kembali ke kelas Sains tingkatan lima bab sembilan pelajaran kedua. Bagaimana manusia menghantar satelit ke orbit setinggi tiga puluh lima ribu kilometer tanpa kehabisan bahan api, dan mengapa roket moden seperti Falcon sembilan mampu mendarat semula di atas kapal laut? Hari ini kita akan membongkar rahsia orbit pindah Hohmann, roket guna semula, stesen angkasa antarabangsa serta ancaman sampah angkasa.",
+          "image": {
+            "src": "images/sains/sn5-9-2-c1.webp",
+            "alt": "Bagaimana Roket Mendarat Semula Tegak dan Angkasawan Terapung di ISS?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn5-9-2.mp4",
+            "poster": "images/sains/sn5-9-2-c1.webp"
+          }
+        },
+        {
+          "type": "timeline",
+          "tag": "Kad 2 · Pencapaian Malaysia & ISS",
+          "title": "Kerjasama Lima Agensi ISS & Detik Bersejarah Angkasawan Negara",
+          "events": [
+            {
+              "year": "5 Agensi ISS",
+              "label": "NASA, Roscosmos, JAXA, ESA & CSA",
+              "detail": "Stesen Angkasa Antarabangsa (ISS) di orbit LEO (~408 km) ialah makmal penyelidikan mikrograviti hasil kerjasama Amerika Syarikat, Rusia, Jepun, Eropah dan Kanada."
+            },
+            {
+              "year": "Okt 2007",
+              "label": "Dato' Dr. Sheikh Muszaphar Shukor (Soyuz TMA-11)",
+              "detail": "Angkasawan pertama Malaysia berada di ISS selama sekitar 11 hari menjalankan kajian sel kanser hati, bakteria dan penghabluran protein."
+            },
+            {
+              "year": "Penjejakan Kini",
+              "label": "Aplikasi Telefon Pintar & Radio 145.80 MHz",
+              "detail": "Kedudukan masa nyata ISS boleh dijejaki menerusi aplikasi telefon pintar (Rajah 9.6) atau mendengar isyarat radio amatur ISS pada frekuensi 145.80 MHz."
+            }
+          ],
+          "mnemonic": "Hafal 5 Agensi ISS: N-R-J-E-C (NASA, Roscosmos, JAXA, ESA, CSA) dan frekuensi radio amatur ISS 145.80 MHz!",
+          "spokenText": "Stesen Angkasa Antarabangsa atau ai es es di orbit rendah bumi merupakan makmal sains terbesar di angkasa hasil kerjasama lima agensi iaitu Nasa, Roscosmos, Jaksa, agensi angkasa Eropah dan Kanada. Pada bulan Oktober tahun dua ribu tujuh, angkasawan pertama Malaysia iaitu Dato Doktor Sheikh Muszaphar Shukor berlepas menaiki Soyuz menuju ke stesen itu untuk menjalankan penyelidikan perubatan selama sebelas hari."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Orbit Pindah Hohmann",
+          "title": "Bagaimana Dua Nyalaan Enjin Menjimatkan Bahan Api ke Orbit Tinggi?",
+          "chain": [
+            {
+              "step": "1. Nyalaan Enjin Pertama (Di Perigi)",
+              "text": "Di orbit parkir rendah (LEO), nyalaan enjin pertama melonjakkan halaju satelit supaya memasuki laluan Orbit Pindah Hohmann berbentuk separuh elips."
+            },
+            {
+              "step": "2. Meluncur Tanpa Bahan Api",
+              "text": "Satelit meluncur naik secara semula jadi sepanjang elips pindah menuju ke titik paling jauh (Apogi) sambil halajunya berkurang."
+            },
+            {
+              "step": "3. Nyalaan Enjin Kedua (Di Apogi)",
+              "text": "Di Apogi pada ketinggian sasaran (seperti GEO), nyalaan enjin kedua dijalankan bagi menstabilkan satelit ke dalam orbit bulatan baharu dengan bahan api paling jimat."
+            }
+          ],
+          "analogy": "Pemindahan terus memerlukan tujahan enjin berterusan dan membazir bahan api; Orbit Pindah Hohmann hanya menggunakan dua pecutan ringkas!",
+          "spokenText": "Menurut rajah sembilan perpuluhan lima, terdapat dua kaedah menempatkan satelit ke dalam orbit sasaran iaitu pemindahan terus atau melalui orbit pindah Hohmann. Pemindahan terus sesuai ke orbit rendah tetapi amat membazir bahan api jika menuju ke orbit tinggi. Sebaliknya, orbit pindah Hohmann menggunakan laluan separuh elips dengan hanya dua nyalaan enjin singkat di titik perigi dan di titik apogi supaya bahan api dapat dijimatkan."
+        },
+        {
+          "type": "profile",
+          "tag": "Kad 4 · Sains Mikrograviti",
+          "title": "Stesen Angkasa Antarabangsa (ISS), Sifar Graviti & Space Junk",
+          "diagramType": "s5-b09-iss-sifar-graviti",
+          "diagramCaption": "Rajah 9.4: Profil ISS (5 agensi, formula kekerapan orbit Aktiviti 9.6), keadaan sifar graviti dan ancaman 95% space junk di orbit LEO.",
+          "meta": [
+            {
+              "label": "Altitud ISS",
+              "value": "~408 km (Orbit LEO)"
+            },
+            {
+              "label": "Kekerapan Orbit",
+              "value": "~15.5 kali / hari (~92 minit)"
+            },
+            {
+              "label": "Space Junk LEO",
+              "value": "95% objek buatan (NASA)"
+            }
+          ],
+          "facts": [
+            {
+              "lead": "Keadaan Sifar Graviti (Mikrograviti, Gambar foto 9.3):",
+              "text": "Keadaan di mana tiada kesan ketara daya graviti dirasai kerana ISS dan angkasawan jatuh bebas serentak mengelilingi Bumi; analogi di Bumi ialah terjun udara dalaman (daya tujahan udara ke atas menyamai berat badan)."
+            },
+            {
+              "lead": "Rumus Kekerapan Orbit ISS (Aktiviti 9.6):",
+              "text": "Panjang orbit = 2pi(h + R) dengan R = 6.37 x 10^6 m (tukar h daripada km ke m dahulu!); Tempoh orbit T = Panjang orbit / v; Kekerapan sehari = 86 400 s / T."
+            },
+            {
+              "lead": "Bahan Buangan Angkasa (Space Junk, m.s. 252):",
+              "text": "Merangkumi satelit mati, bahagian ELV terpakai dan serpihan perlanggaran; membentuk 95% objek buatan di orbit LEO sehingga satelit cuaca GOES terpaksa mengubah orbit bagi mengelak perlanggaran."
+            }
+          ],
+          "spokenText": "Angkasawan di dalam stesen angkasa antarabangsa terapung bukan kerana ketiadaan graviti mutlak, tetapi kerana mereka dan stesen itu sedang jatuh bebas serentak mengelilingi Bumi sehingga tiada kesan ketara daya graviti dirasai. Di Bumi, keadaan sifar graviti ini disimulasikan menerusi terjun udara dalaman. Kita juga boleh mengira kekerapan pusingan stesen itu sehari daripada lapan puluh enam ribu empat ratus saat dibahagi tempoh orbitnya.",
+          "image": {
+            "src": "images/sains/sn5-9-2-c4.webp",
+            "alt": "Stesen Angkasa Antarabangsa (ISS), Sifar Graviti & Space Junk",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham Satu",
+          "title": "Menguji Mekanisme Hohmann & Pelancar RLV",
+          "q": "Sebuah agensi angkasa ingin menghantar satelit ke orbit GEO (35 786 km) dengan kos pelancaran terendah dan pengurangan bahan buangan angkasa. Kombinasi manakah terbaik?",
+          "options": [
+            "Kenderaan ELV dan pemindahan terus menegak",
+            "Kenderaan RLV (guna semula) dan Orbit Pindah Hohmann",
+            "Kenderaan ELV dan orbit HEO di kutub utara",
+            "Kenderaan RLV tanpa enjin nyalaan kedua di apogi"
+          ],
+          "answer": 1,
+          "explanation": "Kenderaan pelancar guna semula (RLV) seperti Falcon 9 dapat kembali ke Bumi untuk digunakan berulang kali (jimat kos & kurang space junk), manakala Orbit Pindah Hohmann menggunakan laluan elips dua nyalaan yang paling menjimatkan bahan api.",
+          "spokenText": "Uji strategi pelancaran satelit! Jika sebuah agensi angkasa ingin meletakkan satelit komunikasi ke orbit geopegun dengan kos paling menjimatkan serta mengurangkan penghasilan sampah angkasa, apakah gabungan kenderaan dan laluan terbaik?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Pengiraan Aktiviti 9.6",
+          "title": "Langkah Mengira Kekerapan Orbit ISS Sehari (Aktiviti 9.6)",
+          "clauses": [
+            {
+              "clause": "Langkah 1 — Tukar Unit Altitud:",
+              "text": "Tukarkan ketinggian orbit h daripada kilometer (km) kepada meter (m), contohnya h = 408 km = 4.08 x 10^5 m, lalu tambahkan dengan jejari Bumi R = 6.37 x 10^6 m."
+            },
+            {
+              "clause": "Langkah 2 — Hitung Panjang Orbit & Tempoh T:",
+              "text": "Panjang orbit = 2 x pi x (6 370 000 + 408 000) = 42 587 430 m; jika laju v = 7 660 m/s, maka tempoh orbit T = 42 587 430 / 7 660 = 5 560 s (~92.7 minit)."
+            },
+            {
+              "clause": "Langkah 3 — Kekerapan Dalam Sehari:",
+              "text": "Bahagikan jumlah saat sehari (86 400 s) dengan tempoh orbit T: 86 400 / 5 560 = 15.54 kali (~15 hingga 16 pusingan mengelilingi Bumi setiap hari)."
+            }
+          ],
+          "spokenText": "Mari lihat langkah pengiraan kekerapan orbit stesen angkasa antarabangsa sehari mengikut aktiviti sembilan perpuluhan enam. Pertama, pastikan ketinggian orbit dalam kilometer ditukar kepada meter terlebih dahulu sebelum ditambah dengan jejari Bumi enam perpuluhan tiga tujuh darab sepuluh kuasa enam meter. Kedua, kira lilitan orbit dan bahagikan dengan laju untuk mendapat tempoh orbit. Akhirnya, bahagikan lapan puluh enam ribu empat ratus saat dengan tempoh itu.",
+          "image": {
+            "src": "images/sains/sn5-9-2-c6.webp",
+            "alt": "Langkah Mengira Kekerapan Orbit ISS Sehari (Aktiviti 9.6)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Pelancar",
+          "title": "Kenderaan Pelancar Sekali Guna (ELV) vs Guna Semula (RLV)",
+          "columns": [
+            "ELV (Expendable Launch Vehicle)",
+            "RLV (Reusable Launch Vehicle)"
+          ],
+          "rows": [
+            {
+              "aspect": "Kekerapan Penggunaan",
+              "left": "Digunakan SEKALI SAHAJA; peringkat roket terpisah dan perlu dibina baharu setiap pelancaran.",
+              "right": "Boleh kembali ke Bumi (cth. pendaratan menegak Falcon 9 atau Pesawat Ulang-Alik) untuk digunakan berulang kali."
+            },
+            {
+              "aspect": "Kos Jangka Panjang",
+              "left": "Kos per misi sangat mahal kerana keseluruhan struktur dan enjin roket hilang.",
+              "right": "Menurunkan kos pelancaran dengan ketara bagi misi berulang walaupun sistem pendaratannya lebih kompleks."
+            },
+            {
+              "aspect": "Impak Space Junk",
+              "left": "Peringkat roket terpakai terbakar di atmosfera, jatuh ke laut atau kekal di orbit sebagai space junk.",
+              "right": "Mengurangkan sisa bahagian roket terbuang di orbit rendah Bumi dengan drastik."
+            }
+          ],
+          "analogy": "ELV umpama cawan kertas pakai buang yang menghasilkan banyak sampah; RLV umpama botol keluli guna semula yang jauh lebih jimat dan lestari!",
+          "spokenText": "Terdapat dua kategori kenderaan pelancar satelit iaitu jenis sekali guna dan jenis guna semula. Roket sekali guna membakar peringkat enjinnya lalu meninggalkan sisa di lautan atau di orbit sebagai sampah angkasa. Sebaliknya, roket guna semula seperti penggalak Falcon sembilan mendarat kembali dengan selamat ke Bumi supaya dapat diisi bahan api semula sekali gus menurunkan kos pelancaran."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 8 · Kesan Space Junk vs R&D",
+          "title": "Kesan Perkembangan Pesat Teknologi Angkasa Lepas (m.s. 252)",
+          "chain": [
+            {
+              "step": "Risiko Space Junk (95% Objek LEO)",
+              "text": "Pertambahan satelit mati dan sisa ELV berkelajuan tinggi berisiko memusnahkan satelit aktif, mengancam nyawa angkasawan ISS serta memaksa satelit cuaca GOES kerap membakar bahan api untuk mengubah orbit."
+            },
+            {
+              "step": "Kesan Berantai (Sindrom Kessler)",
+              "text": "Setiap perlanggaran antara serpihan menghasilkan ribuan serpihan baharu yang menyukarkan pelancaran misi baharu."
+            },
+            {
+              "step": "Peningkatan Aktiviti R&D",
+              "text": "Pada masa sama, teknologi angkasa memacu R&D dalam perubatan mikrograviti, amaran awal bencana cuaca, perubahan iklim, bahan inovatif dan ekonomi angkasa."
+            }
+          ],
+          "mnemonic": "Kajian NASA: 95% objek buatan di LEO ialah space junk! Serpihan 1 cm pada ~8 km/s cukup kuat menembusi satelit aktif.",
+          "spokenText": "Kemajuan pesat teknologi angkasa membawa dua kesan utama kepada manusia. Dari sudut cabaran, lambakan bahan buangan angkasa seperti satelit mati dan sisa roket membentuk sembilan puluh lima peratus objek buatan di orbit rendah Bumi. Ini mengancam keselamatan angkasawan serta memaksa satelit cuaca mengubah orbit. Namun dari sudut positif, ia memacu penyelidikan kesihatan, pemantauan iklim dan inovasi bahan baharu.",
+          "image": {
+            "src": "images/sains/sn5-9-2-c8.webp",
+            "alt": "Kesan Perkembangan Pesat Teknologi Angkasa Lepas (m.s. 252)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham Dua",
+          "title": "Menguji Konsep Sifar Graviti & Space Junk",
+          "q": "Mengapakah angkasawan di dalam ISS terapung bebas seperti dalam aktiviti terjun udara dalaman di Bumi?",
+          "options": [
+            "Kerana tiada langsung tarikan graviti Bumi pada ketinggian 408 km",
+            "Kerana mereka mengalami keadaan sifar graviti (jatuh bebas serentak dengan ISS) di mana tiada kesan ketara daya graviti dirasai",
+            "Kerana kipas pengudaraan di dalam kabin meniup angkasawan ke siling",
+            "Kerana halaju orbit ISS melebihi halaju cahaya untuk menolak graviti"
+          ],
+          "answer": 1,
+          "explanation": "Pada altitud ~408 km, graviti Bumi masih kuat (~88% daripada permukaan), namun kerana ISS dan angkasawan jatuh bebas serentak mengelilingi Bumi, tiada kesan ketara daya graviti dirasai (keadaan sifar graviti).",
+          "spokenText": "Jawab soalan daripada praktis formatif sembilan perpuluhan satu ini. Mengapakah angkasawan di dalam stesen angkasa antarabangsa terapung bebas dan disimulasikan melalui terjun udara dalaman ketika latihan di Bumi?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2 SPM",
+          "title": "Menjawab Soalan Impak Space Junk & Manfaat RLV",
+          "marks": "Bahagian B · Struktur (4 Markah)",
+          "question": "(a) Nyatakan dua kesan buruk pertambahan bahan buangan di angkasa lepas (space junk) terhadap operasi satelit dan stesen angkasa. [2 markah] (b) Terangkan bagaimana penggunaan RLV dapat mengurangkan masalah tersebut. [2 markah]",
+          "steps": [
+            {
+              "code": "F",
+              "label": "(a) Risiko Perlanggaran:",
+              "text": "Berisiko berlanggar dan merosakkan satelit aktif (spt komunikasi atau cuaca) serta mengancam keselamatan angkasawan di ISS."
+            },
+            {
+              "code": "H",
+              "label": "(a) Kos Manuver & Berantai:",
+              "text": "Memaksa satelit cuaca GOES membazirkan bahan api untuk mengubah orbit dan mencetuskan lebih banyak serpihan."
+            },
+            {
+              "code": "C",
+              "label": "(b) Pemulihan Penggalak:",
+              "text": "RLV boleh kembali mendarat ke Bumi selepas melancarkan muatan, bukannya ditinggalkan di orbit atau terbakar seperti ELV."
+            },
+            {
+              "code": "I",
+              "label": "(b) Kelestarian & Kos:",
+              "text": "Ini mengurangkan pertambahan sisa peringkat roket di orbit LEO serta menjimatkan kos pelancaran jangka panjang."
+            }
+          ],
+          "tip": "Untuk soalan pendapat Praktis Formatif 9.1 S6 mengenai space junk, kaitkan dengan risiko perlanggaran satelit aktif, ancaman kepada ISS dan kos bahan api mengelak serpihan.",
+          "spokenText": "Mari lihat cara menjawab soalan struktur kertas dua berkaitan bahan buangan angkasa. Untuk kesan buruk, nyatakan risiko perlanggaran yang boleh merosakkan satelit aktif serta memaksa satelit cuaca membakar bahan api tambahan bagi mengubah orbit. Untuk peranan roket guna semula pula, jelaskan bahawa peringkat penggalak kembali mendarat ke Bumi supaya tidak tertinggal menjadi sampah di orbit rendah."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan Pengiraan",
+          "title": "Pengiraan Kekerapan Orbit ISS (Aktiviti 9.6)",
+          "q": "ISS mengorbit pada ketinggian h = 408 km (4.08 x 10^5 m) dengan laju v = 7 660 m/s dan jejari Bumi R = 6.37 x 10^6 m. Berapakah kekerapan anggaran ISS mengelilingi Bumi dalam sehari (86 400 s)?",
+          "options": [
+            "1 kali sehari (tempoh 24 jam)",
+            "Kira-kira 15 hingga 16 kali sehari (tempoh ~5 560 s)",
+            "144 kali sehari (tempoh 600 s)",
+            "2 kali sehari (tempoh 12 jam)"
+          ],
+          "answer": 1,
+          "explanation": "Lilitan orbit = 2 x pi x (6 370 000 + 408 000) = 42 587 430 m. Tempoh T = 42 587 430 / 7 660 = 5 560 s (~92.7 minit). Kekerapan sehari = 86 400 / 5 560 = 15.54 kali (~15–16 kali sehari).",
+          "spokenText": "Uji pengiraan aktiviti sembilan perpuluhan enam! Jika stesen angkasa antarabangsa mengorbit pada ketinggian empat ratus lapan kilometer dengan kelajuan tujuh ribu enam ratus enam puluh meter per saat, berapa kalikah ia mengelilingi Bumi sehari?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran",
+          "title": "Rumusan 9.3–9.4: Pelancaran, Hohmann, ISS & Space Junk",
+          "takeaways": [
+            "Orbit Pindah Hohmann menggunakan laluan separuh elips dengan dua nyalaan enjin (di perigi dan apogi) untuk menjimatkan bahan api berbanding pemindahan terus.",
+            "ELV digunakan sekali sahaja lalu menghasilkan sisa roket, manakala RLV (cth. Falcon 9) kembali mendarat untuk guna semula bagi mengurangkan kos dan space junk.",
+            "ISS (~408 km, kerjasama 5 agensi, ~15.5 pusingan/hari) membolehkan kajian dalam keadaan sifar graviti, namun berhadapan cabaran 95% space junk di orbit LEO."
+          ],
+          "mnemonic": "Hohmann = 2 nyalaan jimat bahan api | RLV = Guna semula kurang sampah | ISS = 5 agensi & ~15.5 kali/hari!",
+          "examReminder": "Fokus Peperiksaan: Ingat langkah tukar km ke m dalam rumus kekerapan orbit ISS serta peranan lima agensi antarabangsa.",
+          "nextLessonId": "sn5-9-3",
+          "nextLessonLabel": "Sambung 9.5–9.6: Sistem Penentu Sejagat (GPS), Format DMS/DD & Navigasi",
+          "spokenText": "Syabas kerana telah menguasai kaedah pelancaran satelit melalui orbit pindah Hohmann, perbezaan roket sekali guna dengan guna semula, peranan stesen angkasa antarabangsa serta bahaya bahan buangan angkasa. Dalam pelajaran terakhir sains tingkatan lima nanti, kita akan mengkaji sistem penentu sejagat atau ji pi es serta cara menukar format koordinat.",
+          "image": {
+            "src": "images/sains/sn5-9-2-c12.webp",
+            "alt": "Rumusan 9.3–9.4: Pelancaran, Hohmann, ISS & Space Junk",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sn5-9-3",
+      "code": "9.5–9.6",
+      "title": "Sistem Penentu Sejagat (GPS), Format Koordinat DMS/DD & Aplikasi Navigasi Moden",
+      "shortTitle": "GPS, Format DMS/DD & Navigasi",
+      "pages": "m.s. 254–263",
+      "sp": "SP 9.2.1",
+      "durationMin": 6,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bagaimana Telefon Pintar Mengetahui Lokasi Tepat Kamu di Atas Peta?",
+          "diagramType": "s5-b09-tiga-segmen-gps",
+          "diagramCaption": "Rajah 9.5: Seni bina tiga segmen Sistem Penentu Sejagat (GPS): Segmen Kawalan, Segmen Angkasa (MEO 20 000 km, 12 jam) dan Segmen Pengguna.",
+          "hook": "Setiap kali kamu membuka Waze atau Google Maps, telefon pintar sedang menerima isyarat masa nyata daripada satelit di orbit MEO 20 000 km di angkasa lepas!",
+          "objectives": [
+            "Menghuraikan takrif Sistem Penentu Sejagat (GPS) serta fungsi tiga segmen utamanya (Kawalan, Angkasa dan Pengguna).",
+            "Menyatakan ciri satelit GPS (ketinggian 20 000 km, tempoh orbit 12 jam) dan prinsip trilaterasi sekurang-kurangnya 3–4 satelit.",
+            "Menulis dan menukar koordinat lokasi antara format DMS (Darjah, Minit, Saat) dengan format Darjah Desimal (DD) serta menerangkan aplikasi navigasi."
+          ],
+          "spokenText": "Selamat datang ke pelajaran penutup bab sembilan dan keseluruhan sukatan Sains tingkatan lima. Setiap hari jutaan pengguna jalan raya bergantung pada aplikasi navigasi seperti Waze dan Google Maps untuk mengelak kesesakan dan mencari jalan pantas. Semua itu digerakkan oleh Sistem Penentu Sejagat atau ji pi es. Mari fahami tiga segmen utamanya serta cara menukar koordinat lokasi.",
+          "image": {
+            "src": "images/sains/sn5-9-3-c1.webp",
+            "alt": "Bagaimana Telefon Pintar Mengetahui Lokasi Tepat Kamu di Atas Peta?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn5-9-3.mp4",
+            "poster": "images/sains/sn5-9-3-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Definisi & 3 Segmen GPS",
+          "title": "Bagaimana Segmen Kawalan, Angkasa & Pengguna Bekerjasama (Rajah 9.10–9.12)",
+          "facts": [
+            {
+              "lead": "1. Segmen Kawalan (Bumi):",
+              "text": "Terdiri daripada stesen kawalan utama, stesen alternatif, antena arahan dan stesen pengawasan yang menghantar posisi satelit, faktor pembetulan waktu jam atom satelit, data atmosfera dan almanak ke satelit."
+            },
+            {
+              "lead": "2. Segmen Angkasa (Buruj Satelit MEO):",
+              "text": "Mengandungi sekurang-kurangnya 24 buah satelit komunikasi di orbit MEO (separuh segerak Bumi) pada altitud ~20 000 km dengan tempoh orbit 12 jam; ia memancarkan posisi satelit dan masa isyarat dihantar."
+            },
+            {
+              "lead": "3. Segmen Pengguna & Trilaterasi:",
+              "text": "Alat penerima seperti telefon pintar dan navigator menerima isyarat daripada sekurang-kurangnya 3–4 satelit pada sudut >= 15 darjah daripada ufuk untuk mengira lokasi melalui persilangan trilaterasi."
+            }
+          ],
+          "mnemonic": "3 Ciri Satelit GPS (Praktis Sumatif 9 S2a): (1) Satelit komunikasi, (2) Ketinggian 20 000 km di MEO, (3) Tempoh orbit 12 jam!",
+          "spokenText": "Sistem penentu sejagat ialah sistem navigasi yang membekalkan maklumat lokasi dan masa dalam semua keadaan cuaca menerusi tiga segmen utama. Segmen kawalan di Bumi memantau serta membetulkan jam atom satelit supaya sentiasa jitu. Segmen angkasa pula terdiri daripada sekurang kurangnya dua puluh empat satelit komunikasi di orbit sederhana pada ketinggian dua puluh ribu kilometer dan tempoh dua belas jam untuk menghantar isyarat ke telefon pintar pengguna."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Ketepatan Jam Atom & Trilaterasi",
+          "title": "Mengapakah Jam Satelit GPS Wajib Dibetulkan Secara Berkala? (Praktis Sumatif 9 S4)",
+          "chain": [
+            {
+              "step": "Isyarat Bergerak Pada Laju Cahaya",
+              "text": "Gelombang radio daripada satelit GPS bergerak pada kelajuan cahaya (~3 x 10^8 m/s) untuk mengukur jarak antara satelit dengan telefon penerima."
+            },
+            {
+              "step": "Kesan Ralat Masa Kecil",
+              "text": "Ralat jam sekecil 1 mikrosaat sahaja sudah menghasilkan ralat jarak lokasi sekitar 300 meter, sekali gus memesongkan posisi pengguna di atas peta."
+            },
+            {
+              "step": "Pembetulan oleh Segmen Kawalan",
+              "text": "Segmen Kawalan sentiasa menghantar faktor pembetulan waktu jam untuk menjamin ketepatan navigasi penerbangan, pelayaran, penyelamatan dan penyegerakan perbankan serta telekomunikasi."
+            }
+          ],
+          "analogy": "Setiap 1 satelit melukis satu sfera jarak; persilangan minimum 3 hingga 4 satelit mengecilkan lokasi tepat kamu kepada satu titik unik di permukaan Bumi!",
+          "spokenText": "Pernahkah kamu terfikir mengapa segmen kawalan perlu membetulkan jam pada satelit ji pi es secara berterusan? Oleh sebab isyarat radio bergerak pada kelajuan cahaya, ralat masa yang tersangat kecil sudah cukup untuk menghasilkan kesilapan jarak lokasi ratusan meter. Justeru, maklumat masa yang tepat sangat kritikal bagi menjamin keselamatan navigasi penerbangan, pelayaran, operasi menyelamat serta penyegerakan rangkaian perbankan global."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Format Koordinat",
+          "title": "Format Penulisan Koordinat GPS: DMS vs Darjah Desimal (DD)",
+          "diagramType": "s5-b09-koordinat-dms-dd",
+          "diagramCaption": "Rajah 9.6: Perbandingan penulisan koordinat format DMS (N/S/E/W) dan format Darjah Desimal DD (+/-) merujuk Khatulistiwa dan Garisan Greenwich.",
+          "clauses": [
+            {
+              "clause": "Format DMS (Darjah, Minit dan Saat):",
+              "text": "Menggunakan simbol darjah (°), minit (') dan saat (\") berserta arah mata angin Utara (N) / Selatan (S) bagi latitud dan Timur (E) / Barat (W) bagi longitud (cth. Planetarium Negara KL = 3° 08' 22.04\" N, 101° 41' 22.53\" E)."
+            },
+            {
+              "clause": "Format Darjah Desimal (DD) & Rumus Penukaran:",
+              "text": "DD = +/-(Darjah + Minit/60 + Saat/3600). Nilai POSITIF (+) mewakili Utara (N) dan Timur (E), contohnya Planetarium Negara KL = 3.139456, 101.689593."
+            },
+            {
+              "clause": "Peraturan Tanda Negatif (-) bagi Selatan & Barat:",
+              "text": "Nilai NEGATIF (-) wajib diletakkan bagi Hemisfera Selatan (S) dan Barat Garisan Greenwich (W), contohnya Copacabana Rio de Janeiro (22° 58' 14.60\" S, 43° 10' 56.51\" W) = -22.970722, -43.182365."
+            }
+          ],
+          "spokenText": "Koordinat lokasi dalam sistem penentu sejagat ditulis dalam dua format piawai iaitu format di em es dan format darjah desimal di di. Format di em es menggunakan darjah, minit dan saat berserta huruf arah utara, selatan, timur dan barat. Untuk menukar kepada darjah desimal, bahagikan minit dengan enam puluh dan saat dengan tiga ribu enam ratus. Ingat bahawa arah selatan dan barat wajib bertanda negatif, manakala Malaysia yang berada di utara dan timur sentiasa positif.",
+          "image": {
+            "src": "images/sains/sn5-9-3-c4.webp",
+            "alt": "Format Penulisan Koordinat GPS: DMS vs Darjah Desimal (DD)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham Satu",
+          "title": "Menukar Koordinat DMS ke Darjah Desimal (DD)",
+          "q": "Sebuah stesen kajian di Hemisfera Selatan terletak pada koordinat DMS 15° 30' 00\" S, 100° 15' 00\" E. Apakah koordinat Darjah Desimal (DD) yang betul?",
+          "options": [
+            "15.500000, 100.250000",
+            "-15.500000, 100.250000",
+            "-15.300000, -100.150000",
+            "15.500000, -100.250000"
+          ],
+          "answer": 1,
+          "explanation": "Latitud Selatan (S) bertanda negatif: -(15 + 30/60 + 0/3600) = -15.500000. Longitud Timur (E) bertanda positif: +(100 + 15/60 + 0/3600) = 100.250000.",
+          "spokenText": "Uji kemahiran menukar koordinat! Sebuah stesen penyelidikan mempunyai koordinat lima belas darjah tiga puluh minit kosong saat Selatan, dan seratus darjah lima belas minit kosong saat Timur. Bagaimanakah penulisannya dalam format darjah desimal?"
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Aplikasi Harian & Amali",
+          "title": "Kegunaan GPS, Aplikasi Navigasi & Aktiviti 9.8 di Padang Sekolah",
+          "facts": [
+            {
+              "lead": "Empat Sektor Pengangkutan & Penjejakan (m.s. 256–257):",
+              "text": "Digunakan untuk tujuan navigasi dalam pengangkutan darat, laut, udara dan angkasa lepas, pemetaan ukur tanah serta alat pengesan keselamatan kenderaan."
+            },
+            {
+              "lead": "Faedah Pemberitahuan Kemalangan (Waze / Google Maps):",
+              "text": "Amaran kemalangan masa nyata membolehkan pemandu lebih berwaspada, mengelak kesesakan lalu lintas serta memilih laluan alternatif lebih cepat dan menjimatkan masa serta bahan api."
+            },
+            {
+              "lead": "Aktiviti 9.8 — Mengapa di Kawasan Lapang (Padang Sekolah):",
+              "text": "Pengukuran koordinat GPS wajib dilakukan di kawasan lapang tanpa halangan kerana bumbung dan dinding konkrit bangunan melemahkan atau menyekat isyarat radio dari satelit GPS."
+            }
+          ],
+          "mnemonic": "Malaysia berada di Utara Khatulistiwa dan Timur Greenwich -> Kedua-dua koordinat DD di Malaysia sentiasa POSITIF!",
+          "spokenText": "Selain sektor penerbangan dan pelayaran laut, sistem penentu sejagat sangat penting untuk navigasi pengangkutan darat harian menerusi aplikasi seperti Waze dan Google Maps. Pemberitahuan kemalangan secara langsung membantu pemandu mengelak kesesakan dan memilih laluan alternatif yang menjimatkan masa serta bahan api. Dalam aktiviti sembilan perpuluhan lapan pula, ukur koordinat di kawasan padang lapang supaya bumbung bangunan tidak menyekat isyarat satelit.",
+          "image": {
+            "src": "images/sains/sn5-9-3-c6.webp",
+            "alt": "Kegunaan GPS, Aplikasi Navigasi & Aktiviti 9.8 di Padang Sekolah",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Format Koordinat",
+          "title": "Perbandingan Lengkap Format DMS vs Darjah Desimal (DD)",
+          "columns": [
+            "Format DMS (Darjah, Minit, Saat)",
+            "Format DD (Darjah Desimal)"
+          ],
+          "rows": [
+            {
+              "aspect": "Simbol & Unit",
+              "left": "Menggunakan simbol darjah (°), minit (') dan saat (\") secara berasingan.",
+              "right": "Menggabungkan darjah, minit dan saat menjadi satu nombor perpuluhan."
+            },
+            {
+              "aspect": "Penentuan Arah",
+              "left": "Memakai huruf arah N (Utara), S (Selatan), E (Timur) dan W (Barat).",
+              "right": "Memakai tanda positif (+) bagi N dan E, serta tanda negatif (-) bagi S dan W."
+            },
+            {
+              "aspect": "Contoh Malaysia & Luar",
+              "left": "Georgetown: 5° 26' 25\" N, 100° 18' 32\" E; Copacabana: 22° 58' 14.60\" S, 43° 10' 56.51\" W.",
+              "right": "Planetarium Negara KL: 3.139456, 101.689593; Copacabana: -22.970722, -43.182365."
+            }
+          ],
+          "analogy": "Jangan sekali-kali gabungkan terus angka minit dan saat di belakang titik perpuluhan! 3° 30' ialah 3.50 darjah (bukan 3.30) kerana 1 darjah = 60 minit.",
+          "spokenText": "Kesilapan paling kerap dilakukan pelajar semasa menukar format koordinat ialah menulis angka minit terus selepas titik perpuluhan. Ingat bahawa satu darjah bersamaan enam puluh minit, bukannya seratus minit! Oleh itu, tiga puluh minit bersamaan perpuluhan lima darjah. Selain itu, sentiasa periksa huruf arah selatan dan barat supaya tanda negatif tidak tercicir dalam format darjah desimal."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 8 · Laluan Isyarat GPS",
+          "title": "Mengapa Isyarat GPS Lemah di Dalam Bangunan atau Terowong?",
+          "chain": [
+            {
+              "step": "Isyarat Gelombang Mikro dari 20 000 km",
+              "text": "Satelit GPS di orbit MEO memancarkan isyarat radio berkuasa rendah dari jarak sangat jauh merentasi atmosfera ke Bumi."
+            },
+            {
+              "step": "Halangan Konkrit & Bumbung Logam",
+              "text": "Struktur bumbung konkrit, dinding tebal dan terowong bawah tanah menyerap atau memantulkan gelombang radio tersebut daripada sampai ke penerima."
+            },
+            {
+              "step": "Keperluan Garis Pandang Terbuka",
+              "text": "Penerima GPS memerlukan pandangan langit terbuka (>= 15 darjah di atas ufuk) terhadap sekurang-kurangnya 4 satelit untuk koordinat jitu."
+            }
+          ],
+          "mnemonic": "Aktiviti 9.8 di padang sekolah: Elak bumbung konkrit yang menyekat isyarat satelit!",
+          "spokenText": "Pernahkah aplikasi navigasi di telefon pintar kamu kehilangan isyarat apabila kereta memasuki terowong atau tempat letak kereta bawah tanah? Isyarat gelombang radio yang dipancarkan oleh satelit dari jarak dua puluh ribu kilometer adalah agak lemah apabila tiba di permukaan Bumi. Struktur bumbung dan dinding konkrit akan menyekat isyarat itu, sebab itulah amali sekolah dijalankan di padang lapang.",
+          "image": {
+            "src": "images/sains/sn5-9-3-c8.webp",
+            "alt": "Mengapa Isyarat GPS Lemah di Dalam Bangunan atau Terowong?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham Dua",
+          "title": "Menguji Ciri Satelit & Alat Penerima GPS",
+          "q": "Satelit komunikasi X mengorbit Bumi pada ketinggian 20 000 km dengan tempoh orbit 12 jam. Apakah satelit X, contoh alat penerima dan aplikasi navigasinya?",
+          "options": [
+            "Satelit ISS; teleskop optik; perisian pemantau cuaca",
+            "Satelit GPS; telefon pintar; aplikasi Google Maps dan Waze",
+            "Satelit MEASAT; piring parabola; siaran televisyen berbayar",
+            "Satelit TiungSAT-1; radar kapal terbang; ramalan ribut"
+          ],
+          "answer": 1,
+          "explanation": "Mengikut Praktis Sumatif 9 Soalan 1 & 2, satelit komunikasi pada ketinggian 20 000 km dengan tempoh orbit 12 jam ialah satelit GPS (MEO), diterima oleh telefon pintar untuk navigasi menerusi Google Maps dan Waze.",
+          "spokenText": "Jawab soalan praktis sumatif sembilan ini! Satu satelit komunikasi mengorbit Bumi pada altitud dua puluh ribu kilometer dengan tempoh dua belas jam. Apakah satelit itu, alat penerimanya dan contoh aplikasinya?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2 SPM",
+          "title": "Menjawab Soalan Penukaran Koordinat & Manfaat Aplikasi Navigasi",
+          "marks": "Bahagian B · Struktur (4 Markah)",
+          "question": "(a) Tukarkan koordinat Pantai Copacabana 22° 58' 14.60\" S, 43° 10' 56.51\" W kepada format Darjah Desimal (DD) dan jelaskan tanda nilainya. [2 markah] (b) Nyatakan dua faedah pemberitahuan kemalangan dalam Waze atau Google Maps. [2 markah]",
+          "steps": [
+            {
+              "code": "F",
+              "label": "(a) Penukaran & Tanda:",
+              "text": "-22.970722, -43.182365; kedua-dua nilai negatif kerana berada di Hemisfera Selatan (S) dan Barat Garisan Greenwich (W)."
+            },
+            {
+              "code": "H",
+              "label": "(b) Faedah Pertama:",
+              "text": "Pengguna jalan raya lebih berwaspada dan dapat mengelakkan kawasan kesesakan lalu lintas yang teruk."
+            },
+            {
+              "code": "C",
+              "label": "(b) Faedah Kedua:",
+              "text": "Dapat memilih laluan alternatif yang lebih cepat serta selamat sekali gus menjimatkan masa dan bahan api."
+            }
+          ],
+          "tip": "Untuk soalan tanda format DD, sentiasa rujuk dua garisan rujukan: Khatulistiwa (Utara + / Selatan -) dan Garisan Greenwich (Timur + / Barat -).",
+          "spokenText": "Mari teliti teknik menjawab soalan kertas dua tentang format koordinat dan aplikasi navigasi untuk empat markah penuh. Bagi penukaran koordinat di hemisfera selatan dan barat, wajib letakkan tanda negatif sebelum membahagikan minit dengan enam puluh dan saat dengan tiga ribu enam ratus. Bagi faedah amaran kemalangan dalam aplikasi navigasi, nyatakan pengguna dapat mengelak kesesakan dan memilih laluan alternatif yang menjimatkan masa."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT Penutup",
+          "title": "Menilai Misi Pelancaran & Koordinat Stesen Bumi Malaysia",
+          "q": "Sebuah syarikat ingin menghantar satelit ke orbit pegun di atas Malaysia dengan kos jangka panjang rendah dan kurang sisa roket, sambil berhubung dengan stesen bumi pada 3° 08' 22.04\" N, 101° 41' 22.53\" E. Pilihan manakah paling tepat?",
+          "options": [
+            "ELV + Pemindahan terus ke MEO | Koordinat DD: -3.139456, 101.689593",
+            "RLV + Orbit Pindah Hohmann ke GEO (35 786 km, 24 jam) | Koordinat DD: 3.139456, 101.689593",
+            "RLV + Orbit HEO di kutub | Koordinat DD: 3.082204, -101.412253",
+            "ELV + Orbit LEO 400 km | Koordinat DD: 3.139456, -101.689593"
+          ],
+          "answer": 1,
+          "explanation": "RLV menjimatkan kos dan mengurangkan space junk; Orbit Pindah Hohmann menjimatkan bahan api ke GEO (35 786 km, 24 jam di khatulistiwa). Kerana lokasi di Utara (N) dan Timur (E), kedua-dua koordinat DD adalah positif (+3.139456, +101.689593).",
+          "spokenText": "Soalan kei bat penutup bab sembilan! Sebuah misi mahu melancarkan satelit ke orbit pegun di atas Malaysia dengan kos rendah, lalu menghantar isyarat ke stesen bumi di Utara dan Timur. Pilih pelan misi dan koordinat tepatnya."
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Bab 9",
+          "title": "Rumusan 9.5–9.6: Sistem Penentu Sejagat (GPS) & Navigasi Moden",
+          "takeaways": [
+            "GPS terdiri daripada tiga segmen: Segmen Kawalan (kemas kini jam & almanak), Segmen Angkasa (>= 24 satelit MEO 20 000 km, tempoh 12 jam) dan Segmen Pengguna (trilaterasi >= 4 satelit).",
+            "Koordinat ditulis dalam format DMS (N/S/E/W) atau format DD (+/-, positif bagi Utara dan Timur, negatif bagi Selatan dan Barat).",
+            "Aplikasi navigasi seperti Google Maps dan Waze membantu mengelak kesesakan serta menjimatkan masa; pengukuran GPS terbaik dilakukan di kawasan lapang tanpa halangan konkrit."
+          ],
+          "mnemonic": "GPS = Kawalan + Angkasa (20 000 km, 12j) + Pengguna | N/E = (+) | S/W = (-)!",
+          "examReminder": "Fokus Peperiksaan: Uji penguasaan keseluruhan Bab 9 menerusi latih tubi Kertas 1 dan Kertas 2 di halaman nota KSSM.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Latih Tubi KSSM Bab 9: Teknologi Angkasa Lepas",
+          "spokenText": "Tahniah kerana berjaya menamatkan bab sembilan Teknologi Angkasa Lepas serta keseluruhan sukatan Sains tingkatan lima! Kamu kini menguasai lima jenis orbit satelit, konsep apogi dan perigi, orbit pindah Hohmann, roket guna semula, stesen angkasa antarabangsa, ancaman sampah angkasa dan sistem penentu sejagat termasuk format koordinat. Selamat maju jaya dan teruskan membuat latih tubi di halaman nota kei es es em!",
+          "image": {
+            "src": "images/sains/sn5-9-3-c12.webp",
+            "alt": "Rumusan 9.5–9.6: Sistem Penentu Sejagat (GPS) & Navigasi Moden",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

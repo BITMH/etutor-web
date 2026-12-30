@@ -1,0 +1,870 @@
+{
+  "chapterId": "fizik-t5-bab05",
+  "form": 5,
+  "subject": "Fizik",
+  "subjectCode": "4531",
+  "bab": 5,
+  "title": "Elektronik",
+  "pages": "172-197",
+  "spRange": "SP 5.1.1 – 5.3.2",
+  "summary": "Kuasai pancaran termion dan sinar katod dalam tiub vakum, pesongan medan elektrik serta medan magnet (Palang Maltese), pengiraan halaju elektron (eV = ½mv²), pendopan semikonduktor jenis-n dan jenis-p, pincang diod, rektifikasi gelombang separuh serta tetimbang empat diod bersama kapasitor perata arus, dan litar transistor npn/pnp sebagai amplifier arus serta suis automatik LDR/termistor bagi KSSM Fizik Tingkatan 5.",
+  "practiceUrl": "../nota-interaktif/fizik-t5-bab05/",
+  "lessons": [
+    {
+      "id": "fz5-5-1",
+      "code": "5.1",
+      "title": "Pancaran Termion, Sinar Katod & Halaju Elektron",
+      "shortTitle": "Pancaran Termion & Sinar Katod",
+      "pages": "m.s. 174–180",
+      "sp": "SP 5.1.1 – 5.1.4",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Alur Elektron Merentasi Ruang Vakum Tanpa Wayar",
+          "diagramType": "f5-b05-pancaran-termion",
+          "diagramCaption": "Rajah 5.1: Tiub sinar katod vakum dengan filamen pemanas 6 V, katod (-), anod (+), bekalan V.L.T. dan skrin pendarfluor.",
+          "hook": "Bagaimanakah televisyen kotak lama dan Osiloskop Sinar Katod (O.S.K.) mampu melukis gelombang terang pada skrin kaca tanpa sebarang wayar menyambung ke hadapan skrin? Jawapannya terletak pada pancaran termion dan sinar katod!",
+          "objectives": [
+            "Menerangkan proses pancaran termion oleh filamen 6 V dan penghasilan sinar katod melalui bekalan V.L.T. di dalam tiub vakum.",
+            "Menghuraikan kesan medan elektrik dan medan magnet ke atas sinar katod dalam tiub pemesongan serta tiub Palang Maltese.",
+            "Menghitung halaju maksimum elektron menggunakan prinsip keabadian tenaga eV = ½mv²."
+          ],
+          "spokenText": "Selamat datang ke pelajaran pertama Fizik tingkatan lima bab lima mengenai elektronik. Pernahkah kamu tertanya bagaimana paparan osiloskop sinar katod melukis gelombang di atas skrin kaca tanpa sambungan wayar ke skrin? Rahsianya ialah pancaran termion dan sinar katod yang bergerak pantas di dalam ruang vakum. Hari ini kita akan mengkaji cara sinar katod terhasil, sifat pesongannya dan cara mengira halaju maksimum elektron.",
+          "image": {
+            "src": "images/fizik/fz5-5-1-c1.webp",
+            "alt": "Alur Elektron Merentasi Ruang Vakum Tanpa Wayar",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/fizik/fz5-5-1.mp4",
+            "poster": "images/fizik/fz5-5-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Konsep Pancaran Termion",
+          "title": "Filamen 6 V, Katod Panas dan Bekalan V.L.T.",
+          "facts": [
+            {
+              "lead": "Pancaran Termion:",
+              "text": "Apabila arus daripada bekalan 6 V mengalir melalui filamen tungsten, suhu logam meningkat tinggi lalu membekalkan tenaga haba kepada elektron bebas di permukaan katod supaya terlepas keluar."
+            },
+            {
+              "lead": "Sinar Katod & V.L.T.:",
+              "text": "Voltan Lampau Tinggi (V.L.T.) membina medan elektrik kuat antara katod (-) dengan anod (+), memecutkan elektron terlepas itu sebagai alur sinar katod sehingga menghasilkan bacaan arus pada miliammeter."
+            },
+            {
+              "lead": "Evolusi Cip Moden:",
+              "text": "Tiub vakum bersaiz besar kini digantikan dengan cip semikonduktor mikro untuk menjimatkan ruang, mengurangkan penggunaan kuasa dan meningkatkan kecekapan litar."
+            }
+          ],
+          "mnemonic": "Filamen 6 V panaskan katod -> Pancaran Termion. V.L.T. tarik elektron ke anod (+) -> Sinar Katod.",
+          "spokenText": "Pancaran termion berlaku apabila arus daripada bekalan enam volt memanaskan filamen tungsten sehingga elektron bebas di permukaan katod memperoleh tenaga kinetik mencukupi untuk terlepas keluar. Seterusnya, bekalan voltan lampau tinggi menarik elektron ini dari katod negatif ke anod positif pada kelajuan amat tinggi sebagai alur sinar katod. Jika kekutuban voltan lampau tinggi disongsangkan, aliran elektron serta bacaan miliammeter akan terhenti.",
+          "image": {
+            "src": "images/fizik/fz5-5-1-c2.webp",
+            "alt": "Filamen 6 V, Katod Panas dan Bekalan V.L.T.",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0 at)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Kepentingan Ruang Vakum",
+          "title": "Mengapa Tiub Sinar Katod Wajib Divakumkan?",
+          "chain": [
+            {
+              "step": "Keadaan Tanpa Udara",
+              "text": "Udara di dalam tiub kaca disedut keluar sehingga mencapai keadaan vakum bertekanan amat rendah."
+            },
+            {
+              "step": "Tiada Perlanggaran Molekul",
+              "text": "Alur elektron yang dipecutkan dari katod menuju ke anod tidak berlanggar dengan molekul udara di sepanjang laluannya."
+            },
+            {
+              "step": "Halaju Maksimum & Cekap",
+              "text": "Tiada tenaga kinetik elektron yang hilang akibat perlanggaran, membolehkan alur sinar katod mencapai halaju maksimum ke skrin pendarfluor."
+            }
+          ],
+          "analogy": "Bayangkan pelari pecut berlari di lorong kosong berbanding merempuh orang ramai; ruang vakum ialah lorong tanpa halangan supaya elektron tidak kehilangan tenaga.",
+          "spokenText": "Soalan kertas dua kerap menanyakan sebab tiub sinar katod mesti berada dalam keadaan vakum. Jawapannya mempunyai dua isi penting: pertama, untuk mengelakkan elektron berlanggar dengan molekul udara; kedua, supaya tiada kehilangan tenaga kinetik elektron dan halaju maksimum tercapai. Pastikan kedua dua frasa ini ditulis lengkap dalam jawapan peperiksaan kamu."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Eksperimen Pesongan",
+          "title": "Pesongan Medan Elektrik & Medan Magnet (Aktiviti 5.2 & 5.3)",
+          "diagramType": "f5-b05-pesongan-sinar",
+          "diagramCaption": "Rajah 5.2: Alur elektron melengkung secara parabola ke plat positif (+) dan bayang sinar katod terpesong mengikut Petua Tangan Kiri Fleming.",
+          "clauses": [
+            {
+              "clause": "Tiub Pemesongan (Medan Elektrik):",
+              "text": "Suis S1 dan S2 menghasilkan garis lurus. Apabila S3 dihidupkan, alur sinar katod melengkung secara parabola ke arah plat positif (+) dan berpatah arah jika kekutuban disongsangkan, membuktikan ia bercas negatif."
+            },
+            {
+              "clause": "Tiub Palang Maltese (S1 & S2):",
+              "text": "S1 sahaja membentuk bayang cahaya filamen. S1 dan S2 membentuk bayang sinar katod dikelilingi skrin berpendarfluor hijau, membuktikan sinar katod bergerak lurus serta membawa momentum dan tenaga kinetik."
+            },
+            {
+              "clause": "Pesongan Medan Magnet (Aktiviti 5.3):",
+              "text": "Apabila kutub Utara magnet bar didekatkan ke sisi tiub, bayang cahaya kekal lurus di tengah tetapi bayang sinar katod terpesong mengikut Petua Tangan Kiri Fleming."
+            }
+          ],
+          "mnemonic": "Awas Fleming! Jari hantu ialah arus konvensional I yang SENTIASA BERTENTANGAN arah dengan gerakan elektron.",
+          "spokenText": "Dua eksperimen penting membuktikan sifat sinar katod. Dalam tiub pemesongan medan elektrik, sinar katod melengkung berbentuk parabola ke arah plat positif, membuktikan zarahnya bercas negatif. Dalam tiub palang maltese pula, apabila kutub utara magnet didekatkan, bayang cahaya filamen kekal lurus di tengah tetapi bayang sinar katod terpesong mengikut petua tangan kiri fleming. Ingat bahawa arah arus konvensional sentiasa bertentangan dengan arah gerakan elektron.",
+          "image": {
+            "src": "images/fizik/fz5-5-1-c4.webp",
+            "alt": "Pesongan Medan Elektrik & Medan Magnet (Aktiviti 5.2 & 5.3)",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Pemerhatian Tiub Palang Maltese",
+          "q": "Dalam Aktiviti 5.3 menggunakan tiub Palang Maltese, suis S1 dan S2 dihidupkan lalu kutub Utara sebatang magnet bar didekatkan ke sisi kanan tiub. Apakah pemerhatian tepat pada skrin pendarfluor?",
+          "options": [
+            "Kedua-dua bayang cahaya dan bayang sinar katod terpesong ke arah magnet",
+            "Bayang cahaya kekal di tengah manakala bayang sinar katod terpesong ke bawah mengikut Petua Tangan Kiri Fleming",
+            "Bayang sinar katod hilang sepenuhnya kerana elektron diserap palang logam",
+            "Tiada bayang yang terpesong kerana medan magnet tidak bertindak ke atas elektron"
+          ],
+          "answer": 1,
+          "explanation": "Foton cahaya tidak bercas maka bayang cahaya kekal lurus di tengah. Elektron dalam sinar katod bercas negatif dan bergerak laju, lalu mengalami daya magnet yang memesongkan bayangnya mengikut Petua Tangan Kiri Fleming (arus I lawan arah elektron).",
+          "spokenText": "Mari uji kefahaman awal kamu tentang tiub palang maltese. Apabila kutub utara magnet didekatkan ke sisi kanan tiub semasa suis pemanas dan voltan lampau tinggi dihidupkan, apakah pemerhatian yang tepat pada skrin?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Keabadian Tenaga",
+          "title": "Penukaran Tenaga dan Rumus Halaju Elektron",
+          "clauses": [
+            {
+              "clause": "Aliran Penukaran Tenaga:",
+              "text": "Tenaga elektrik (6 V) -> Tenaga haba filamen -> Tenaga keupayaan elektrik (eV) di antara katod dan anod -> Tenaga kinetik maksimum (½mv²) -> Tenaga cahaya pada skrin pendarfluor."
+            },
+            {
+              "clause": "Persamaan Asas & Pemalar:",
+              "text": "eV = ½ m v_maks² menghasilkan v_maks = √(2eV / m), dengan cas elektron e = 1.60 × 10⁻¹⁹ C dan jisim elektron m = 9.11 × 10⁻³¹ kg."
+            },
+            {
+              "clause": "Contoh Pengiraan V = 550 V:",
+              "text": "Tenaga E = (1.60 × 10⁻¹⁹)(550) = 8.80 × 10⁻¹⁷ J, maka v_maks = √(2 × 8.80 × 10⁻¹⁷ / 9.11 × 10⁻³¹) = 1.39 × 10⁷ m s⁻¹."
+            }
+          ],
+          "mnemonic": "Sentiasa tukar kilovolt (kV) kepada Volt (× 1000) sebelum memasukkan V ke dalam v = √(2eV / m).",
+          "spokenText": "Di dalam tiub vakum, tenaga keupayaan elektrik elektron bertukar sepenuhnya menjadi tenaga kinetik maksimum. Oleh itu, nilai cas elektron didarab voltan pemecut bersamaan separuh jisim didarab halaju maksimum kuasa dua. Jika soalan memberikan voltan dalam unit kilovolt, pastikan kamu menukarkannya kepada volt terlebih dahulu sebelum mengira punca kuasa dua hasil darab dua kali cas elektron dan voltan dibahagi jisim.",
+          "image": {
+            "src": "images/fizik/fz5-5-1-c6.webp",
+            "alt": "Penukaran Tenaga dan Rumus Halaju Elektron",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Kuantitatif",
+          "title": "Hubungan Voltan Pemecut V dengan Halaju Elektron & O.S.K.",
+          "diagramType": "f5-b05-tenaga-elektron",
+          "diagramCaption": "Rajah 5.3: Persamaan eV = ½mv², pemalar piawai e dan m, serta perkadaran v_maks ∝ √V.",
+          "columns": [
+            "Menggandakan Voltan V Sebanyak 4 Kali",
+            "Menyongsangkan Bekalan V.L.T."
+          ],
+          "rows": [
+            {
+              "aspect": "Kesan pada Tenaga Kinetik",
+              "left": "Tenaga eV bertambah 4 kali ganda daripada nilai asal.",
+              "right": "Elektron ditolak semula ke katod dan gagal sampai ke anod."
+            },
+            {
+              "aspect": "Kesan pada Halaju Maksimum",
+              "left": "Oleh sebab v_maks ∝ √V, halaju maksimum hanya bertambah 2 kali ganda (√4 = 2).",
+              "right": "Tiada sinar katod merentasi tiub; halaju menuju anod sifar."
+            },
+            {
+              "aspect": "Kesan pada Skrin / Miliammeter",
+              "left": "Tompok cahaya pada skrin menjadi lebih cerah dengan tenaga hentaman lebih tinggi.",
+              "right": "Tiada tompok pendarfluor terbentuk dan bacaan miliammeter jatuh ke 0 mA."
+            }
+          ],
+          "analogy": "Oleh sebab halaju berkadar terus dengan punca kuasa dua voltan, kenaikan voltan 4 kali hanya menggandakan kelajuan elektron sebanyak 2 kali.",
+          "spokenText": "Perhatikan dua situasi perbandingan pada kad tujuh. Jika voltan pemecut digandakan empat kali, tenaga kinetik turut naik empat kali, tetapi halaju maksimum elektron hanya bertambah dua kali ganda kerana halaju berkadar terus dengan punca kuasa dua voltan. Sebaliknya, jika bekalan voltan lampau tinggi disongsangkan, elektron ditolak kembali ke katod dan bacaan miliammeter menjadi sifar."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Kesilapan Lazim & Keselamatan",
+          "title": "Perangkap Unit kV, Arah Fleming dan Keselamatan Makmal",
+          "facts": [
+            {
+              "lead": "Perangkap Unit & Punca Kuasa:",
+              "text": "Calon sering terlupa menukar 2 kV kepada 2 000 V atau terlupa mengambil punca kuasa dua √(2eV / m) sehingga mendapat nilai v² sebagai halaju."
+            },
+            {
+              "lead": "Arah Arus dalam Petua Fleming:",
+              "text": "Jangan halakan jari hantu mengikut arah sinar katod! Elektron bercas negatif, jadi arus konvensional I mesti menghala BERTENTANGAN dengan arah sinar katod."
+            },
+            {
+              "lead": "Keselamatan Tiub Palang Maltese:",
+              "text": "Palang Maltese logam mesti dibumikan dengan sempurna dan bahagian logam tidak boleh disentuh ketika bekalan V.L.T. dihidupkan untuk mengelakkan renjatan elektrik."
+            }
+          ],
+          "mnemonic": "Tukar kV -> V, ambil punca kuasa √, dan ingat arus konvensional LAWAN arah elektron.",
+          "spokenText": "Elakkan tiga kesilapan lazim dalam subtopik lima perpuluhan satu. Pertama, tukarkan kilovolt kepada volt dan jangan lupa punca kuasa dua semasa mengira halaju maksimum. Kedua, pastikan jari hantu petua tangan kiri fleming menghala bertentangan dengan gerakan elektron. Ketiga, dari segi keselamatan makmal, palang maltese wajib dibumikan dan logam tidak boleh disentuh semasa voltan lampau tinggi hidup.",
+          "image": {
+            "src": "images/fizik/fz5-5-1-c8.webp",
+            "alt": "Perangkap Unit kV, Arah Fleming dan Keselamatan Makmal",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Pengiraan Halaju Maksimum Elektron",
+          "q": "Elektron dipancarkan dari katod dan dipecutkan oleh beza keupayaan 2.0 kV menuju ke anod dalam tiub vakum. Berapakah halaju maksimum elektron itu? [e = 1.60 × 10⁻¹⁹ C, m = 9.11 × 10⁻³¹ kg]",
+          "options": [
+            "8.38 × 10⁵ m s⁻¹",
+            "2.65 × 10⁷ m s⁻¹",
+            "7.03 × 10¹⁴ m s⁻¹",
+            "1.87 × 10⁷ m s⁻¹"
+          ],
+          "answer": 1,
+          "explanation": "Tukarkan V = 2.0 kV = 2 000 V. Gunakan v_maks = √(2eV / m) = √(2 × 1.60 × 10⁻¹⁹ × 2 000 / 9.11 × 10⁻³¹) = √(7.025 × 10¹⁴) = 2.65 × 10⁷ m s⁻¹.",
+          "spokenText": "Cuba selesaikan pengiraan ini. Jika elektron dipecutkan merentasi beza keupayaan dua perpuluhan sifar kilovolt di dalam tiub vakum, berapakah halaju maksimum elektron tersebut?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menghurai Pancaran Termion & Tiub Pemesongan (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Rajah menunjukkan tiub sinar katod dengan filamen pemanas 6 V dan bekalan V.L.T. 3.0 kV. (a) Terangkan bagaimana sinar katod terhasil. (b) Nyatakan satu sebab tiub ini divakumkan. (c) Apakah yang diperhatikan apabila plat pemesongan atas disambung ke terminal positif?",
+          "steps": [
+            {
+              "code": "P1",
+              "label": "Pancaran Termion:",
+              "text": "Filamen 6 V memanaskan katod sehingga elektron bebas memperoleh tenaga kinetik mencukupi untuk terlepas dari permukaan katod (pancaran termion)."
+            },
+            {
+              "code": "P2",
+              "label": "Pecutan V.L.T.:",
+              "text": "Elektron dipecutkan dengan halaju tinggi oleh beza keupayaan V.L.T. dari katod (-) menuju ke anod (+) membentuk sinar katod."
+            },
+            {
+              "code": "V1",
+              "label": "Sebab Vakum:",
+              "text": "Supaya elektron tidak berlanggar dengan molekul udara dan tiada kehilangan tenaga kinetik."
+            },
+            {
+              "code": "M1",
+              "label": "Pesongan Elektrik:",
+              "text": "Alur sinar katod terpesong melengkung (parabola) ke atas menuju ke arah plat positif (+) kerana elektron bercas negatif."
+            }
+          ],
+          "tip": "Dalam bahagian (a), sebut dua fasa jelas: filamen panas bebaskan elektron (pancaran termion) dan V.L.T. memecutkan elektron ke anod (+).",
+          "spokenText": "Dalam soalan struktur kertas dua, huraian penghasilan sinar katod mesti membezakan peranan filamen enam volt yang memanaskan katod untuk pancaran termion, daripada peranan bekalan voltan lampau tinggi yang memecut elektron ke anod. Jangan lupa nyatakan ruang vakum mengelakkan perlanggaran dengan molekul udara, dan sinar katod membengkok berbentuk parabola ke arah plat positif."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Mengubah Bekalan Voltan Pemecut",
+          "q": "Dalam sebuah O.S.K., voltan pemecut anod V dinaikkan daripada 400 V kepada 1 600 V. Bagaimanakah halaju maksimum elektron dan tenaga kinetiknya berubah?",
+          "options": [
+            "Tenaga kinetik bertambah 2 kali; halaju bertambah 2 kali",
+            "Tenaga kinetik bertambah 4 kali; halaju bertambah 2 kali",
+            "Tenaga kinetik bertambah 4 kali; halaju bertambah 4 kali",
+            "Tenaga kinetik bertambah 16 kali; halaju bertambah 4 kali"
+          ],
+          "answer": 1,
+          "explanation": "Voltan naik daripada 400 V kepada 1 600 V ialah kenaikan 4 kali ganda. Oleh sebab E = eV, tenaga kinetik bertambah 4 kali ganda; namun v_maks = √(2eV / m) ∝ √V, maka halaju bertambah √4 = 2 kali ganda.",
+          "spokenText": "Soalan kei bat ini menguji kemahiran perkadaran rumus. Jika voltan pemecut anod dinaikkan daripada empat ratus volt kepada seribu enam ratus volt, bagaimanakah tenaga kinetik dan halaju maksimum elektron berubah?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 1",
+          "title": "Rumusan: Pancaran Termion, Sinar Katod & eV = ½mv²",
+          "takeaways": [
+            "Pancaran termion (filamen 6 V) membebaskan elektron dari katod panas; V.L.T. memecutkannya di dalam ruang vakum (elak perlanggaran molekul udara).",
+            "Sinar katod bercas negatif: terpesong parabola ke plat (+) dalam medan elektrik, dan terpesong mengikut Petua Tangan Kiri Fleming (I lawan e⁻) dalam medan magnet.",
+            "Tenaga keupayaan elektrik bertukar menjadi tenaga kinetik maksimum: eV = ½mv², maka v_maks = √(2eV / m) dengan v_maks ∝ √V."
+          ],
+          "mnemonic": "6 V Panas -> V.L.T. Pecut -> Vakum Elak Langgar -> eV = ½mv².",
+          "examReminder": "Fokus SPM 5.1: Sentiasa tukar kV kepada V, guna e = 1.60 × 10⁻¹⁹ C dan m = 9.11 × 10⁻³¹ kg, serta halakan jari hantu Fleming bertentangan arah elektron.",
+          "nextLessonId": "fz5-5-2",
+          "nextLessonLabel": "Teruskan ke 5.2 · Diod Semikonduktor, Rektifikasi & Kapasitor",
+          "spokenText": "Tahniah kerana berjaya menamatkan pelajaran pertama bab lima. Kamu kini memahami pancaran termion, peranan ruang vakum, pesongan sinar katod dalam medan elektrik dan magnet, serta pengiraan halaju maksimum elektron. Seterusnya dalam pelajaran kedua, kita akan meneroka diod semikonduktor, rektifikasi gelombang penuh dan kapasitor perata arus.",
+          "image": {
+            "src": "images/fizik/fz5-5-1-c12.webp",
+            "alt": "Rumusan: Pancaran Termion, Sinar Katod & eV = ½mv²",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz5-5-2",
+      "code": "5.2",
+      "title": "Diod Semikonduktor, Rektifikasi & Kapasitor Perata",
+      "shortTitle": "Diod, Rektifikasi & Kapasitor",
+      "pages": "m.s. 181–186",
+      "sp": "SP 5.2.1 – 5.2.3",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Pengecas Telefon Memerlukan Diod dan Kapasitor?",
+          "diagramType": "f5-b05-pincang-diod",
+          "diagramCaption": "Rajah 5.4: Perbandingan simpang p-n dalam pincang ke depan (lapisan susutan nipis) dan pincang songsang (lapisan susutan lebar).",
+          "hook": "Plag dinding rumah membekalkan arus ulang-alik (a.u.) 240 V yang berubah arah 50 kali sesaat, tetapi bateri telefon pintar hanya menerima arus terus (a.t.) yang rata dan sehala! Bagaimanakah empat biji diod dan sebiji kapasitor melakukan penukaran ini?",
+          "objectives": [
+            "Menerangkan pendopan semikonduktor jenis-n dan jenis-p serta mekanisme pincang ke depan dan pincang songsang diod.",
+            "Membezakan rektifikasi gelombang separuh (1 diod) dengan rektifikasi gelombang penuh menggunakan rektifier tetimbang (4 diod).",
+            "Menghuraikan peranan kapasitor yang disambung selari dengan perintang beban R sebagai perata arus."
+          ],
+          "spokenText": "Selamat kembali ke pelajaran kedua bab lima. Soket dinding rumah kita membekalkan arus ulang alik yang sentiasa bertukar arah, sedangkan peranti elektronik seperti telefon pintar memerlukan arus terus yang mengalir satu arah dan stabil. Rahsia penukaran ini bergantung pada diod semikonduktor dan kapasitor. Mari kita kuasai cara simpang pi en, rektifier tetimbang dan kapasitor berfungsi.",
+          "image": {
+            "src": "images/fizik/fz5-5-2-c1.webp",
+            "alt": "Mengapa Pengecas Telefon Memerlukan Diod dan Kapasitor?",
+            "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Pendopan Semikonduktor",
+          "title": "Semikonduktor Jenis-n (Elektron) vs Jenis-p (Lohong)",
+          "facts": [
+            {
+              "lead": "Tujuan Pendopan:",
+              "text": "Pendopan mencampurkan sebilangan kecil atom bendasing ke dalam hablur semikonduktor tulen (seperti silikon) untuk meningkatkan kekonduksian elektriknya."
+            },
+            {
+              "lead": "Semikonduktor Jenis-n (Pentavalen):",
+              "text": "Didopkan dengan unsur valens lima (seperti fosforus atau arsenik) yang menderma elektron bebas; pembawa cas majoriti ialah ELEKTRON dan minoriti ialah lohong."
+            },
+            {
+              "lead": "Semikonduktor Jenis-p (Trivalen):",
+              "text": "Didopkan dengan unsur valens tiga (seperti boron atau galium) yang menghasilkan kekosongan ikatan kovalen (lohong); pembawa cas majoriti ialah LOHONG (+) dan minoriti ialah elektron."
+            }
+          ],
+          "mnemonic": "Jenis-N -> Negatif -> majoriti ElektroN (fosforus, valens 5). Jenis-P -> Positif -> majoriti Lohong (boron, valens 3).",
+          "spokenText": "Semikonduktor tulen seperti silikon mempunyai kekonduksian rendah. Melalui pendopan, atom bendasing dimasukkan untuk menambah pembawa cas. Apabila silikon didopkan dengan atom pentavalen seperti fosforus, ia membentuk semikonduktor jenis en dengan pembawa cas majoriti ialah elektron bebas. Sebaliknya, apabila didopkan dengan atom trivalen seperti boron, ia membentuk semikonduktor jenis pi dengan pembawa cas majoriti ialah lohong.",
+          "image": {
+            "src": "images/fizik/fz5-5-2-c2.webp",
+            "alt": "Semikonduktor Jenis-n (Elektron) vs Jenis-p (Lohong)",
+            "credit": "Wikimedia Commons (CC BY 4.0)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Mekanisme Pincang Diod",
+          "title": "Mengapa Diod Bertindak Sebagai Injap Sehala Elektrik?",
+          "chain": [
+            {
+              "step": "Pincang Ke Depan",
+              "text": "Terminal (+) bateri disambung ke anod (jenis-p) dan (-) ke katod (jenis-n); lohong dan elektron ditolak merentasi simpang p-n."
+            },
+            {
+              "step": "Lapisan Susutan Nipis",
+              "text": "Lapisan susutan menjadi nipis, voltan simpang berkurang dan rintangan diod sangat kecil supaya arus besar mengalir dan mentol menyala."
+            },
+            {
+              "step": "Pincang Songsang",
+              "text": "Terminal (+) disambung ke n dan (-) ke p; pembawa cas ditarik menjauhi simpang sehingga lapisan susutan lebar, rintangan sangat tinggi dan arus terhenti."
+            }
+          ],
+          "analogy": "Pincang ke depan menolak pembawa cas merempuh pintu simpang supaya pintu sempit menjadi terbuka luas, manakala pincang songsang menarik mereka menjauhi pintu hingga jurang ternganga lebar.",
+          "spokenText": "Diod simpang pi en bertindak seperti injap sehala. Dalam pincang ke depan, terminal positif sel disambung ke bahagian pi dan terminal negatif ke bahagian en. Lohong dan elektron ditolak menuju simpang, menyebabkan lapisan susutan menipis dan rintangan simpang menjadi sangat kecil agar arus mengalir. Dalam pincang songsang pula, pembawa cas ditarik menjauhi simpang, lapisan susutan melebar dan arus terhenti."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Rektifikasi Gelombang",
+          "title": "Rektifikasi Gelombang Separuh vs Rektifier Tetimbang (4 Diod)",
+          "diagramType": "f5-b05-rektifier-tetimbang",
+          "diagramCaption": "Rajah 5.5: Susunan empat diod dalam rektifier tetimbang dan perbandingan surihan O.S.K. gelombang separuh dengan gelombang penuh.",
+          "clauses": [
+            {
+              "clause": "Rektifikasi Gelombang Separuh (1 Diod):",
+              "text": "Diod tunggal hanya mengalirkan arus semasa separuh kitar positif dan menyekat separuh kitar negatif; paparan O.S.K. menunjukkan puncak positif dengan sela rata 0 V di antaranya (tempoh T kekal sama)."
+            },
+            {
+              "clause": "Rektifier Tetimbang — Kitar Positif:",
+              "text": "Empat diod disusun berbentuk berlian; semasa separuh kitar positif, pasangan D1 dan D2 dipincang ke depan untuk mengalirkan arus melalui beban R manakala D3 dan D4 menyekat."
+            },
+            {
+              "clause": "Rektifier Tetimbang — Kitar Negatif & Kerosakan:",
+              "text": "Semasa separuh kitar negatif, D3 dan D4 pula dipincang ke depan dan mengalirkan arus melalui beban R pada arah yang SAMA! Jika satu diod terputus, output bertukar menjadi gelombang separuh."
+            }
+          ],
+          "mnemonic": "Tetimbang 4 Diod: Kitar + guna D1 & D2; Kitar - guna D3 & D4. Kedua-dua laluan merentasi R MESTI sehala!",
+          "spokenText": "Rektifikasi ialah proses menukar arus ulang alik kepada arus terus. Menggunakan sebiji diod menghasilkan rektifikasi gelombang separuh kerana separuh kitar negatif disekat. Untuk memulihkan kedua dua separuh kitar, empat diod disusun sebagai rektifier tetimbang. Pasangan diod satu dan dua mengalir semasa kitar positif, manakala diod tiga dan empat mengalir semasa kitar negatif pada arah yang sama melalui perintang beban.",
+          "image": {
+            "src": "images/fizik/fz5-5-2-c4.webp",
+            "alt": "Rektifikasi Gelombang Separuh vs Rektifier Tetimbang (4 Diod)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Kesan Kerosakan Satu Diod dalam Rektifier Tetimbang",
+          "q": "Dalam litar rektifier tetimbang empat diod (D1, D2, D3, D4) yang disambungkan kepada bekalan a.u. dan perintang beban R, apakah surihan pada skrin O.S.K. sekiranya diod D3 terbakar dan terputus?",
+          "options": [
+            "Gelombang penuh kekal tanpa sebarang perubahan",
+            "Surihan berubah menjadi rektifikasi gelombang separuh kerana laluan kitar negatif terputus",
+            "Skrin O.S.K. memaparkan arus ulang-alik asal yang lengkap",
+            "Tiada arus langsung melalui R bagi kedua-dua separuh kitar"
+          ],
+          "answer": 1,
+          "explanation": "Jika D3 terputus, separuh kitar positif masih dapat melalui pasangan D1 dan D2 secara normal, tetapi separuh kitar negatif yang memerlukan D3 dan D4 tersekat. Akibatnya hanya separuh kitar positif sampai ke R (gelombang separuh).",
+          "spokenText": "Uji pemahaman kamu mengenai litar rektifier tetimbang. Jika sebiji diod iaitu diod tiga rosak dan terputus, apakah bentuk gelombang output yang terpapar pada skrin osiloskop?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Kapasitor Perata Arus",
+          "title": "Cara Kapasitor Meratakan Arus Terus Berdenyut (Rajah 5.12)",
+          "clauses": [
+            {
+              "clause": "Sambungan Selari dengan Beban R:",
+              "text": "Kapasitor C wajib disambungkan secara SELARI dengan perintang beban R pada bahagian output selepas diod rektifier."
+            },
+            {
+              "clause": "Fasa Pengecasan & Penyahcasan:",
+              "text": "Ketika voltan output meningkat ke puncak, kapasitor dicas dan menyimpan tenaga elektrik; ketika voltan output menurun, kapasitor dinyahcas melalui R untuk mengekalkan arus supaya tidak jatuh ke 0 V."
+            },
+            {
+              "clause": "Kesan Nilai Kapasitans C:",
+              "text": "Nilai kapasitans C yang lebih besar menyimpan lebih banyak cas lalu melandaikan lengkung nyahcas (riak voltan semakin kecil dan arus terus lebih rata)."
+            }
+          ],
+          "mnemonic": "Kapasitor SELARI dengan R: Voltan NAIK -> CAS, Voltan TURUN -> NYAHCAS (jangan jatuh ke sifar!).",
+          "spokenText": "Walaupun rektifier tetimbang menghasilkan arus sehala, magnitudnya masih berdenyut turun naik. Untuk meratakannya, sebiji kapasitor disambung secara selari dengan perintang beban. Apabila voltan meningkat, kapasitor dicas dan menyimpan tenaga. Apabila voltan menyusut, kapasitor dinyahcas melalui perintang beban supaya voltan kekal tinggi dan tidak jatuh ke sifar.",
+          "image": {
+            "src": "images/fizik/fz5-5-2-c6.webp",
+            "alt": "Cara Kapasitor Meratakan Arus Terus Berdenyut (Rajah 5.12)",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Perataan",
+          "title": "Perataan Gelombang Separuh vs Gelombang Penuh dengan Kapasitor",
+          "diagramType": "f5-b05-kapasitor-perata",
+          "diagramCaption": "Rajah 5.6: Sambungan kapasitor C secara selari dengan beban R serta bentuk gelombang terata yang tidak lagi menyentuh garis 0 V.",
+          "columns": [
+            "Gelombang Separuh + Kapasitor",
+            "Gelombang Penuh + Kapasitor"
+          ],
+          "rows": [
+            {
+              "aspect": "Tempoh Masa Penyahcasan",
+              "left": "Panjang (melangkaui keseluruhan sela sifar separuh kitar negatif).",
+              "right": "Singkat (separuh lebih pendek kerana puncak seterusnya tiba cepat)."
+            },
+            {
+              "aspect": "Saiz Riak Voltan Output",
+              "left": "Riak lebih besar kerana kapasitor sempat menyahcas lebih banyak.",
+              "right": "Riak jauh lebih kecil; menghasilkan arus terus yang sangat rata dan mantap."
+            },
+            {
+              "aspect": "Jika Kapasitor Disambung Bersiri",
+              "left": "Arus terus disekat sama sekali oleh jurang penebat kapasitor.",
+              "right": "Arus terus tidak dapat mengalir berterusan; litar gagal membekalkan a.t. ke beban."
+            }
+          ],
+          "analogy": "Gelombang penuh memberi isian semula kepada kapasitor dua kali lebih kerap berbanding gelombang separuh, jadi paras air tangki (voltan) hampir tidak sempat surut.",
+          "spokenText": "Mengapakah gabungan rektifikasi gelombang penuh dan kapasitor menghasilkan arus terus yang jauh lebih rata berbanding gelombang separuh? Kerana dalam gelombang penuh, puncak berikutnya tiba dalam tempoh separuh lebih singkat, maka kapasitor hanya sempat menyahcas sedikit sahaja. Ingat juga bahawa kapasitor mesti disambung selari dengan perintang beban, bukan secara bersiri."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Kesilapan Lazim Melakar O.S.K.",
+          "title": "Tiga Kesilapan Calon Ketika Melakar Surihan O.S.K. Rektifikasi",
+          "facts": [
+            {
+              "lead": "Kesilapan Tempoh T Gelombang Separuh:",
+              "text": "Calon kadangkala merapatkan puncak positif gelombang separuh; sebenarnya jarak antara dua puncak tetap sama dengan satu tempoh T gelombang input a.u."
+            },
+            {
+              "lead": "Kesilapan Lengkung Nyahcas Kapasitor:",
+              "text": "Semasa melakar output dengan kapasitor, lengkung nyahcas mesti condong landai dari puncak ke lengkung puncak seterusnya tanpa menyentuh paksi sifar!"
+            },
+            {
+              "lead": "Kesilapan Anak Panah Tetimbang:",
+              "text": "Dalam lukisan aliran arus rektifier tetimbang (Praktis Sumatif), pastikan anak panah separuh kitar (+) dan separuh kitar (-) melalui beban R menuju ke arah yang SAMA."
+            }
+          ],
+          "mnemonic": "Lakar O.S.K. kapasitor: Puncak -> Condong sikit -> Puncak (HARAM sentuh paksi 0 V!).",
+          "spokenText": "Ramai calon kehilangan markah mudah semasa melakar paparan osiloskop. Bagi rektifikasi gelombang separuh, pastikan tempoh antara dua puncak kekal sama seperti input asal dan bahagian negatif menjadi garis rata sifar. Apabila kapasitor dipasang, lengkung nyahcas mesti turun sedikit secara landai dari puncak terus bersambung ke puncak seterusnya tanpa menyentuh paksi sifar.",
+          "image": {
+            "src": "images/fizik/fz5-5-2-c8.webp",
+            "alt": "Tiga Kesilapan Calon Ketika Melakar Surihan O.S.K. Rektifikasi",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Fungsi Kapasitor dan Nilai Kapasitans",
+          "q": "Seorang murid menggantikan kapasitor 100 µF yang disambung selari dengan perintang R kepada kapasitor 1 000 µF dalam litar rektifikasi gelombang penuh. Apakah kesan pada surihan O.S.K.?",
+          "options": [
+            "Amplitud puncak voltan berkurang separuh",
+            "Lengkung penyahcasan menjadi lebih landai dan riak voltan semakin kecil (lebih rata)",
+            "Gelombang penuh berubah kembali kepada gelombang separuh",
+            "Frekuensi gelombang output bertambah 10 kali ganda"
+          ],
+          "answer": 1,
+          "explanation": "Kapasitor dengan kapasitans lebih besar (1 000 µF) menyimpan lebih banyak cas elektrik dan membebaskan cas lebih perlahan relatif kepada tempoh kitaran, menjadikan arus terus jauh lebih rata dengan riak lebih kecil.",
+          "spokenText": "Seterusnya, mari uji kesan menukar nilai kapasitor. Jika kapasitor seratus mikrofarad ditukar kepada seribu mikrofarad yang lebih besar secara selari dengan perintang beban, bagaimanakah bentuk surihan gelombang pada skrin berubah?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Pincang Songsang & Peranan Kapasitor (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "(a) Terangkan mengapa sebiji mentol tidak menyala apabila disambung bersama diod dalam keadaan pincang songsang. [2 markah] (b) Terangkan bagaimana kapasitor yang disambung selari dengan beban R meratakan arus output. [2 markah]",
+          "steps": [
+            {
+              "code": "D1",
+              "label": "Pergerakan Cas & Lapisan Susutan:",
+              "text": "Lohong dan elektron ditarik menjauhi simpang p-n sehingga lapisan susutan menjadi lebar."
+            },
+            {
+              "code": "D2",
+              "label": "Rintangan & Arus:",
+              "text": "Rintangan simpang diod menjadi sangat besar lalu menghalang pengaliran arus dalam litar (mentol padam)."
+            },
+            {
+              "code": "C1",
+              "label": "Fasa Pengecasan:",
+              "text": "Semasa beza keupayaan output meningkat, kapasitor dicas dan menyimpan cas/tenaga elektrik."
+            },
+            {
+              "code": "C2",
+              "label": "Fasa Penyahcasan:",
+              "text": "Semasa beza keupayaan menyusut, kapasitor dinyahcas melalui R untuk mengekalkan arus output agar lebih rata."
+            }
+          ],
+          "tip": "Untuk huraian pincang diod 2–4 markah, wajib sertakan kata kunci: arah gerakan lohong/elektron, ketebalan lapisan susutan, dan saiz rintangan diod.",
+          "spokenText": "Untuk soalan kertas dua tentang diod dan kapasitor, pastikan setiap kata kunci buku teks ditulis dengan tepat. Bagi pincang songsang, nyatakan pembawa cas ditarik menjauhi simpang, lapisan susutan melebar dan rintangan diod menjadi sangat besar. Bagi perataan arus pula, huraikan secara berpasangan bahawa kapasitor dicas semasa voltan meningkat dan dinyahcas melalui beban semasa voltan menurun."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Mengesan Diod Terpasang Songsang dalam Tetimbang",
+          "q": "Dalam rektifier tetimbang 4 diod, apakah bahaya yang berlaku jika salah satu diod dipateri secara songsang (terbalik kekutuban) berbanding pasangan asalnya?",
+          "options": [
+            "Output menjadi arus terus yang sempurna tanpa kapasitor",
+            "Berlaku litar pintas pada bekalan melalui dua diod yang pincang depan serentak semasa satu separuh kitar",
+            "Kapasitor akan menukar arus terus menjadi arus ulang-alik",
+            "Semua empat diod menjadi semikonduktor jenis-p"
+          ],
+          "answer": 1,
+          "explanation": "Jika satu diod terbalik arahnya, pada satu separuh kitar ia bersama diod bersebelahan membentuk laluan berintangan amat rendah terus merentasi punca bekalan a.u. tanpa melalui perintang beban R, menyebabkan litar pintas.",
+          "spokenText": "Soalan kei bat ini menguji analisis kerosakan litar. Apakah akibatnya jika satu daripada empat diod dalam rektifier tetimbang dipateri dalam arah terbalik?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 2",
+          "title": "Rumusan: Semikonduktor, Pincang Diod, Rektifier & Kapasitor",
+          "takeaways": [
+            "Pendopan pentavalen menghasilkan jenis-n (majoriti elektron); pendopan trivalen menghasilkan jenis-p (majoriti lohong).",
+            "Pincang depan (p ke +, n ke -) menipiskan lapisan susutan -> rintangan kecil -> mengalir; pincang songsang melebarkan lapisan susutan -> menyekat arus.",
+            "Rektifier tetimbang 4 diod (D1,D2 kitar +; D3,D4 kitar -) menghasilkan gelombang penuh; kapasitor SELARI dengan R meratakan arus melalui cas dan nyahcas."
+          ],
+          "mnemonic": "Depan Nipis Mengalir | Songsang Lebar Sekat | 4 Diod Gelombang Penuh | Kapasitor Selari Cas-Nyahcas.",
+          "examReminder": "Fokus SPM 5.2: Hafal operasi pasangan D1-D2 vs D3-D4 dalam rektifier tetimbang dan sentiasa lukis lengkung nyahcas kapasitor di atas paksi 0 V.",
+          "nextLessonId": "fz5-5-3",
+          "nextLessonLabel": "Teruskan ke 5.3 · Transistor npn/pnp, Amplifier & Suis Automatik",
+          "spokenText": "Syabas kerana telah menamatkan pelajaran kedua dengan cemerlang. Kamu kini menguasai konsep pendopan jenis en dan jenis pi, pincang depan lawan pincang songsang, operasi rektifier tetimbang empat diod dan fungsi kapasitor sebagai perata arus. Dalam pelajaran akhir bab lima nanti, kita akan mengkaji transistor sebagai amplifier arus dan suis automatik.",
+          "image": {
+            "src": "images/fizik/fz5-5-2-c12.webp",
+            "alt": "Rumusan: Semikonduktor, Pincang Diod, Rektifier & Kapasitor",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz5-5-3",
+      "code": "5.3",
+      "title": "Transistor npn/pnp, Amplifier & Suis Automatik",
+      "shortTitle": "Transistor & Suis Automatik",
+      "pages": "m.s. 187–195",
+      "sp": "SP 5.3.1 – 5.3.2",
+      "durationMin": 9,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bagaimana Arus Kecil Mikroampere Menyalakan Lampu Jalan?",
+          "diagramType": "f5-b05-transistor-npn-pnp",
+          "diagramCaption": "Rajah 5.7: Perbandingan simbol transistor npn (panah keluar pada E) dan pnp (panah masuk pada E) berserta tiga terminal E, B dan C.",
+          "hook": "Lampu jalan raya automatik menyala tepat apabila senja tiba, manakala penggera kebakaran menjerit sebaik sahaja suhu bilik naik mendadak. Semua suis pintar ini digerakkan oleh satu komponen kecil berkaki tiga: transistor!",
+          "objectives": [
+            "Mengenal pasti fungsi tiga terminal transistor (Pengeluar E, Tapak B, Pengumpul C) dan perbezaan simbol serta kekutuban npn dengan pnp.",
+            "Menghuraikan peranan transistor sebagai amplifier arus melalui hubungan β = I_C / I_B dan I_E = I_B + I_C.",
+            "Membina dan menganalisis litar suis kawalan cahaya (LDR) dan suis kawalan suhu (termistor) menggunakan pembahagi voltan serta geganti."
+          ],
+          "spokenText": "Selamat datang ke pelajaran terakhir bab lima Fizik tingkatan lima. Bayangkan bagaimana lampu jalan menyala sendiri apabila hari gelap atau penggera kebakaran berbunyi apabila suhu meningkat tanpa sesiapa menekan suis. Komponen elektronik utama di sebalik sistem automatik ini ialah transistor. Hari ini kita akan mempelajari simbol transistor en pi en dan pi en pi, penguat arus serta litar suis automatik.",
+          "image": {
+            "src": "images/fizik/fz5-5-3-c1.webp",
+            "alt": "Bagaimana Arus Kecil Mikroampere Menyalakan Lampu Jalan?",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Struktur & Terminal Transistor",
+          "title": "Terminal E-B-C, Simbol npn vs pnp dan Peranan Perintang Tapak",
+          "facts": [
+            {
+              "lead": "Tiga Terminal Transistor (Jadual 5.3):",
+              "text": "Pengeluar (E) membekalkan pembawa cas ke pengumpul; Tapak (B) ialah lapisan nipis di tengah untuk mengawal pengaliran cas; Pengumpul (C) menerima pembawa cas dari pengeluar."
+            },
+            {
+              "lead": "Membezakan Simbol npn dan pnp:",
+              "text": "Pada transistor npn, anak panah pada terminal E menunjuk KELUAR (arus B -> E); pada pnp, anak panah pada E menunjuk KE DALAM (arus E -> B)."
+            },
+            {
+              "lead": "Fungsi Perintang Tapak R_B (Rajah 5.13):",
+              "text": "Litar tapak dipasang perintang berintangan tinggi R_B untuk mengehadkan arus tapak I_B agar transistor tidak terlampau panas dan rosak (sebab itu mentol L1 di tapak malap manakala L2 di pengumpul terang)."
+            }
+          ],
+          "mnemonic": "npn = Not Pointing iN (anak panah keluar pada E) | pnp = Pointing iN Please (anak panah masuk ke B).",
+          "spokenText": "Transistor mempunyai tiga terminal iaitu pengeluar ai, tapak bi dan pengumpul si. Pada simbol transistor en pi en, anak panah pada terminal pengeluar menunjuk ke luar, manakala pada transistor pi en pi anak panahnya menunjuk ke dalam. Di litar tapak, perintang berintangan tinggi dipasang untuk mengehadkan arus tapak supaya transistor tidak menjadi terlalu panas dan terbakar.",
+          "image": {
+            "src": "images/fizik/fz5-5-3-c2.webp",
+            "alt": "Terminal E-B-C, Simbol npn vs pnp dan Peranan Perintang Tapak",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Prinsip Suis Arus Kecil Kawal Arus Besar",
+          "title": "Mengapa Arus Pengumpul Bergantung Sepenuhnya pada Litar Tapak?",
+          "chain": [
+            {
+              "step": "Suis Tapak Dibuka (I_B = 0)",
+              "text": "Tiada arus mengalir dalam litar tapak (I_B = 0) dan voltan V_BE kurang daripada voltan minimum pengaktifan (sekitar 0.7 V bagi silikon)."
+            },
+            {
+              "step": "Transistor Dalam Keadaan MATI",
+              "text": "Walaupun litar pengumpul mempunyai bateri dan mentol L2 lengkap, tiada pembawa cas dapat melintasi transistor -> I_C = 0."
+            },
+            {
+              "step": "Suis Tapak Ditutup (V_BE >= V_min)",
+              "text": "Arus tapak kecil I_B mengalir lalu membuka laluan bagi arus pengumpul yang jauh lebih besar I_C untuk menyalakan mentol L2 dengan terang."
+            }
+          ],
+          "analogy": "Arus tapak I_B bertindak seperti kunci kecil yang membuka pintu empangan gergasi bagi melepaskan aliran air besar iaitu arus pengumpul I_C.",
+          "spokenText": "Mengapakah mentol di litar pengumpul tidak menyala jika suis litar tapak dibuka walaupun baterinya lengkap? Ini kerana transistor memerlukan arus tapak yang kecil untuk membolehkan arus pengumpul yang besar mengalir. Selagi beza keupayaan antara tapak dan pengeluar tidak mencapai voltan minimum atau suis tapak terbuka, arus tapak sifar maka arus pengumpul turut menjadi sifar."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Transistor Sebagai Amplifier",
+          "title": "Graf I_C Melawan I_B dan Faktor Penggandaan Beta (Aktiviti 5.8)",
+          "diagramType": "f5-b05-graf-amplifier",
+          "diagramCaption": "Rajah 5.8: Graf I_C melawan I_B membentuk garis lurus melalui asalan dengan kecerunan β = ΔI_C / ΔI_B = 156.",
+          "clauses": [
+            {
+              "clause": "Ciri Graf I_C melawan I_B (Rajah 5.16):",
+              "text": "Graf I_C melawan I_B ialah garis lurus melalui titik asalan (0,0) dengan kecerunan positif, membuktikan apabila I_B = 0 maka I_C = 0 dan perubahan kecil I_B menghasilkan perubahan besar I_C."
+            },
+            {
+              "clause": "Faktor Penggandaan Arus β:",
+              "text": "Daripada Aktiviti 5.8, kecerunan m = ΔI_C / ΔI_B = 78.0 mA / 0.5 mA = 156 (tiada unit). Ini bermakna setiap peningkatan 1 mA di tapak menggandakan 156 mA di pengumpul."
+            },
+            {
+              "clause": "Hubungan Tiga Arus Transistor:",
+              "text": "Mengikut keabadian cas, arus pengeluar ialah hasil tambah I_E = I_B + I_C. Oleh sebab I_C jauh lebih besar daripada I_B (I_C ≫ I_B), maka I_E ≈ I_C."
+            }
+          ],
+          "mnemonic": "Sebelum kira β = ΔI_C / ΔI_B, WAJIB samakan unit kedua-dua arus (mA bahagi mA atau A bahagi A) supaya β tiada unit!",
+          "spokenText": "Dalam aktiviti lima perpuluhan lapan, pelajar melaras perintang tapak dan memplot graf arus pengumpul melawan arus tapak. Hasilnya ialah garis lurus melalui asalan yang membuktikan arus pengumpul berkadar terus dengan arus tapak. Kecerunan graf ini memberikan faktor penggandaan arus beta bernilai seratus lima puluh enam tanpa unit. Pastikan unit kedua dua arus disamakan dahulu sebelum membahagi.",
+          "image": {
+            "src": "images/fizik/fz5-5-3-c4.webp",
+            "alt": "Graf I_C Melawan I_B dan Faktor Penggandaan Beta (Aktiviti 5.8)",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Menukar Litar Transistor npn kepada pnp",
+          "q": "Dalam Praktis Formatif 5.3, seorang pelajar ingin menggantikan transistor npn dalam satu litar suis kepada transistor pnp supaya litar itu masih berfungsi dengan betul. Apakah dua pengubahsuaian wajib dilakukan?",
+          "options": [
+            "Menukarkan terminal B dengan C dan menanggalkan perintang R_B",
+            "Menyongsangkan arah anak panah pada terminal E (menunjuk ke dalam) dan menyongsangkan kekutuban semua bateri",
+            "Menyambung kapasitor secara bersiri dengan terminal pengumpul C",
+            "Menggantikan perintang tetap dengan diod pemancar cahaya sahaja"
+          ],
+          "answer": 1,
+          "explanation": "Skema Praktis Formatif 5.3 menegaskan dua perubahan wajib apabila menukar transistor npn kepada pnp: (1) songsangkan arah anak panah pada terminal Pengeluar E supaya menunjuk ke dalam, dan (2) songsangkan kekutuban semua sel bateri dalam litar tapak serta pengumpul.",
+          "spokenText": "Mari uji kefahaman kamu tentang perbezaan litar en pi en dengan pi en pi. Jika transistor en pi en dalam suatu litar hendak digantikan dengan transistor pi en pi, apakah dua pengubahsuaian wajib yang perlu dilakukan?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Prinsip Pembahagi Voltan",
+          "title": "Rumus Pembahagi Voltan dan Penggunaan Geganti 240 V",
+          "clauses": [
+            {
+              "clause": "Rumus Pembahagi Voltan R_1 dan R_2:",
+              "text": "Voltan merentasi perintang bawah R_2 (yang disambung selari dengan tapak-pengeluar B-E) ialah V_out = [R_2 / (R_1 + R_2)] × V_in."
+            },
+            {
+              "clause": "Syarat Pengaktifan Transistor:",
+              "text": "Transistor HIDUP apabila V_out ≥ V_BE minimum (sekitar 0.7 V); jika V_out < V_BE, transistor kekal MATI."
+            },
+            {
+              "clause": "Peranan Geganti & Diod Pelindung:",
+              "text": "Untuk menghidupkan peralatan berkuasa tinggi seperti loceng elektrik 240 V a.u. atau lampu jalan, pasang GEGANTI (relay) di litar pengumpul bersama diod pelindung bagi melindungi transistor daripada voltan balik."
+            }
+          ],
+          "mnemonic": "Kunci Pembahagi Voltan: Komponen yang berada di KEDUDUKAN BAWAH (R_2) mesti berintangan TINGGI pada situasi sasaran!",
+          "spokenText": "Litar suis automatik menggunakan dua perintang sesiri sebagai pembahagi voltan untuk mengawal voltan tapak pengeluar. Peraturan paling mudah diingat ialah komponen di kedudukan bawah yang selari dengan tapak dan pengeluar mesti mempunyai rintangan tinggi apabila kita mahu transistor dihidupkan. Untuk mengawal alat bervoltan tinggi seperti loceng arus ulang alik, geganti dipasang di litar pengumpul.",
+          "image": {
+            "src": "images/fizik/fz5-5-3-c6.webp",
+            "alt": "Rumus Pembahagi Voltan dan Penggunaan Geganti 240 V",
+            "credit": "Wikimedia Commons (CC BY-SA 2.0)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Suis Automatik",
+          "title": "Suis Kawalan Cahaya (LDR) vs Penggera Kebakaran (Termistor)",
+          "diagramType": "f5-b05-pembahagi-ldr-termistor",
+          "diagramCaption": "Rajah 5.9: Kedudukan LDR di bawah (R_2) untuk menyala waktu gelap, berbanding Termistor di atas (R_1) untuk berbunyi waktu panas.",
+          "columns": [
+            "Suis Kawalan Cahaya (Lampu Malam)",
+            "Penggera Kebakaran (Kawalan Suhu)"
+          ],
+          "rows": [
+            {
+              "aspect": "Kedudukan Penderia dalam Pembahagi",
+              "left": "LDR diletakkan di BAWAH (R_2, selari B-E); Perintang tetap di ATAS (R_1).",
+              "right": "Termistor diletakkan di ATAS (R_1); Perintang tetap di BAWAH (R_2, selari B-E)."
+            },
+            {
+              "aspect": "Sifat Rintangan Penderia",
+              "left": "Gelap/Malam: R_LDR TINGGI. Cerah/Siang: R_LDR RENDAH.",
+              "right": "Panas/Kebakaran: R_termistor RENDAH. Sejuk/Bilik: R_termistor TINGGI."
+            },
+            {
+              "aspect": "Mengapa Transistor Hidup?",
+              "left": "Waktu gelap, R_LDR tinggi mengambil bahagian voltan V_BE yang besar -> I_B mengalir -> LED menyala.",
+              "right": "Waktu panas, R_termistor jatuh rendah lalu V_R2 di bawah meningkat >= V_BE -> I_B mengalir -> penggera/geganti berbunyi."
+            }
+          ],
+          "analogy": "Gelap jadikan LDR tinggi -> letak LDR di bawah. Panas jadikan Termistor rendah -> letak Termistor di atas supaya perintang bawah dapat voltan tinggi.",
+          "spokenText": "Jadual pada kad tujuh membandingkan dua litar suis automatik wajib dalam buku teks. Bagi suis lampu malam, perintang peka cahaya atau el di ar diletakkan di bahagian bawah kerana rintangannya menjadi tinggi apabila gelap, lalu voltan tapak meningkat. Sebaliknya bagi penggera kebakaran, termistor diletakkan di bahagian atas supaya apabila suhu panas dan rintangannya menurun, voltan merentasi perintang tetap di bawah pula meningkat."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Kesilapan Lazim Pembahagi Voltan",
+          "title": "Mengelak Perangkap Kedudukan Termistor & Pengiraan Arus Tapak",
+          "facts": [
+            {
+              "lead": "Kesilapan Kedudukan LDR vs Termistor:",
+              "text": "Jika lampu jalan hendak dinyalakan pada waktu SIANG (atau penyaman udara dihidupkan bila PANAS dengan pengesan di bawah? Hati-hati!): sentiasa kira nisbah V_R2 = [R_2 / (R_1 + R_2)] × V_in!"
+            },
+            {
+              "lead": "Perangkap Unit mA dan µA dalam β:",
+              "text": "Jika graf atau jadual memberi I_C = 45 mA dan I_B = 300 µA, tukar 300 µA = 0.30 mA dahulu; maka β = 45 / 0.30 = 150 (bukan 45 / 300 = 0.15!)."
+            },
+            {
+              "lead": "Peranan Diod Pelindung Bersama Geganti:",
+              "text": "Gegelung geganti menghasilkan d.g.e. aruhan songsang tinggi apabila arus terputus; diod melintasinya melindungi transistor daripada rosak."
+            }
+          ],
+          "mnemonic": "Sentiasa semak unit µA vs mA untuk β, dan kira V_out = [R_bawah / (R_atas + R_bawah)] × V_in.",
+          "spokenText": "Elakkan dua kesilapan paling kerap dalam subtopik transistor. Pertama, jangan menghafal secara membuta tuli; sentiasa kira voltan pada komponen bawah dengan membahagikan rintangan bawah dengan jumlah rintangan lalu darab voltan bekalan. Kedua, apabila mengira faktor penggandaan beta, tukar unit mikroampere arus tapak kepada miliampere supaya nisbah menjadi betul.",
+          "image": {
+            "src": "images/fizik/fz5-5-3-c8.webp",
+            "alt": "Mengelak Perangkap Kedudukan Termistor & Pengiraan Arus Tapak",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Pengiraan Arus Pengeluar & Faktor Penggandaan Beta",
+          "q": "Sebuah transistor mempunyai arus tapak I_B = 250 µA dan arus pengumpul I_C = 35 mA. Berapakah faktor penggandaan arus β dan arus pengeluar I_E?",
+          "options": [
+            "β = 0.14; I_E = 34.75 mA",
+            "β = 140; I_E = 35.25 mA",
+            "β = 140; I_E = 285 mA",
+            "β = 14; I_E = 35.25 mA"
+          ],
+          "answer": 1,
+          "explanation": "Tukarkan I_B = 250 µA = 0.25 mA. Maka β = I_C / I_B = 35 mA / 0.25 mA = 140. Arus pengeluar I_E = I_B + I_C = 0.25 mA + 35 mA = 35.25 mA.",
+          "spokenText": "Uji kemahiran mengira faktor penggandaan arus. Jika arus tapak ialah dua ratus lima puluh mikroampere dan arus pengumpul ialah tiga puluh lima miliampere, berapakah nilai beta dan arus pengeluar?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Suis Penggera Kebakaran Termistor (5 Markah)",
+          "marks": "Soalan KBAT Kertas 2 (5 Markah)",
+          "question": "Rajah menunjukkan litar penggera kebakaran menggunakan transistor npn, termistor di R_1 (atas), perintang tetap 10 kΩ di R_2 (bawah), bekalan 6 V dan geganti di litar pengumpul. Terangkan bagaimana loceng elektrik 240 V a.u. berbunyi apabila berlaku kebakaran. [5 markah]",
+          "steps": [
+            {
+              "code": "T1",
+              "label": "Suhu & Rintangan Termistor:",
+              "text": "Apabila kebakaran berlaku, suhu meningkat menyebabkan rintangan termistor (R_1) berkurang dengan ketara."
+            },
+            {
+              "code": "T2",
+              "label": "Pembahagi Voltan R_2:",
+              "text": "Beza keupayaan merentasi perintang tetap 10 kΩ (V_BE) meningkat melebihi voltan minimum pengaktifan transistor."
+            },
+            {
+              "code": "T3",
+              "label": "Pengaliran I_B & I_C:",
+              "text": "Arus tapak I_B mengalir lalu menghidupkan transistor supaya arus pengumpul I_C yang besar mengalir."
+            },
+            {
+              "code": "T4",
+              "label": "Operasi Geganti 240 V:",
+              "text": "Elektromagnet geganti dimagnetkan dan menarik suis litar sekunder 240 V a.u. supaya loceng elektrik berbunyi kuat."
+            }
+          ],
+          "tip": "Sentiasa rangkai jawapan secara kronologi 5 pautan: Suhu naik -> R_termistor turun -> V_R2 (atau V_BE) naik -> I_B & I_C mengalir -> Geganti tutup suis sekunder 240 V.",
+          "spokenText": "Apabila menjawab soalan esei atau struktur tentang suis penggera kebakaran lima markah, susun jawapan kamu mengikut lima rantaian punca dan akibat. Mulakan dengan suhu meningkat lalu rintangan termistor menurun. Seterusnya voltan merentasi perintang bawah meningkat melebihi voltan minimum, arus tapak dan arus pengumpul mengalir, lalu geganti menutup suis litar dua ratus empat puluh volt untuk membunyikan loceng."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Mengira Voltan Pembahagi dalam Litar LDR",
+          "q": "Sebuah litar suis cahaya menggunakan bateri 6.0 V, perintang tetap R_1 = 10 kΩ di atas dan LDR di bawah (R_2). Transistor hanya hidup apabila V_BE ≥ 1.0 V. Pada kecerahan senja, R_LDR = 5.0 kΩ. Adakah lampu menyala?",
+          "options": [
+            "Tidak menyala kerana V_LDR hanya 1.0 V",
+            "Ya, menyala kerana V_LDR = (5 / 15) × 6.0 V = 2.0 V yang melebihi 1.0 V",
+            "Tidak menyala kerana R_LDR mesti melebihi 10 kΩ",
+            "Ya, menyala kerana V_LDR = (10 / 15) × 6.0 V = 4.0 V"
+          ],
+          "answer": 1,
+          "explanation": "Menggunakan rumus pembahagi voltan, V_LDR = [R_2 / (R_1 + R_2)] × V_in = [5.0 / (10.0 + 5.0)] × 6.0 V = (5 / 15) × 6.0 V = 2.0 V. Oleh sebab 2.0 V ≥ 1.0 V, I_B mengalir dan lampu menyala.",
+          "spokenText": "Soalan kei bat terakhir ini menggabungkan pengiraan pembahagi voltan dengan syarat pengaktifan transistor. Jika perintang atas sepuluh kilo ohm, rintangan el di ar di bawah lima kilo ohm dan bateri enam volt, adakah voltan tapak mencapai sekurang kurangnya satu volt untuk menyalakan lampu?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Bab 5",
+          "title": "Rumusan Lengkap Bab 5: Elektronik",
+          "takeaways": [
+            "Pancaran termion (6 V) & sinar katod (V.L.T. vakum): eV = ½mv², pesongan parabola ke plat (+) dan Fleming Tangan Kiri (I lawan elektron).",
+            "Diod simpang p-n (pincang depan nipis vs songsang lebar), rektifier tetimbang 4 diod (gelombang penuh) dan kapasitor selari R (cas-nyahcas meratakan arus).",
+            "Transistor npn (panah keluar) vs pnp (panah masuk), amplifier β = I_C / I_B, pembahagi voltan (LDR di bawah untuk gelap; Termistor di atas untuk panas) serta geganti."
+          ],
+          "mnemonic": "5.1 eV = ½mv² | 5.2 Tetimbang 4 Diod + Kapasitor Selari | 5.3 β = I_C / I_B + Pembahagi Voltan.",
+          "examReminder": "Fokus SPM Bab 5: Sentiasa semak unit kV -> V dan µA -> mA, lukis lengkung kapasitor tanpa menyentuh 0 V, dan susun huraian suis LDR/termistor secara kronologi.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Latih Tubi KSSM Fizik T5 Bab 5",
+          "spokenText": "Tahniah kerana berjaya menamatkan keseluruhan bab lima mengenai elektronik. Kamu kini telah menguasai pancaran termion dan sinar katod, diod semikonduktor serta rektifier tetimbang dengan kapasitor perata, hingga kepada transistor sebagai amplifier arus dan suis automatik. Teruskan ke latihan tubi untuk memantapkan persediaan peperiksaan es pi em kamu.",
+          "image": {
+            "src": "images/fizik/fz5-5-3-c12.webp",
+            "alt": "Rumusan Lengkap Bab 5: Elektronik",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

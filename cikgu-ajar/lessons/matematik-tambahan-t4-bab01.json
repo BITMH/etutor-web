@@ -1,0 +1,470 @@
+{
+  "chapterId": "matematik-tambahan-t4-bab01",
+  "form": 4,
+  "subject": "Matematik Tambahan",
+  "bab": 1,
+  "title": "Fungsi",
+  "textbookRef": "Buku Teks KSSM Matematik Tambahan Tingkatan 4 (m.s. 2–29)",
+  "practiceUrl": "../kssm/tingkatan-4/matematik-tambahan/bab-1/",
+  "lessons": [
+    {
+      "id": "amt4-1-1",
+      "code": "1.1",
+      "title": "Fungsi, Domain, Kodomain, Julat & Nilai Mutlak",
+      "shortTitle": "Fungsi & Nilai Mutlak",
+      "pages": "m.s. 2–11",
+      "sp": "SP 1.1.1 – 1.1.3",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Apakah Rahsia Mesin Fungsi dan Graf Huruf V?",
+          "hook": "Dari pengiraan upah harian RM80 sehari hingga kadar penggunaan bahan api Proton X70, setiap input menghasilkan tepat satu output. Hari ini kita teroka syarat sah fungsi, domain, kodomain, julat serta graf nilai mutlak berbentuk huruf V.",
+          "objectives": [
+            "Menerangkan fungsi menggunakan perwakilan grafik, ujian garis mencancang dan tatatanda f: x -> y atau f(x) = y.",
+            "Menentukan domain, kodomain, julat serta nilai tidak tertakrif bagi suatu fungsi diskret dan selanjar.",
+            "Melakar graf fungsi nilai mutlak f(x) = |ax + b|, menentukan julat pada domain tertutup dan mencari objek atau imejnya."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tambahan Tingkatan Empat, Bab Satu. Hari ini kita pelajari subtopik satu perpuluhan satu mengikut buku teks muka surat dua hingga sebelas. Setiap objek dalam domain hanya boleh mempunyai tepat satu imej sahaja. Mari kita kuasai ujian garis mencancang, domain, kodomain, julat serta graf nilai mutlak berbentuk huruf vi."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Syarat Fungsi, Domain, Kodomain, Julat & Nilai Mutlak",
+          "diagramType": "am-function-map",
+          "diagramCaption": "Rajah 1.1: Pemetaan fungsi memetakan setiap objek x dalam domain kepada tepat satu imej dalam kodomain (julat ialah subset kodomain), manakala graf f(x) = |x - 2| memantulkan bahagian negatif pada paksi-x membentuk bucu V di (2, 0).",
+          "formulaBox": "f: x -> y  atau  f(x) = y   |   |u| = u (u ≥ 0), -u (u < 0)   |   f(x) = a/(x - k) tak tertakrif bila x = k",
+          "diagramSpoken": "Perhatikan rajah pada kad dua. Sebelah kiri menunjukkan setiap objek eks dalam domain hanya dipetakan kepada satu imej dalam kodomain, dan himpunan semua imej yang dipetakan membentuk julat. Sebelah kanan pula menunjukkan graf nilai mutlak ef eks sama dengan modulus eks tolak dua yang memantulkan bahagian negatif ke atas paksi eks membentuk bucu tajam huruf vi di titik dua sifar.",
+          "conceptsSpoken": "Kad tiga merumuskan empat teras utama fungsi. Pertama, hanya hubungan satu dengan satu dan banyak dengan satu lulus ujian garis mencancang sebagai fungsi. Kedua, bezakan antara domain objek, kodomain sasaran dan julat imej sebenar. Ketiga, fungsi pecahan tidak tertakrif apabila penyebut sifar. Keempat, nilai mutlak sentiasa sifar atau positif.",
+          "concepts": [
+            {
+              "term": "Syarat Fungsi & Ujian Garis Mencancang",
+              "desc": "Hanya hubungan satu-dengan-satu atau banyak-dengan-satu ialah fungsi. Garis mencancang memotong graf fungsi hanya pada satu titik sahaja."
+            },
+            {
+              "term": "Domain, Kodomain & Julat",
+              "desc": "Domain ialah set semua objek x yang sah, kodomain ialah set sasaran Y, dan julat ialah subset kodomain yang mengandungi semua imej yang dipetakan."
+            },
+            {
+              "term": "Fungsi Tidak Tertakrif",
+              "desc": "Bagi fungsi pecahan seperti f(x) = x/(x - 1), fungsi tidak tertakrif apabila penyebut bernilai sifar (x - 1 = 0, iaitu x = 1)."
+            },
+            {
+              "term": "Fungsi Nilai Mutlak |ax + b|",
+              "desc": "Bahagian graf di bawah paksi-x dipantulkan ke atas paksi-x membentuk bucu V tepat apabila ax + b = 0, menjadikan julat sentiasa ≥ 0."
+            }
+          ],
+          "spokenText": "Teliti rajah pemetaan dan graf nilai mutlak di zon dua. Pastikan setiap objek dalam domain mempunyai tepat satu anak panah keluar sahaja, manakala bagi graf nilai mutlak, bucu huruf vi terhasil tepat apabila ungkapan di dalam tanda modulus bernilai sifar."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 5–7: Graf Nilai Mutlak, Objek & Imej",
+          "examples": [
+            {
+              "title": "Contoh 5 (Buku Teks m.s. 8): Graf & Julat f(x) = |2x - 1|",
+              "problem": "Fungsi f ditakrifkan oleh f: x -> |2x - 1|. Lakarkan graf bagi f untuk domain -1 ≤ x ≤ 2 dan nyatakan julat f yang sepadan.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari titik bucu pada paksi-x",
+                  "math": "2x - 1 = 0  =>  x = 1/2,  f(1/2) = 0",
+                  "note": "Bucu V terletak di (1/2, 0), berada dalam domain -1 ≤ x ≤ 2."
+                },
+                {
+                  "label": "Langkah 2 — Kira nilai pada dua hujung domain",
+                  "math": "f(-1) = |2(-1) - 1| = 3;   f(2) = |2(2) - 1| = 3",
+                  "note": "Plot (-1, 3), bucu (1/2, 0) dan (2, 3) lalu sambung garis V."
+                },
+                {
+                  "label": "Langkah 3 — Tentukan julat f(x)",
+                  "math": "Nilai minimum = 0 (pada bucu), nilai maksimum = 3",
+                  "note": "Julat bagi f ialah 0 ≤ f(x) ≤ 3."
+                }
+              ],
+              "answer": "Graf V berbucu (1/2, 0); julat ialah 0 ≤ f(x) ≤ 3.",
+              "spokenText": "Pada kad empat, kita selesaikan Contoh Lima buku teks bagi ef eks sama dengan modulus dua eks tolak satu. Mula sekali, cari titik bucu apabila dua eks tolak satu sama dengan sifar, iaitu eks sama dengan setengah dan wai sama dengan sifar. Kemudian kira nilai di hujung domain negatif satu dan dua yang kedua duanya memberi nilai tiga, maka julat fungsi ialah sifar kurang atau sama ef eks kurang atau sama tiga."
+            },
+            {
+              "title": "Contoh 6 & 7 (Buku Teks m.s. 9–10): Objek, Imej & Persamaan Mutlak",
+              "problem": "(a) Diberi f(x) = 3x + 5/x (x ≠ 0), cari nilai x apabila imejnya ialah 8. (b) Diberi g(x) = |2x - 3|, cari nilai x jika g(x) = 5.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bentuk persamaan kuadratik bagi f(x) = 8",
+                  "math": "3x + 5/x = 8  =>  3x² - 8x + 5 = 0",
+                  "note": "Darab semua sebutan dengan x untuk menghapuskan penyebut."
+                },
+                {
+                  "label": "Langkah 2 — Faktorkan untuk memperoleh objek x",
+                  "math": "(3x - 5)(x - 1) = 0  =>  x = 5/3 atau x = 1",
+                  "note": "Kedua-dua nilai x ≠ 0, jadi kedua-duanya objek yang sah."
+                },
+                {
+                  "label": "Langkah 3 — Pecahkan dua cabang bagi |2x - 3| = 5",
+                  "math": "2x - 3 = -5  atau  2x - 3 = 5  =>  x = -1 atau x = 4",
+                  "note": "Setiap persamaan |u| = k (k > 0) memberi dua cabang penyelesaian."
+                }
+              ],
+              "answer": "(a) x = 5/3 atau x = 1   (b) x = -1 atau x = 4",
+              "spokenText": "Kad lima menunjukkan cara mencari objek apabila imej diberi. Bagi ef eks sama dengan lapan, darabkan semua sebutan dengan eks untuk membentuk persamaan kuadratik tiga eks kuasa dua tolak lapan eks tambah lima sama dengan sifar, lalu faktorkan untuk mendapat lima per tiga dan satu. Bagi modulus dua eks tolak tiga sama dengan lima pula, pecahkan kepada dua cabang iaitu sama dengan negatif lima atau positif lima."
+            }
+          ],
+          "spokenText": "Perhatikan contoh kerja pada papan putih zon tiga. Sentiasa periksa sama ada titik bucu sifar berada di dalam domain tertutup sebelum menyatakan julat nilai mutlak, dan ingat untuk memecahkan persamaan modulus kepada cabang positif dan negatif."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 1.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Fungsi f ditakrifkan oleh f(x) = |2x - 4| untuk domain 0 ≤ x ≤ 5. Apakah julat bagi f(x) dalam domain tersebut? (Latihan Formatif 1.1 Q4)",
+              "options": [
+                "2 ≤ f(x) ≤ 6",
+                "0 ≤ f(x) ≤ 4",
+                "0 ≤ f(x) ≤ 6",
+                "4 ≤ f(x) ≤ 6"
+              ],
+              "answer": 2,
+              "explanation": "Titik bucu berlaku apabila 2x - 4 = 0 => x = 2 (berada dalam 0 ≤ x ≤ 5), jadi nilai minimum ialah f(2) = 0. Di hujung domain: f(0) = |-4| = 4 dan f(5) = |6| = 6. Maka julat ialah 0 ≤ f(x) ≤ 6.",
+              "spokenText": "Soalan kad enam menguji kefahaman mencari julat fungsi nilai mutlak. Semak dahulu sama ada bucu apabila dua eks tolak empat sama dengan sifar terletak di dalam domain sifar hingga lima, kemudian bandingkan nilai fungsi pada kedua dua hujung domain."
+            },
+            {
+              "q": "Diberi g(x) = |6 - 2x|, apakah nilai-nilai x jika g(x) = x? (Latih Diri 1.3 Q4)",
+              "options": [
+                "x = 2 atau x = 6",
+                "x = -2 atau x = 6",
+                "x = 2 atau x = 3",
+                "x = -6 atau x = 2"
+              ],
+              "answer": 0,
+              "explanation": "Pecahkan |6 - 2x| = x kepada dua cabang: 6 - 2x = x => 3x = 6 => x = 2, dan 6 - 2x = -x => x = 6. Kedua-dua nilai memenuhi g(x) = x ≥ 0.",
+              "spokenText": "Dalam soalan kad tujuh ini, selesaikan persamaan nilai mutlak ji eks sama dengan eks dengan memecahkan modulus enam tolak dua eks kepada positif eks dan negatif eks. Sahkan bahawa setiap jawapan yang diperoleh adalah sah dan tidak negatif."
+            }
+          ],
+          "spokenText": "Kini masa untuk menguji kefahaman subtopik satu perpuluhan satu di zon empat. Teliti bucu graf huruf vi serta kedua dua cabang nilai mutlak sebelum memilih jawapan terbaik."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 1.1 & Jambatan Fungsi Gubahan",
+          "takeaways": [
+            "Suatu hubungan ialah fungsi hanya jika ia satu-dengan-satu atau banyak-dengan-satu dan lulus ujian garis mencancang.",
+            "Fungsi pecahan f(x) = p(x)/q(x) tidak tertakrif apabila penyebut q(x) = 0.",
+            "Untuk julat f(x) = |ax + b| pada domain tertutup, wajib semak kedudukan bucu y = 0 sebelum membandingkan nilai hujung."
+          ],
+          "examReminder": "Kesilapan lazim SPM Kertas 1: pelajar hanya memasukkan dua titik hujung domain ke dalam |ax + b| tanpa menyemak sama ada titik bucu y = 0 berada di dalam selang itu!",
+          "nextLessonId": "amt4-1-2",
+          "nextLessonLabel": "Sambung Kelas 1.2: Fungsi Gubahan fg(x) & gf(x)",
+          "spokenText": "Syabas, kamu telah menguasai konsep fungsi, domain, kodomain, julat serta nilai mutlak dalam subtopik satu perpuluhan satu. Jangan terlepas menyemak titik bucu apabila diminta mencari julat graf nilai mutlak dalam soalan es pi em. Klik ke Kelas satu perpuluhan dua untuk meneroka fungsi gubahan."
+        }
+      }
+    },
+    {
+      "id": "amt4-1-2",
+      "code": "1.2",
+      "title": "Fungsi Gubahan fg(x), gf(x) & Songsangan Komponen",
+      "shortTitle": "Fungsi Gubahan",
+      "pages": "m.s. 12–19",
+      "sp": "SP 1.2.1 – 1.2.5",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Dua Mesin Bersambung: Kenapa fg(x) Tidak Sama Dengan gf(x)?",
+          "hook": "Bayangkan tumpahan minyak berbentuk bulatan dengan jejari r(t) = 100t yang membesar setiap jam dan luasnya A(r) = πr². Menggabungkan dua fungsi berturutan inilah fungsi gubahan!",
+          "objectives": [
+            "Menerangkan dan menentukan fungsi gubahan fg(x) = f[g(x)], gf(x) = g[f(x)] serta fungsi berulang f², f³ dan fⁿ.",
+            "Menentukan imej atau objek bagi suatu fungsi gubahan apabila nilai input atau output diberi.",
+            "Menentukan fungsi luar atau fungsi dalam apabila fungsi gubahan dan salah satu fungsinya diketahui."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke Kelas satu perpuluhan dua mengikut buku teks muka surat dua belas hingga sembilan belas. Hari ini kita belajar cara menggabungkan dua fungsi secara berturutan menjadi fungsi gubahan, mengira fungsi berulang serta mencari semula fungsi komponen yang hilang."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Susunan Penggantian fg(x) vs gf(x), Fungsi Berulang & Komponen",
+          "diagramType": "am-composite-fn",
+          "diagramCaption": "Rajah 1.2: Dalam fungsi gubahan gf(x) = g[f(x)], objek x dipetakan oleh fungsi dalam f dahulu untuk menghasilkan f(x), kemudian dipetakan pula oleh fungsi luar g. Lazimnya fg(x) ≠ gf(x).",
+          "formulaBox": "fg(x) = f[g(x)]   |   gf(x) = g[f(x)]   |   f²(x) = f[f(x)]   |   fⁿ(x) = f[fⁿ⁻¹(x)]",
+          "diagramSpoken": "Rajah anak panah pada kad dua memaparkan proses fungsi gubahan ji ef eks. Objek eks bergerak melalui fungsi dalam ef dahulu untuk menghasilkan ef eks, lalu terus dimasukkan ke dalam fungsi luar ji bagi menghasilkan ji ef eks. Ingat bahawa tertib sangat penting kerana ji ef eks lazimnya tidak sama dengan ef ji eks.",
+          "conceptsSpoken": "Kad tiga merumuskan empat kemahiran fungsi gubahan. Pertama, sentiasa proses fungsi di sebelah kanan dahulu sebelum fungsi di sebelah kiri. Kedua, ef kuasa dua eks bermaksud gubahan ef ke atas ef, bukan kuasa dua biasa. Ketiga, ganti terus untuk mencari fungsi dalam. Keempat, guna penggantian pemboleh ubah baharu untuk mencari fungsi luar.",
+          "concepts": [
+            {
+              "term": "Susunan Fungsi Dalam & Luar",
+              "desc": "Dalam fg(x) = f[g(x)], fungsi g di sebelah kanan bertindak dahulu ke atas x, kemudian hasilnya dimasukkan ke dalam f."
+            },
+            {
+              "term": "Fungsi Berulang f² dan fⁿ",
+              "desc": "f²(x) bermaksud f[f(x)], bukan [f(x)]². Untuk kuasa tinggi seperti f²²(x), hitung f², f³, f⁴ dan kenal pasti pola genap-ganjilnya."
+            },
+            {
+              "term": "Cari Fungsi Dalam g dari fg(x)",
+              "desc": "Gantikan ungkapan g(x) ke tempat x dalam fungsi luar f, kemudian susun semula untuk menjadikan g(x) perkara rumus."
+            },
+            {
+              "term": "Cari Fungsi Luar g dari gf(x)",
+              "desc": "Gunakan kaedah penggantian: katakan y = f(x), ungkapkan x dalam sebutan y, gantikan ke dalam gf(x), lalu tukar semula y kepada x."
+            }
+          ],
+          "spokenText": "Teliti rajah gubahan fungsi di zon dua. Fungsi yang berada lebih hampir dengan objek eks bertindak terlebih dahulu. Apabila diminta mencari fungsi luar, teknik penggantian menjadikan langkah algebra jauh lebih kemas dan tepat."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 8–10: Gubahan, Objek & Fungsi Komponen",
+          "examples": [
+            {
+              "title": "Contoh 8 & 9 (Buku Teks m.s. 14–15): Menentukan fg(x), gf(x) & Objek",
+              "problem": "Diberi f: x -> 2x dan g: x -> x² - 5. (a) Cari fg(x) dan gf(x). (b) Jika h(x) = x - 1 dan k(x) = x² - 3x + 4, cari nilai x apabila hk(x) = 7.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari fg(x) dan gf(x)",
+                  "math": "fg(x) = f(x² - 5) = 2x² - 10;   gf(x) = g(2x) = (2x)² - 5 = 4x² - 5",
+                  "note": "Perhatikan fg(x) ≠ gf(x) kerana tertib penggantian berbeza."
+                },
+                {
+                  "label": "Langkah 2 — Gubah hk(x) = h[k(x)]",
+                  "math": "hk(x) = (x² - 3x + 4) - 1 = x² - 3x + 3",
+                  "note": "Masukkan fungsi dalam k(x) menggantikan x dalam h(x)."
+                },
+                {
+                  "label": "Langkah 3 — Selesaikan hk(x) = 7",
+                  "math": "x² - 3x + 3 = 7  =>  x² - 3x - 4 = 0  =>  (x + 1)(x - 4) = 0",
+                  "note": "Maka, nilai objek ialah x = -1 atau x = 4."
+                }
+              ],
+              "answer": "(a) fg(x) = 2x² - 10, gf(x) = 4x² - 5   (b) x = -1 atau x = 4",
+              "spokenText": "Kad empat menunjukkan Contoh Lapan dan Sembilan daripada buku teks. Untuk mencari ef ji eks, gantikan eks di dalam ef dengan ungkapan ji eks iaitu eks kuasa dua tolak lima, memberi dua eks kuasa dua tolak sepuluh. Sebaliknya ji ef eks memberi empat eks kuasa dua tolak lima. Dalam bahagian bi pula, gubah hec kei eks dahulu sebelum menyamakannya dengan tujuh."
+            },
+            {
+              "title": "Contoh 10 (Buku Teks m.s. 16): Mencari Komponen g dari fg atau gf",
+              "problem": "Fungsi f ditakrifkan oleh f: x -> x - 2. Cari fungsi g bagi (a) fg: x -> 8x - 7 dan (b) gf: x -> x² + 3x - 5.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari g sebagai fungsi dalam dari f[g(x)] = 8x - 7",
+                  "math": "g(x) - 2 = 8x - 7  =>  g(x) = 8x - 5",
+                  "note": "Terus gantikan x dalam f(x) dengan g(x) dan selesaikan."
+                },
+                {
+                  "label": "Langkah 2 — Bagi gf(x), guna penggantian y = f(x)",
+                  "math": "g(x - 2) = x² + 3x - 5;   katakan y = x - 2  =>  x = y + 2",
+                  "note": "Ungkapkan x dalam sebutan pemboleh ubah baharu y."
+                },
+                {
+                  "label": "Langkah 3 — Kembangkan g(y) dan tukar kepada x",
+                  "math": "g(y) = (y + 2)² + 3(y + 2) - 5 = y² + 7y + 5  =>  g(x) = x² + 7x + 5",
+                  "note": "Gantikan semula y dengan x pada baris terakhir."
+                }
+              ],
+              "answer": "(a) g: x -> 8x - 5   (b) g: x -> x² + 7x + 5",
+              "spokenText": "Pada kad lima, kita selesaikan dua kes berbeza dalam Contoh Sepuluh. Apabila fungsi gubahan ef ji diberi, terus masukkan ji eks ke dalam ef dan susun semula untuk mendapat lapan eks tolak lima. Apabila ji ef diberi pula, gunakan penggantian wai sama dengan eks tolak dua supaya eks menjadi wai tambah dua, kembangkan dan tukar kembali wai kepada eks."
+            }
+          ],
+          "spokenText": "Perhatikan perbezaan antara mencari fungsi dalam dengan mencari fungsi luar di papan putih zon tiga. Jangan keliru antara kuasa fungsi berulang dengan pendaraban biasa, dan sentiasa semak tertib huruf fungsi dari kanan ke kiri."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 1.2 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Diberi f: x -> 2x + 1 dan g: x -> x/(x - 1) dengan x ≠ 1, hitung nilai fg(3). (Latih Diri 1.5 Q1a)",
+              "options": [
+                "3",
+                "4",
+                "5",
+                "7"
+              ],
+              "answer": 1,
+              "explanation": "Kira fungsi dalam dahulu: g(3) = 3/(3 - 1) = 3/2. Kemudian masukkan ke dalam f: fg(3) = f(3/2) = 2(3/2) + 1 = 3 + 1 = 4.",
+              "spokenText": "Soalan pada kad enam menguji pengiraan berangka fungsi gubahan. Kira nilai fungsi dalam ji tiga dahulu iaitu tiga per tiga tolak satu, kemudian gantikan hasilnya ke dalam fungsi luar ef untuk mendapatkan jawapan akhir."
+            },
+            {
+              "q": "Diberi f: x -> x + 1 dan gf: x -> x² - 2x - 3, tentukan ungkapan bagi g(x). (Latih Diri 1.6 Q2a)",
+              "options": [
+                "g(x) = x² - 4x",
+                "g(x) = x² + 4x",
+                "g(x) = x² - 2x - 4",
+                "g(x) = x² - 4"
+              ],
+              "answer": 0,
+              "explanation": "g(x + 1) = x² - 2x - 3. Katakan y = x + 1 => x = y - 1. Maka g(y) = (y - 1)² - 2(y - 1) - 3 = y² - 2y + 1 - 2y + 2 - 3 = y² - 4y, jadi g(x) = x² - 4x.",
+              "spokenText": "Bagi soalan kad tujuh ini, gunakan kaedah penggantian untuk mencari fungsi luar ji eks. Katakan wai sama dengan eks tambah satu supaya eks bersamaan wai tolak satu, lalu gantikan ke dalam ungkapan kuadratik dan permudahkan."
+            }
+          ],
+          "spokenText": "Sekarang uji penguasaan fungsi gubahan kamu di zon empat. Sentiasa pastikan fungsi mana yang bertindak dahulu dan berhati hati dengan tanda negatif semasa mengembangkan kurungan."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 1.2 & Jambatan Fungsi Songsang",
+          "takeaways": [
+            "fg(x) = f[g(x)] bermaksud fungsi g bertindak dahulu sebelum fungsi f; secara amnya fg(x) ≠ gf(x).",
+            "Fungsi berulang f²(x) ialah f[f(x)]; cari pola genap dan ganjil untuk menentukan fⁿ(x) bagi kuasa besar.",
+            "Gunakan penggantian y = f(x) untuk mencari fungsi luar g apabila gf(x) dan f(x) diberi."
+          ],
+          "examReminder": "Dalam SPM, apabila nilai berangka seperti fg(3) diminta, terus kira g(3) dahulu kemudian masukkan ke f — jauh lebih pantas dan kurang risiko tersilap kembangan algebra!",
+          "nextLessonId": "amt4-1-3",
+          "nextLessonLabel": "Sambung Kelas 1.3: Fungsi Songsang f^-1(x)",
+          "spokenText": "Bagus sekali! Kamu kini mahir menggubah dua fungsi, mengira fungsi berulang serta mencari semula komponen fungsi yang tidak diketahui. Dalam Kelas satu perpuluhan tiga terakhir bagi Bab Satu ini, kita akan pelajari cara membalikkan fungsi melalui fungsi songsang."
+        }
+      }
+    },
+    {
+      "id": "amt4-1-3",
+      "code": "1.3",
+      "title": "Fungsi Songsang f^-1(x) & Pantulan y = x",
+      "shortTitle": "Fungsi Songsang",
+      "pages": "m.s. 20–29",
+      "sp": "SP 1.3.1 – 1.3.3",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Membalikkan Mesin Fungsi: Dari Fahrenheit ke Celsius",
+          "hook": "Menukar suhu Fahrenheit kembali kepada Celsius menggunakan rumus songsang C(F) = 5/9(F - 32) ialah contoh nyata fungsi songsang. Hari ini kita pelajari syarat kewujudan f⁻¹(x), sifat pantulan garis y = x dan cara menentukannya secara algebra.",
+          "objectives": [
+            "Memerihalkan fungsi songsang f⁻¹ dan menguji kewujudannya menggunakan ujian garis mengufuk (fungsi satu-dengan-satu).",
+            "Mengesahkan sifat pantulan graf f⁻¹ pada garis y = x, pertukaran domain-julat serta identiti ff⁻¹(x) = f⁻¹f(x) = x.",
+            "Menentukan rumus fungsi songsang f⁻¹(x) secara algebra bagi fungsi linear dan pecahan nisbah."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas satu perpuluhan tiga mengikut buku teks muka surat dua puluh hingga dua puluh sembilan. Seperti menukar suhu Fahrenheit kembali kepada Celsius, fungsi songsang membalikkan pemetaan daripada imej kembali kepada objek asal. Mari kita pelajari syarat kewujudan, sifat pantulan serta teknik algebra untuk mencarinya."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Ujian Garis Mengufuk, Pantulan y = x & Kaedah Algebra",
+          "diagramType": "am-inverse-fn",
+          "diagramCaption": "Rajah 1.3: Graf f⁻¹(x) ialah pantulan graf f(x) pada garis simetri y = x; setiap titik (a, b) pada f dipetakan kepada (b, a) pada f⁻¹ dan hubungan identiti ff⁻¹(x) = f⁻¹f(x) = x dipenuhi.",
+          "formulaBox": "f(a) = b  <=>  f⁻¹(b) = a   |   ff⁻¹(x) = f⁻¹f(x) = x   |   Domain f⁻¹ = Julat f",
+          "diagramSpoken": "Lihat rajah pantulan pada kad dua. Graf fungsi songsang ef songsang eks ialah pantulan graf asal ef eks pada garis putus putus wai sama dengan eks. Sebarang titik ei koma bi pada graf asal akan berpindah kepada bi koma ei pada graf songsang, dan kedua dua gubahan mereka sentiasa memulangkan nilai eks.",
+          "conceptsSpoken": "Kad tiga merumuskan empat sifat penting fungsi songsang. Pertama, hanya fungsi satu dengan satu mempunyai songsangan melalui ujian garis mengufuk. Kedua, dua fungsi ialah saling songsang jika kedua dua gubahan menghasilkan eks. Ketiga, domain dan julat bertukar tempat. Keempat, susun wai sama dengan ef eks untuk menjadikan eks perkara rumus.",
+          "concepts": [
+            {
+              "term": "Ujian Garis Mengufuk (Syarat Wujud)",
+              "desc": "Hanya fungsi satu-dengan-satu mempunyai fungsi songsang. Jika garis mengufuk memotong graf pada ≥ 2 titik, f⁻¹ tidak wujud."
+            },
+            {
+              "term": "Sifat Gubahan Saling Songsang",
+              "desc": "Dua fungsi f dan g ialah fungsi songsang antara satu sama lain jika dan hanya jika fg(x) = x dan gf(x) = x."
+            },
+            {
+              "term": "Pantulan y = x & Pertukaran Domain-Julat",
+              "desc": "Graf f⁻¹ ialah pantulan graf f pada garis y = x. Titik (a, b) menjadi (b, a), dan Domain f⁻¹ = Julat f."
+            },
+            {
+              "term": "Kaedah Algebra Mencari f⁻¹(x)",
+              "desc": "Tulis y = f(x), susun semula supaya x menjadi perkara rumus (x = f⁻¹(y)), kemudian gantikan semua y dengan x."
+            }
+          ],
+          "spokenText": "Perhatikan rajah dan konsep utama di zon dua. Ingat perbezaan dua ujian garis: ujian garis mencancang mengesahkan sesuatu graf ialah fungsi, manakala ujian garis mengufuk mengesahkan fungsi itu mempunyai songsangan."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 14, 16 & 19: Nilai, Pengesahan & Rumus f⁻¹",
+          "examples": [
+            {
+              "title": "Contoh 14 & 16 (Buku Teks m.s. 21, 25): Nilai f⁻¹(3) & Pengesahan",
+              "problem": "(a) Diberi f(x) = x/(x - 4), x ≠ 4, cari nilai f⁻¹(3). (b) Sahkan bahawa g(x) = (3 - x)/2 ialah fungsi songsang bagi f(x) = 3 - 2x.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Guna sifat f⁻¹(3) = a  <=>  f(a) = 3",
+                  "math": "a / (a - 4) = 3  =>  a = 3a - 12",
+                  "note": "Tidak perlu mencari rumus penuh f⁻¹(x) jika hanya nilai tunggal diminta."
+                },
+                {
+                  "label": "Langkah 2 — Selesaikan untuk nilai a",
+                  "math": "2a = 12  =>  a = 6,   maka f⁻¹(3) = 6",
+                  "note": "Semak semula: f(6) = 6/(6 - 4) = 3 (tepat!)."
+                },
+                {
+                  "label": "Langkah 3 — Sahkan fg(x) = x dan gf(x) = x",
+                  "math": "fg(x) = 3 - 2((3 - x)/2) = x;   gf(x) = (3 - (3 - 2x))/2 = x",
+                  "note": "Kerana fg(x) = gf(x) = x, maka g disahkan songsangan bagi f."
+                }
+              ],
+              "answer": "(a) f⁻¹(3) = 6   (b) Disahkan kerana fg(x) = gf(x) = x.",
+              "spokenText": "Pada kad empat, kita lihat teknik pantas dalam Contoh Empat Belas. Untuk mencari ef songsang tiga, katakan nilainya ialah ei supaya ef ei sama dengan tiga, lalu selesaikan pecahan untuk mendapat ei sama dengan enam. Dalam Contoh Enam Belas pula, sahkan kedua dua ef ji eks dan ji ef eks sama dengan eks."
+            },
+            {
+              "title": "Contoh 19 & Latih Diri 1.10 (m.s. 28): Menentukan Rumus f⁻¹(x)",
+              "problem": "Tentukan fungsi songsang f⁻¹(x) bagi (a) f(x) = 5x + 2 dan (b) f(x) = (x + 9)/(x - 8), x ≠ 8.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bagi f(x) = 5x + 2, jadikan x perkara rumus",
+                  "math": "y = 5x + 2  =>  5x = y - 2  =>  x = (y - 2)/5",
+                  "note": "Tulis f⁻¹(y) = (y - 2)/5 lalu ganti y dengan x: f⁻¹(x) = (x - 2)/5."
+                },
+                {
+                  "label": "Langkah 2 — Bagi pecahan (x + 9)/(x - 8), kumpul sebutan x",
+                  "math": "y(x - 8) = x + 9  =>  xy - x = 8y + 9  =>  x(y - 1) = 8y + 9",
+                  "note": "Pindahkan semua sebutan berhuruf x ke satu sisi lalu faktorkan x."
+                },
+                {
+                  "label": "Langkah 3 — Bahagi dengan (y - 1) dan nyatakan syarat penyebut",
+                  "math": "x = (8y + 9)/(y - 1)  =>  f⁻¹(x) = (8x + 9)/(x - 1),  x ≠ 1",
+                  "note": "Wajib tulis syarat x ≠ 1 supaya penyebut tidak bernilai sifar."
+                }
+              ],
+              "answer": "(a) f⁻¹(x) = (x - 2)/5   (b) f⁻¹(x) = (8x + 9)/(x - 1), x ≠ 1",
+              "spokenText": "Kad lima membimbing cara mencari rumus ef songsang eks secara algebra. Untuk fungsi pecahan, darabkan penyebut ke sebelah wai dahulu, kumpulkan semua sebutan yang mengandungi eks di sebelah kiri, faktorkan eks di luar kurungan, dan jangan lupa tulis syarat pengecualian penyebut sifar pada jawapan akhir."
+            }
+          ],
+          "spokenText": "Perhatikan langkah kerja di papan putih zon tiga. Apabila soalan meminta rumus fungsi songsang bagi ungkapan pecahan, teknik memfaktorkan eks keluar daripada dua sebutan amat penting dan wajib disertai syarat nilai eks yang dilarang."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 1.3 & Bab 1",
+          "checks": [
+            {
+              "q": "Diberi fungsi satu-dengan-satu f(x) = (3 - x)/(2x) dengan x ≠ 0, hitung nilai f⁻¹(4). (Latih Diri 1.10 Q2a)",
+              "options": [
+                "1/3",
+                "3/7",
+                "-3/7",
+                "3"
+              ],
+              "answer": 0,
+              "explanation": "Katakan f⁻¹(4) = a, maka f(a) = 4. Oleh itu (3 - a)/(2a) = 4 => 3 - a = 8a => 9a = 3 => a = 1/3.",
+              "spokenText": "Soalan kad enam menguji kemahiran mencari nilai songsangan tanpa perlu menerbitkan rumus penuh. Katakan ef songsang empat bersamaan ei, jadi ef ei sama dengan empat, lalu selesaikan persamaan linear untuk mencari nilai ei."
+            },
+            {
+              "q": "Fungsi f ditakrifkan oleh f: x -> x² - 6 untuk domain 0 ≤ x ≤ 4. Apakah domain bagi fungsi songsangnya, f⁻¹? (Contoh 17 m.s. 26)",
+              "options": [
+                "0 ≤ x ≤ 4",
+                "-6 ≤ x ≤ 10",
+                "-10 ≤ x ≤ 6",
+                "x ≥ -6"
+              ],
+              "answer": 1,
+              "explanation": "Domain bagi f⁻¹ ialah julat bagi f. Apabila x = 0, f(0) = -6; apabila x = 4, f(4) = 16 - 6 = 10. Oleh itu julat f ialah -6 ≤ f(x) ≤ 10, maka domain f⁻¹ ialah -6 ≤ x ≤ 10.",
+              "spokenText": "Dalam soalan kad tujuh ini, ingat sifat pertukaran domain dan julat. Domain bagi fungsi songsang ef songsang bersamaan tepat dengan julat bagi fungsi asal ef. Cari nilai minimum dan maksimum bagi ef eks pada selang sifar hingga empat."
+            }
+          ],
+          "spokenText": "Cuba jawab dua soalan terakhir dalam zon empat untuk mengesahkan penguasaan fungsi songsang sebelum menutup keseluruhan Bab Satu."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 1! Sedia Untuk Ujian Topikal SPM",
+          "takeaways": [
+            "Hanya fungsi satu-dengan-satu (lulus ujian garis mengufuk) mempunyai fungsi songsang f⁻¹.",
+            "f(a) = b <=> f⁻¹(b) = a; graf f⁻¹ ialah pantulan graf f pada garis y = x dan Domain f⁻¹ = Julat f.",
+            "Anda telah menamatkan keseluruhan Bab 1 Fungsi (1.1 hingga 1.3) mengikut buku teks KSSM Matematik Tambahan Tingkatan 4!"
+          ],
+          "examReminder": "Dalam SPM, jangan tulis f⁻¹(x) hanya sebagai ungkapan tanpa syarat penyebut (cth. x ≠ 1) apabila fungsi songsang berbentuk pecahan — syarat penyebut sering membawa 1 markah!",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Ujian Topikal Bab 1 (Matematik Tambahan T4)",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua tiga kelas dalam Bab Satu Fungsi daripada konsep asas nilai mutlak, fungsi gubahan hingga fungsi songsang. Seterusnya, buka halaman Ujian Topikal Bab Satu untuk melatih kemahiran menjawab soalan berformat es pi em."
+        }
+      }
+    }
+  ]
+}

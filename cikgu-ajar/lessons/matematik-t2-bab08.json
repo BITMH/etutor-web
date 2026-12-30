@@ -1,0 +1,306 @@
+{
+  "chapterId": "matematik-t2-bab08",
+  "form": 2,
+  "subject": "Matematik",
+  "subjectCode": "1449",
+  "bab": 8,
+  "title": "Graf Fungsi",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 2",
+  "pages": "Subtopik 8.1–8.2",
+  "spRange": "SP 8.1.1 – 8.2.2",
+  "summary": "Fahami konsep hubungan dan fungsi melalui pelbagai perwakilan, bina jadual nilai serta lukis dan tafsir graf fungsi linear dan bukan linear.",
+  "practiceUrl": "../flashcard/",
+  "lessons": [
+    {
+      "id": "m2-8-1",
+      "code": "8.1",
+      "title": "Konsep Fungsi & Perwakilannya",
+      "shortTitle": "Konsep Fungsi",
+      "pages": "Subtopik 8.1",
+      "sp": "SP 8.1.1 – 8.1.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengapa Mesin Layan Diri Minuman Mengikut Konsep Fungsi?",
+          "hook": "Apabila anda menekan satu kod butang pada mesin layan diri, mesin mengeluarkan tepat satu jenis minuman. Hubungan input-output yang konsisten seperti inilah yang digelar fungsi dalam matematik.",
+          "objectives": [
+            "Menerangkan maksud fungsi sebagai hubungan khas antara dua pemboleh ubah.",
+            "Membezakan hubungan fungsi (satu-ke-satu, banyak-ke-satu) dengan bukan fungsi.",
+            "Mewakilkan fungsi dalam bentuk pasangan tertib, jadual, graf dan persamaan."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Dua, Bab Lapan iaitu Graf Fungsi. Hari ini kita belajar subtopik lapan perpuluhan satu tentang konsep fungsi serta empat cara mewakilkannya menggunakan pasangan tertib, jadual, graf dan persamaan."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Syarat Fungsi & Empat Jenis Hubungan",
+          "diagramType": "m2-function-mapping",
+          "diagramCaption": "Rajah 8.1: Hubungan satu-ke-satu dan banyak-ke-satu ialah fungsi kerana setiap input mempunyai tepat satu output, manakala satu-ke-banyak bukan fungsi.",
+          "formulaBox": "Fungsi: Setiap input (x) -> Tepat 1 output (y)   |   f(x) = y",
+          "diagramSpoken": "Perhatikan gambar rajah anak panah pada kad dua. Kotak hijau menunjukkan fungsi yang sah sama ada satu ke satu atau banyak ke satu kerana setiap elemen input hanya memancarkan satu anak panah keluar. Kotak merah pula bukan fungsi kerana input dua bercabang ke dua output iaitu empat dan enam.",
+          "conceptsSpoken": "Kad tiga merumuskan empat teras subtopik fungsi. Pertama, setiap input dalam domain mesti berpasangan dengan tepat satu output. Kedua, hanya hubungan satu ke satu dan banyak ke satu ialah fungsi. Ketiga, fungsi boleh diwakili melalui empat bentuk termasuk persamaan. Keempat, ujian garis mencancang mengesahkan graf fungsi.",
+          "concepts": [
+            {
+              "term": "Definisi Fungsi",
+              "desc": "Hubungan yang memetakan setiap nilai input (domain x) kepada tepat satu nilai output (julat y)."
+            },
+            {
+              "term": "Hubungan Fungsi vs Bukan Fungsi",
+              "desc": "Satu-ke-satu dan banyak-ke-satu IALAH fungsi; satu-ke-banyak dan banyak-ke-banyak BUKAN fungsi."
+            },
+            {
+              "term": "4 Perwakilan Fungsi",
+              "desc": "Pasangan tertib {(x, y)}, jadual nilai, graf pada satah Cartes, dan persamaan seperti y = 2x + 1 atau f(x) = 2x + 1."
+            },
+            {
+              "term": "Ujian Garis Mencancang",
+              "desc": "Pada graf, lukis garis mencancang; jika garis memotong graf pada satu titik sahaja di mana-mana tempat, ia ialah fungsi."
+            }
+          ],
+          "spokenText": "Ingat peraturan mudah dalam zon dua iaitu setiap input tidak boleh curang atau bercabang kepada dua output berbeza. Namun, dua input yang berbeza masih dibenarkan berkongsi output yang sama."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Pengelasan Fungsi & Penilaian Persamaan f(x)",
+          "examples": [
+            {
+              "title": "Contoh 1: Mengenal Pasti Fungsi Daripada Pasangan Tertib",
+              "problem": "Tentukan sama ada set pasangan tertib berikut ialah fungsi atau bukan fungsi: (a) A = {(1, 3), (2, 5), (3, 7)} dan (b) B = {(2, 4), (2, 6), (3, 9)}.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Semak input bagi set A",
+                  "math": "1 -> 3,  2 -> 5,  3 -> 7  (tiada nilai x berulang)",
+                  "note": "Setiap input dipetakan kepada tepat satu output (satu-ke-satu)."
+                },
+                {
+                  "label": "Langkah 2 — Semak input bagi set B",
+                  "math": "2 -> 4 dan 2 -> 6  (input x = 2 mempunyai dua output berbeza)",
+                  "note": "Ini ialah hubungan satu-ke-banyak, maka bukan fungsi."
+                }
+              ],
+              "answer": "Set A ialah fungsi; Set B bukan fungsi.",
+              "spokenText": "Pada kad empat, kita semak dua set pasangan tertib. Dalam set ei, setiap input satu, dua dan tiga hanya muncul sekali dan menghasilkan satu output masing masing, jadi set ei ialah fungsi. Dalam set bi pula, input dua muncul dua kali dengan output empat dan enam, maka set bi bukan fungsi."
+            },
+            {
+              "title": "Contoh 2: Menilai Fungsi Kos Cetak Kad Raya",
+              "problem": "Kos mencetak kad raya di sebuah kedai diwakili oleh fungsi C(x) = 3x + 5 dalam ringgit bagi x set kad. Hitung C(4) dan cari nilai x apabila C(x) = 26.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Gantikan x = 4 untuk mencari C(4)",
+                  "math": "C(4) = 3(4) + 5 = 12 + 5 = RM17",
+                  "note": "Bagi 4 set kad, jumlah kos ialah RM17."
+                },
+                {
+                  "label": "Langkah 2 — Cari x apabila C(x) = 26",
+                  "math": "3x + 5 = 26  ->  3x = 21  ->  x = 7 set",
+                  "note": "Selesaikan persamaan linear untuk mencari input x."
+                }
+              ],
+              "answer": "C(4) = RM17; x = 7 set apabila C(x) = 26.",
+              "spokenText": "Kad lima menunjukkan cara menilai persamaan fungsi kos cetak kad raya iaitu si eks sama dengan tiga eks tambah lima. Gantikan eks dengan empat untuk mendapat dua belas tambah lima bersamaan tujuh belas ringgit. Apabila kos diberi dua puluh enam ringgit, tolak lima dan bahagi tiga untuk mendapat tujuh set."
+            }
+          ],
+          "spokenText": "Fahami perbezaan antara menyemak input berulang dalam pasangan tertib dengan menggantikan nilai eks ke dalam persamaan fungsi di zon tiga."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 8.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Antara jenis hubungan berikut, yang manakah merupakan suatu fungsi?",
+              "options": [
+                "Satu-ke-banyak dan banyak-ke-banyak",
+                "Satu-ke-satu dan banyak-ke-satu",
+                "Satu-ke-banyak sahaja",
+                "Banyak-ke-banyak sahaja"
+              ],
+              "answer": 1,
+              "explanation": "Hubungan satu-ke-satu dan banyak-ke-satu memastikan setiap input mempunyai tepat satu output, maka kedua-duanya ialah fungsi.",
+              "spokenText": "Soalan pertama pada kad enam menguji kefahaman pengelasan hubungan fungsi. Ingat syarat utama fungsi iaitu setiap elemen dalam set input hanya boleh dipetakan kepada tepat satu output sahaja."
+            },
+            {
+              "q": "Diberi fungsi f(x) = x² - 3. Apakah nilai f(5)?",
+              "options": [
+                "7",
+                "10",
+                "22",
+                "28"
+              ],
+              "answer": 2,
+              "explanation": "Gantikan x = 5: f(5) = 5² - 3 = 25 - 3 = 22.",
+              "spokenText": "Pada kad tujuh, kira nilai ef lima bagi fungsi ef eks sama dengan eks kuasa dua tolak tiga. Kuasa duakan nilai lima terlebih dahulu sebelum menolak tiga untuk memilih jawapan yang tepat."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan dalam zon empat ini untuk memastikan kamu menguasai asas fungsi sebelum melukis graf fungsi dalam subtopik seterusnya."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 8.1 & Sambung ke Graf Fungsi",
+          "takeaways": [
+            "Fungsi memetakan setiap input kepada tepat satu output (satu-ke-satu atau banyak-ke-satu).",
+            "Fungsi boleh diwakili dengan pasangan tertib, jadual, graf dan persamaan y = f(x).",
+            "Ujian garis mencancang pada graf: memotong pada 1 titik sahaja bermakna ia ialah fungsi."
+          ],
+          "examReminder": "Dalam soalan jadual atau pasangan tertib, periksa lajur input (x): jika ada nilai x yang sama berpasangan dengan nilai y berbeza, hubungan itu BUKAN fungsi.",
+          "nextLessonId": "m2-8-2",
+          "nextLessonLabel": "Sambung Kelas 8.2: Melukis & Mentafsir Graf Fungsi",
+          "spokenText": "Bagus! Kamu telah memahami konsep fungsi dalam subtopik lapan perpuluhan satu. Dalam kelas lapan perpuluhan dua selepas ini, kita akan belajar membina jadual nilai, melukis empat bentuk graf fungsi utama serta mentafsir graf."
+        }
+      }
+    },
+    {
+      "id": "m2-8-2",
+      "code": "8.2",
+      "title": "Melukis & Mentafsir Graf Fungsi",
+      "shortTitle": "Graf Fungsi",
+      "pages": "Subtopik 8.2",
+      "sp": "SP 8.2.1 – 8.2.2",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimanakah Rupa Graf Linear, Kuadratik, Kubik & Salingan?",
+          "hook": "Setiap persamaan fungsi mempunyai bentuk graf tersendiri seperti garis lurus untuk baki kad prabayar atau lengkung parabola bagi lintasan bola takraw. Mari belajar membina jadual nilai, melukis lengkung licin dan mentafsir graf.",
+          "objectives": [
+            "Membina jadual nilai bagi fungsi linear, kuadratik, kubik dan salingan dengan tepat.",
+            "Melukis graf fungsi pada satah Cartes menggunakan skala yang diberikan.",
+            "Mentafsir graf fungsi untuk menyelesaikan masalah kehidupan sebenar."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas lapan perpuluhan dua iaitu Melukis dan Mentafsir Graf Fungsi. Hari ini kita belajar membina jadual nilai tanpa ralat, mengenal empat bentuk graf utama serta membaca maklumat penting daripada graf situasi sebenar."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "4 Bentuk Graf Fungsi & Langkah Melukis",
+          "diagramType": "m2-function-graphs",
+          "diagramCaption": "Rajah 8.2: Empat bentuk graf utama dalam KSSM Tingkatan 2: Linear (garis lurus), Kuadratik (parabola), Kubik (lengkung S) dan Salingan (dua cabang hiperbola).",
+          "formulaBox": "Linear: y = mx + c   |   Kuadratik: y = ax² + c   |   Kubik: y = ax³ + c   |   Salingan: y = a/x",
+          "diagramSpoken": "Perhatikan empat panel graf pada kad dua. Pertama, fungsi linear membentuk garis lurus. Kedua, fungsi kuadratik membentuk lengkung parabola yang mempunyai titik minimum atau maksimum. Ketiga, fungsi kubik membentuk lengkung berbentuk huruf es. Keempat, fungsi salingan membentuk dua cabang lengkung yang tidak menyentuh paksi.",
+          "conceptsSpoken": "Kad tiga menyusun empat langkah kerja graf fungsi. Pertama, bina jadual nilai dengan menggantikan eks dalam kurungan. Kedua, pilih skala paksi mengikut arahan soalan. Ketiga, sambung titik bukan linear dengan lengkung licin, bukan pembaris. Keempat, tafsir pintasan paksi, titik pusingan dan nilai daripada graf.",
+          "concepts": [
+            {
+              "term": "Jadual Nilai Tanpa Ralat",
+              "desc": "Sentiasa letak nilai x negatif dalam kurungan semasa mengkuasa duakan atau mengkuasa tigakan (cth: (-2)² = 4)."
+            },
+            {
+              "term": "Skala Paksi & Pemplotan",
+              "desc": "Contoh skala: 2 cm kepada 1 unit pada paksi-x dan 2 cm kepada 5 unit pada paksi-y; plot titik sebagai tanda pangkah (x)."
+            },
+            {
+              "term": "Garis Lurus vs Lengkung Licin",
+              "desc": "Guna pembaris untuk fungsi linear sahaja; untuk kuadratik, kubik dan salingan, lukis lengkung licin dengan tangan."
+            },
+            {
+              "term": "Mentafsir Graf Kontekstual",
+              "desc": "Pintasan-y (x = 0) ialah nilai awal; titik persilangan paksi-x (y = 0) menunjukkan masa apabila kuantiti menjadi sifar."
+            }
+          ],
+          "spokenText": "Kesilapan paling kerap berlaku semasa mengira jadual nilai apabila pelajar tidak meletakkan kurungan pada nombor negatif. Ingat bahawa negatif dua dalam kurungan kuasa dua ialah positif empat, bukan negatif empat."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Jadual Nilai Kuadratik & Tafsiran Graf Prabayar",
+          "examples": [
+            {
+              "title": "Contoh 1: Jadual Nilai Fungsi Kuadratik & Titik Minimum",
+              "problem": "Lengkapkan jadual nilai bagi fungsi y = x² - 2x - 3 untuk x = -1, 0, 1, 2, 3, dan nyatakan koordinat titik minimumnya.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung nilai y bagi x = -1, 0, 1",
+                  "math": "x = -1 -> (-1)² - 2(-1) - 3 = 0  |  x = 0 -> -3  |  x = 1 -> 1 - 2 - 3 = -4",
+                  "note": "Perhatikan nilai y menurun hingga -4 pada x = 1."
+                },
+                {
+                  "label": "Langkah 2 — Hitung nilai y bagi x = 2, 3 & semak simetri",
+                  "math": "x = 2 -> 4 - 4 - 3 = -3  |  x = 3 -> 9 - 6 - 3 = 0",
+                  "note": "Nilai y bersimetri (-3 dan 0) di kiri dan kanan x = 1."
+                }
+              ],
+              "answer": "y = 0, -3, -4, -3, 0; koordinat titik minimum ialah (1, -4).",
+              "spokenText": "Pada kad empat, kita lengkapkan jadual nilai fungsi kuadratik wai sama dengan eks kuasa dua tolak dua eks tolak tiga bagi eks dari negatif satu hingga tiga. Pengiraan memberi nilai wai sifar, negatif tiga, negatif empat, negatif tiga dan sifar. Nilai terendah ialah negatif empat pada eks sama dengan satu, maka titik minimumnya satu koma negatif empat."
+            },
+            {
+              "title": "Contoh 2: Mentafsir Fungsi Baki Kad Bas RapidKL",
+              "problem": "Baki kredit kad bas Puan Sarah dimodelkan oleh y = 50 - 2.5x, dengan y ialah baki (RM) selepas x perjalanan. Cari baki awal, baki selepas 8 perjalanan, dan bilangan perjalanan sehingga baki habis.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Baki awal pada x = 0",
+                  "math": "y = 50 - 2.5(0) = RM50",
+                  "note": "Pintasan-y pada graf menunjukkan nilai awal."
+                },
+                {
+                  "label": "Langkah 2 — Baki selepas 8 perjalanan (x = 8)",
+                  "math": "y = 50 - 2.5(8) = 50 - 20 = RM30",
+                  "note": "Setiap perjalanan menolak RM2.50 daripada baki."
+                },
+                {
+                  "label": "Langkah 3 — Baki habis apabila y = 0",
+                  "math": "50 - 2.5x = 0  ->  2.5x = 50  ->  x = 20 perjalanan",
+                  "note": "Ini ialah pintasan-x pada graf."
+                }
+              ],
+              "answer": "Baki awal RM50, baki selepas 8 perjalanan RM30, habis selepas 20 perjalanan.",
+              "spokenText": "Kad lima membincangkan tafsiran fungsi baki kad bas Puan Sarah iaitu wai sama dengan lima puluh tolak dua perpuluhan lima eks. Pada sifar perjalanan, baki awal ialah lima puluh ringgit. Selepas lapan perjalanan, tolak dua puluh ringgit dan baki tinggal tiga puluh ringgit. Baki menjadi sifar selepas dua puluh perjalanan."
+            }
+          ],
+          "spokenText": "Dalam zon tiga, sifat simetri pada jadual nilai kuadratik amat berguna untuk menyemak jawapan kamu secara automatik sebelum memplot titik pada kertas graf."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 8.2 & Tafsiran Graf",
+          "checks": [
+            {
+              "q": "Diberi fungsi kubik y = x³ + 2. Apakah nilai y apabila x = -2?",
+              "options": [
+                "-10",
+                "-6",
+                "6",
+                "10"
+              ],
+              "answer": 1,
+              "explanation": "y = (-2)³ + 2 = -8 + 2 = -6. Kuasa tiga bagi nombor negatif kekal negatif.",
+              "spokenText": "Soalan pertama pada kad enam menguji pengiraan jadual nilai fungsi kubik wai sama dengan eks kuasa tiga tambah dua apabila eks bernilai negatif dua. Ingat bahawa nombor negatif dikuasa tigakan masih kekal negatif sebelum ditambah dua."
+            },
+            {
+              "q": "Tinggi sebiji bola yang dilontar ke atas ialah h = 20t - 5t² meter pada masa t saat. Apakah tinggi bola itu selepas 2 saat?",
+              "options": [
+                "10 m",
+                "15 m",
+                "20 m",
+                "30 m"
+              ],
+              "answer": 2,
+              "explanation": "Apabila t = 2, h = 20(2) - 5(2²) = 40 - 5(4) = 40 - 20 = 20 m.",
+              "spokenText": "Pada kad tujuh, tentukan ketinggian bola selepas dua saat menggunakan fungsi hech sama dengan dua puluh ti tolak lima ti kuasa dua. Gantikan ti dengan dua, darab dan kuasa duakan mengikut tertib operasi untuk memilih ketinggian yang betul."
+            }
+          ],
+          "spokenText": "Lengkapkan kedua dua soalan dalam zon empat ini untuk mengesahkan penguasaan kamu dalam Bab Lapan Graf Fungsi."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 8! Mantapkan Kemahiran Graf",
+          "takeaways": [
+            "Kenali bentuk 4 graf utama: linear (garis lurus), kuadratik (parabola), kubik (bentuk S) dan salingan (hiperbola).",
+            "Gunakan kurungan semasa mengira jadual nilai bagi nilai x negatif.",
+            "Pintasan-y mewakili nilai awal manakala pintasan-x menunjukkan titik nilai menjadi sifar."
+          ],
+          "examReminder": "Jangan sambungkan titik graf kuadratik, kubik atau salingan menggunakan pembaris; lukis lengkung licin yang melalui semua titik yang diplot.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Teruskan Latihan Kad Imbas Bab 8 Graf Fungsi",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua subtopik dalam Bab Lapan Graf Fungsi. Teruskan mengasah kemahiran membina jadual nilai dan mentafsir graf melalui latihan kad imbas interaktif."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,603 @@
+{
+  "chapterId": "matematik-t5-bab05",
+  "form": 5,
+  "subject": "Matematik",
+  "bab": 5,
+  "title": "Kekongruenan, Pembesaran dan Gabungan Transformasi",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 5 (m.s. 124–171)",
+  "practiceUrl": "../kssm/tingkatan-5/matematik/bab-5/",
+  "lessons": [
+    {
+      "id": "t5-5-1a",
+      "code": "5.1A",
+      "title": "Kekongruenan Poligon & Sifat Kekongruenan Segi Tiga",
+      "shortTitle": "Kekongruenan Segi Tiga",
+      "pages": "m.s. 124–132",
+      "sp": "SP 5.1.1 – 5.1.3",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Menara Kembar Petronas, Jubin & Syarat Kongruen",
+          "hook": "Dua keping jubin yang tepat sama saiz serta Menara Berkembar Petronas kelihatan serupa walaupun kedudukannya berbeza. Bagaimana ahli matematik membuktikan dua segi tiga benar-benar kongruen tanpa melukis semua sisinya?",
+          "objectives": [
+            "Membezakan bentuk kongruen dengan bukan kongruen berdasarkan panjang sisi sepadan dan sudut sepadan.",
+            "Mengenal pasti sifat kekongruenan segi tiga (SSS, SAS, ASA, AAS, RHS) serta kes bersyarat AAA dan SSA.",
+            "Menyelesaikan masalah panjang sisi, sudut dan luas melibatkan kekongruenan."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Lima, Bab Lima. Hari ini kita belajar lima perpuluhan satu ei mengikut buku teks muka surat seratus dua puluh empat hingga seratus tiga puluh dua. Pernahkah kamu melihat jubin lantai yang bersambung kemas atau Menara Berkembar Petronas? Mari kita kuasai ciri kekongruenan poligon dan lima syarat kekongruenan segi tiga."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Syarat Kekongruenan Poligon & Segi Tiga",
+          "diagramType": "t5-congruency-tests",
+          "diagramCaption": "Rajah 5.1A: Lima syarat kekongruenan segi tiga — SSS (tiga sisi sama), SAS (dua sisi & sudut tercangkum), ASA (dua sudut & sisi tercangkum), AAS (dua sudut & sisi bukan tercangkum) dan RHS (sudut 90°, hipotenus & satu sisi).",
+          "formulaBox": "Kongruen: Semua sisi sepadan sama panjang & semua sudut sepadan sama saiz   |   AAA & SSA perlu luas sama!",
+          "diagramSpoken": "Perhatikan rajah lima syarat kekongruenan segi tiga pada kad dua. Syarat pertama ialah sisi sisi sisi iaitu ketiga tiga sisi sepadan sama panjang. Kedua ialah sisi sudut sisi dengan sudut berada di antara dua sisi. Ketiga ialah sudut sisi sudut dan keempat ialah sudut sudut sisi. Kelima ialah sudut tegak, hipotenus dan satu sisi.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan kekongruenan. Pertama, dua poligon kongruen wajib mempunyai semua sisi sepadan dan sudut sepadan yang sama tanpa mengira orientasi. Kedua, ujian sisi sisi sisi, sisi sudut sisi, sudut sisi sudut, sudut sudut sisi serta kes sudut tegak hipotenus sentiasa menjamin kekongruenan. Ketiga, kes tiga sudut dan kes dua sisi satu sudut bukan kandung hanya kongruen jika luas keduanya sama. Keempat, gabungkan sifat jumlah sudut dan teorem Pythagoras untuk mencari ukuran yang hilang.",
+          "concepts": [
+            {
+              "term": "Takrif Poligon Kongruen",
+              "desc": "Dua poligon kongruen jika semua panjang sisi sepadan sama dan semua saiz sudut sepadan sama, walaupun diputar atau dipantul."
+            },
+            {
+              "term": "5 Ujian Mutlak (SSS, SAS, ASA, AAS, RHS)",
+              "desc": "SSS (3 sisi), SAS (2 sisi + 1 sudut tercangkum), ASA (2 sudut + 1 sisi di antara), AAS (2 sudut + 1 sisi luar) dan RHS (90° + hipotenus + 1 sisi)."
+            },
+            {
+              "term": "Kes Bersyarat: AAA & SSA",
+              "desc": "Sudut-Sudut-Sudut (AAA) dan Sisi-Sisi-Sudut (SSA, sudut bukan tercangkum) TIDAK memadai secara sendirian — hanya kongruen apabila luas kedua-dua segi tiga adalah sama."
+            },
+            {
+              "term": "Alat Bantu Pengiraan",
+              "desc": "Gunakan jumlah sudut segi tiga (180°), sisi empat (360°) dan Teorem Pythagoras c² = a² + b² untuk mengesahkan sisi atau sudut yang belum diberi."
+            }
+          ],
+          "spokenText": "Fokus kepada zon dua dan perhatikan perbezaan antara sudut tercangkum dengan sudut bukan tercangkum. Jika sudut itu tersepit tepat di antara dua sisi, syaratnya ialah sisi sudut sisi. Sebaliknya jika sudut itu terletak di hujung luar, syaratnya menjadi kes bersyarat yang memerlukan maklumat luas yang sama."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 1 & 4 serta Penyelesaian Masalah Luas",
+          "examples": [
+            {
+              "title": "Contoh 1 & 4 (Buku Teks m.s. 126 & 130): Sisi Empat & Sifat Segi Tiga",
+              "problem": "(a) Dua segi tiga bersudut tegak PQR dan ABC mempunyai panjang sisi tegak 5 cm dan 12 cm serta sudut 22.6° dan 67.4°. Adakah kedua-duanya kongruen? (b) Segi tiga EFG dan KLM mempunyai bentuk dan saiz sama dengan ∠EGF = ∠KML, ∠EFG = ∠KLM dan EF = KL. Nyatakan sifat kekongruenannya.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Sahkan sisi & sudut ketiga bagi (a)",
+                  "math": "Hipotenus = √(5² + 12²) = 13 cm  |  Sudut = 180° - 90° - 22.6° = 67.4°",
+                  "note": "Semua sisi sepadan (5, 12, 13 cm) dan sudut sepadan sama -> Kongruen."
+                },
+                {
+                  "label": "Langkah 2 — Kenal pasti kedudukan sisi EF terhadap sudut bagi (b)",
+                  "math": "Sudut G = M, Sudut F = L, dan sisi EF = KL (bukan antara G dan F)",
+                  "note": "Sisi EF bukan terletak di antara dua sudut yang diberi -> Sifat AAS."
+                }
+              ],
+              "answer": "(a) Ya, kongruen. (b) Sudut-Sudut-Sisi (AAS).",
+              "spokenText": "Pada kad empat, kita melihat cara mengesahkan kekongruenan. Bagi pasangan segi tiga bersudut tegak bersisi lima dan dua belas sentimeter, teorem Pythagoras memberi hipotenus tiga belas sentimeter manakala sudut bakinya enam puluh tujuh perpuluhan empat darjah, membuktikan keduanya kongruen. Bagi bahagian bi, dua sudut sepadan dan satu sisi yang bukan di antara keduanya membuktikan sifat sudut sudut sisi."
+            },
+            {
+              "title": "Contoh Penyelesaian Masalah (Latih Kendiri 5.1c): Pentagon Simetri",
+              "problem": "Dua kad trapezium bersudut tepat yang kongruen dicantum pada sisi selari panjangnya (AB) membentuk pentagon simetri DCC'D'A berperimeter 60 cm. Diberi DC = D'C' = 14 cm, AD = D'A = 10 cm dan ∠C = ∠C' = 90°. Hitung luas, dalam cm², pentagon itu.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari panjang sisi CC' dan tinggi setiap trapezium",
+                  "math": "CC' = 60 - 14 - 14 - 10 - 10 = 12 cm  ->  Tinggi BC = 12 ÷ 2 = 6 cm",
+                  "note": "B ialah titik tengah CC' kerana dua kad adalah kongruen."
+                },
+                {
+                  "label": "Langkah 2 — Cari sisi selari panjang AB dengan Pythagoras",
+                  "math": "x = √(10² - 6²) = 8 cm  ->  AB = 14 + 8 = 22 cm",
+                  "note": "Segi tiga hujung bersudut tegak mempunyai hipotenus 10 cm dan tinggi 6 cm."
+                },
+                {
+                  "label": "Langkah 3 — Hitung jumlah luas dua trapezium kongruen",
+                  "math": "Luas pentagon = 2 × ½ × (14 + 22) × 6 = 216 cm²",
+                  "note": "Dua trapezium kongruen mempunyai luas yang sama."
+                }
+              ],
+              "answer": "216 cm²",
+              "spokenText": "Kad lima menunjukkan masalah cantuman dua trapezium kongruen. Daripada perimeter enam puluh sentimeter, baki tapak sisi si aksen ialah dua belas sentimeter, menjadikan tinggi setiap trapezium enam sentimeter. Menggunakan teorem Pythagoras, tambahan sisi selari ialah lapan sentimeter, memberi panjang ei bi dua puluh dua sentimeter dan jumlah luas dua ratus enam belas sentimeter persegi."
+            }
+          ],
+          "spokenText": "Teliti langkah kerja di zon tiga. Dalam soalan cantuman poligon kongruen, ciri simetri membantu kamu membahagi dua panjang sisi cantuman sebelum menggunakan teorem Pythagoras atau rumus luas trapezium."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 5.1A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Segi tiga ABC dan PQR mempunyai AC = PR = 8 cm, BC = QR = 5.6 cm, dan sudut bukan tercangkum ∠A = ∠P = 38°. Adakah kedua-dua segi tiga ini semestinya kongruen?",
+              "options": [
+                "Ya, sebarang dua sisi sama dan satu sudut sama sentiasa menjamin kekongruenan",
+                "Ya, kerana panjang sisi ketiga boleh dikira terus melalui nisbah sudut",
+                "Tidak semestinya; ini kes SSA yang hanya kongruen jika luas kedua-dua segi tiga diberi sama",
+                "Tidak mungkin kongruen langsung kerana sudut 38° terlalu kecil untuk sisi 8 cm"
+              ],
+              "answer": 2,
+              "explanation": "Sisi-Sisi-Sudut (SSA) dengan sudut bukan tercangkum boleh membentuk dua segi tiga berbeza (tirus atau cakah). Mengikut KSSM, SSA hanya kongruen apabila luas kedua-dua segi tiga sama.",
+              "spokenText": "Soalan pertama pada kad enam menguji perbezaan antara kes sisi sudut sisi dengan kes dua sisi dan satu sudut bukan tercangkum. Fikirkan sama ada dua sisi dan satu sudut di luar itu sudah cukup menjamin kekongruenan tanpa maklumat luas."
+            },
+            {
+              "q": "Dalam segi tiga ABC dan DEF, diberi AC = DF, ∠BAC = ∠EDF dan AB = DE. Apakah sifat kekongruenan segi tiga yang dipenuhi?",
+              "options": [
+                "Sisi-Sisi-Sisi (SSS)",
+                "Sisi-Sudut-Sisi (SAS)",
+                "Sudut-Sisi-Sudut (ASA)",
+                "Sudut-Sudut-Sisi (AAS)"
+              ],
+              "answer": 1,
+              "explanation": "Sudut ∠BAC berada tepat di antara sisi AB dan AC (begitu juga ∠EDF di antara DE dan DF), maka sifatnya ialah Sisi-Sudut-Sisi (SAS).",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, lakarkan kedudukan sudut bi ei si berbanding sisi ei bi dan ei si. Jika sudut itu tersepit di antara dua sisi yang sama panjang, apakah sifat kekongruenan yang dipenuhi?"
+            }
+          ],
+          "spokenText": "Sila jawab dua soalan semak faham di zon empat. Lukis lakaran kecil di kepala untuk mengenal pasti sama ada sudut yang diberi berada di antara dua sisi atau di luar."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 5.1A & Menuju Transformasi Pembesaran",
+          "takeaways": [
+            "Poligon kongruen mempunyai semua sisi sepadan dan sudut sepadan yang sama panjang serta sama saiz.",
+            "5 ujian mutlak kekongruenan segi tiga: SSS, SAS, ASA, AAS dan RHS.",
+            "AAA dan SSA hanya mengesahkan kekongruenan jika luas kedua-dua segi tiga adalah sama."
+          ],
+          "examReminder": "Dalam SPM, jangan tulis 'SAS' jika sudut yang diberi tidak tersepit di antara kedua-dua sisi yang sama panjang; periksa bucu sudutnya dahulu!",
+          "nextLessonId": "t5-5-2a",
+          "nextLessonLabel": "Sambung Kelas 5.2A: Pembesaran & Luas Imej",
+          "spokenText": "Tahniah, kamu sudah menguasai kekongruenan poligon dan segi tiga dalam lima perpuluhan satu ei. Sentiasa semak sama ada sudut berada di antara dua sisi atau tidak. Apabila sudah bersedia, teruskan ke Kelas lima perpuluhan dua ei untuk mempelajari pembesaran, faktor skala dan luas imej."
+        }
+      }
+    },
+    {
+      "id": "t5-5-2a",
+      "code": "5.2A",
+      "title": "Keserupaan, Pembesaran, Faktor Skala k & Luas Imej",
+      "shortTitle": "Pembesaran & Luas Imej",
+      "pages": "m.s. 133–148",
+      "sp": "SP 5.2.1 – 5.2.4",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Projektor & Kamera Membesarkan atau Mengecilkan Imej?",
+          "hook": "Projektor bilik darjah menghasilkan imej yang lebih besar daripada paparan kecil, manakala kamera lubang jarum menghasilkan imej yang lebih kecil dan songsang. Semua ini dikawal oleh satu nombor ajaib: faktor skala k!",
+          "objectives": [
+            "Menghuraikan maksud keserupaan objek geometri serta memerihalkan pembesaran dengan pusat P dan faktor skala k.",
+            "Menentukan faktor skala k (positif, negatif dan pecahan) serta pusat pembesaran.",
+            "Menyelesaikan masalah melibatkan rumus Luas Imej = k² × Luas Objek."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke kelas Cikgu Ajar Matematik Tingkatan Lima. Dalam lima perpuluhan dua ei, buku teks muka surat seratus tiga puluh tiga hingga seratus empat puluh lapan, kita teroka transformasi pembesaran. Mengapa imej projektor membesar manakala imej kamera mengecil dan terbalik? Semua itu ditentukan oleh pusat pembesaran dan faktor skala."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Faktor Skala k, Pusat Pembesaran P & Rumus Luas",
+          "diagramType": "t5-enlargement",
+          "diagramCaption": "Rajah 5.2A: Pembesaran pada pusat P dengan faktor skala k = 2. Garis unjuran dari P melalui bucu objek ke bucu imej memberi k = Jarak PA' / Jarak PA dan Luas Imej = k² × Luas Objek.",
+          "formulaBox": "k = (Jarak PA') / (Jarak PA) = (Sisi Imej) / (Sisi Objek)   |   Luas Imej = k² × Luas Objek",
+          "diagramSpoken": "Perhatikan rajah pembesaran pada kad dua. Titik pi ialah pusat pembesaran di sebelah kiri. Garis putus putus menghubungkan pusat pi ke bucu objek dan diteruskan ke bucu imej pada jarak dua kali ganda, memberi faktor skala ke bersamaan dua. Dalam kotak formula sebelah kanan, ingat bahawa luas imej berubah mengikut kuasa dua faktor skala.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan utama pembesaran. Pertama, dua objek serupa mempunyai semua sudut sepadan yang sama serta nisbah sisi sepadan yang malar. Kedua, faktor skala bernilai mutlak lebih satu membesarkan imej manakala antara sifar dengan satu mengecilkan imej. Ketiga, faktor skala negatif bermakna imej berada di sebelah bertentangan pusat pi dalam keadaan songsang. Keempat, luas imej ialah hasil darab ke kuasa dua dengan luas objek.",
+          "concepts": [
+            {
+              "term": "Syarat Keserupaan",
+              "desc": "Semua sudut sepadan sama saiz DAN nisbah semua sisi sepadan (Sisi Imej ÷ Sisi Objek) adalah malar."
+            },
+            {
+              "term": "Mencari Pusat Pembesaran P",
+              "desc": "Sambungkan sekurang-kurangnya dua pasangan bucu sepadan (objek dan imej) dengan garis lurus; titik persilangan garis-garis itu ialah pusat P."
+            },
+            {
+              "term": "Kesan Nilai & Tanda k",
+              "desc": "|k| > 1: imej lebih besar; 0 < |k| < 1: imej lebih kecil. k > 0: imej di sebelah sama P; k < 0: imej di sebelah bertentangan P (songsang)."
+            },
+            {
+              "term": "Rumus Luas Imej",
+              "desc": "Luas Imej = k² × Luas Objek. Jika hanya luas diberi, k = ±√(Luas Imej ÷ Luas Objek); pilih + atau - mengikut kedudukan imej."
+            }
+          ],
+          "spokenText": "Teliti kesan tanda negatif pada faktor skala di zon dua. Ramai pelajar menyangka faktor skala negatif bermakna imej menjadi kecil, padahal saiz imej bergantung kepada nilai mutlaknya. Tanda negatif hanya memberitahu bahawa imej melintas ke seberang pusat pembesaran."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 8 & 13: Pusat Pembesaran, k Negatif & Luas Berlorek",
+          "examples": [
+            {
+              "title": "Contoh Aplikasi (Buku Teks m.s. 139–140): Pusat P & Faktor Skala Negatif",
+              "problem": "Segi tiga A'B'C' dengan A'(0, 3), B'(0, -1), C'(-4, 3) ialah imej bagi segi tiga ABC dengan A(6, 3), B(6, 5), C(8, 3) di bawah suatu pembesaran. Perihalkan pembesaran itu selengkapnya.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari pusat P daripada persilangan AA' dan BB'",
+                  "math": "Garis AA': y = 3  |  Garis BB': kecerunan = (5 - (-1))/(6 - 0) = 1 -> y = x - 1",
+                  "note": "Ganti y = 3 ke dalam y = x - 1 -> x = 4, maka pusat P ialah (4, 3)."
+                },
+                {
+                  "label": "Langkah 2 — Hitung faktor skala k & semak arah",
+                  "math": "AB = 5 - 3 = 2  |  A'B' = 3 - (-1) = 4  ->  |k| = 4/2 = 2",
+                  "note": "Objek dan imej di sebelah bertentangan P(4, 3), jadi k = -2."
+                }
+              ],
+              "answer": "Pembesaran pada pusat (4, 3) dengan faktor skala -2.",
+              "spokenText": "Pada kad empat, kita mencari huraian lengkap suatu pembesaran. Sambungkan bucu sepadan ei ke ei aksen menghasilkan garis mengufuk wai sama dengan tiga, dan sambungan bi ke bi aksen memberi garis wai sama dengan eks tolak satu. Persilangan kedua garis ini ialah pusat empat koma tiga. Kerana panjang sisi imej empat unit berbanding dua unit dan terletak di sebelah bertentangan pusat, faktor skalanya ialah negatif dua."
+            },
+            {
+              "title": "Contoh 13 (Buku Teks m.s. 146): Luas Imej & Kawasan Berwarna",
+              "problem": "Trapezium AEFG ialah imej bagi trapezium ABCD di bawah pembesaran pada pusat A. Diberi AB = 20 cm, BE = 16 cm (E terletak pada sambungan AB) dan luas kawasan berwarna di luar ABCD ialah 168 cm². Hitung (a) faktor skala k dan (b) luas trapezium AEFG.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung sisi penuh AE dan faktor skala k",
+                  "math": "AE = AB + BE = 20 + 16 = 36 cm  ->  k = AE / AB = 36 / 20 = 9/5",
+                  "note": "Awas: gunakan panjang penuh AE = 36 cm, bukan 16 cm!"
+                },
+                {
+                  "label": "Langkah 2 — Bentuk persamaan luas kawasan berwarna",
+                  "math": "Luas ABCD = Luas AEFG ÷ (9/5)² = (25/81) L₂",
+                  "note": "L₂ - (25/81)L₂ = 168  ->  (56/81)L₂ = 168."
+                },
+                {
+                  "label": "Langkah 3 — Selesaikan untuk luas AEFG (L₂)",
+                  "math": "L₂ = 168 × (81/56) = 243 cm²",
+                  "note": "Semakan: Luas ABCD = 243 - 168 = 75 cm²; 75 × (9/5)² = 243 cm²."
+                }
+              ],
+              "answer": "(a) k = 9/5; (b) 243 cm²",
+              "spokenText": "Kad lima menunjukkan contoh tiga belas tentang luas kawasan berlorek. Perhatikan bahawa panjang sisi imej ei ii ialah hasil tambah dua puluh dengan enam belas iaitu tiga puluh enam sentimeter, maka faktor skalanya sembilan per lima. Menggunakan rumus luas imej tolak luas objek bersamaan seratus enam puluh lapan, kita peroleh luas trapezium besar dua ratus empat puluh tiga sentimeter persegi."
+            }
+          ],
+          "spokenText": "Perhatikan amaran penting pada papan putih zon tiga. Apabila dua bentuk berkongsi satu bucu seperti pusat ei, sentiasa campurkan jarak untuk mendapatkan panjang penuh sisi bentuk yang lebih besar sebelum mengira faktor skala."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 5.2A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Suatu objek segi tiga ABC dibesarkan pada pusat P dengan faktor skala k = -2. Bagaimanakah saiz dan kedudukan imejnya berbanding objek?",
+              "options": [
+                "Lebih kecil dengan panjang sisi setengah kali ganda di sebelah sama dengan pusat P",
+                "Lebih besar dengan panjang sisi 2 kali ganda dan terletak di sebelah bertentangan dengan pusat P (songsang)",
+                "Sama saiz dengan objek tetapi diputarkan 90° di sekitar pusat P",
+                "Lebih kecil dengan panjang sisi 2 kali lebih kecil di sebelah bertentangan pusat P"
+              ],
+              "answer": 1,
+              "explanation": "Nilai mutlak |k| = 2 (> 1) menjadikan imej 2 kali lebih besar daripada objek, manakala tanda negatif (k < 0) meletakkan imej di sebelah yang bertentangan dengan objek terhadap pusat P.",
+              "spokenText": "Soalan pertama pada kad enam menguji maksud faktor skala negatif dua. Asingkan maksud angka dua dengan maksud tanda negatif terhadap saiz dan kedudukan imej berbanding pusat pi."
+            },
+            {
+              "q": "Dalam Contoh 12 Buku Teks, luas objek di bawah suatu pembesaran ialah 12 unit² dan faktor skalanya ialah k = 7/2. Hitung luas imejnya.",
+              "options": [
+                "42 unit²",
+                "84 unit²",
+                "147 unit²",
+                "294 unit²"
+              ],
+              "answer": 2,
+              "explanation": "Luas Imej = k² × Luas Objek = (7/2)² × 12 = (49/4) × 12 = 49 × 3 = 147 unit².",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, hitung luas imej apabila luas objek ialah dua belas unit persegi dan faktor skalanya tujuh per dua. Jangan lupa kuasaduakan faktor skala terlebih dahulu sebelum mendarab dua belas."
+            }
+          ],
+          "spokenText": "Sekarang uji kefahaman kamu di zon empat. Ingat bahawa panjang sisi didarab faktor skala ke, tetapi luas didarab ke kuasa dua."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 5.2A & Menuju Gabungan Transformasi",
+          "takeaways": [
+            "Untuk memerihalkan pembesaran lengkap, wajib nyatakan dua maklumat: Pusat pembesaran (x, y) dan Faktor skala k.",
+            "Tanda negatif pada k bermaksud imej berada di sebelah bertentangan pusat P (bukan bermaksud pengecilan).",
+            "Luas Imej = k² × Luas Objek; sentiasa tukar unit jika soalan mencampurkan cm dan m (1 m² = 10 000 cm²)."
+          ],
+          "examReminder": "Dalam Kertas 2 SPM, jangan jawab 'pembesaran faktor skala 2' sahaja tanpa koordinat pusat — satu markah ditolak jika pusat pembesaran tertinggal!",
+          "nextLessonId": "t5-5-3a",
+          "nextLessonLabel": "Sambung Kelas 5.3A: Gabungan Transformasi AB",
+          "spokenText": "Syabas, kamu telah menguasai pembesaran, pusat pembesaran, faktor skala dan luas imej dalam lima perpuluhan dua ei. Sentiasa nyatakan kedua komponen iaitu pusat dan faktor skala semasa memerihalkan pembesaran. Teruskan ke Kelas lima perpuluhan tiga ei untuk mempelajari gabungan transformasi ei bi."
+        }
+      }
+    },
+    {
+      "id": "t5-5-3a",
+      "code": "5.3A",
+      "title": "Gabungan Transformasi AB, Songsangan & Sifat Kalis Tukar Tertib",
+      "shortTitle": "Gabungan Transformasi AB",
+      "pages": "m.s. 149–160",
+      "sp": "SP 5.3.1 – 5.3.4",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Pakai Stokin Dulu Baru Kasut — Kenapa Tertib Transformasi Penting?",
+          "hook": "Jika kamu memakai kasut dahulu sebelum stokin, hasilnya pasti pelik! Begitu juga dalam gabungan transformasi AB: huruf di kanan (B) wajib dilakukan dahulu sebelum huruf di kiri (A). Mari kuasai tertib ini dan cara mengundurkannya.",
+          "objectives": [
+            "Menentukan imej suatu objek di bawah gabungan transformasi AB dan transformasi berulang P².",
+            "Menentukan objek asal daripada imej akhir menggunakan songsangan transformasi.",
+            "Menguji sifat kalis tukar tertib (AB vs BA) dan memerihalkan transformasi tunggal yang setara."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas lima perpuluhan tiga ei, buku teks muka surat seratus empat puluh sembilan hingga seratus enam puluh. Hari ini kita belajar gabungan transformasi ei bi. Ingat hukum paling penting: sentiasa baca dan laksanakan huruf dari kanan ke kiri, iaitu bi dahulu diikuti ei."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Tertib Kanan-ke-Kiri AB, Songsangan & Kalis Tukar Tertib",
+          "diagramType": "t5-combined-transform",
+          "diagramCaption": "Rajah 5.3A: Gabungan transformasi AB memetakan Objek P melalui transformasi B dahulu ke P', kemudian melalui transformasi A ke P''. Pada amnya AB ≠ BA.",
+          "formulaBox": "AB: Objek ->[B]-> Imej' ->[A]-> Imej''   |   Undur Objek: Imej'' ->[A⁻¹]-> Imej' ->[B⁻¹]-> Objek",
+          "diagramSpoken": "Perhatikan rajah aliran pada kad dua. Untuk gabungan transformasi ei bi, objek pi melalui transformasi bi dahulu untuk menjadi pi aksen, kemudian pi aksen melalui transformasi ei untuk menjadi pi dua aksen. Di bahagian bawah rajah, amaran merah mengingatkan bahawa pada amnya ei bi tidak sama dengan bi ei kerana urutannya bergerak dari kanan ke kiri.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan gabungan transformasi. Pertama, pi kuasa dua bermaksud laksanakan transformasi pi sebanyak dua kali berturutan. Kedua, untuk mengundur dari imej akhir ke objek asal bagi gabungan ei bi, songsangkan ei dahulu diikuti songsangan bi. Ketiga, gabungan mematuhi sifat kalis tukar tertib hanya jika imej ei bi sama tepat dengan imej bi ei. Keempat, translasi, pantulan dan putaran tidak mengubah luas; hanya pembesaran mengubah luas.",
+          "concepts": [
+            {
+              "term": "Tertib Gabungan AB & P²",
+              "desc": "AB bermaksud transformasi B dilaksanakan dahulu, diikuti transformasi A. P² bermaksud P diikuti oleh P sekali lagi."
+            },
+            {
+              "term": "Songsangan Mencari Objek Asal",
+              "desc": "Dari imej akhir di bawah AB, undurkan A⁻¹ dahulu, diikuti B⁻¹: Translasi (a, b) -> (-a, -b); Putaran ikut jam <-> lawan jam; Pembesaran k -> 1/k."
+            },
+            {
+              "term": "Sifat Kalis Tukar Tertib",
+              "desc": "AB mematuhi sifat kalis tukar tertib JIKA imej AB sama dengan imej BA. Jika berbeza, maka AB tidak kalis tukar tertib."
+            },
+            {
+              "term": "Transformasi Tunggal & Luas",
+              "desc": "Dua transformasi kadang-kadang setara dengan satu transformasi tunggal. Hanya pembesaran mengubah luas (k²); isometri mengekalkan luas."
+            }
+          ],
+          "spokenText": "Fahami perbezaan arah apabila mencari imej berbanding mencari objek di zon dua. Untuk mencari imej bagi ei bi, kita bergerak dari kanan ke kiri iaitu bi kemudian ei. Tetapi apabila mencari objek asal dari imej akhir, kita mengupas lapisan dari kiri ke kanan iaitu songsang ei dahulu, barulah songsang bi."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 18 & 19: Kalis Tukar Tertib & Transformasi Setara",
+          "examples": [
+            {
+              "title": "Contoh 18 (Buku Teks m.s. 155): Ujian Kalis Tukar Tertib AB vs BA",
+              "problem": "Diberi A = translasi (3, 1), B = pantulan pada paksi-y dan titik objek P(-4, 1). Adakah gabungan transformasi AB mematuhi sifat kalis tukar tertib?",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung imej di bawah AB (B dahulu, kemudian A)",
+                  "math": "P(-4, 1) ->[B: pantul paksi-y]-> (4, 1) ->[A: +(3, 1)]-> (7, 2)",
+                  "note": "Pantulan pada paksi-y menukar tanda koordinat-x: (-4, 1) -> (4, 1)."
+                },
+                {
+                  "label": "Langkah 2 — Hitung imej di bawah BA (A dahulu, kemudian B)",
+                  "math": "P(-4, 1) ->[A: +(3, 1)]-> (-1, 2) ->[B: pantul paksi-y]-> (1, 2)",
+                  "note": "Imej AB ialah (7, 2) manakala imej BA ialah (1, 2)."
+                },
+                {
+                  "label": "Langkah 3 — Bandingkan kedua-dua imej",
+                  "math": "(7, 2) ≠ (1, 2)  ->  Tidak mematuhi sifat kalis tukar tertib",
+                  "note": "Kerana kedudukan imej akhir berbeza."
+                }
+              ],
+              "answer": "Tidak; AB menghasilkan (7, 2) manakala BA menghasilkan (1, 2), maka AB tidak kalis tukar tertib.",
+              "spokenText": "Pada kad empat, kita uji sifat kalis tukar tertib seperti contoh lapan belas. Untuk gabungan ei bi ke atas titik negatif empat koma satu, kita pantulkan pada paksi wai dahulu ke empat koma satu, lalu translasi tiga satu menjadi tujuh koma dua. Untuk bi ei pula, translasi dahulu ke negatif satu koma dua dan pantulan memberi satu koma dua. Kerana imej berbeza, ei bi tidak kalis tukar tertib."
+            },
+            {
+              "title": "Contoh 19 (Buku Teks m.s. 156–157): Gabungan ST & Transformasi Tunggal",
+              "problem": "E' ialah imej bagi objek E di bawah gabungan transformasi ST dengan T = putaran 180° pada (-2, 6) dan S = pembesaran pada (1, 6) faktor skala 2. Apakah satu transformasi tunggal yang setara dengan ST (jika E berpusat sisi tegak ke arah E' menghadap kiri)?",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Semak saiz & orientasi imej akhir E' berbanding E",
+                  "math": "Putaran 180° (T) songsangkan objek; Pembesaran k = 2 (S) gandakan sisi 2×",
+                  "note": "Gabungan orientasi songsang dan pembesaran 2× memberi faktor skala k = -2."
+                },
+                {
+                  "label": "Langkah 2 — Sambungkan bucu sepadan E dengan E' untuk pusat",
+                  "math": "Titik persilangan garis bucu sepadan memberi pusat (-3, 6)",
+                  "note": "Jarak bucu E' dari (-3, 6) adalah 2× jarak bucu E pada arah bertentangan."
+                }
+              ],
+              "answer": "Pembesaran pada pusat (-3, 6) dengan faktor skala -2.",
+              "spokenText": "Kad lima merungkai contoh sembilan belas tentang transformasi tunggal setara. Apabila suatu objek diputar seratus lapan puluh darjah oleh ti dan kemudian dibesarkan dua kali ganda oleh es, imej akhirnya mempunyai panjang sisi dua kali ganda tetapi dalam orientasi songsang. Dengan menyambungkan bucu sepadan objek asal ke imej akhir, kita dapati gabungan es ti setara dengan pembesaran pada pusat negatif tiga koma enam berfaktor skala negatif dua."
+            }
+          ],
+          "spokenText": "Perhatikan papan putih di zon tiga. Untuk mencari satu transformasi tunggal yang setara dengan gabungan transformasi, bandingkan objek paling awal secara terus dengan imej paling akhir — abaikan imej pertengahan!"
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 5.3A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Diberi transformasi M ialah putaran 90° ikut arah jam pada (4, 4) dan N ialah pantulan pada garis x = 4. Untuk menentukan imej objek H di bawah gabungan transformasi MN, langkah manakah yang BETUL?",
+              "options": [
+                "Lakukan putaran M dahulu pada H, diikuti pantulan N",
+                "Lakukan pantulan N dahulu pada H untuk mendapat H', kemudian lakukan putaran M ke atas H'",
+                "Lakukan M dan N secara serentak pada titik asal (0, 0)",
+                "Lakukan songsangan M diikuti songsangan N"
+              ],
+              "answer": 1,
+              "explanation": "Gabungan transformasi MN bermaksud transformasi di sebelah kanan (N) dilakukan dahulu untuk memperoleh imej pertama H', diikuti transformasi di sebelah kiri (M) ke atas H'.",
+              "spokenText": "Soalan pertama pada kad enam menguji peraturan asas urutan huruf dalam gabungan transformasi. Bagi gabungan em en ke atas objek ha, transformasi manakah yang mesti dilaksanakan terlebih dahulu?"
+            },
+            {
+              "q": "Sisi empat ABCD ialah imej bagi sisi empat PQRS di bawah gabungan transformasi UV, dengan V = pembesaran pada (1, 1) berfaktor skala 1/2 dan U = putaran 90° ikut arah jam pada (4, 5). Jika ABCD terletak sepenuhnya di dalam PQRS dan luas ABCD ialah 15 m², hitung luas kawasan antara PQRS dengan ABCD.",
+              "options": [
+                "30 m²",
+                "45 m²",
+                "60 m²",
+                "75 m²"
+              ],
+              "answer": 1,
+              "explanation": "Putaran U ialah isometri (tidak ubah luas). Hanya V (k = 1/2) mengubah luas: 15 = (1/2)² × Luas PQRS -> Luas PQRS = 15 × 4 = 60 m². Luas kawasan di antaranya = 60 - 15 = 45 m².",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, ingat bahawa putaran yu tidak mengubah luas. Hanya pembesaran vi berfaktor skala satu per dua yang mengubah luas objek. Cari dahulu luas asal pi kiu ar es daripada lima belas meter persegi, kemudian tolakkan untuk mencari luas kawasan di antaranya."
+            }
+          ],
+          "spokenText": "Mari semak kefahaman kamu di zon empat. Sentiasa patuhi urutan kanan ke kiri dan bezakan transformasi isometri daripada pembesaran."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 5.3A & Menuju Teselasi",
+          "takeaways": [
+            "Gabungan AB sentiasa melaksanakan B dahulu, kemudian A (kanan ke kiri).",
+            "Untuk mencari objek asal dari imej akhir AB, songsangkan A⁻¹ dahulu kemudian B⁻¹.",
+            "Pada amnya AB ≠ BA (tidak kalis tukar tertib) kecuali pasangan khas tertentu; isometri tidak mengubah luas."
+          ],
+          "examReminder": "Dalam SPM, jika soalan menyebut 'transformasi tunggal yang setara dengan ST', perhatikan bentuk awal dan bentuk akhir sahaja — selalunya ia ialah satu pembesaran dengan k negatif atau satu putaran/pantulan.",
+          "nextLessonId": "t5-5-4a",
+          "nextLessonLabel": "Sambung Kelas 5.4A: Teselasi & Masalah KBAT",
+          "spokenText": "Syabas, kamu kini menguasai tertib gabungan transformasi, kaedah songsangan dan ujian sifat kalis tukar tertib dalam lima perpuluhan tiga ei. Teruskan ke Kelas terakhir Bab Lima iaitu lima perpuluhan empat ei untuk mempelajari teselasi dan menyelesaikan masalah ke bat."
+        }
+      }
+    },
+    {
+      "id": "t5-5-4a",
+      "code": "5.4A",
+      "title": "Teselasi Geometri, Teselasi Escher & Masalah KBAT",
+      "shortTitle": "Teselasi & Masalah KBAT",
+      "pages": "m.s. 161–171",
+      "sp": "SP 5.4.1 – 5.4.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Sarang Lebah & Seni Escher — Rahsia Satah Tanpa Ruang Kosong",
+          "hook": "Lebah membina sarangnya daripada heksagon sekata supaya tiada ruang terbazir dan dinding tidak bertindih. Seni bina Islam dan corak M.C. Escher turut menggunakan transformasi isometri untuk menghasilkan teselasi yang memukau!",
+          "objectives": [
+            "Menerangkan maksud teselasi serta mengenal pasti pola yang memenuhi syarat teselasi.",
+            "Menghuraikan transformasi isometri (translasi, pantulan, putaran) yang menghasilkan sesuatu teselasi.",
+            "Menyelesaikan masalah KBAT gabungan transformasi, songsangan koordinat dan luas."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Bab Lima, lima perpuluhan empat ei, buku teks muka surat seratus enam puluh satu hingga seratus tujuh puluh satu. Pernahkah kamu perhatikan struktur sarang lebah berbentuk heksagon? Itulah teselasi semula jadi yang paling cekap kerana memenuhi satah tanpa ruang kosong atau pertindihan."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Ciri Teselasi, Transformasi Isometri & Teselasi Escher",
+          "diagramType": "t5-tessellation",
+          "diagramCaption": "Rajah 5.4A: Pola teselasi heksagon sekata — menggunakan bentuk kongruen berulang, sifar celah dan sifar tindihan, serta dibina menggunakan transformasi isometri.",
+          "formulaBox": "Syarat Bucu Teselasi: Jumlah sudut bertemu di setiap bucu = 360°   |   Alat Binaan: Translasi, Pantulan, Putaran",
+          "diagramSpoken": "Perhatikan rajah sarang heksagon pada kad dua. Di setiap bucu pertemuan tiga buah heksagon sekata, tiga sudut seratus dua puluh darjah berjumlah tepat tiga ratus enam puluh darjah. Kotak penerangan di kanan merumuskan tiga ciri teselasi iaitu bentuk berulang kongruen, tiada celah atau tindihan, serta terhasil daripada transformasi isometri.",
+          "conceptsSpoken": "Kad tiga merumuskan empat konsep utama. Pertama, teselasi ialah pola bentuk berulang yang memenuhi satah tanpa ruang kosong atau tindihan. Kedua, jumlah sudut pedalaman poligon yang bertemu pada satu bucu wajib tiga ratus enam puluh darjah. Ketiga, teselasi dibina menggunakan transformasi isometri seperti translasi, pantulan dan putaran, bukannya pembesaran. Keempat, teselasi jenis Escher memotong corak di satu sisi dan melekatkannya pada sisi bertentangan supaya luas kekal sama.",
+          "concepts": [
+            {
+              "term": "Takrif & Syarat Teselasi",
+              "desc": "Pola bentuk berulang (sama ada satu bentuk atau gabungan bentuk) yang memenuhi satah tanpa sebarang celah dan tanpa sebarang pertindihan."
+            },
+            {
+              "term": "Hukum 360° Pada Bucu",
+              "desc": "Hasil tambah sudut pedalaman semua poligon yang bertemu pada setiap bucu mestilah tepat 360° (cth. 3 heksagon × 120° = 360°; 6 segi tiga sama sisi × 60° = 360°)."
+            },
+            {
+              "term": "Peranan Transformasi Isometri",
+              "desc": "Teselasi menggunakan translasi, pantulan dan putaran sahaja kerana ketiga-tiga transformasi ini mengekalkan bentuk dan saiz (kongruen)."
+            },
+            {
+              "term": "Teselasi Jenis Escher",
+              "desc": "Bentuk asas (cth. segi empat sama) dipotong corak di satu sisi dan dilekatkan pada sisi bertentangan sebelum digerakkan berulang kali seperti seni batik."
+            }
+          ],
+          "spokenText": "Fahami konsep di zon dua dengan jelas. Mengapa pembesaran tidak digunakan untuk membina teselasi asas poligon kongruen? Kerana pembesaran mengubah saiz objek, sedangkan teselasi memerlukan transformasi isometri supaya setiap kepingan bercantum rapat tanpa celah."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 22 & Cabaran KBAT Gabungan Transformasi",
+          "examples": [
+            {
+              "title": "Contoh 22 (Buku Teks m.s. 166): Transformasi Isometri dalam Teselasi",
+              "problem": "Suatu teselasi terdiri daripada segi tiga sama sisi kongruen P, Q dan R. Segi tiga P dan Q berkongsi sisi BC dengan bucu B di bawah, manakala Q dan R berkongsi sisi BD dengan bucu D di atas. Nyatakan transformasi untuk menghasilkan (a) Q daripada P dan (b) R daripada Q.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hasilkan Q daripada P merentasi sempadan BC",
+                  "math": "Pantulan pada garis BC  ATAU  Putaran 60° ikut arah jam pada pusat B",
+                  "note": "Setiap sudut segi tiga sama sisi ialah 60°."
+                },
+                {
+                  "label": "Langkah 2 — Hasilkan R daripada Q merentasi sempadan BD",
+                  "math": "Pantulan pada garis BD  ATAU  Putaran 60° lawan arah jam pada pusat D",
+                  "note": "Satu teselasi boleh diterangkan dengan lebih daripada satu transformasi isometri."
+                }
+              ],
+              "answer": "(a) Pantulan pada BC (atau putaran 60° ikut arah jam pada B); (b) Pantulan pada BD (atau putaran 60° lawan arah jam pada D).",
+              "spokenText": "Pada kad empat, kita lihat contoh dua puluh dua daripada buku teks. Untuk menghasilkan segi tiga kiu daripada pi yang berkongsi sisi bi si, kita boleh memantulkan pi pada garis bi si atau memutarnya enam puluh darjah ikut arah jam pada bucu bi. Begitu juga untuk menghasilkan ar daripada kiu, gunakan pantulan pada garis bi di atau putaran enam puluh darjah lawan arah jam pada di."
+            },
+            {
+              "title": "Contoh KBAT (Latihan Bab 5): Heksagon, Pantulan & Gabungan Luas",
+              "problem": "Sebuah medan selera berbentuk heksagon P mempunyai luas 48 m². Heksagon Q ialah imej bagi P di bawah satu pantulan, manakala heksagon R ialah imej bagi P di bawah gabungan UV dengan V = pembesaran berpusat satu bucu P faktor skala k = 3 dan U = translasi. Jika P dan Q terletak di dalam R, hitung luas kawasan R yang tidak diliputi P dan Q.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tentukan luas Q (pantulan adalah isometri)",
+                  "math": "Luas Q = Luas P = 48 m²",
+                  "note": "Pantulan mengekalkan saiz dan luas objek."
+                },
+                {
+                  "label": "Langkah 2 — Tentukan luas R (hanya V ubah luas; translasi U kekal)",
+                  "math": "Luas R = k² × Luas P = 3² × 48 = 9 × 48 = 432 m²",
+                  "note": "Pastikan 3 dikuasaduakan menjadi 9."
+                },
+                {
+                  "label": "Langkah 3 — Tolak luas P dan Q daripada R",
+                  "math": "Luas berbaki = 432 - 48 - 48 = 336 m²",
+                  "note": "Kedua-dua P dan Q berada di dalam R."
+                }
+              ],
+              "answer": "336 m²",
+              "spokenText": "Kad lima membimbing kamu menyelesaikan soalan ke bat gabungan luas. Heksagon kiu ialah imej pantulan pi, jadi luasnya kekal empat puluh lapan meter persegi. Heksagon ar pula terhasil daripada pembesaran faktor skala tiga diikuti translasi, maka luas ar ialah tiga kuasa dua darab empat puluh lapan iaitu empat ratus tiga puluh dua meter persegi. Tolakkan kedua dua pi dan kiu memberi baki tiga ratus tiga puluh enam meter persegi."
+            }
+          ],
+          "spokenText": "Teliti kedua contoh di zon tiga. Untuk soalan teselasi, ingat sudut segi tiga sama sisi ialah enam puluh darjah dan sudut heksagon sekata ialah seratus dua puluh darjah. Untuk soalan ke bat luas pula, kenal pasti dahulu sama ada kedua bentuk asal terletak di dalam imej besar."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 5.4A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Antara poligon sekata berikut, yang manakah TIDAK dapat membentuk suatu teselasi sekata tunggal tanpa ruang kosong kerana sudut pedalamannya bukan pembahagi tepat bagi 360°?",
+              "options": [
+                "Segi tiga sama sisi (sudut pedalaman 60°)",
+                "Segi empat sama (sudut pedalaman 90°)",
+                "Pentagon sekata (sudut pedalaman 108°)",
+                "Heksagon sekata (sudut pedalaman 120°)"
+              ],
+              "answer": 2,
+              "explanation": "360° ÷ 108° = 3.33 (bukan nombor bulat!). Tiga pentagon sekata memberi 324° (ada celah 36°), manakala empat pentagon memberi 432° (bertindih). Jadi pentagon sekata tunggal tidak boleh berteselasi.",
+              "spokenText": "Soalan pertama pada kad enam menguji hukum tiga ratus enam puluh darjah pada bucu teselasi. Bahagikan tiga ratus enam puluh dengan sudut pedalaman setiap poligon sekata dan cari yang tidak menghasilkan nombor bulat."
+            },
+            {
+              "q": "Pada satah Cartes, diberi A = translasi (-4, 3) dan C = putaran 90° ikut arah jam pada pusat (5, 2). Jika Q(7, 4) ialah imej bagi titik asal K di bawah gabungan transformasi CA, apakah koordinat titik K?",
+              "options": [
+                "K(3, 4)",
+                "K(7, 1)",
+                "K(11, -1)",
+                "K(7, 7)"
+              ],
+              "answer": 1,
+              "explanation": "Undur C⁻¹: putar Q(7, 4) sejauh 90° lawan arah jam pada (5, 2). Vektor (+2, +2) menjadi (-2, +2) -> K'(5 - 2, 2 + 2) = (3, 4). Undur A⁻¹: translasi lawan (+4, -3) pada (3, 4) -> K(3 + 4, 4 - 3) = (7, 1).",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, kita undurkan gabungan si ei daripada imej kiu tujuh koma empat ke titik asal ke. Songsangkan putaran si dahulu iaitu sembilan puluh darjah lawan arah jam pada pusat lima koma dua, kemudian undurkan translasi ei iaitu tambah empat pada eks dan tolak tiga pada wai."
+            }
+          ],
+          "spokenText": "Selesaikan dua soalan terakhir Bab Lima di zon empat. Gunakan hukum tiga ratus enam puluh darjah dan strategi songsangan dari kiri ke kanan dengan teliti."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 5.4A & Tamat Bab 5 Transformasi",
+          "takeaways": [
+            "Teselasi ialah pola berulang yang memenuhi satah tanpa ruang kosong atau pertindihan (jumlah sudut bucu = 360°).",
+            "Transformasi isometri (translasi, pantulan, putaran) digunakan untuk mereka bentuk teselasi biasa dan teselasi jenis Escher.",
+            "Dalam masalah KBAT, undurkan gabungan AB melalui A⁻¹ kemudian B⁻¹, dan gunakan Luas Imej = k² × Luas Objek hanya untuk pembesaran."
+          ],
+          "examReminder": "Dalam SPM, apabila memeriksa sesuatu teselasi, pastikan TIADA bentuk ganjil yang tidak berulang dan TIADA ruang kosong di antara bucu poligon.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Tahniah! Tamat Bab 5 — Cuba Latihan Topikal KSSM",
+          "spokenText": "Syabas, kamu telah menamatkan Bab Lima Kekongruenan, Pembesaran dan Gabungan Transformasi! Dari syarat segi tiga kongruen, faktor skala negatif, tertib gabungan ei bi hingga teselasi, semuanya sudah dikuasai. Teruskan berlatih melalui pautan latihan topikal di bawah."
+        }
+      }
+    }
+  ]
+}

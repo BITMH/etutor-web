@@ -1,0 +1,850 @@
+{
+  "chapterId": "fizik-t4-bab03",
+  "form": 4,
+  "subject": "Fizik",
+  "subjectCode": "4531",
+  "bab": 3,
+  "title": "Kegravitian",
+  "pages": "76-117",
+  "spRange": "SP 3.1.1 – 3.3.3",
+  "summary": "Kuasai Hukum Kegravitian Semesta Newton (F = GMm/r²), pecutan graviti g = GM/(R+h)² dan graf g melawan r, daya memusat dalam gerakan membulat (F = mv²/r), penentuan jisim Bumi dan Matahari (M = 4π²r³/GT²), tiga Hukum Kepler (T² ∝ r³), laju linear satelit, orbit geopegun vs bukan geopegun serta halaju lepas (11.2 km s⁻¹) KSSM Fizik Tingkatan 4.",
+  "practiceUrl": "../nota-interaktif/fizik-t4-bab03/",
+  "lessons": [
+    {
+      "id": "fz4-3-1",
+      "code": "3.1",
+      "title": "Hukum Kegravitian Semesta Newton, Pecutan Graviti & Daya Memusat",
+      "shortTitle": "Kegravitian & Daya Memusat",
+      "pages": "m.s. 78–95",
+      "sp": "SP 3.1.1 – 3.1.6",
+      "durationMin": 9,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Sebiji Epal yang Jatuh dan Bulan yang Tidak Terjatuh ke Bumi",
+          "diagramType": "f4-b03-hukum-kegravitian",
+          "diagramCaption": "Rajah 3.1: Hukum Kegravitian Semesta Newton (F = Gm₁m₂/r²) dengan jarak r diukur dari pusat ke pusat jasad.",
+          "hook": "Ketika Isaac Newton melihat epal jatuh pada tahun 1666, dia bertanya: jika graviti menarik epal ke Bumi, mengapakah Bulan yang ditarik oleh daya yang sama tidak terhempas ke Bumi? Rahsianya terletak pada gabungan daya graviti sebagai daya memusat dan gerakan laju linear Bulan!",
+          "objectives": [
+            "Menyatakan Hukum Kegravitian Semesta Newton (F = Gm₁m₂/r²) dan menentukan jarak r = R + h dari pusat ke pusat jasad.",
+            "Menerbitkan rumus pecutan graviti g = GM/(R+h)², mentafsir graf g melawan r (Rajah 3.11) dan kesan graviti terhadap manusia.",
+            "Menghuraikan daya memusat (F = mv²/r) serta menerbitkan rumus jisim Bumi atau Matahari (M = 4π²r³/GT²)."
+          ],
+          "spokenText": "Selamat datang ke bab tiga Fizik tingkatan empat mengenai kegravitian. Pernahkah kamu terfikir mengapa epal jatuh ke tanah tetapi Bulan kekal beredar mengelilingi Bumi tanpa terjatuh? Dalam pelajaran pertama ini, kita akan mempelajari hukum kegravitian semesta Newton, variasi pecutan graviti, daya memusat serta cara menghitung jisim Bumi dan Matahari.",
+          "image": {
+            "src": "images/fizik/fz4-3-1-c1.webp",
+            "alt": "Sebiji Epal yang Jatuh dan Bulan yang Tidak Terjatuh ke Bumi",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/fizik/fz4-3-1.mp4",
+            "poster": "images/fizik/fz4-3-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Hukum Kegravitian Newton",
+          "title": "Daya Semesta Berpasangan dan Makna Jarak r = R + h",
+          "facts": [
+            {
+              "lead": "Hukum Kegravitian Semesta Newton:",
+              "text": "Daya graviti antara dua jasad berkadar terus dengan hasil darab jisimnya (F ∝ m₁m₂) dan berkadar songsang dengan kuasa dua jarak antara pusat kedua-dua jasad (F ∝ 1/r²): F = G m₁ m₂ / r², dengan G = 6.67 × 10⁻¹¹ N m² kg⁻²."
+            },
+            {
+              "lead": "Pasangan Daya Sama Magnitud:",
+              "text": "Sebiji durian 2.0 kg di permukaan Bumi (M = 5.97 × 10²⁴ kg, R = 6.37 × 10⁶ m) mengalami F = 19.63 N, dan durian itu turut menarik Bumi sebanyak 19.63 N!"
+            },
+            {
+              "lead": "Perangkap Jarak r = R + h:",
+              "text": "Jarak r WAJIB diukur dari PUSAT jasad pertama ke PUSAT jasad kedua. Jika satelit berada pada ketinggian h dari permukaan Bumi, gantikan r = R + h."
+            }
+          ],
+          "mnemonic": "Sentiasa ingat: r = PUSAT ke PUSAT! Jika diberi altitud h di atas permukaan, wajib tambah jejari Bumi R: r = R + h.",
+          "spokenText": "Hukum kegravitian semesta Newton menyatakan bahawa setiap dua jasad dalam alam semesta saling menarik dengan daya graviti yang berkadar terus dengan hasil darab jisim dan berkadar songsang dengan kuasa dua jaraknya. Ingat bahawa jarak ar sentiasa diukur dari pusat ke pusat jasad, jadi bagi satelit pada ketinggian hech, ar bersamaan jejari bumi ar besar tambah hech.",
+          "image": {
+            "src": "images/fizik/fz4-3-1-c2.webp",
+            "alt": "Daya Semesta Berpasangan dan Makna Jarak r = R + h",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Terbitan g & Graf Rajah 3.11",
+          "title": "Mengapa Nilai Pecutan Graviti Berubah Apabila Menjauhi Bumi?",
+          "chain": [
+            {
+              "step": "Menyamakan Berat mg dengan Daya Graviti",
+              "text": "Daripada mg = GMm / r², jisim objek jatuh m terhapus di kedua-dua belah lalu menghasilkan g = GM / (R + h)²."
+            },
+            {
+              "step": "Di Dalam Bumi (r < R): g ∝ r",
+              "text": "Pada graf g melawan r (Rajah 3.11), dari pusat (0,0) hingga ke permukaan r = R, g bertambah secara linear dari 0 hingga 9.81 m s⁻²."
+            },
+            {
+              "step": "Di Luar Bumi (r >= R): g ∝ 1/r²",
+              "text": "Melepasi permukaan Bumi (r > R), pecutan graviti menyusut mengikut lengkung hiperbola g ∝ 1/r² (pada h = 480 km, g = 8.49 m s⁻²)."
+            }
+          ],
+          "analogy": "Semakin jauh anda melangkah dari unggun api, semakin cepat kehangatannya berkurang mengikut kuasa dua jarak; begitu juga tarikan medan graviti Bumi di angkasa.",
+          "spokenText": "Dengan menyamakan berat dengan daya graviti, jisim objek jatuh terhapus dan terhasillah rumus pecutan graviti ji. Rumus ini membuktikan semua objek di permukaan Bumi memecut sama laju tanpa mengira jisimnya. Pada graf variasi ji melawan ar, graf naik lurus dari pusat ke permukaan, lalu melengkung menurun secara songsang kuasa dua di luar permukaan."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Graf g vs r & Kesan Biologi",
+          "title": "Rajah 3.11 dan Kesan Graviti Rendah serta Tinggi ke atas Manusia",
+          "diagramType": "f4-b03-graf-g-vs-r",
+          "diagramCaption": "Rajah 3.2: Graf pecutan graviti g melawan jarak r dari pusat Bumi (Rajah 3.11) serta kesan biologi perubahan graviti.",
+          "clauses": [
+            {
+              "clause": "Bentuk Graf g melawan r (Rajah 3.11):",
+              "text": "Bahagian 0 <= r <= R ialah garis lurus condong naik melalui asalan (g ∝ r); bahagian r > R ialah lengkung menurun yang mendekati paksi-r secara asimptot (g ∝ 1/r²)."
+            },
+            {
+              "clause": "Kesan Graviti Rendah (cth. Angkasawan di Orbit / Bulan 1.62 m s⁻²):",
+              "text": "Menyebabkan penyusutan ketumpatan tulang (tulang menjadi rapuh), pengecutan otot dan cecair darah beralih ke bahagian atas badan (muka sembap)."
+            },
+            {
+              "clause": "Kesan Graviti Tinggi (cth. Pecutan Roket / Musytari):",
+              "text": "Membebankan sistem peredaran darah menyebabkan tekanan darah meningkat ketara, kesukaran mengepam darah ke otak dan pergerakan badan terasa amat berat."
+            }
+          ],
+          "spokenText": "Jadual tiga perpuluhan tiga dalam buku teks juga menekankan kesan biologi graviti terhadap manusia. Persekitaran graviti rendah di angkasa menyebabkan tulang menjadi rapuh, otot mengecut serta darah bergerak ke bahagian atas badan. Sebaliknya, graviti tinggi membebankan jantung dan meningkatkan tekanan darah.",
+          "image": {
+            "src": "images/fizik/fz4-3-1-c4.webp",
+            "alt": "Rajah 3.11 dan Kesan Graviti Rendah serta Tinggi ke atas Manusia",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mengira Nisbah Daya Graviti Apabila Jarak Berubah",
+          "q": "Sebuah satelit mengalami daya graviti F di permukaan Bumi (pada jarak R dari pusat Bumi). Jika satelit itu diorbitkan pada jarak 3R dari pusat Bumi, apakah magnitud daya graviti baharu yang bertindak ke atasnya?",
+          "options": [
+            "3 F",
+            "1/3 F",
+            "1/6 F",
+            "1/9 F"
+          ],
+          "answer": 3,
+          "explanation": "Mengikut Hukum Kegravitian Semesta Newton, F ∝ 1/r². Apabila jarak r bertambah 3 kali ganda (dari R menjadi 3R), daya graviti berkurang sebanyak 3² = 9 kali ganda menjadi F / 9.",
+          "spokenText": "Uji kefahaman kamu tentang perkadaran kuasa dua jarak. Jika satelit diangkut ke jarak tiga kali ganda jejari Bumi dari pusat Bumi, berapakah daya graviti baharu berbanding daya di permukaan?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Daya Memusat & Aktiviti 3.9",
+          "title": "Gerakan Membulat Seragam, Daya Memusat dan Jisim Jasad Pusat",
+          "clauses": [
+            {
+              "clause": "Daya Memusat (F = mv²/r) & Pecutan Memusat (a = v²/r):",
+              "text": "Objek yang bergerak dalam bulatan pada laju seragam tetap memecut ke pusat kerana ARAH halajunya sentiasa berubah secara berterusan di sepanjang lilitan."
+            },
+            {
+              "clause": "Kit Daya Memusat (Aktiviti 3.9):",
+              "text": "Tegangan benang membekalkan daya memusat kepada penyumbat getah yang berputar. Apabila pemberat berslot ditambah (100 g -> 200 g) atau jejari r dikecilkan, laju putaran meningkat."
+            },
+            {
+              "clause": "Menghitung Jisim Bumi atau Matahari (M = 4π²r³ / GT²):",
+              "text": "Samakan GMm/r² = mv²/r lalu gantikan v = 2πr/T untuk memperoleh M = 4π²r³ / (GT²). Tempoh T WAJIB ditukar kepada unit saat (s) sebelum pengiraan!"
+            }
+          ],
+          "mnemonic": "Tiga data wajib kira jisim Bumi/Matahari M: pemalar G, jejari orbit pengorbit r, dan tempoh T (dalam SAAT!).",
+          "spokenText": "Jasad dalam orbit bulat memecut walaupun lajunya seragam kerana arah halajunya sentiasa berubah menuju ke pusat bulatan akibat tindakan daya memusat. Dengan menyamakan daya graviti dan daya memusat serta menggantikan laju orbit, kita dapat menerbitkan rumus untuk menghitung jisim Bumi atau jisim Matahari. Pastikan tempoh ti besar sentiasa ditukar kepada saat.",
+          "image": {
+            "src": "images/fizik/fz4-3-1-c6.webp",
+            "alt": "Gerakan Membulat Seragam, Daya Memusat dan Jisim Jasad Pusat",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0 de)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Pengiraan Jisim M",
+          "title": "Menentukan Jisim Bumi berbanding Jisim Matahari (Rajah 3.22)",
+          "diagramType": "f4-b03-daya-memusat-jisim",
+          "diagramCaption": "Rajah 3.3: Arah daya memusat dan halaju tangen dalam gerakan membulat seragam serta terbitan rumus jisim jasad pusat M.",
+          "columns": [
+            "Menghitung Jisim Bumi (M_Bumi)",
+            "Menghitung Jisim Matahari (M_Matahari)"
+          ],
+          "rows": [
+            {
+              "aspect": "Jasad Mengorbit yang Digunakan",
+              "left": "Bulan atau satelit buatan manusia yang mengelilingi Bumi.",
+              "right": "Mana-mana planet (seperti Bumi atau Utarid) yang mengelilingi Matahari."
+            },
+            {
+              "aspect": "Data Orbit Lazim (r & T)",
+              "left": "Bulan: r = 3.83 × 10⁸ m, T = 27.3 hari (2.36 × 10⁶ s).",
+              "right": "Bumi: r = 1.50 × 10¹¹ m, T = 1.0 tahun (3.15 × 10⁷ s)."
+            },
+            {
+              "aspect": "Rumus & Syarat Unit T",
+              "left": "M = 4π²r³ / (GT²); T wajib dalam saat (s) kerana G guna N m² kg⁻².",
+              "right": "M = 4π²r³ / (GT²); bebas daripada jisim planet yang mengorbit."
+            }
+          ],
+          "analogy": "Rumus M = 4π²r³/(GT²) membolehkan ahli astronomi 'menimbang' jisim Matahari atau lubang hitam dari jauh hanya dengan memerhati betapa laju planet di sekelilingnya mengorbit.",
+          "spokenText": "Jadual perbandingan pada kad tujuh menunjukkan bagaimana rumus yang sama digunakan untuk menimbang jisim Bumi dan jisim Matahari. Untuk mencari jisim Bumi, gunakan jejari orbit dan tempoh edaran Bulan atau satelit. Untuk mencari jisim Matahari pula, gunakan data orbit mana mana planet seperti Bumi dan tukar tempoh kepada saat."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Lazim Kegravitian",
+          "title": "Mengapa Bulan Tidak Jatuh dan Perangkap Ketinggian h",
+          "facts": [
+            {
+              "lead": "Mengapa Satelit/Bulan Kekal Mengorbit (Ramalan Newton):",
+              "text": "Kerana Bulan bergerak pada laju tangen yang cukup tinggi, ketika graviti menariknya melengkung ke bawah, permukaan Bumi turut melengkung menjauhi di bawahnya pada kadar yang sama!"
+            },
+            {
+              "lead": "Perangkap Jarak h vs r dalam Formula g:",
+              "text": "Apabila soalan menyebut 'pada ketinggian 560 km di atas permukaan Bumi', nilai itu ialah h, BUKAN r! Anda wajib mengira r = R + h = 6.37 × 10⁶ + 0.56 × 10⁶ = 6.93 × 10⁶ m."
+            }
+          ],
+          "mnemonic": "Awas altitud h! Baca teliti: 'dari permukaan' = h (tambah R) | 'dari pusat Bumi' = terus nilai r.",
+          "spokenText": "Elakkan dua kesilapan paling kerap dalam topik kegravitian. Pertama, apabila ditanya mengapa satelit dalam orbit bulat memecut walaupun lajunya tetap, jawab bahawa arah gerakannya sentiasa berubah menuju ke pusat. Kedua, sentiasa periksa sama ada jarak yang diberi diukur dari permukaan atau terus dari pusat Bumi.",
+          "image": {
+            "src": "images/fizik/fz4-3-1-c8.webp",
+            "alt": "Mengapa Bulan Tidak Jatuh dan Perangkap Ketinggian h",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Dapatan Eksperimen Kit Daya Memusat (Aktiviti 3.9)",
+          "q": "Dalam Aktiviti 3.9 (Kit Daya Memusat), apakah yang berlaku apabila pemberat berslot yang digantung pada hujung bawah tiub plastik ditambah daripada 100 g kepada 200 g sambil jejari putaran r dikekalkan?",
+          "options": [
+            "Daya memusat berkurang separuh dan penyumbat getah berputar lebih perlahan",
+            "Tegangan benang (daya memusat) bertambah dua kali ganda dan penyumbat getah mesti diputar lebih laju",
+            "Jisim penyumbat getah bertambah menjadi dua kali ganda",
+            "Arah halaju penyumbat getah berhenti berubah"
+          ],
+          "answer": 1,
+          "explanation": "Berat pemberat berslot membekalkan daya memusat F = mv²/r. Apabila pemberat digandakan, daya memusat bertambah lalu memerlukan laju putaran v yang lebih tinggi bagi jejari r yang malar.",
+          "spokenText": "Uji kefahaman kamu tentang aktiviti kit daya memusat. Apabila pemberat berslot di hujung bawah benang digandakan jisimnya sambil jejari putaran dikekalkan, apakah yang berlaku kepada laju putaran penyumbat getah?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Mengira Pecutan Graviti pada Ketinggian h = 560 km (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Sebuah satelit cuaca mengorbit pada ketinggian h = 560 km di atas permukaan Bumi. Diberi G = 6.67 × 10⁻¹¹ N m² kg⁻², jisim Bumi M = 5.97 × 10²⁴ kg dan jejari Bumi R = 6.37 × 10⁶ m. Hitung pecutan graviti g di orbit satelit itu. [4 markah]",
+          "steps": [
+            {
+              "code": "J1",
+              "label": "Tukar Altitud h ke Meter:",
+              "text": "h = 560 km = 560 × 10³ m = 5.60 × 10⁵ m."
+            },
+            {
+              "code": "J2",
+              "label": "Jarak dari Pusat Bumi (r):",
+              "text": "r = R + h = 6.37 × 10⁶ + 0.56 × 10⁶ = 6.93 × 10⁶ m."
+            },
+            {
+              "code": "G1",
+              "label": "Gantikan ke Rumus g:",
+              "text": "g = GM / r² = (6.67 × 10⁻¹¹ × 5.97 × 10²⁴) / (6.93 × 10⁶)²."
+            },
+            {
+              "code": "G2",
+              "label": "Jawapan Akhir:",
+              "text": "g = 3.982 × 10¹⁴ / 4.802 × 10¹³ = 8.29 m s⁻²."
+            }
+          ],
+          "tip": "Sentiasa semak kewajaran jawapan g pada ketinggian h: nilainya MESTI lebih kecil daripada 9.81 m s⁻²!",
+          "spokenText": "Apabila mengira pecutan graviti di orbit satelit, langkah pertama yang wajib dilakukan ialah menukarkan ketinggian kilometer kepada meter dan menambahkannya kepada jejari Bumi. Seterusnya masukkan ke dalam rumus ji bersamaan pemalar ji besar darab jisim Bumi dibahagi ar kuasa dua untuk memperoleh lapan perpuluhan dua sembilan meter per saat kuasa dua."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Mengenal Pasti Lengkung Graf g melawan r dalam Rajah 3.11",
+          "q": "Antara pernyataan berikut, manakah yang tepat menggambarkan graf pecutan graviti g melawan jarak r dari pusat sebuah planet berjejari R (Rajah 3.11)?",
+          "options": [
+            "g kekal malar pada 9.81 m s⁻² dari pusat planet hingga ke jarak infiniti",
+            "g berkadar terus dengan r bagi 0 <= r <= R dan berkadar songsang dengan r² bagi r > R",
+            "g berkadar songsang dengan r² dari pusat planet (r = 0) sehingga ke permukaan R",
+            "g bertambah secara linear melepasi permukaan R menuju ke angkasa lepas"
+          ],
+          "answer": 1,
+          "explanation": "Mengikut Rajah 3.11 KSSM, di dalam planet (0 <= r <= R), g berkadar terus dengan r (garis lurus dari asalan). Di luar permukaan (r > R), g = GM/r² iaitu berkadar songsang dengan r² (lengkung hiperbola menurun).",
+          "spokenText": "Soalan kei bat ini menguji ketepatan kamu membaca graf variasi pecutan graviti melawan jarak dari pusat planet. Manakah pernyataan yang benar bagi kedua dua zon di dalam dan di luar permukaan planet?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 1",
+          "title": "Rumusan: Kegravitian Semesta, Graf g–r & Daya Memusat",
+          "takeaways": [
+            "F = Gm₁m₂/r² bertindak secara berpasangan sama magnitud dengan jarak r = R + h diukur dari pusat ke pusat jasad.",
+            "g = GM/(R+h)² tidak bergantung pada jisim objek jatuh; graf g melawan r naik linear (g ∝ r) sehingga r = R dan menurun (g ∝ 1/r²) untuk r > R.",
+            "Daya memusat F = mv²/r mengubah arah halaju berterusan; jisim jasad pusat dihitung melalui M = 4π²r³ / (GT²) dengan T dalam saat."
+          ],
+          "mnemonic": "r = R + h (pusat ke pusat) | g bebas jisim objek | M = 4π²r³/(GT²) wajib T dalam saat.",
+          "examReminder": "Fokus SPM: Jangan lupa tambah jejari Bumi R kepada ketinggian h, dan tukar T ke saat apabila mengira jisim Bumi/Matahari.",
+          "nextLessonId": "fz4-3-2",
+          "nextLessonLabel": "Teruskan ke 3.2 · Tiga Hukum Kepler (Elips, Luas & T² ∝ r³)",
+          "spokenText": "Syabas kerana menamatkan pelajaran pertama bab tiga. Kamu telah menguasai hukum kegravitian semesta Newton, graf variasi pecutan graviti, daya memusat serta kaedah menghitung jisim Bumi dan Matahari. Seterusnya, kita akan meneroka tiga hukum Kepler mengenai orbit planet.",
+          "image": {
+            "src": "images/fizik/fz4-3-1-c12.webp",
+            "alt": "Rumusan: Kegravitian Semesta, Graf g–r & Daya Memusat",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz4-3-2",
+      "code": "3.2",
+      "title": "Tiga Hukum Kepler: Orbit Elips, Hukum Luas & Nisbah Tempoh",
+      "shortTitle": "Tiga Hukum Kepler",
+      "pages": "m.s. 96–102",
+      "sp": "SP 3.2.1 – 3.2.3",
+      "durationMin": 7,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Planet Bergerak Lebih Laju Ketika Menghampiri Matahari?",
+          "diagramType": "f4-b03-kepler-1-elips",
+          "diagramCaption": "Rajah 3.4: Hukum Kepler Pertama menunjukkan orbit elips dengan Matahari terletak di salah satu daripada dua fokus (F₁ atau F₂).",
+          "hook": "Selama lebih seribu tahun, manusia menyangka orbit planet berbentuk bulatan sempurna. Namun Johannes Kepler menggunakan data cerapan marikh selama bertahun-tahun untuk membuktikan orbit planet berbentuk elips dan kelajuan planet berubah sepanjang tahun!",
+          "objectives": [
+            "Menyatakan Hukum Kepler Pertama (orbit elips dwifokus) serta peranan paksi major dan paksi minor.",
+            "Menghuraikan Hukum Kepler Kedua dan menjelaskan mengapa laju linear planet meningkat apabila dekat dengan Matahari.",
+            "Menerbitkan Hukum Kepler Ketiga (T² ∝ r³) dan menggunakannya untuk mengira jejari orbit atau tempoh peredaran planet dan satelit."
+          ],
+          "spokenText": "Selamat kembali ke pelajaran kedua bab tiga mengenai tiga hukum Kepler. Selama ribuan tahun manusia menganggap orbit planet berbentuk bulatan sempurna sehinggalah Johannes Kepler membuktikan bahawa orbit sebenarnya berbentuk elips dwifokus. Hari ini kita akan menguasai ketiga tiga hukum Kepler dan cara mengira nisbah orbit.",
+          "image": {
+            "src": "images/fizik/fz4-3-2-c1.webp",
+            "alt": "Mengapa Planet Bergerak Lebih Laju Ketika Menghampiri Matahari?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Hukum Kepler I & II",
+          "title": "Memahami Hukum Kepler Pertama (Elips) dan Kedua (Luas Sektor)",
+          "facts": [
+            {
+              "lead": "Hukum Kepler Pertama (Orbit Elips Dwifokus):",
+              "text": "Orbit setiap planet adalah elips dengan Matahari berada di SATU daripada fokusnya (F₁ atau F₂), BUKAN di pusat geometri elips! Aktiviti 3.11 melakar elips menggunakan gelung benang 20 cm dan dua paku payung."
+            },
+            {
+              "lead": "Paksi Major vs Paksi Minor:",
+              "text": "Elips mempunyai paksi major yang lebih panjang daripada paksi minor; bagi kebanyakan planet dalam Sistem Suria, kedua-dua paksi hampir sama panjang sehingga orbit hampir bulat dengan jejari orbit r sebagai jarak purata."
+            },
+            {
+              "lead": "Hukum Kepler Kedua (Hukum Luas):",
+              "text": "Garis yang menyambungkan planet dengan Matahari mencakupi luas yang sama dalam selang masa yang sama (Luas sektor AFB = Luas sektor CFD)."
+            }
+          ],
+          "mnemonic": "Perangkap Kertas 2: Matahari berada di SATU daripada dua fokus elips — BUKAN di pusat elips!",
+          "spokenText": "Hukum Kepler pertama menyatakan bahawa orbit setiap planet adalah elips dengan Matahari berada di satu daripada fokusnya, bukan di pusat geometri elips. Hukum Kepler kedua pula menyatakan bahawa garis yang menyambungkan planet dengan Matahari mencakupi luas yang sama dalam selang masa yang sama.",
+          "image": {
+            "src": "images/fizik/fz4-3-2-c2.webp",
+            "alt": "Memahami Hukum Kepler Pertama (Elips) dan Kedua (Luas Sektor)",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Laju Planet & Terbitan Kepler III",
+          "title": "Bagaimana Hukum Luas Menjelaskan Kelajuan Planet dan Terbitan T² ∝ r³?",
+          "chain": [
+            {
+              "step": "Implikasi Hukum Kepler Kedua",
+              "text": "Kerana Luas AFB = Luas CFD dalam masa t sama tetapi planet di AB lebih dekat dengan Matahari, lengkok AB lebih panjang daripada CD ⇒ laju linear planet lebih tinggi apabila lebih dekat dengan Matahari."
+            },
+            {
+              "step": "Gabungan Graviti & Daya Memusat",
+              "text": "Untuk orbit bulat berjejari purata r, samakan mv²/r = GMm/r² memberi v² = GM/r; gantikan v = 2πr/T menghasilkan T² = (4π² / GM) r³."
+            },
+            {
+              "step": "Hukum Kepler Ketiga (T² ∝ r³)",
+              "text": "Kerana 4π²/GM adalah pemalar bagi jasad pusat M yang sama, kuasa dua tempoh orbit T² berkadar terus dengan kuasa tiga jejari orbit r³."
+            }
+          ],
+          "analogy": "Seperti peluncur ais yang menarik tangan rapat ke badan supaya berpusing lebih laju, planet memecut lebih pantas apabila mendekati Matahari untuk mencakupi luas sektor yang sama.",
+          "spokenText": "Oleh sebab panjang lengkok berhampiran Matahari lebih besar daripada lengkok yang jauh untuk menghasilkan luas sektor yang sama dalam selang masa yang sama, laju linear planet adalah lebih tinggi ketika berada lebih dekat dengan Matahari. Seterusnya, menyamakan daya memusat dengan daya graviti menerbitkan hukum Kepler ketiga iaitu tempoh kuasa dua berkadar terus dengan jejari orbit kuasa tiga."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Hukum Kepler II (Luas Sektor)",
+          "title": "Analisis Rajah Luas AFB = Luas CFD (Hukum Kepler Kedua)",
+          "diagramType": "f4-b03-kepler-2-luas",
+          "diagramCaption": "Rajah 3.5: Hukum Kepler Kedua yang menunjukkan kesamaan luas sektor AFB dan CFD dalam selang masa sama.",
+          "clauses": [
+            {
+              "clause": "Kesamaan Luas Sektor:",
+              "text": "Jika masa yang diambil untuk planet bergerak dari A ke B sama dengan masa dari C ke D, maka Luas sektor AFB = Luas sektor CFD."
+            },
+            {
+              "clause": "Perbandingan Laju Linear:",
+              "text": "Oleh sebab jarak dari Matahari (F) ke A–B lebih pendek berbanding ke C–D, lengkok AB mestilah lebih panjang untuk menyamai luas, menjadikan laju linear di AB lebih tinggi daripada di CD."
+            },
+            {
+              "clause": "Kesan Tarikan Graviti:",
+              "text": "Apabila planet menghampiri Matahari, daya graviti yang lebih kuat mempercepatkan gerakan planet mencapai laju maksimum pada titik terdekat (perihelion)."
+            }
+          ],
+          "spokenText": "Perhatikan rajah pada kad empat. Sektor berdekatan Matahari kelihatan lebar tetapi pendek, manakala sektor yang jauh dari Matahari kelihatan tirus tetapi panjang. Kerana kedua dua sektor mempunyai luas yang sama dan ditempuh dalam masa yang sama, planet mestilah bergerak lebih pantas di lengkok yang berhampiran Matahari.",
+          "image": {
+            "src": "images/fizik/fz4-3-2-c4.webp",
+            "alt": "Analisis Rajah Luas AFB = Luas CFD (Hukum Kepler Kedua)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mengenal Pasti Kedudukan Matahari dan Laju Planet",
+          "q": "Berdasarkan Hukum Kepler Pertama dan Kedua, pernyataan manakah yang benar tentang orbit planet mengelilingi Matahari?",
+          "options": [
+            "Matahari berada tepat di pusat geometri elips supaya laju planet sentiasa malar",
+            "Matahari berada di satu daripada fokus elips dan planet bergerak lebih laju apabila lebih dekat dengan Matahari",
+            "Planet bergerak paling laju apabila berada pada kedudukan paling jauh dari Matahari",
+            "Luas yang dicakupi planet lebih besar apabila planet jauh dari Matahari"
+          ],
+          "answer": 1,
+          "explanation": "Mengikut Hukum Kepler I, Matahari terletak di salah satu fokus elips (bukan pusat). Mengikut Hukum Kepler II, lengkok berdekatan Matahari lebih panjang bagi luas dan masa sama, maka laju planet lebih tinggi berhampiran Matahari.",
+          "spokenText": "Uji pemahaman kamu mengenai hukum Kepler pertama dan kedua. Pilihan manakah yang paling tepat menghuraikan kedudukan Matahari serta kelajuan planet?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Nisbah Dua Pengorbit",
+          "title": "Hukum Kepler Ketiga dan Nisbah Orbit (T₁² / T₂² = r₁³ / r₂³)",
+          "clauses": [
+            {
+              "clause": "Pernyataan Hukum Kepler Ketiga:",
+              "text": "Kuasa dua tempoh orbit planet adalah berkadar terus dengan kuasa tiga jejari orbitnya (T² ∝ r³) apabila mengorbit jasad pusat yang sama."
+            },
+            {
+              "clause": "Rumus Perbandingan Dua Pengorbit:",
+              "text": "Bagi dua planet mengelilingi Matahari (atau dua satelit mengelilingi Bumi), nisbahnya ialah T₁² / T₂² = r₁³ / r₂³."
+            },
+            {
+              "clause": "Kelebihan Pengiraan Unit Nisbah:",
+              "text": "Semasa menggunakan T₁² / T₂² = r₁³ / r₂³, anda TIDAK wajib menukar tempoh T kepada saat selagi T₁ dan T₂ memakai unit yang SAMA (contohnya kedua-duanya dalam jam, hari atau tahun)!"
+            }
+          ],
+          "mnemonic": "Kunci pantas nisbah Kepler III: T₁² / T₂² = r₁³ / r₂³ — Asal unit T₁ & T₂ sama (tahun vs tahun, hari vs hari), tak perlu tukar ke saat!",
+          "spokenText": "Apabila membandingkan dua planet yang mengorbit Matahari atau dua satelit yang mengorbit Bumi, kita menggunakan persamaan nisbah ti satu kuasa dua dibahagi ti dua kuasa dua bersamaan ar satu kuasa tiga dibahagi ar dua kuasa tiga. Kelebihan rumus nisbah ini ialah unit masa tidak perlu ditukar kepada saat asalkan kedua duanya menggunakan unit yang sama.",
+          "image": {
+            "src": "images/fizik/fz4-3-2-c6.webp",
+            "alt": "Hukum Kepler Ketiga dan Nisbah Orbit (T₁² / T₂² = r₁³ / r₂³)",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Rumus T² vs Nisbah",
+          "title": "Bilakah Perlu Tukar Unit Saat dan Bilakah Boleh Kekal Tahun/Jam?",
+          "diagramType": "f4-b03-kepler-3-nisbah",
+          "diagramCaption": "Rajah 3.6: Terbitan Hukum Kepler Ketiga (T² ∝ r³) dan formula nisbah dua pengorbit T₁²/T₂² = r₁³/r₂³.",
+          "columns": [
+            "Rumus Jisim M = 4π²r³ / (GT²)",
+            "Rumus Nisbah T₁² / T₂² = r₁³ / r₂³"
+          ],
+          "rows": [
+            {
+              "aspect": "Tujuan Pengiraan",
+              "left": "Menghitung jisim jasad pusat M atau nilai T mutlak daripada M.",
+              "right": "Menghitung T atau r bagi jasad kedua berbanding jasad pertama."
+            },
+            {
+              "aspect": "Keperluan Unit Masa (T)",
+              "left": "WAJIB tukar T kepada SAAT (s) kerana pemalar G dalam unit N m² kg⁻².",
+              "right": "BEBAS guna tahun, hari atau jam asalkan T₁ dan T₂ menggunakan unit SAMA."
+            },
+            {
+              "aspect": "Syarat Jasad Pusat",
+              "left": "Gunakan r dan T daripada mana-mana satu objek yang mengorbit M.",
+              "right": "Kedua-dua pengorbit WAJIB mengelilingi jasad pusat M yang SAMA!"
+            }
+          ],
+          "analogy": "Jika mengukur tinggi dua orang kawan untuk mencari nisbah, anda boleh membandingkan sentimeter dengan sentimeter tanpa perlu menukar kepada meter; namun jika mengira indeks jisim badan dengan rumus piawai, anda wajib menukar kepada meter.",
+          "spokenText": "Jadual perbandingan pada kad tujuh menghuraikan perbezaan penggunaan unit masa. Untuk rumus mencari jisim jasad pusat yang melibatkan pemalar ji besar, tempoh wajib ditukar kepada saat. Sebaliknya, untuk rumus nisbah hukum Kepler ketiga, unit jam, hari atau tahun boleh terus digunakan selagi kedua duanya seragam."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Syarat Jasad Pusat Sama",
+          "title": "Dua Perangkap Utama Hukum Kepler III dalam Peperiksaan",
+          "facts": [
+            {
+              "lead": "Jangan Bandingkan Pengorbit Berlainan Pusat:",
+              "text": "Nisbah T₁²/T₂² = r₁³/r₂³ HANYA sah jika kedua-dua objek mengelilingi jasad pusat sama (contoh: Bumi & Marikh keliling Matahari; MEASAT & Bulan keliling Bumi). Anda TIDAK boleh membandingkan Bulan (pusat: Bumi) dengan Marikh (pusat: Matahari)!"
+            },
+            {
+              "lead": "Satelit dan Altitud h:",
+              "text": "Jika soalan satelit memberi ketinggian h dari permukaan Bumi, tukarkan dahulu kepada jejari orbit r = R + h sebelum memasukkan ke dalam rumus Kepler III."
+            }
+          ],
+          "mnemonic": "Semak 2 perkara sebelum guna Kepler III: (1) Pusat sama? (2) Sudah tambah R kepada h?",
+          "spokenText": "Berwaspada terhadap dua perangkap semasa menggunakan hukum Kepler ketiga. Pertama, kedua dua objek yang dibandingkan mestilah mengorbit jasad pusat yang sama. Kedua, bagi satelit Bumi, pastikan jarak yang dimasukkan ialah jejari orbit dari pusat Bumi iaitu jejari Bumi ditambah dengan altitud ketinggiannya.",
+          "image": {
+            "src": "images/fizik/fz4-3-2-c8.webp",
+            "alt": "Dua Perangkap Utama Hukum Kepler III dalam Peperiksaan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menyelesaikan Nisbah Tempoh Satelit Mengikut Kepler III",
+          "q": "Sebuah satelit komunikasi P mempunyai jejari orbit 4.2 × 10⁷ m dengan tempoh orbit 24 jam. Jika sebuah satelit Q mengorbit Bumi pada jejari orbit 2.1 × 10⁷ m (separuh daripada r_P), berapakah anggaran tempoh orbit satelit Q?",
+          "options": [
+            "3.0 jam",
+            "8.5 jam",
+            "12.0 jam",
+            "48.0 jam"
+          ],
+          "answer": 1,
+          "explanation": "Menggunakan T_Q² / T_P² = (r_Q / r_P)³ = (1/2)³ = 1/8. Maka T_Q² = 24² / 8 = 576 / 8 = 72 ⇒ T_Q = √72 ≈ 8.49 jam (~8.5 jam).",
+          "spokenText": "Cuba kira tempoh orbit satelit kyu jika jejari orbitnya adalah separuh daripada jejari orbit satelit pi yang mempunyai tempoh dua puluh empat jam. Ingat bahawa tempoh kuasa dua berkadar terus dengan jejari kuasa tiga."
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menghitung Jejari Orbit Planet Marikh (3 Markah)",
+          "marks": "Soalan Berstruktur KSSM (3 Markah)",
+          "question": "Bumi mengorbit Matahari pada jejari orbit purata r₁ = 1.50 × 10¹¹ m dengan tempoh T₁ = 1.00 tahun. Jika planet Marikh mempunyai tempoh orbit T₂ = 1.88 tahun mengelilingi Matahari, hitung jejari orbit purata Marikh, r₂. [3 markah]",
+          "steps": [
+            {
+              "code": "K1",
+              "label": "Nyatakan Rumus Nisbah:",
+              "text": "T₁² / T₂² = r₁³ / r₂³ (kedua-duanya mengorbit Matahari dan unit tahun sudah sama)."
+            },
+            {
+              "code": "K2",
+              "label": "Gantian Nilai:",
+              "text": "(1.00)² / (1.88)² = (1.50 × 10¹¹)³ / r₂³."
+            },
+            {
+              "code": "K3",
+              "label": "Punca Kuasa Tiga & Jawapan:",
+              "text": "r₂³ = (1.88)² × (1.50 × 10¹¹)³ = 3.5344 × 3.375 × 10³³ = 1.193 × 10³⁴ ⇒ r₂ = 2.28 × 10¹¹ m."
+            }
+          ],
+          "tip": "Untuk mencari r₂ pada kalkulator saintifik, tekan butang punca kuasa tiga (³√) pada hasil darab (T₂/T₁)² × r₁³.",
+          "spokenText": "Perhatikan betapa mudahnya pengiraan jejari orbit planet Marikh menggunakan nisbah hukum Kepler ketiga. Oleh sebab kedua dua tempoh Bumi dan Marikh sudah dalam unit tahun, kita terus menggantikannya ke dalam nisbah, lalu mencari punca kuasa tiga untuk mendapat dua perpuluhan dua lapan darab sepuluh kuasa sebelas meter."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menilai Maksud Pemalar dalam Hukum Kepler Ketiga",
+          "q": "Dalam persamaan T² = (4π² / GM) r³, apakah yang berlaku kepada kecerunan graf T² melawan r³ jika planet-planet tersebut mengelilingi sebuah bintang baharu yang berjisim 2M (dua kali jisim Matahari)?",
+          "options": [
+            "Kecerunan graf menjadi dua kali lebih besar kerana G bertambah",
+            "Kecerunan graf menjadi separuh (1/2) daripada kecerunan asal kerana kecerunan berkadar songsang dengan M",
+            "Kecerunan graf tidak berubah kerana hanya bergantung kepada π",
+            "Graf berubah menjadi lengkung hiperbola"
+          ],
+          "answer": 1,
+          "explanation": "Dalam plot T² melawan r³, kecerunan garis lurus ialah m = 4π² / (GM). Jika jisim jasad pusat M digandakan menjadi 2M, nilai kecerunan menjadi separuh (lebih landai), bermaksud planet memerlukan tempoh lebih singkat pada jejari sama.",
+          "spokenText": "Soalan kei bat ini menguji kefahaman algebra rumus hukum Kepler ketiga. Jika paksi wai ialah ti besar kuasa dua dan paksi eks ialah ar kuasa tiga, bagaimanakah kecerunan graf berubah apabila jisim bintang pusat digandakan dua kali?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 2",
+          "title": "Rumusan: Tiga Hukum Kepler",
+          "takeaways": [
+            "Hukum Kepler I: Orbit planet adalah elips dengan Matahari pada satu daripada dua fokus (bukan di pusat).",
+            "Hukum Kepler II: Garis planet–Matahari mencakupi luas sektor yang sama dalam selang masa sama -> planet bergerak lebih laju ketika lebih dekat dengan Matahari.",
+            "Hukum Kepler III: T² = (4π²/GM)r³ ⇒ T² ∝ r³; bagi dua jasad mengorbit pusat sama, T₁²/T₂² = r₁³/r₂³ (unit T sama tidak perlu tukar ke saat)."
+          ],
+          "mnemonic": "Kepler I (Elips di Fokus) -> Kepler II (Luas Sama = Laju Dekat) -> Kepler III (T² ∝ r³).",
+          "examReminder": "Fokus SPM: Ingat kedudukan Matahari pada SATU fokus elips, dan pastikan dua pengorbit berkongsi pusat sama sebelum guna nisbah T₁²/T₂² = r₁³/r₂³.",
+          "nextLessonId": "fz4-3-3",
+          "nextLessonLabel": "Teruskan ke 3.3 · Satelit Geopegun & Halaju Lepas",
+          "spokenText": "Tahniah kerana menamatkan pelajaran kedua bab tiga. Kamu telah menguasai ketiga tiga hukum Kepler daripada bentuk orbit elips dan kesamaan luas sektor hingga kepada pengiraan nisbah tempoh orbit. Dalam pelajaran terakhir bab ini, kita akan mengkaji satelit geopegun dan halaju lepas.",
+          "image": {
+            "src": "images/fizik/fz4-3-2-c12.webp",
+            "alt": "Rumusan: Tiga Hukum Kepler",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz4-3-3",
+      "code": "3.3",
+      "title": "Laju Linear Satelit, Orbit Geopegun & Halaju Lepas",
+      "shortTitle": "Satelit & Halaju Lepas",
+      "pages": "m.s. 103–115",
+      "sp": "SP 3.3.1 – 3.3.3",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Piring Astro Kekal Menala ke Satu Titik Langit Sahaja?",
+          "diagramType": "f4-b03-laju-orbit-satelit",
+          "diagramCaption": "Rajah 3.7: Laju linear satelit v = √(GM/(R+h)) yang bebas daripada jisim satelit m serta kesan jika v kurang daripada laju orbit.",
+          "hook": "Setiap hari di seluruh Malaysia, jutaan piring antena satelit kekal menghala tepat ke satu arah yang sama tanpa perlu berpusing mengikut satelit MEASAT! Sebaliknya, Stesen Angkasa Antarabangsa (ISS) mengelilingi Bumi 16 kali sehari. Mengapakah orbit mereka berbeza, dan berapa lajukah roket perlu meluncur untuk melepaskan diri daripada Bumi?",
+          "objectives": [
+            "Menerbitkan dan mengira laju linear satelit v = √(GM/(R+h)) serta meramal kesannya jika laju kurang daripada laju orbit.",
+            "Membandingkan ciri-ciri satelit geopegun (MEASAT) dengan satelit bukan geopegun (TiungSAT, RazakSAT, ISS, GPS).",
+            "Menerbitkan halaju lepas v = √(2GM/r) = 11.2 km s⁻¹ bagi Bumi serta menghuraikan manfaat dan implikasinya terhadap atmosfera planet."
+          ],
+          "spokenText": "Selamat datang ke pelajaran terakhir bab tiga mengenai satelit buatan manusia dan halaju lepas. Mengapakah antena televisyen satelit di rumah kekal menghala ke titik yang sama di langit, manakala stesen angkasa antarabangsa mengelilingi Bumi enam belas kali sehari? Hari ini kita akan membongkar fizik satelit geopegun dan halaju lepas.",
+          "image": {
+            "src": "images/fizik/fz4-3-3-c1.webp",
+            "alt": "Mengapa Piring Astro Kekal Menala ke Satu Titik Langit Sahaja?",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Laju Linear Satelit",
+          "title": "Laju Linear Satelit v = √(GM/(R+h)) dan Risiko Kejatuhan Orbit",
+          "facts": [
+            {
+              "lead": "Terbitan Laju Linear Satelit:",
+              "text": "Menyamakan daya memusat dengan daya graviti mv²/r = GMm/r² menghasilkan v = √(GM / r) = √(GM / (R + h)), bebas daripada jisim satelit m."
+            },
+            {
+              "lead": "Kesan Ketinggian Orbit h:",
+              "text": "Semakin tinggi orbit satelit (h bertambah), semakin kecil laju linearnya; contohnya satelit GPS pada h = 2.02 × 10⁷ m bergerak pada 3.87 × 10³ m s⁻¹."
+            },
+            {
+              "lead": "Jika Halaju Kurang daripada Laju Orbit (v < √(GM/r)):",
+              "text": "Satelit akan jatuh ke orbit yang lebih rendah lalu terus memusar memasuki lapisan atmosfera Bumi dan terbakar akibat haba geseran rintangan udara."
+            }
+          ],
+          "mnemonic": "v_orbit = √(GM/(R+h)): Tiada m (bebas jisim satelit) | Orbit lebih tinggi -> Laju v lebih perlahan!",
+          "spokenText": "Laju linear satelit diperoleh dengan menyamakan daya memusat dan daya graviti, menghasilkan punca kuasa dua bagi ji besar em besar dibahagi ar besar tambah hech. Perhatikan bahawa laju orbit tidak bergantung kepada jisim satelit. Jika laju satelit menyusut di bawah nilai ini, satelit akan jatuh memusar ke atmosfera lalu terbakar.",
+          "image": {
+            "src": "images/fizik/fz4-3-3-c2.webp",
+            "alt": "Laju Linear Satelit v = √(GM/(R+h)) dan Risiko Kejatuhan Orbit",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Terbitan Halaju Lepas",
+          "title": "Bagaimana Roket Mencapai Halaju Lepas (v = 11.2 km s⁻¹)?",
+          "chain": [
+            {
+              "step": "Takrif Halaju Lepas",
+              "text": "Halaju minimum yang diperlukan oleh objek di permukaan sesuatu jasad (seperti Bumi) untuk mengatasi daya graviti dan terlepas ke jarak infiniti tanpa jatuh semula."
+            },
+            {
+              "step": "Prinsip Keabadian Tenaga",
+              "text": "Apabila jumlah tenaga kinetik minimum dan tenaga keupayaan graviti bersamaan sifar: ½mv² + (−GMm / r) = 0."
+            },
+            {
+              "step": "Rumus Halaju Lepas (v = √(2GM / r))",
+              "text": "Jisim objek m terhapus menghasilkan v_lepas = √(2GM / R). Di permukaan Bumi (R = 6.37 × 10⁶ m), nilainya ialah 1.12 × 10⁴ m s⁻¹ = 11.2 km s⁻¹ (40 300 km j⁻¹)."
+            }
+          ],
+          "analogy": "Bayangkan melemparkan bola ke atas: semakin kuat lemparan awal, semakin tinggi ia naik. Pada kelajuan 11.2 km s⁻¹, graviti Bumi tidak lagi mampu menarik objek itu berpatah balik.",
+          "spokenText": "Halaju lepas ialah halaju minimum yang diperlukan oleh objek untuk mengatasi tarikan graviti jasad dan melepaskan diri ke jarak infiniti. Dengan menyamakan tenaga kinetik minimum dan tenaga keupayaan graviti kepada sifar, jisim objek terhapus dan diperoleh halaju lepas Bumi bernilai sebelas perpuluhan dua kilometer per saat."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Geopegun vs Bukan Geopegun",
+          "title": "Rajah 3.37: Satelit Geopegun berbanding Satelit Bukan Geopegun",
+          "diagramType": "f4-b03-geopegun-vs-bukan",
+          "diagramCaption": "Rajah 3.8: Perbandingan tempoh orbit, arah gerakan, kedudukan relatif dan contoh satelit geopegun vs bukan geopegun.",
+          "clauses": [
+            {
+              "clause": "Ciri Satelit Geopegun (cth. MEASAT):",
+              "text": "Tempoh orbit T = 24 jam (sama tempoh putaran Bumi), bergerak pada arah SAMA dengan putaran Bumi di satah Khatulistiwa (h = 35 786 km), maka sentiasa berada di atas lokasi geografi SAMA."
+            },
+            {
+              "clause": "Ciri Satelit Bukan Geopegun (cth. TiungSAT, RazakSAT, ISS, GPS):",
+              "text": "Tempoh orbit T ≠ 24 jam (lebih pendek atau lebih panjang), arah pergerakan tidak semestinya sama dengan putaran Bumi, dan melintasi pelbagai lokasi geografi Bumi."
+            },
+            {
+              "clause": "Kegunaan Khusus Mengikut Orbit:",
+              "text": "Geopegun sesuai untuk satelit komunikasi dan penyiaran televisyen supaya piring antena rumah kekal menala ke satu titik tetap; bukan geopegun sesuai untuk pengimejan Bumi, kaji cuaca dan navigasi GPS."
+            }
+          ],
+          "spokenText": "Rajah tiga perpuluhan tiga tujuh membandingkan satelit geopegun dengan bukan geopegun. Satelit geopegun seperti satelit komunikasi measat mempunyai tempoh tepat dua puluh empat jam dan arah sama dengan putaran Bumi supaya kekal di atas lokasi yang sama. Satelit bukan geopegun seperti tiung sat, razak sat dan stesen angkasa antarabangsa pula merakam pelbagai kawasan Bumi.",
+          "image": {
+            "src": "images/fizik/fz4-3-3-c4.webp",
+            "alt": "Rajah 3.37: Satelit Geopegun berbanding Satelit Bukan Geopegun",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mengenal Pasti Syarat Wajib Orbit Geopegun",
+          "q": "Mengapakah satelit komunikasi televisyen seperti MEASAT perlu diletakkan di dalam orbit geopegun?",
+          "options": [
+            "Supaya satelit mempunyai tempoh 12 jam dan merakam seluruh muka Bumi dua kali sehari",
+            "Supaya tempohnya 24 jam dan bergerak searah putaran Bumi agar sentiasa berada di atas kedudukan geografi yang sama",
+            "Supaya satelit bergerak pada halaju lepas 11.2 km s⁻¹ untuk meninggalkan Bumi",
+            "Supaya satelit tidak memerlukan daya memusat untuk kekal dalam orbit"
+          ],
+          "answer": 1,
+          "explanation": "Satelit geopegun mempunyai tempoh T = 24 jam dan arah putaran yang sama dengan Bumi, membolehkannya kekal pegun secara relatif di atas satu lokasi geografi supaya piring antena penerima tidak perlu berpusing.",
+          "spokenText": "Uji kefahaman kamu tentang satelit geopegun. Mengapakah satelit komunikasi seperti measat ditempatkan tepat di dalam orbit geopegun?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Manfaat & Atmosfera Planet",
+          "title": "Tiga Manfaat Halaju Lepas dan Kesannya ke atas Atmosfera Planet",
+          "clauses": [
+            {
+              "clause": "1. Mengekalkan Atmosfera Bumi:",
+              "text": "Laju molekul udara (nitrogen & oksigen ~500 m s⁻¹) jauh lebih kecil daripada halaju lepas Bumi (11.2 km s⁻¹), maka molekul udara kekal terperangkap sebagai atmosfera Bumi."
+            },
+            {
+              "clause": "2. Penerbangan Selamat Kapal Terbang & Jet:",
+              "text": "Kapal terbang komersial (250 m s⁻¹) dan jet pejuang (2 200 m s⁻¹) terbang jauh di bawah 11.2 km s⁻¹, maka ia tidak akan terlepas ke angkasa lepas."
+            },
+            {
+              "clause": "3. Keperluan Roket & Perbandingan Planet:",
+              "text": "Roket memerlukan rejang besar dan bahan api berperingkat untuk melepasi Bumi. Di Marikh, halaju lepas rendah menyebabkan atmosferanya 100 kali lebih nipis daripada Bumi; di Musytari, halaju lepas tinggi memerangkap gas panas."
+            }
+          ],
+          "mnemonic": "3 Manfaat Halaju Lepas Tinggi: (1) Atmosfera kekal (~500 m/s), (2) Pesawat tak terlepas (250–2200 m/s), (3) Marikh nipis vs Musytari tebal.",
+          "spokenText": "Halaju lepas Bumi yang tinggi iaitu sebelas perpuluhan dua kilometer per saat membawa manfaat besar kepada kehidupan. Molekul udara hanya bergerak sekitar lima ratus meter per saat dan kapal terbang bergerak jauh di bawah halaju lepas, maka kedua duanya kekal selamat di Bumi. Di Marikh, halaju lepas yang rendah menyebabkan atmosferanya amat nipis.",
+          "image": {
+            "src": "images/fizik/fz4-3-3-c6.webp",
+            "alt": "Tiga Manfaat Halaju Lepas dan Kesannya ke atas Atmosfera Planet",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Laju Orbit vs Halaju Lepas",
+          "title": "Perbandingan Laju Linear Satelit dengan Halaju Lepas",
+          "diagramType": "f4-b03-halaju-lepas",
+          "diagramCaption": "Rajah 3.9: Terbitan halaju lepas v = √(2GM/r) = 11.2 km s⁻¹ bagi Bumi serta perbandingan atmosfera planet.",
+          "columns": [
+            "Laju Linear Satelit (v_orbit)",
+            "Halaju Lepas (v_lepas)"
+          ],
+          "rows": [
+            {
+              "aspect": "Rumus Fizik",
+              "left": "v = √(GM / (R + h))",
+              "right": "v = √(2GM / R) = √2 × v_orbit (di permukaan)"
+            },
+            {
+              "aspect": "Tujuan & Keadaan Gerakan",
+              "left": "Halaju untuk kekal mengorbit mengelilingi planet dalam lintasan bulat.",
+              "right": "Halaju minimum untuk melepaskan diri ke jarak infiniti tanpa jatuh semula."
+            },
+            {
+              "aspect": "Kebergantungan Jisim Objek (m)",
+              "left": "Bebas daripada jisim satelit m (bergantung kepada M dan r).",
+              "right": "Bebas daripada jisim roket m — hanya tenaga kinetik & bahan api berbeza!"
+            }
+          ],
+          "analogy": "Laju orbit seperti kelajuan kereta api mengelilingi trek bulat tanpa tergelincir masuk, manakala halaju lepas seperti kelajuan minimum untuk melompat terus keluar dari lembah ke luar pagar.",
+          "spokenText": "Jadual perbandingan pada kad tujuh membezakan rumus laju orbit satelit daripada rumus halaju lepas. Perhatikan pekali punca dua di dalam rumus halaju lepas. Kedua dua rumus tidak mengandungi jisim objek em kecil, bermakna roket kecil dan roket besar memerlukan halaju lepas yang sama walaupun roket besar memerlukan lebih banyak bahan api."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Jisim Roket & Halaju Lepas",
+          "title": "Perangkap Klasik SPM: Adakah Kapal Angkasa Lebih Berat Perlukan Halaju Lepas Lebih Tinggi?",
+          "facts": [
+            {
+              "lead": "Halaju Lepas Tetap Sama bagi Semua Jisim Objek:",
+              "text": "Sebuah satelit 1 500 kg dan kapal angkasa 2 000 kg yang dilancarkan dari permukaan Bumi memerlukan HALAJU LEPAS YANG SAMA (11.2 km s⁻¹) kerana rumus v = √(2GM/R) tiada jisim objek m!"
+            },
+            {
+              "lead": "Apa yang Sebenarnya Berbeza?",
+              "text": "Objek yang lebih berjisim (2 000 kg) hanya memerlukan TENAGA KINETIK (½mv²) yang lebih besar dan lebih banyak bahan api serta daya rejang untuk mencapai kelajuan 11.2 km s⁻¹ tersebut."
+            }
+          ],
+          "mnemonic": "Jisim objek berbeza: Halaju lepas SAMA (11.2 km s⁻¹) | Tenaga kinetik & bahan api BERBEZA (lebih besar bagi m besar).",
+          "spokenText": "Awas perangkap klasik dalam peperiksaan. Jika sebuah kapal angkasa berjisim seribu lima ratus kilogram dibandingkan dengan sebuah lagi berjisim dua ribu kilogram, kedua duanya memerlukan halaju lepas yang sama iaitu sebelas perpuluhan dua kilometer per saat. Yang berbeza hanyalah jumlah tenaga kinetik dan bahan api yang diperlukan.",
+          "image": {
+            "src": "images/fizik/fz4-3-3-c8.webp",
+            "alt": "Perangkap Klasik SPM: Adakah Kapal Angkasa Lebih Berat Perlukan Halaju Lepas Lebih Tinggi?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Mengira Laju Linear Satelit Mengorbit Bumi",
+          "q": "Sebuah satelit penyelidikan mengorbit Bumi pada ketinggian h = 630 km di atas permukaan Bumi (R = 6.37 × 10⁶ m, M = 5.97 × 10²⁴ kg, G = 6.67 × 10⁻¹¹ N m² kg⁻²). Berapakah laju linear satelit itu?",
+          "options": [
+            "3.87 × 10³ m s⁻¹",
+            "7.54 × 10³ m s⁻¹",
+            "1.12 × 10⁴ m s⁻¹",
+            "5.69 × 10⁷ m s⁻¹"
+          ],
+          "answer": 1,
+          "explanation": "r = R + h = 6.37 × 10⁶ + 0.63 × 10⁶ = 7.00 × 10⁶ m. Laju linear v = √(GM / r) = √((6.67 × 10⁻¹¹ × 5.97 × 10²⁴) / 7.00 × 10⁶) = √(5.689 × 10⁷) = 7.54 × 10³ m s⁻¹.",
+          "spokenText": "Cuba hitung laju linear satelit pada ketinggian enam ratus tiga puluh kilometer di atas permukaan Bumi. Jangan lupa menambah altitud dengan jejari Bumi sebelum menggunakan rumus punca kuasa dua ji besar em besar dibahagi ar."
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Memilih Orbit Satelit & Menghitung Halaju Lepas Planet (5 Markah)",
+          "marks": "Soalan KBAT KSSM (5 Markah)",
+          "question": "Planet X mempunyai jisim M = 6.42 × 10²³ kg dan jejari R = 3.39 × 10⁶ m. (a) Hitung halaju lepas dari permukaan Planet X (G = 6.67 × 10⁻¹¹ N m² kg⁻²). (b) Bandingkan kepekatan atmosfera Planet X dengan Bumi (v_lepas = 11.2 km s⁻¹) dan berikan sebabnya. [5 markah]",
+          "steps": [
+            {
+              "code": "H1",
+              "label": "Rumus Halaju Lepas:",
+              "text": "v = √(2GM / R) = √((2 × 6.67 × 10⁻¹¹ × 6.42 × 10²³) / 3.39 × 10⁶)."
+            },
+            {
+              "code": "H2",
+              "label": "Nilai Halaju Lepas:",
+              "text": "v = √(2.526 × 10⁷) = 5.03 × 10³ m s⁻¹ (atau 5.03 km s⁻¹ — nilai bagi Marikh!)."
+            },
+            {
+              "code": "A1",
+              "label": "Perbandingan Atmosfera:",
+              "text": "Atmosfera Planet X jauh lebih nipis daripada Bumi."
+            },
+            {
+              "code": "A2",
+              "label": "Penerangan Fizik:",
+              "text": "Halaju lepas yang rendah membolehkan molekul gas ringan mudah mencapai atau melebihi halaju lepas dan terlepas ke angkasa."
+            }
+          ],
+          "tip": "Sentiasa ingat faktor '2' di dalam rumus halaju lepas v = √(2GM/R), berbeza dengan laju orbit v = √(GM/r) yang tiada angka 2!",
+          "spokenText": "Dalam soalan kertas dua mengenai planet selain Bumi, gunakan rumus halaju lepas dengan faktor dua di dalam punca kuasa dua untuk memperoleh nilai lima perpuluhan kosong tiga kilometer per saat bagi planet tersebut. Oleh sebab halaju lepasnya rendah, molekul gas mudah terlepas ke angkasa menyebabkan atmosferanya jauh lebih nipis daripada Bumi."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menilai Kesan Halaju Lepas Bagi Dua Roket Berbeza Jisim",
+          "q": "Roket Alpha berjisim 1 500 kg dan Roket Beta berjisim 3 000 kg dilancarkan dari permukaan Bumi untuk melepaskan diri daripada graviti Bumi. Pernyataan manakah yang paling tepat?",
+          "options": [
+            "Roket Beta memerlukan halaju lepas 22.4 km s⁻¹ kerana jisimnya dua kali ganda",
+            "Kedua-dua roket memerlukan halaju lepas yang sama (11.2 km s⁻¹), tetapi Roket Beta memerlukan tenaga kinetik dan bahan api dua kali lebih banyak",
+            "Roket Alpha memerlukan halaju lepas lebih tinggi kerana lebih ringan",
+            "Halaju lepas tidak boleh dihitung tanpa mengetahui masa penerbangan roket"
+          ],
+          "answer": 1,
+          "explanation": "Halaju lepas v = √(2GM/R) tidak bergantung kepada jisim objek yang dilancarkan, maka kedua-duanya perlu mencapai 11.2 km s⁻¹. Namun tenaga kinetik Ek = ½mv² berkadar terus dengan jisim m, maka Roket Beta memerlukan tenaga dan bahan api dua kali ganda.",
+          "spokenText": "Soalan kei bat terakhir bab tiga ini menguji perbezaan antara halaju lepas dengan tenaga kinetik bagi dua roket yang berlainan jisim. Pilih pernyataan yang paling tepat mengenai keperluan pelancaran kedua dua roket tersebut."
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Bab 3",
+          "title": "Rumusan Lengkap Bab 3: Kegravitian",
+          "takeaways": [
+            "Hukum Kegravitian Semesta (F = Gm₁m₂/r²) dan Pecutan Graviti (g = GM/(R+h)²), dengan r = R + h diukur dari pusat ke pusat serta Daya Memusat F = mv²/r dan M = 4π²r³/(GT²).",
+            "Tiga Hukum Kepler: (I) Orbit elips Matahari di satu fokus; (II) Luas sama dalam masa sama (laju tinggi dekat Matahari); (III) T² ∝ r³ serta T₁²/T₂² = r₁³/r₂³.",
+            "Laju orbit v = √(GM/(R+h)), Satelit Geopegun (T = 24 jam, titik tetap), serta Halaju Lepas v = √(2GM/r) = 11.2 km s⁻¹ (bebas daripada jisim objek m)."
+          ],
+          "mnemonic": "Kegravitian (GMm/r²) -> Memusat (mv²/r) -> Kepler (T² ∝ r³) -> Geopegun (24 jam) -> Halaju Lepas (√(2GM/R)).",
+          "examReminder": "Fokus SPM Bab 3: Sentiasa guna r = R + h, tukar T ke saat untuk kira M, bezakan geopegun vs bukan geopegun, dan ingat halaju lepas bebas jisim m.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Latih Tubi KSSM Fizik T4 Bab 3",
+          "spokenText": "Tahniah kerana menamatkan keseluruhan bab tiga mengenai kegravitian. Kamu kini menguasai hukum kegravitian semesta Newton, pecutan graviti, daya memusat, tiga hukum Kepler, perbezaan satelit geopegun dengan bukan geopegun serta halaju lepas. Teruskan menguji diri dalam latihan interaktif untuk mengukuhkan skor es pi em kamu.",
+          "image": {
+            "src": "images/fizik/fz4-3-3-c12.webp",
+            "alt": "Rumusan Lengkap Bab 3: Kegravitian",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,470 @@
+{
+  "chapterId": "matematik-tambahan-t4-bab06",
+  "form": 4,
+  "subject": "Matematik Tambahan",
+  "bab": 6,
+  "title": "Hukum Linear",
+  "textbookRef": "Buku Teks KSSM Matematik Tambahan Tingkatan 4 (m.s. 154–169)",
+  "practiceUrl": "../kssm/tingkatan-4/matematik-tambahan/bab-6/",
+  "lessons": [
+    {
+      "id": "amt4-6-1",
+      "code": "6.1",
+      "title": "Hubungan Linear, Garis Penyuaian Terbaik & Kecerunan",
+      "shortTitle": "Garis Penyuaian Terbaik",
+      "pages": "m.s. 154–161",
+      "sp": "SP 6.1.1 – 6.1.4",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Garis Penyuaian Terbaik Mengatasi Ralat Data Eksperimen?",
+          "hook": "Data eksperimen sains jarang jatuh tepat di atas satu garis lurus akibat ralat pengukuran! Dengan melukis satu garis lurus penyuaian terbaik yang seimbang melalui taburan titik, kita boleh membentuk persamaan Y = mX + c untuk meramal nilai baharu.",
+          "objectives": [
+            "Membezakan antara hubungan linear dengan hubungan tak linear berdasarkan jadual dan bentuk graf.",
+            "Melukis garis lurus penyuaian terbaik yang melalui seberapa banyak titik dan seimbang di kedua-dua sisi.",
+            "Membentuk persamaan Y = mX + c daripada kecerunan m dan pintasan-Y c serta mentafsir maklumat graf."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tambahan Tingkatan Empat, Bab Enam. Hari ini kita belajar enam perpuluhan satu mengikut buku teks muka surat seratus lima puluh empat hingga seratus enam puluh satu mengenai Hubungan Linear dan Garis Penyuaian Terbaik. Mari kita pelajari syarat lukisan graf tepat dan cara mengira kecerunan serta pintasan."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Syarat Garis Penyuaian Terbaik & Persamaan Y = mX + c",
+          "diagramType": "am-linear-bestfit",
+          "diagramCaption": "Rajah 6.1: Garis lurus penyuaian terbaik mengimbangi bilangan dan jarak titik di atas dan di bawah garis untuk membentuk persamaan Y = mX + c dengan kecerunan m dan pintasan-Y c.",
+          "formulaBox": "Y = mX + c   |   m = (Y₂ - Y₁) / (X₂ - X₁)   |   Pintasan-Y = c (pada X = 0)",
+          "diagramSpoken": "Perhatikan rajah garis penyuaian terbaik pada kad dua. Di sebelah kiri, garis biru dilukis lurus melintasi taburan titik merah supaya bilangan titik di sebelah atas dan sebelah bawah garis seimbang. Di sebelah kanan pula ialah bentuk umum wai besar sama dengan em darab eks besar tambah si, di mana em ialah kecerunan dan si ialah pintasan wai.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan penting graf penyuaian terbaik. Pertama, hubungan linear membentuk garis lurus manakala hubungan tak linear membentuk lengkung. Kedua, garis lurus terbaik mesti melalui sebanyak mungkin titik dan seimbang di atas serta bawah. Ketiga, pilih dua titik berjauhan di atas garis untuk mengira kecerunan. Keempat, pastikan paksi bermula pada sifar sebelum membaca pintasan wai.",
+          "concepts": [
+            {
+              "term": "Hubungan Linear vs Tak Linear",
+              "desc": "Graf garis lurus bermaksud hubungan linear (kuasa x dan y ialah 1); graf melengkung bermaksud tak linear (seperti x², 1/x atau aˣ)."
+            },
+            {
+              "term": "3 Syarat Garis Penyuaian Terbaik",
+              "desc": "Lukis satu garis lurus tunggal (bukan zig-zag) yang melalui seberapa banyak titik, dengan titik terkeluar diagih seimbang di atas dan bawah garis."
+            },
+            {
+              "term": "Mengira Kecerunan m",
+              "desc": "Pilih DUA titik yang terletak tepat DI ATAS GARIS (berjauhan antara satu sama lain), bukan titik data yang terkeluar, untuk mengira m = (Y₂ - Y₁)/(X₂ - X₁)."
+            },
+            {
+              "term": "Amaran Pintasan-Y (c)",
+              "desc": "Nilai c hanya boleh dibaca terus pada paksi mencancang jika paksi mengufuk bermula pada X = 0! Jika tidak, ganti satu titik (X, Y) dan m ke Y = mX + c."
+            }
+          ],
+          "spokenText": "Teliti rajah dan konsep garis penyuaian terbaik di zon dua. Ingat perangkap paling kerap dalam peperiksaan: apabila paksi menegak graf dilukis bukan pada eks besar sama dengan sifar, bacaan di paksi tersebut bukanlah nilai si yang sebenar!"
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 4 & 5: Persamaan Garis Lurus & Tafsir Graf",
+          "examples": [
+            {
+              "title": "Contoh 4 (Buku Teks m.s. 158): Cari Kecerunan, Pintasan & Persamaan",
+              "problem": "Garis penyuaian terbaik bagi graf y melawan x memotong paksi-y pada c = 2 dan melalui titik (4, 7.6). Cari kecerunan m dan persamaannya.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Baca pintasan-y daripada graf",
+                  "math": "Pintasan-y, c = 2  (kerana garis memotong paksi-y pada x = 0)",
+                  "note": "Titik pada paksi-y ialah (0, 2)."
+                },
+                {
+                  "label": "Langkah 2 — Hitung kecerunan m daripada dua titik atas garis",
+                  "math": "m = (7.6 - 2) / (4 - 0) = 5.6 / 4 = 1.4",
+                  "note": "Gunakan dua titik yang terletak tepat di atas garis lurus."
+                },
+                {
+                  "label": "Langkah 3 — Tulis persamaan garis penyuaian terbaik",
+                  "math": "y = 1.4x + 2",
+                  "note": "Gantikan m = 1.4 dan c = 2 ke dalam y = mx + c."
+                }
+              ],
+              "answer": "m = 1.4, c = 2, persamaan: y = 1.4x + 2",
+              "spokenText": "Pada kad empat, kita laksanakan Contoh Empat buku teks. Daripada graf wai melawan eks, garis memotong paksi wai pada dua dan melalui titik empat koma tujuh perpuluhan enam. Kecerunan em dikira sebagai tujuh perpuluhan enam tolak dua dibahagi empat iaitu satu perpuluhan empat, memberi persamaan wai sama dengan satu perpuluhan empat eks tambah dua."
+            },
+            {
+              "title": "Contoh 5 (Buku Teks m.s. 159–160): Graf log₁₀ y Melawan x",
+              "problem": "Graf log₁₀ y melawan x melalui (0.3, 0.80) dan (0.7, 1.60) dengan pintasan-Y = 0.2. Cari persamaan garis lurus dan nilai y apabila x = 0.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kira kecerunan m daripada dua titik",
+                  "math": "m = (1.60 - 0.80) / (0.7 - 0.3) = 0.80 / 0.40 = 2",
+                  "note": "Pintasan paksi mencancang ialah c = 0.2."
+                },
+                {
+                  "label": "Langkah 2 — Bentuk persamaan garis lurus Y = mX + c",
+                  "math": "log₁₀ y = 2x + 0.2",
+                  "note": "Paksi mencancang ialah Y = log₁₀ y dan paksi mengufuk ialah X = x."
+                },
+                {
+                  "label": "Langkah 3 — Cari nilai y apabila x = 0",
+                  "math": "Apabila x = 0, log₁₀ y = 0.2  ⇒  y = 10⁰·² = 1.585",
+                  "note": "Ambil antilog 10⁰·² untuk mendapatkan nilai asal y."
+                }
+              ],
+              "answer": "log₁₀ y = 2x + 0.2; apabila x = 0, y = 1.585",
+              "spokenText": "Kad lima menunjukkan Contoh Lima apabila paksi mencancang ialah log asas sepuluh bagi wai. Kecerunan antara sifar perpuluhan tiga koma sifar perpuluhan lapan dengan sifar perpuluhan tujuh koma satu perpuluhan enam memberi em bersamaan dua dan persamaan log asas sepuluh bagi wai sama dengan dua eks tambah sifar perpuluhan dua. Apabila eks sifar, nilai wai ialah sepuluh kuasa sifar perpuluhan dua iaitu satu perpuluhan lima lapan lima."
+            }
+          ],
+          "spokenText": "Teliti langkah pengiraan di zon tiga. Sentiasa tulis label paksi yang sebenar di dalam persamaan garis lurus, contohnya log asas sepuluh bagi wai atau satu per wai, sebelum menyelesaikannya untuk nilai pemboleh ubah asal."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 6.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Satu garis penyuaian terbaik bagi plot Y melawan X melalui titik (2, 5) dan (5, 11). Cari persamaan garis lurus itu.",
+              "options": [
+                "Y = 2X + 5",
+                "Y = 2X + 1",
+                "Y = 0.5X + 4",
+                "Y = 3X - 1"
+              ],
+              "answer": 1,
+              "explanation": "Kecerunan m = (11 - 5)/(5 - 2) = 6/3 = 2. Ganti (2, 5) ke dalam Y = mX + c: 5 = 2(2) + c ⇒ c = 1. Maka Y = 2X + 1.",
+              "spokenText": "Soalan pertama pada kad enam menguji pengiraan persamaan garis lurus. Kira kecerunan em daripada titik dua koma lima dan lima koma sebelas dahulu, kemudian gantikan salah satu titik ke dalam wai besar sama dengan em eks besar tambah si untuk mencari nilai si."
+            },
+            {
+              "q": "Suatu graf garis lurus Y melawan X mempunyai kecerunan 3. Jika paksi tegak dilukis pada X = 2 dan garis memotong paksi itu pada Y = 10, berapakah nilai sebenar pintasan-Y (c)?",
+              "options": [
+                "c = 10",
+                "c = 16",
+                "c = 4",
+                "c = 6"
+              ],
+              "answer": 2,
+              "explanation": "Titik pada garis ialah (2, 10) dan kecerunan m = 3. Ganti ke dalam Y = mX + c: 10 = 3(2) + c ⇒ c = 10 - 6 = 4.",
+              "spokenText": "Soalan perangkap pada kad tujuh menyemak kefahaman pintasan wai. Oleh sebab paksi tegak berada pada eks besar bersamaan dua, titik sepuluh itu mewakili koordinat dua koma sepuluh, bukannya pintasan si. Gunakan kecerunan tiga untuk mencari nilai wai besar apabila eks besar sifar."
+            }
+          ],
+          "spokenText": "Uji kefahaman kamu dalam zon empat ini. Berwaspada dengan paksi yang tidak bermula pada sifar sebelum menentukan nilai pintasan si."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 6.1 & Jambatan ke Penukaran Tak Linear",
+          "takeaways": [
+            "Garis penyuaian terbaik ialah satu garis lurus tunggal yang mengimbangi titik di atas dan di bawahnya.",
+            "Gunakan dua titik berjauhan yang terletak DI ATAS garis lurus untuk mengira kecerunan m.",
+            "Jika paksi tegak tidak dilukis pada X = 0, kira nilai c dengan menggantikan satu koordinat (X, Y) ke dalam Y = mX + c."
+          ],
+          "examReminder": "Jangan sekali-kali menyambung titik plot eksperimen secara zig-zag atau mengira kecerunan menggunakan titik data jadual yang tidak terletak di atas garis penyuaian terbaik!",
+          "nextLessonId": "amt4-6-2",
+          "nextLessonLabel": "Sambung Kelas 6.2: Tukar ke Bentuk Linear",
+          "spokenText": "Syabas! Kamu sudah menguasai konsep garis penyuaian terbaik dan pengiraan kecerunan serta pintasan dalam enam perpuluhan satu. Dalam Kelas enam perpuluhan dua seterusnya, kita akan belajar cara menukar sebarang lengkung tak linear menjadi garis lurus."
+        }
+      }
+    },
+    {
+      "id": "amt4-6-2",
+      "code": "6.2",
+      "title": "Menukar Persamaan Tak Linear kepada Y = mX + c",
+      "shortTitle": "Tukar ke Bentuk Linear",
+      "pages": "m.s. 162–165",
+      "sp": "SP 6.2.1",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Meluruskan Lengkung Kuadratik, Pecahan dan Eksponen?",
+          "hook": "Persamaan seperti y = ax² + bx atau y = pqˣ menghasilkan lengkung yang sukar diukur kecerunannya. Dengan membahagi dengan x atau mengambil log₁₀ pada kedua-dua belah, kita meluruskan persamaan itu tepat kepada Y = mX + c!",
+          "objectives": [
+            "Menukarkan persamaan tak linear bentuk kuasa dan pecahan kepada bentuk linear Y = mX + c.",
+            "Menggunakan logaritma biasa (log₁₀) untuk melinearkan persamaan eksponen y = pqˣ dan y = axⁿ.",
+            "Mengenal pasti Y, X, kecerunan m dan pintasan-Y c serta menentukan nilai pemalar daripada graf."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke Kelas enam perpuluhan dua mengikut buku teks muka surat seratus enam puluh dua hingga seratus enam puluh lima mengenai Hukum Linear. Di sini kita akan menguasai teknik algebra dan logaritma untuk menukarkan persamaan tak linear kepada bentuk wai besar sama dengan em eks besar tambah si."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Teknik Meluruskan Persamaan: Bahagi/Darab, Salingan & Log₁₀",
+          "diagramType": "am-linear-convert",
+          "diagramCaption": "Rajah 6.2: Dua teknik utama Hukum Linear — membahagi/mendarab pemboleh ubah (cth. y = ax² + bx ⇒ y/x = ax + b) dan mengambil log₁₀ bagi bentuk eksponen (y = pqˣ ⇒ log y = (log q)x + log p).",
+          "formulaBox": "y = ax² + bx ⇒ y/x = ax + b   |   y = pqˣ ⇒ log₁₀y = (log₁₀q)x + log₁₀p   |   m, c = pemalar tulen",
+          "diagramSpoken": "Rajah pada kad dua memaparkan dua strategi penukaran tak linear kepada garis lurus. Di sebelah kiri ialah bentuk kuasa atau pecahan seperti wai sama dengan ei eks kuasa dua tambah bi eks yang dibahagikan dengan eks supaya menjadi wai per eks sama dengan ei eks tambah bi. Di sebelah kanan ialah bentuk eksponen wai sama dengan pi darab kiu kuasa eks yang mengambil log asas sepuluh pada kedua dua belah.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan emas pemelinearan. Pertama, kecerunan em dan pintasan si wajib bebas daripada sebarang huruf eks atau wai. Kedua, guna operasi darab atau bahagi untuk memisahkan satu pemalar tunggal sebagai pintasan. Ketiga, ambil salingan bagi pecahan di penyebut. Keempat, ambil log sepuluh untuk menurunkan kuasa atau asas eksponen.",
+          "concepts": [
+            {
+              "term": "Syarat Mutlak m dan c",
+              "desc": "Kecerunan m dan pintasan-Y c MESTI pemalar tulen (cth. a, b, p, q) tanpa sebarang pemboleh ubah x atau y di dalamnya!"
+            },
+            {
+              "term": "Teknik Darab / Bahagi x",
+              "desc": "Bagi y = ax² + bx, bahagi semua sebutan dengan x menjadi (y/x) = ax + b. Bagi y = p/x + qx, darab x menjadi xy = qx² + p."
+            },
+            {
+              "term": "Teknik Salingan (1/y)",
+              "desc": "Jika x atau pemalar terperangkap di penyebut seperti y = x/(px + q), salingkan kedua-dua belah: 1/y = (px + q)/x = q(1/x) + p."
+            },
+            {
+              "term": "Teknik Logaritma (log₁₀)",
+              "desc": "Bagi y = pqˣ, ambil log₁₀: log₁₀ y = (log₁₀ q)x + log₁₀ p. Bagi y = axⁿ: log₁₀ y = n(log₁₀ x) + log₁₀ a."
+            }
+          ],
+          "spokenText": "Teliti kedua dua strategi penukaran pada rajah zon dua. Ingat peraturan paling utama: apabila membandingkan persamaan kamu dengan wai besar sama dengan em eks besar tambah si, pastikan tiada huruf eks kecil atau wai kecil yang tertinggal di dalam em atau si."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 6, 7 & 8: Bentuk Polinomial & Eksponen",
+          "examples": [
+            {
+              "title": "Contoh 7 (Buku Teks m.s. 163): Tukar 3y - px² = qx & Cari p, q",
+              "problem": "Tukarkan 3y - px² = qx kepada bentuk linear y/x melawan x. Jika pintasan-Y ialah 22 dan kecerunan ialah -2, cari p dan q.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bahagi kedua-dua belah dengan 3x",
+                  "math": "3y/(3x) - px²/(3x) = qx/(3x)  ⇒  y/x = (p/3)x + q/3",
+                  "note": "Banding Y = mX + c: Y = y/x, X = x, m = p/3, c = q/3."
+                },
+                {
+                  "label": "Langkah 2 — Samakan pintasan-Y dengan q/3",
+                  "math": "q/3 = 22  ⇒  q = 66",
+                  "note": "Pintasan-Y dibaca terus apabila X = x = 0."
+                },
+                {
+                  "label": "Langkah 3 — Samakan kecerunan dengan p/3",
+                  "math": "p/3 = -2  ⇒  p = -6",
+                  "note": "Semak semula: 3y + 6x² = 66x ⇒ y/x = -2x + 22 (tepat!)."
+                }
+              ],
+              "answer": "y/x = (p/3)x + q/3; p = -6, q = 66",
+              "spokenText": "Pada kad empat, kita laksanakan Contoh Tujuh buku teks. Untuk menukarkan tiga wai tolak pi eks kuasa dua sama dengan kiu eks kepada wai per eks melawan eks, bahagikan seluruh persamaan dengan tiga eks. Ini memberi kecerunan pi per tiga dan pintasan kiu per tiga, lalu menghasilkan nilai kiu enam puluh enam dan pi negatif enam."
+            },
+            {
+              "title": "Contoh 6 & 8 (m.s. 162, 164): Tukar y = pqˣ & Cari p, q",
+              "problem": "Tukarkan y = pqˣ kepada bentuk linear. Jika graf log₁₀ y melawan x mempunyai kecerunan 0.3010 dan pintasan-Y 0.6990, cari nilai p dan q.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Ambil log₁₀ kedua-dua belah",
+                  "math": "log₁₀ y = log₁₀(pqˣ) = (log₁₀ q)x + log₁₀ p",
+                  "note": "Y = log₁₀ y, X = x, m = log₁₀ q dan c = log₁₀ p."
+                },
+                {
+                  "label": "Langkah 2 — Cari nilai q daripada kecerunan m",
+                  "math": "log₁₀ q = 0.3010  ⇒  q = 10⁰·³⁰¹⁰ = 2",
+                  "note": "Gunakan fungsi antilog (10ˣ) pada kalkulator."
+                },
+                {
+                  "label": "Langkah 3 — Cari nilai p daripada pintasan-Y c",
+                  "math": "log₁₀ p = 0.6990  ⇒  p = 10⁰·⁶⁹⁹⁰ = 5",
+                  "note": "Maka persamaan asal ialah y = 5(2ˣ)."
+                }
+              ],
+              "answer": "log₁₀ y = (log₁₀ q)x + log₁₀ p; p = 5, q = 2",
+              "spokenText": "Kad lima menunjukkan teknik logaritma bagi persamaan eksponen wai sama dengan pi darab kiu kuasa eks. Ambil log asas sepuluh pada kedua dua belah supaya kecerunan em ialah log kiu dan pintasan si ialah log pi. Menggunakan antilog sepuluh kuasa sifar perpuluhan tiga kosong satu kosong dan sifar perpuluhan enam sembilan sembilan kosong memberi nilai kiu sama dengan dua dan pi sama dengan lima."
+            }
+          ],
+          "spokenText": "Teliti langkah pemelinearan dan pengambilan antilog di zon tiga. Pastikan pekali bagi wai besar di sebelah kiri sentiasa satu sebelum membandingkan em dan si."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 6.2 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Persamaan y = x / (px + q) diplot sebagai 1/y melawan 1/x. Nyatakan kecerunan m dan pintasan-Y c dalam sebutan p dan q.",
+              "options": [
+                "m = p, c = q",
+                "m = q, c = p",
+                "m = 1/q, c = 1/p",
+                "m = -q, c = p"
+              ],
+              "answer": 1,
+              "explanation": "Salingkan kedua-dua belah: 1/y = (px + q)/x = p + q(1/x) ⇒ 1/y = q(1/x) + p. Dengan Y = 1/y dan X = 1/x, maka m = q dan c = p.",
+              "spokenText": "Soalan pertama pada kad enam menguji teknik salingan pecahan. Salingkan kedua dua belah persamaan wai bersamaan eks bahagi kurungan pi eks tambah kiu, kemudian pecahkan pengangka supaya menjadi ungkapan dalam satu per eks."
+            },
+            {
+              "q": "Graf garis lurus log₁₀ y melawan log₁₀ x bagi y = pxⁿ mempunyai kecerunan 1.5 dan pintasan paksi mencancang 0.3010. Cari nilai p dan n.",
+              "options": [
+                "p = 2, n = 1.5",
+                "p = 1.5, n = 2",
+                "p = 0.3010, n = 1.5",
+                "p = 10, n = 1.5"
+              ],
+              "answer": 0,
+              "explanation": "Ambil log₁₀: log₁₀ y = n log₁₀ x + log₁₀ p. Bandingkan dengan Y = mX + c: n = m = 1.5 dan log₁₀ p = 0.3010 ⇒ p = 10⁰·³⁰¹⁰ = 2.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, tukarkan persamaan kuasa wai sama dengan pi eks kuasa en dengan mengambil log sepuluh di kedua dua belah. Bandingkan paksi log sepuluh eks untuk mengenal pasti nilai en serta gunakan antilog untuk mencari nilai pi."
+            }
+          ],
+          "spokenText": "Uji kemahiran menukar bentuk linear kamu dalam zon empat ini. Sentiasa susun persamaan mengikut label paksi yang diminta oleh soalan."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 6.2 & Jambatan ke Aplikasi Eksperimen",
+          "takeaways": [
+            "Dalam Y = mX + c, pemboleh ubah asal (x, y) hanya boleh berada dalam Y dan X, bukan dalam m atau c.",
+            "Gunakan pendaraban/pembahagian x atau salingan (1/y) untuk meluruskan persamaan polinomial dan pecahan.",
+            "Gunakan log₁₀ pada kedua-dua belah untuk meluruskan y = pqˣ dan y = axⁿ, serta ambil 10ᶜ / 10ᵐ untuk mencari pemalar asal."
+          ],
+          "examReminder": "Periksa dua kali sama ada label soalan ialah log₁₀ y melawan x (eksponen) atau log₁₀ y melawan log₁₀ x (persamaan kuasa), kerana kedudukan pemalar dan kuasa bertukar tempat!",
+          "nextLessonId": "amt4-6-3",
+          "nextLessonLabel": "Sambung Kelas 6.3: Aplikasi Hukum Linear",
+          "spokenText": "Hebat! Kamu sudah menguasai teknik menukarkan pelbagai persamaan tak linear kepada garis lurus dalam enam perpuluhan dua. Jom ke kelas terakhir Bab Enam iaitu enam perpuluhan tiga untuk mengaplikasikan Hukum Linear kepada data eksperimen penuh."
+        }
+      }
+    },
+    {
+      "id": "amt4-6-3",
+      "code": "6.3",
+      "title": "Aplikasi Hukum Linear & Masalah Eksperimen",
+      "shortTitle": "Aplikasi Hukum Linear",
+      "pages": "m.s. 166–169",
+      "sp": "SP 6.3.1",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Mengaut 10 Markah Penuh Soalan Wajib Eksperimen Kertas 2?",
+          "hook": "Setiap tahun dalam Kertas 2 Bahagian B SPM, terdapat satu soalan wajib 10 markah Hukum Linear! Bermula daripada jadual bacaan eksperimen tumbesaran tumbuhan atau bandul, anda menlinear, melukis garis penyuaian terbaik, mengesan ralat dan mengira pemalar fizik.",
+          "objectives": [
+            "Membina jadual nilai terubah (seperti (P - 180)/K atau log₁₀ y) dengan skala graf Kertas 2 yang sah.",
+            "Mengesan dan mengabaikan titik ralat terpencil (outlier) semasa melukis garis penyuaian terbaik.",
+            "Menentukan nilai pemalar eksperimen dan membuat ramalan nilai pemboleh ubah asal y atau x."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Bab Enam, enam perpuluhan tiga mengikut buku teks muka surat seratus enam puluh enam hingga seratus enam puluh sembilan mengenai Aplikasi Hukum Linear. Mari pelajari strategi lengkap menjawab soalan eksperimen dan kertas dua es pi em."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Aliran Kerja Eksperimen Hukum Linear (Jadual → Graf → Pemalar)",
+          "diagramType": "am-linear-apps",
+          "diagramCaption": "Rajah 6.3: Tiga langkah aplikasi eksperimen Hukum Linear — (1) Bina jadual X, Y mengikut skala graf; (2) Lukis garis lurus penyuaian terbaik; (3) Banding m dan c untuk mencari pemalar.",
+          "formulaBox": "1. Jadual X, Y (2–3 t.p.)  →  2. Garis Lurus Terbaik (skala 1, 2, 5)  →  3. Cari Pemalar & Ramalan",
+          "diagramSpoken": "Rajah pada kad dua memaparkan tiga langkah sistematik eksperimen Hukum Linear. Langkah pertama ialah membina jadual paksi eks besar dan wai besar mengikut skala kertas graf yang seragam. Langkah kedua ialah melukis garis penyuaian terbaik untuk membaca pintasan si serta mengira kecerunan em daripada dua titik berjauhan. Langkah ketiga ialah membandingkan em dan si untuk mencari pemalar.",
+          "conceptsSpoken": "Kad tiga menekankan empat panduan markah penuh kertas dua. Pertama, hanya gunakan skala dua sentimeter bersamaan satu, dua atau lima dan gandaannya. Kedua, abaikan satu titik yang tersasar jauh sebagai ralat eksperimen. Ketiga, susun persamaan tepat mengikut label paksi sebelum membanding pemalar. Keempat, tukarkan semula bacaan graf wai besar kepada nilai asal wai.",
+          "concepts": [
+            {
+              "term": "Skala Graf Sah (1, 2, 5)",
+              "desc": "Sentiasa pilih skala mudah seperti 2 cm : 1, 2, 5, 0.2, 0.5 atau 10 unit. Elakkan skala ganjil (3, 4, 6, 7, 9) yang sukar diplot!"
+            },
+            {
+              "term": "Titik Ralat Terpencil (Outlier)",
+              "desc": "Jika 5 daripada 6 titik sejajar dan 1 titik terkeluar jauh, abaikan titik ralat itu apabila mengimbangi garis penyuaian terbaik."
+            },
+            {
+              "term": "Pembandingan Terus Pemalar",
+              "desc": "Susun semula persamaan eksperimen supaya Y di kiri dan mX + c di kanan sebelum memadankan kecerunan m dan pintasan c."
+            },
+            {
+              "term": "Menukar Balik ke Nilai Asal",
+              "desc": "Jika graf memberi nilai pada paksi Y = y/x, ingat darab semula dengan x untuk mendapat nilai y sebenar (bukan terus ambil nilai Y!)."
+            }
+          ],
+          "spokenText": "Teliti aliran kerja eksperimen pada rajah zon dua. Apabila membuat ramalan daripada graf, semak label paksi mencancang terlebih dahulu agar kamu tidak tersalah menyamakan bacaan wai besar seperti wai per eks atau log wai dengan nilai wai asal."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 9 & Masalah Paksi Terubah",
+          "examples": [
+            {
+              "title": "Contoh 9 (Buku Teks m.s. 166–167): Eksperimen Hormon Tumbuhan",
+              "problem": "Tumbesaran P dan kepekatan hormon K dihubungkan oleh P = 180 + rK - sK². Graf (P - 180)/K melawan K mempunyai pintasan-Y = 1.6 dan melalui (10, -4). Cari nilai r dan s.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tukar persamaan kepada bentuk linear Y = mX + c",
+                  "math": "P - 180 = rK - sK²  ⇒  (P - 180)/K = -sK + r",
+                  "note": "Banding Y = (P - 180)/K dan X = K: maka m = -s dan c = r."
+                },
+                {
+                  "label": "Langkah 2 — Tentukan nilai r daripada pintasan-Y",
+                  "math": "c = 1.6  ⇒  r = 1.6",
+                  "note": "Pintasan paksi mencancang terus memberikan nilai r."
+                },
+                {
+                  "label": "Langkah 3 — Tentukan nilai s daripada kecerunan m",
+                  "math": "-s = (-4 - 1.6) / (10 - 0) = -5.6 / 10 = -0.56  ⇒  s = 0.56",
+                  "note": "Kira kecerunan menggunakan (0, 1.6) dan (10, -4) di atas garis."
+                }
+              ],
+              "answer": "r = 1.6, s = 0.56",
+              "spokenText": "Pada kad empat, kita selesaikan Contoh Sembilan buku teks berkaitan kepekatan hormon tumbuhan. Pindahkan seratus lapan puluh ke kiri dan bahagi semua sebutan dengan kei untuk memperoleh ungkapan negatif es kei tambah ar. Pintasan wai satu perpuluhan enam terus memberi nilai ar, manakala kecerunan negatif sifar perpuluhan lima enam memberi nilai es bersamaan sifar perpuluhan lima enam."
+            },
+            {
+              "title": "Aplikasi Paksi Terubah: Cari Pemalar & Ramalan Nilai Asal y",
+              "problem": "Graf garis lurus y/x melawan x bagi y = ax² + bx melalui titik (2, 5) dan (6, 13). Cari nilai a, b dan nilai y apabila x = 3.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Linearkan y = ax² + bx dan cari a",
+                  "math": "y/x = ax + b  ⇒  a = m = (13 - 5) / (6 - 2) = 8 / 4 = 2",
+                  "note": "Kecerunan graf y/x melawan x ialah pemalar a."
+                },
+                {
+                  "label": "Langkah 2 — Cari pintasan b dengan mengganti (2, 5)",
+                  "math": "5 = 2(2) + b  ⇒  b = 5 - 4 = 1",
+                  "note": "Persamaan linear lengkap: y/x = 2x + 1."
+                },
+                {
+                  "label": "Langkah 3 — Ramal nilai y apabila x = 3",
+                  "math": "y/3 = 2(3) + 1 = 7  ⇒  y = 7 × 3 = 21",
+                  "note": "Jangan berhenti pada Y = 7; darabkan dengan x = 3 untuk mendapat y = 21!"
+                }
+              ],
+              "answer": "a = 2, b = 1; apabila x = 3, y = 21",
+              "spokenText": "Kad lima menunjukkan cara mencari pemalar dan membuat ramalan nilai asal wai daripada paksi terubah wai per eks melawan eks. Kecerunan antara dua koma lima dan enam koma tiga belas memberi ei sama dengan dua dan bi sama dengan satu. Apabila eks sama dengan tiga, nilai paksi wai per eks ialah tujuh, maka nilai wai sebenar ialah tujuh darab tiga iaitu dua puluh satu."
+            }
+          ],
+          "spokenText": "Perhatikan langkah penyelesaian eksperimen di zon tiga. Sentiasa pastikan pemalar negatif seperti negatif es dibandingkan bersama tanda negatifnya daripada kecerunan graf."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 6.3 & Aplikasi Sains",
+          "checks": [
+            {
+              "q": "Pada graf garis lurus dengan paksi mencancang Y = y/x dan paksi mengufuk X = x, satu titik di atas garis ialah (3, 4). Apakah nilai pemboleh ubah asal y apabila x = 3?",
+              "options": [
+                "y = 4",
+                "y = 12",
+                "y = 4/3",
+                "y = 7"
+              ],
+              "answer": 1,
+              "explanation": "Koordinat (X, Y) = (3, 4) bermaksud x = 3 dan y/x = 4. Oleh itu y/3 = 4 ⇒ y = 12.",
+              "spokenText": "Soalan pertama pada kad enam menguji bacaan paksi terubah. Jika paksi mencancang ialah wai per eks dan nilainya pada eks sama dengan tiga ialah empat, bagaimanakah cara mendapatkan nilai asal wai?"
+            },
+            {
+              "q": "Dalam eksperimen bandul, tempoh ayunan T dan panjang l dihubungkan oleh T² = (4π² / g) l. Jika graf T² melawan l mempunyai kecerunan 4.0 dan π = 3.142, hitung nilai anggaran pecutan graviti g (betul kepada 2 tempat perpuluhan).",
+              "options": [
+                "9.81",
+                "10.00",
+                "9.87",
+                "3.14"
+              ],
+              "answer": 2,
+              "explanation": "Bandingkan T² = (4π²/g) l dengan Y = mX + c: kecerunan m = 4π²/g = 4.0 ⇒ g = π² = (3.142)² = 9.872 ≈ 9.87.",
+              "spokenText": "Soalan kedua pada kad tujuh menghubungkan Hukum Linear dengan eksperimen fizik bandul ringkas. Samakan kecerunan empat perpuluhan sifar dengan ungkapan empat pai kuasa dua bahagi ji, kemudian selesaikan untuk pecutan graviti ji."
+            }
+          ],
+          "spokenText": "Cuba jawab kedua dua soalan aplikasi dalam zon empat ini untuk menguji ketelitian kamu membaca paksi terubah dan rumus sains."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 6! Sedia Untuk Latihan Topikal",
+          "takeaways": [
+            "Gunakan skala mudah (1, 2, 5 atau gandaannya per 2 cm) dan abaikan titik ralat terpencil semasa melukis garis penyuaian terbaik.",
+            "Bandingkan bentuk terlinear Y = mX + c dengan label paksi graf untuk menyelesaikan pemalar eksperimen.",
+            "Anda telah menamatkan keseluruhan Bab 6 Hukum Linear (6.1 hingga 6.3) mengikut buku teks KSSM!"
+          ],
+          "examReminder": "Dalam soalan Kertas 2 Bahagian B, pastikan anda menulis tajuk paksi dan skala di kertas graf, melukis segitiga kecerunan di atas garis, serta menyemak julat jawapan dengan menggantikan semula ke dalam persamaan asal!",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Latihan Topikal Bab 6 Matematik Tambahan",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan keseluruhan Bab Enam Hukum Linear daripada garis penyuaian terbaik hingga aplikasi eksperimen. Sebagai langkah seterusnya, teruskan ke latihan topikal Bab Enam untuk berlatih melukis dan mentafsir graf peperiksaan es pi em."
+        }
+      }
+    }
+  ]
+}

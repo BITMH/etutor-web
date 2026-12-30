@@ -1,0 +1,855 @@
+{
+  "chapterId": "fizik-t4-bab05",
+  "form": 4,
+  "subject": "Fizik",
+  "subjectCode": "4531",
+  "bab": 5,
+  "title": "Gelombang",
+  "pages": "170-227",
+  "spRange": "SP 5.1.1 – 5.7.3",
+  "summary": "Kuasai asas gelombang melintang dan membujur, tafsiran graf sesaran-masa dan sesaran-jarak (f = 1/T, v = fλ), tangki riak dan stroboskop, fenomena pelembapan serta resonans Bandul Barton, hukum pantulan (i = r) dan SONAR, pembiasan gelombang dalam-cetek serta bunyi siang-malam, pembelauan celah, interferens dwicelah Young (λ = ax/D), dan tujuh jalur spektrum gelombang elektromagnet KSSM Fizik Tingkatan 4.",
+  "practiceUrl": "../nota-interaktif/fizik-t4-bab05/",
+  "lessons": [
+    {
+      "id": "fz4-5-1",
+      "code": "5.1–5.2",
+      "title": "Asas Gelombang, Graf s–t & s–d, Tangki Riak, Pelembapan & Resonans",
+      "shortTitle": "Asas Gelombang, Pelembapan & Resonans",
+      "pages": "m.s. 172–187",
+      "sp": "SP 5.1.1 – 5.2.2",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Jambatan Tacoma Narrows Boleh Runtuh Akibat Tiupan Angin?",
+          "diagramType": "f4-b05-melintang-membujur",
+          "diagramCaption": "Rajah 5.4 & 5.6: Perbandingan arah getaran zarah dengan arah perambatan bagi gelombang melintang dan gelombang membujur.",
+          "hook": "Pada tahun 1940, Jambatan Gantung Tacoma Narrows berayun liar lalu runtuh bukan kerana ribut taufan, tetapi kerana frekuensi tiupan angin menyamai frekuensi asli jambatan itu. Apakah tenaga tanpa jirim yang memacu semua gelombang?",
+          "objectives": [
+            "Membezakan gelombang progresif dengan pegun, gelombang mekanik dengan elektromagnet, serta gelombang melintang dengan membujur.",
+            "Menentukan amplitud A, tempoh T, frekuensi f = 1/T, panjang gelombang λ dan laju v = fλ daripada graf s–t dan s–d.",
+            "Menerangkan pelembapan luaran-dalaman serta fenomena resonans dalam Kit Tala Bunyi dan Bandul Barton."
+          ],
+          "spokenText": "Selamat datang ke kelas Fizik tingkatan empat bab lima tentang gelombang. Pernahkah kamu melihat gabus di atas air hanya teroleng naik turun tanpa hanyut apabila riak gelombang melaluinya, atau bagaimana bunyi nyanyian bernada tinggi boleh memecahkan gelas kaca? Hari ini kita akan menguasai asas gelombang, graf sesaran, tangki riak, pelembapan, dan resonans.",
+          "image": {
+            "src": "images/fizik/fz4-5-1-c1.webp",
+            "alt": "Mengapa Jambatan Tacoma Narrows Boleh Runtuh Akibat Tiupan Angin?",
+            "credit": "Wikimedia Commons (CC BY-SA 2.0)"
+          },
+          "video": {
+            "src": "video/fizik/fz4-5-1.mp4",
+            "poster": "images/fizik/fz4-5-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Penghasilan & Pengelasan",
+          "title": "Gelombang Memindahkan Tenaga Tanpa Memindahkan Jirim",
+          "facts": [
+            {
+              "lead": "Pemindahan Tenaga (Aktiviti 5.1–5.2):",
+              "text": "Gelombang dijana oleh sistem berayun atau bergetar; reben pada spring slinki kekal bergetar di kedudukan asalnya semasa tenaga merambat dari hujung A ke hujung B."
+            },
+            {
+              "lead": "Progresif vs Pegun:",
+              "text": "Gelombang progresif mempunyai profil yang merambat mengikut masa (riak air, slinki, bunyi), manakala profil gelombang pegun tidak merambat (tali gitar, ukulele, seruling, gendang)."
+            },
+            {
+              "lead": "Mekanik vs Elektromagnet:",
+              "text": "Gelombang mekanik memerlukan medium zarah untuk merambat (air, bunyi, seismik), manakala gelombang elektromagnet merambat melalui vakum tanpa medium."
+            }
+          ],
+          "mnemonic": "Melintang = Puncak & Lembangan (getar ⊥ rambat) | Membujur = Mampatan & Renggangan (getar // rambat).",
+          "spokenText": "Setiap gelombang terhasil daripada getaran atau ayunan yang memindahkan tenaga tanpa memindahkan jirim medium. Gelombang progresif bergerak maju seperti riak air dan bunyi, manakala gelombang pegun terperangkap pada tali gitar. Selain itu, gelombang mekanik memerlukan medium zarah, manakala gelombang elektromagnet dapat merambat melalui ruang vakum.",
+          "image": {
+            "src": "images/fizik/fz4-5-1-c2.webp",
+            "alt": "Gelombang Memindahkan Tenaga Tanpa Memindahkan Jirim",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Tangki Riak & Stroboskop",
+          "title": "Bagaimana Tangki Riak dan Stroboskop Mengukur Panjang Gelombang?",
+          "chain": [
+            {
+              "step": "Penggetar Satah & Sfera",
+              "text": "Penggetar satah menjana muka gelombang lurus, manakala penggetar sfera menjana muka gelombang membulat di atas takung air perspek."
+            },
+            {
+              "step": "Pembentukan Jalur Cerah & Gelap",
+              "text": "Puncak gelombang bertindak seperti kanta cembung memfokus cahaya lampu menjadi jalur cerah, manakala lembangan menjadi jalur gelap di skrin."
+            },
+            {
+              "step": "Pembekuan oleh Stroboskop Xenon",
+              "text": "Frekuensi kilatan stroboskop dilaraskan sehingga corak gelombang kelihatan pegun supaya jarak merentasi 5 jalur cerah (4λ) boleh diukur dengan jitu."
+            }
+          ],
+          "analogy": "Puncak riak air memfokus cahaya ke skrin putih sama seperti kanta pembesar memfokus cahaya matahari.",
+          "spokenText": "Di dalam makmal, tangki riak digunakan untuk memerhati sifat gelombang air. Penggetar satah menghasilkan gelombang lurus manakala penggetar sfera menghasilkan gelombang membulat. Puncak air memfokus cahaya menjadi jalur cerah di atas skrin, dan stroboskop digital xenon membekukan corak supaya jarak panjang gelombang dapat diukur merentasi beberapa jalur cerah berturutan."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · 5 Ciri & 2 Graf Utama",
+          "title": "Mentafsir Graf Sesaran-Masa (s–t) dan Graf Sesaran-Jarak (s–d)",
+          "diagramType": "f4-b05-graf-st-sd",
+          "diagramCaption": "Rajah 5.14 & 5.15: Graf s–t memberikan Amplitud A dan Tempoh T, manakala graf s–d memberikan Amplitud A dan Panjang Gelombang λ.",
+          "clauses": [
+            {
+              "clause": "5 Kuantiti Asas Jadual 5.1:",
+              "text": "Amplitud A (sesaran maksimum dari kedudukan keseimbangan), Tempoh T (masa satu ayunan lengkap), Frekuensi f = 1/T (Hz), Panjang gelombang λ (jarak dua titik sefasa berturutan) dan Laju gelombang v = f λ (m s⁻¹)."
+            },
+            {
+              "clause": "Graf Sesaran Melawan Masa (s–t):",
+              "text": "Paksi mendatar ialah masa t, jadi jarak mengufuk antara dua puncak berturutan ialah Tempoh T. Frekuensi dihitung daripada f = 1 / T."
+            },
+            {
+              "clause": "Graf Sesaran Melawan Jarak (s–d):",
+              "text": "Paksi mendatar ialah jarak d, jadi jarak mengufuk antara dua puncak berturutan ialah Panjang Gelombang λ. Gabungkan f dan λ untuk mendapat v = f λ."
+            }
+          ],
+          "spokenText": "Dua graf utama gelombang sangat kerap disoal dalam peperiksaan. Graf sesaran melawan masa memberi nilai amplitud ei dan tempoh ti, yang membolehkan kita mengira frekuensi ef sama dengan satu per ti. Graf sesaran melawan jarak pula memberi amplitud ei dan panjang gelombang lamda. Seterusnya, laju gelombang vi dihitung dengan mendarabkan frekuensi ef dengan panjang gelombang lamda.",
+          "image": {
+            "src": "images/fizik/fz4-5-1-c4.webp",
+            "alt": "Mentafsir Graf Sesaran-Masa (s–t) dan Graf Sesaran-Jarak (s–d)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mengira Frekuensi dan Laju Gelombang daripada Graf",
+          "q": "Satu gelombang melintang mempunyai tempoh T = 0.04 s pada graf s–t dan jarak antara dua puncak berturutan ialah 15 cm pada graf s–d. Berapakah frekuensi dan laju gelombang tersebut?",
+          "options": [
+            "f = 25 Hz, v = 3.75 m s⁻¹",
+            "f = 25 Hz, v = 375 m s⁻¹",
+            "f = 40 Hz, v = 6.00 m s⁻¹",
+            "f = 0.04 Hz, v = 0.60 m s⁻¹"
+          ],
+          "answer": 0,
+          "explanation": "Frekuensi f = 1 / T = 1 / 0.04 = 25 Hz. Tukarkan λ = 15 cm = 0.15 m. Laju v = f λ = 25 × 0.15 = 3.75 m s⁻¹.",
+          "spokenText": "Mari uji pengiraan gelombang daripada data graf. Jika tempoh satu ayunan ialah sifar perpuluhan sifar empat saat dan jarak antara dua puncak berturutan ialah lima belas sentimeter, tukar sentimeter kepada meter dahulu sebelum menghitung frekuensi dan laju gelombang."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Pelembapan & Resonans",
+          "title": "Pelembapan Luaran-Dalaman, Ayunan Paksa dan Resonans (5.2)",
+          "clauses": [
+            {
+              "clause": "Pelembapan (Rajah 5.23–5.24):",
+              "text": "Penyusutan amplitud sistem ayunan dari semasa ke semasa akibat kehilangan tenaga. Pelembapan luaran mengatasi rintangan udara atau geseran; pelembapan dalaman berpunca daripada mampatan serta renggangan zarah dalam sistem."
+            },
+            {
+              "clause": "Kesan ke atas Ciri Ayunan:",
+              "text": "Semasa pelembapan, amplitud A berkurang secara beransur-ansur hingga sifar, tetapi tempoh T dan frekuensi asli f kekal MALAR."
+            },
+            {
+              "clause": "Ayunan Paksa & Resonans:",
+              "text": "Resonans berlaku apabila suatu sistem dipaksa berayun oleh daya luar yang mempunyai frekuensi menyamai frekuensi asli sistem tersebut, menyebabkan pemindahan tenaga maksimum dan ayunan amplitud maksimum."
+            }
+          ],
+          "mnemonic": "Pelembapan: A turun, f & T KEKAL | Resonans: f daya luar = f asli -> Amplitud MAKSIMUM.",
+          "spokenText": "Dalam subtopik lima perpuluhan dua, pelembapan berlaku apabila amplitud ayunan menyusut akibat kehilangan tenaga melalui rintangan udara atau pergeseran zarah dalaman, namun frekuensi asli dan tempoh kekal malar. Resonans pula berlaku semasa ayunan paksa apabila frekuensi daya luar menyamai frekuensi asli sistem lalu menghasilkan ayunan beramplitud maksimum.",
+          "image": {
+            "src": "images/fizik/fz4-5-1-c6.webp",
+            "alt": "Pelembapan Luaran-Dalaman, Ayunan Paksa dan Resonans (5.2)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Pelembapan & Resonans",
+          "title": "Perbandingan Fenomena Pelembapan dengan Resonans (Bandul Barton)",
+          "diagramType": "f4-b05-pelembapan-resonans",
+          "diagramCaption": "Rajah 5.23 & 5.25: Graf pelembapan menunjukkan amplitud mengecil pada tempoh sama, dan Bandul Barton membuktikan resonans apabila panjang tali sama.",
+          "columns": [
+            "Pelembapan (Ayunan Bebas Kehilangan Tenaga)",
+            "Resonans (Ayunan Paksa Pemindahan Tenaga)"
+          ],
+          "rows": [
+            {
+              "aspect": "Perubahan Amplitud & Tenaga",
+              "left": "Amplitud berkurang hingga sifar kerana tenaga mekanikal hilang sebagai haba.",
+              "right": "Amplitud mencapai maksimum kerana tenaga luar dipindahkan secara optimum."
+            },
+            {
+              "aspect": "Frekuensi & Tempoh",
+              "left": "Tempoh T dan frekuensi asli f kekal malar sepanjang penyusutan.",
+              "right": "Berlaku tepat apabila frekuensi pemaksa menyamai frekuensi asli sistem."
+            },
+            {
+              "aspect": "Contoh & Bukti Eksperimen",
+              "left": "Buaian yang berhenti perlahan-lahan apabila tidak lagi ditolak.",
+              "right": "Bandul Barton (cawan C sama panjang tali dengan X), Kit Tala Bunyi, Jambatan Tacoma."
+            }
+          ],
+          "analogy": "Bandul Barton ibarat dua buaian sama panjang rantai: menolak buaian pertama pada rentak aslinya mengayunkan buaian kedua dengan amat tinggi.",
+          "spokenText": "Jadual pada kad tujuh membandingkan pelembapan dengan resonans. Semasa pelembapan, amplitud menyusut akibat kehilangan tenaga tetapi tempoh kekal seragam. Sebaliknya, dalam eksperimen Bandul Barton, cawan kertas yang mempunyai panjang tali sama dengan ladung loyang eks berkongsi frekuensi asli yang sama lalu beresonans dengan amplitud paling besar."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Kesan Resonans Dunia Nyata",
+          "title": "Jambatan Millennium London, Tala Bunyi & Peralatan Muzik",
+          "facts": [
+            {
+              "lead": "Kit Tala Bunyi P & Q (Aktiviti 5.9):",
+              "text": "Apabila tala bunyi P diketuk, gelombang bunyi memaksa tala bunyi Q yang mempunyai frekuensi asli sama untuk turut bergetar dan mengeluarkan bunyi kuat apabila tala P dihentikan."
+            },
+            {
+              "lead": "Kejuruteraan Jambatan (Aktiviti 5.10):",
+              "text": "Jambatan Pejalan Kaki Millennium London (Jun 2000) berayun teruk akibat derapan langkah 2 000 pejalan kaki dan terpaksa dipasang penyerap hentak untuk melembapkan resonans; sebaliknya gitar dan seruling memanfaatkan resonans untuk menguatkan bunyi."
+            }
+          ],
+          "mnemonic": "Bandul Barton SPM: Panjang tali sama -> Frekuensi asli sama -> Resonans berlaku -> Amplitud maksimum.",
+          "spokenText": "Resonans boleh membawa bahaya atau manfaat bergantung kepada kawalannya. Jambatan Gantung Tacoma Narrows dan Jambatan Millennium London mengalami ayunan berbahaya apabila frekuensi daya luar menyamai frekuensi asli struktur, sehingga memerlukan pemasangan peredam hentakan. Sebaliknya, alat muzik dan tala bunyi memanfaatkan resonans untuk menguatkan bunyi.",
+          "image": {
+            "src": "images/fizik/fz4-5-1-c8.webp",
+            "alt": "Jambatan Millennium London, Tala Bunyi & Peralatan Muzik",
+            "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Meramalkan Gerakan Bandul Barton",
+          "q": "Dalam susunan Bandul Barton, ladung loyang X berpanjang tali 40 cm diayunkan. Antara lima cawan kertas A (20 cm), B (30 cm), C (40 cm), D (50 cm) dan E (60 cm), cawan manakah berayun dengan amplitud paling besar dan mengapakah?",
+          "options": [
+            "Cawan A kerana talinya paling pendek dan ringan",
+            "Cawan C kerana panjang talinya sama dengan X, maka frekuensi aslinya sama dan berlaku resonans",
+            "Cawan E kerana talinya paling panjang mempunyai momentum paling tinggi",
+            "Semua cawan berayun dengan amplitud yang sama"
+          ],
+          "answer": 1,
+          "explanation": "Tempoh dan frekuensi asli bandul ringkas bergantung pada panjang tali. Cawan C sama panjang (40 cm) dengan X, maka mempunyai frekuensi asli yang sama dan mengalami resonans dengan amplitud maksimum.",
+          "spokenText": "Uji pemahaman kamu tentang Bandul Barton. Jika ladung loyang bertali empat puluh sentimeter diayunkan, cawan kertas manakah yang akan berayun dengan amplitud paling besar dan apakah sebab fiziknya?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Melakar Graf Pelembapan & Menerangkan Resonans (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Sebuah spring berladung berayun secara bebas di udara dan akhirnya berhenti. (a) Nyatakan dua perubahan kuantiti gelombang dalam proses pelembapan dan lakarkan graf sesaran melawan masa bagi tiga ayunan pertama. (b) Terangkan bagaimana sistem ayunan paksa mengekalkan amplitud malar. [4 markah]",
+          "steps": [
+            {
+              "code": "D1",
+              "label": "Ciri Pelembapan:",
+              "text": "Amplitud A dan tenaga sistem semakin berkurang, manakala tempoh T dan frekuensi f kekal malar."
+            },
+            {
+              "code": "D2",
+              "label": "Syarat Lakaran Graf:",
+              "text": "Lukis lengkung sinus di mana ketinggian puncak mengecil secara beransur-ansur dari kiri ke kanan, tetapi sela masa bagi setiap puncak (tempoh T) adalah sama lebar."
+            },
+            {
+              "code": "R1",
+              "label": "Tenaga Hilang Diganti:",
+              "text": "Daya luar berkala membekalkan tenaga secara berterusan untuk menggantikan tenaga yang hilang akibat pelembapan."
+            },
+            {
+              "code": "R2",
+              "label": "Syarat Resonans:",
+              "text": "Apabila frekuensi daya luar menyamai frekuensi asli spring, resonans berlaku lalu amplitud ayunan mencapai maksimum."
+            }
+          ],
+          "tip": "Semasa melakar graf pelembapan Kertas 2, guna pembaris menanda selang masa T yang sekata pada paksi-x dahulu supaya jarak antara puncak tidak menyempit!",
+          "spokenText": "Dalam peperiksaan kertas dua, apabila diminta melakar graf pelembapan, pastikan setiap puncak semakin rendah tetapi jarak mengufuk antara dua puncak kekal sama lebar kerana tempoh tidak berubah. Jelaskan juga bahawa ayunan paksa membekalkan tenaga luar untuk menggantikan tenaga yang hilang akibat geseran."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Mengukur Panjang Gelombang dengan Stroboskop di Tangki Riak",
+          "q": "Jarak antara 5 jalur cerah berturutan di atas skrin tangki riak ialah 12.0 cm apabila dibekukan dengan stroboskop berfrekuensi 20 Hz. Berapakah laju gelombang air itu?",
+          "options": [
+            "0.48 m s⁻¹",
+            "0.60 m s⁻¹",
+            "2.40 m s⁻¹",
+            "3.00 m s⁻¹"
+          ],
+          "answer": 1,
+          "explanation": "Lima jalur cerah berturutan mengandungi 4 selang panjang gelombang (4λ = 12.0 cm), maka λ = 12.0 / 4 = 3.0 cm = 0.03 m. Laju v = f λ = 20 × 0.03 = 0.60 m s⁻¹.",
+          "spokenText": "Soalan kei bat ini menguji perangkap bilangan selang pada tangki riak. Jika jarak merentasi lima jalur cerah berturutan ialah dua belas sentimeter pada frekuensi dua puluh hertz, berapakah bilangan selang panjang gelombang dan laju gelombang air itu?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 1",
+          "title": "Rumusan: Asas Gelombang, Graf, Pelembapan & Resonans",
+          "takeaways": [
+            "Gelombang memindahkan tenaga tanpa memindahkan jirim; graf s–t memberi A & T (f = 1/T) dan graf s–d memberi A & λ (v = fλ).",
+            "Dalam tangki riak, puncak membentuk jalur cerah dan lembangan membentuk jalur gelap; stroboskop menyamakan frekuensi kilatan untuk membekukan corak.",
+            "Pelembapan mengurangkan amplitud A dengan T & f malar, manakala resonans berlaku apabila frekuensi daya luar menyamai frekuensi asli sistem."
+          ],
+          "mnemonic": "s–t -> T | s–d -> λ | v = fλ | Pelembapan: A turun, T malar | Resonans: f luar = f asli.",
+          "examReminder": "Fokus SPM: Sentiasa kira bilangan selang (N - 1) antara N puncak atau N jalur cerah, dan tukar unit cm kepada meter sebelum mengira v.",
+          "nextLessonId": "fz4-5-2",
+          "nextLessonLabel": "Teruskan ke 5.3–5.4 · Pantulan & Pembiasan Gelombang",
+          "spokenText": "Tahniah kerana berjaya menamatkan pelajaran pertama bab lima. Kamu kini mahir mentafsir graf gelombang, menggunakan rumus halaju gelombang, serta membezakan pelembapan dengan resonans. Seterusnya, kita akan meneroka bagaimana gelombang terpantul dan terbias apabila mengenai sempadan.",
+          "image": {
+            "src": "images/fizik/fz4-5-1-c12.webp",
+            "alt": "Rumusan: Asas Gelombang, Graf, Pelembapan & Resonans",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz4-5-2",
+      "code": "5.3–5.4",
+      "title": "Pantulan Gelombang, SONAR & Pembiasan Dalam-Cetek",
+      "shortTitle": "Pantulan & Pembiasan Gelombang",
+      "pages": "m.s. 188–201",
+      "sp": "SP 5.3.1 – 5.4.4",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Ombak Mengganas di Tanjung tetapi Tenang di Teluk?",
+          "diagramType": "f4-b05-pantulan-gelombang",
+          "diagramCaption": "Rajah 5.30: Pantulan muka gelombang pada pemantul satah mematuhi i = r dengan frekuensi f, panjang gelombang λ dan laju v kekal tidak berubah.",
+          "hook": "Kapal nelayan dapat mengesan kumpulan ikan di laut dalam menggunakan pantulan ultrasonik SONAR, manakala perenang memilih teluk yang tenang berbanding tanjung berombak ganas. Kedua-duanya ialah permainan pantulan dan pembiasan gelombang.",
+          "objectives": [
+            "Melukis dan menerangkan pantulan gelombang serta mengenal pasti kuantiti yang kekal (λ, f, v) dan berubah (arah).",
+            "Mengira jarak atau kedalaman laut menggunakan rumus pantulan gema dan SONAR (2d = v t).",
+            "Menghuraikan pembiasan gelombang air (dalam-cetek), bunyi waktu siang-malam serta bentuk ombak di tanjung dan teluk."
+          ],
+          "spokenText": "Selamat kembali ke pelajaran kedua bab lima mengenai pantulan dan pembiasan gelombang. Pernahkah kamu tertanya tanya bagaimana kapal selam mengesan dasar laut tanpa melihatnya, atau mengapa suara orang bercakap di seberang tasik kedengaran lebih jelas pada waktu malam berbanding waktu siang? Mari kita pelajari pantulan dan pembiasan gelombang hari ini.",
+          "image": {
+            "src": "images/fizik/fz4-5-2-c1.webp",
+            "alt": "Mengapa Ombak Mengganas di Tanjung tetapi Tenang di Teluk?",
+            "credit": "Wikimedia Commons (CC0)"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Pantulan & Hukum i = r",
+          "title": "Muka Gelombang, Sinar Pantulan dan Empat Aplikasi Pantulan",
+          "facts": [
+            {
+              "lead": "Muka Gelombang & Arah Rambatan (Rajah 5.27):",
+              "text": "Muka gelombang ialah garis khayalan yang menyambungkan titik-titik sefasa pada jarak sama dari sumber, dan arah perambatan sentiasa berserenjang (90°) dengan muka gelombang."
+            },
+            {
+              "lead": "Jadual 5.2 Kesan Pantulan:",
+              "text": "Apabila muka gelombang terpantul, sudut tuju sama dengan sudut pantulan (i = r); arah perambatan berubah, tetapi frekuensi f, panjang gelombang λ dan laju v TIDAK berubah."
+            },
+            {
+              "lead": "4 Aplikasi Pantulan (Rajah 5.31):",
+              "text": "Pengimbasan ultrasonik memeriksa organ dalaman/fetus, piring parabola memantulkan gelombang radio ke hon suapan, SONAR mengesan ikan dan kedalaman laut (2d = v t), serta gelombang seismik pantulan mengesan struktur gas asli dasar laut."
+            }
+          ],
+          "mnemonic": "Pantulan: i = r | f, λ, v KEKAL SAMA | SONAR pergi dan balik = 2d = v t.",
+          "spokenText": "Semasa pantulan gelombang, arah rambatan sentiasa berserenjang dengan muka gelombang dan mematuhi hukum pantulan iaitu sudut tuju sama dengan sudut pantulan. Panjang gelombang, frekuensi dan laju gelombang tidak berubah langsung selepas terpantul. Prinsip ini digunakan dalam alat ultrasonik perubatan, piring satelit parabola, serta sistem sonar untuk mengira kedalaman laut dengan jarak dua kali ganda.",
+          "image": {
+            "src": "images/fizik/fz4-5-2-c2.webp",
+            "alt": "Muka Gelombang, Sinar Pantulan dan Empat Aplikasi Pantulan",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Langkah Lukisan Pantulan & Pembiasan",
+          "title": "Empat Langkah Wajib Melukis Rajah Muka Gelombang di Kertas 2",
+          "chain": [
+            {
+              "step": "Langkah 1 & 2: Sinar Tuju & Garis Normal",
+              "text": "Lukis sinar tuju AB berserenjang dengan muka gelombang tuju hingga ke sempadan B, kemudian lukis garis normal BN berserenjang dengan pemantul atau sempadan."
+            },
+            {
+              "step": "Langkah 3: Sinar Pantulan atau Biasan BC",
+              "text": "Bagi pantulan, lukis BC dengan sudut r = i; bagi pembiasan dalam ke cetek, bengkokkan BC mendekati normal (r < i)."
+            },
+            {
+              "step": "Langkah 4: Muka Gelombang Baharu",
+              "text": "Lukis garisan muka gelombang baharu berserenjang (90°) dengan BC — jarak sama λ bagi pantulan, tetapi lebih rapat (λ mengecil) bagi kawasan cetek."
+            }
+          ],
+          "analogy": "Anggap muka gelombang sebagai barisan tentera berkawad berpegangan tangan: bila sebelah kanan melangkah masuk ke lumpur cetek dan menjadi perlahan, seluruh barisan membelok mendekati normal!",
+          "spokenText": "Apabila melukis gambar rajah pantulan atau pembiasan gelombang dalam kertas dua, ikut empat langkah mudah ini. Pertama, lukis sinar tuju berserenjang dengan muka gelombang tuju. Kedua, lukis garis normal berserenjang dengan sempadan. Ketiga, lukis sinar pantulan atau biasan. Keempat, lukis muka gelombang baharu berserenjang dengan sinar baharu itu."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Pembiasan Dalam vs Cetek",
+          "title": "Perubahan Laju v, Panjang Gelombang λ dan Keabadian Frekuensi f",
+          "diagramType": "f4-b05-pembiasan-dalam-cetek",
+          "diagramCaption": "Rajah 5.36 & 5.37: Gelombang air memasuki kawasan cetek (plat perspeks) mengalami pengurangan v dan λ serta membias mendekati normal dengan f kekal.",
+          "clauses": [
+            {
+              "clause": "Dari Kawasan Dalam ke Kawasan Cetek (Jadual 5.3):",
+              "text": "Halaju gelombang v berkurang, panjang gelombang λ berkurang (muka gelombang lebih rapat), sudut biasan r < sudut tuju i (membias mendekati garis normal), manakala frekuensi f TIDAK berubah."
+            },
+            {
+              "clause": "Dari Kawasan Cetek ke Kawasan Dalam:",
+              "text": "Halaju v dan panjang gelombang λ bertambah, sudut biasan r > i (membias menjauhi garis normal), manakala frekuensi f masih kekal malar kerana bergantung pada sumber getaran sahaja."
+            },
+            {
+              "clause": "Persamaan Pembiasan Gelombang:",
+              "text": "Oleh sebab f1 = f2, maka v1 / λ1 = v2 / λ2. Jika muka gelombang masuk secara normal (i = 0°), arah tidak membengkok tetapi v dan λ tetap berubah!"
+            }
+          ],
+          "spokenText": "Pembiasan gelombang berlaku apabila halaju gelombang berubah semasa merentasi dua medium atau kedalaman berbeza. Apabila gelombang air bergerak dari kawasan dalam ke kawasan cetek di atas kepingan perspeks, halaju dan panjang gelombang berkurang lalu sinar membias mendekati garis normal. Namun ingat, frekuensi gelombang tidak berubah kerana ia hanya bergantung kepada sumber getaran.",
+          "image": {
+            "src": "images/fizik/fz4-5-2-c4.webp",
+            "alt": "Perubahan Laju v, Panjang Gelombang λ dan Keabadian Frekuensi f",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mengira Kedalaman Laut dengan SONAR & Pembiasan",
+          "q": "Satu isyarat SONAR berhalaju 1 500 m s⁻¹ dipancarkan dari kapal dan gema pantulan dari dasar laut diterima selepas 0.6 s. Berapakah kedalaman dasar laut itu?",
+          "options": [
+            "450 m",
+            "900 m",
+            "1 800 m",
+            "2 500 m"
+          ],
+          "answer": 0,
+          "explanation": "Isyarat bergerak pergi dan balik sejauh 2d dalam 0.6 s. Menggunakan 2d = v t: 2d = 1 500 × 0.6 = 900 m, maka kedalaman d = 900 / 2 = 450 m.",
+          "spokenText": "Mari uji kefahaman pantulan menggunakan sonar. Isyarat sonar berhalaju seribu lima ratus meter sesaat mengesan gema dari dasar laut selepas sifar perpuluhan enam saat. Ingat bahawa bunyi pergi dan balik dua kali jarak kedalaman sebelum memilih jawapan."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Pembiasan Alam Semula Jadi",
+          "title": "Fenomena Bunyi Siang-Malam serta Ombak Tanjung dan Teluk",
+          "clauses": [
+            {
+              "clause": "Bunyi Waktu Siang (Rajah 5.39):",
+              "text": "Udara berhampiran permukaan Bumi lebih panas dan kurang tumpat berbanding udara di atas, jadi bunyi bergerak lebih laju di bawah dan dibias MENJAUHI Bumi ke atas — pendengar jauh mendengar bunyi lemah."
+            },
+            {
+              "clause": "Bunyi Waktu Malam (Rajah 5.40):",
+              "text": "Udara berhampiran Bumi lebih sejuk dan lebih tumpat menyebabkan laju bunyi lebih perlahan di bawah; gelombang bunyi dibias MENDEKATI permukaan Bumi — suara kedengaran jauh lebih kuat dan jelas."
+            },
+            {
+              "clause": "Tanjung dan Teluk (Rajah 5.41):",
+              "text": "Tanjung ialah kawasan cetek di mana v dan λ mengecil lalu menumpukan tenaga gelombang menjadi ombak tinggi; teluk ialah kawasan dalam di mana tenaga disebarkan ke kawasan luas menghasilkan air tenang."
+            }
+          ],
+          "mnemonic": "Malam Sejuk -> Bunyi dibias ke Bumi (Jelas) | Tanjung Cetek -> Tenaga Tumpu (Ombak Tinggi) | Teluk Dalam -> Air Tenang.",
+          "spokenText": "Pembiasan turut menjelaskan dua fenomena alam yang menarik. Pada waktu malam, lapisan udara dekat tanah lebih sejuk berbanding udara atas, menyebabkan gelombang bunyi dibias ke bawah mendekati permukaan Bumi dan kedengaran lebih jelas. Di tepi pantai pula, tanjung yang cetek memperlahankan ombak dan menumpukan tenaga menghasilkan ombak tinggi, manakala teluk yang dalam menyebarkan tenaga menjadikan airnya tenang.",
+          "image": {
+            "src": "images/fizik/fz4-5-2-c6.webp",
+            "alt": "Fenomena Bunyi Siang-Malam serta Ombak Tanjung dan Teluk",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Pantulan vs Pembiasan",
+          "title": "Perbandingan Ciri Pantulan dengan Pembiasan serta Fenomena Siang-Malam",
+          "diagramType": "f4-b05-bunyi-siang-malam",
+          "diagramCaption": "Rajah 5.39–5.41: Pembiasan gelombang bunyi waktu siang dan malam serta pembengkokan muka gelombang laut di tanjung dan teluk.",
+          "columns": [
+            "Pantulan Gelombang (5.3)",
+            "Pembiasan Gelombang (5.4)"
+          ],
+          "rows": [
+            {
+              "aspect": "Punca Kejadian",
+              "left": "Muka gelombang melanggar penghalang keras atau pemantul satah.",
+              "right": "Gelombang merentas sempadan dua kedalaman atau suhu/ketumpatan berbeza."
+            },
+            {
+              "aspect": "Perubahan λ, v & f",
+              "left": "Panjang gelombang λ, laju v dan frekuensi f SEMUA TIDAK BERUBAH.",
+              "right": "Laju v dan λ BERUBAH; hanya frekuensi f yang kekal tidak berubah."
+            },
+            {
+              "aspect": "Hubungan Sudut",
+              "left": "Sudut tuju i = Sudut pantulan r.",
+              "right": "Dalam -> Cetek: r < i (dekati normal); Cetek -> Dalam: r > i (jauhi normal)."
+            }
+          ],
+          "analogy": "Dalam pantulan, bola melantun di padang yang sama (laju tetap); dalam pembiasan, kereta masuk dari jalan tar ke pasir pantai (laju dan jarak langkah berubah).",
+          "spokenText": "Jadual perbandingan pada kad tujuh menegaskan perbezaan utama antara pantulan dengan pembiasan. Dalam pantulan, hanya arah berubah manakala panjang gelombang, laju dan frekuensi kekal sama. Dalam pembiasan pula, laju dan panjang gelombang berubah mengikut medium atau kedalaman air, tetapi frekuensi tetap tidak berubah."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Kesilapan Lazim Peperiksaan",
+          "title": "Dua Perangkap Lazim Tangki Riak & Pembiasan Normal",
+          "facts": [
+            {
+              "lead": "Stroboskop pada Gelombang Pantulan:",
+              "text": "Stroboskop yang membekukan corak gelombang tuju akan turut membekukan gelombang pantulan secara serentak kerana frekuensi f kedua-duanya adalah sama."
+            },
+            {
+              "lead": "Pembiasan pada Sudut Tuju i = 0° (Normal):",
+              "text": "Apabila muka gelombang bergerak selari dengan sempadan kawasan cetek (sudut tuju 0°), gelombang TIDAK membengkok arahnya tetapi laju v dan panjang gelombang λ tetap berkurang."
+            }
+          ],
+          "mnemonic": "i = 0° ke kawasan cetek: Arah LURUS, tetapi v & λ tetap BERKURANG!",
+          "spokenText": "Berhati hati dengan satu perangkap soalan pembiasan apabila gelombang masuk secara tegak lurus pada sudut tuju sifar darjah ke kawasan cetek. Ramai pelajar menyangka tiada pembiasan berlaku kerana arahnya tidak membengkok. Sebenarnya halaju dan panjang gelombang tetap berkurang dan garis muka gelombang menjadi lebih rapat.",
+          "image": {
+            "src": "images/fizik/fz4-5-2-c8.webp",
+            "alt": "Dua Perangkap Lazim Tangki Riak & Pembiasan Normal",
+            "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Pengiraan Panjang Gelombang di Kawasan Cetek",
+          "q": "Gelombang air dengan panjang gelombang 6.0 cm bergerak pada laju 1.2 m s⁻¹ di kawasan dalam memasuki kawasan cetek dan lajunya berkurang kepada 0.8 m s⁻¹. Berapakah panjang gelombang di kawasan cetek?",
+          "options": [
+            "4.0 cm",
+            "6.0 cm",
+            "9.0 cm",
+            "1.5 cm"
+          ],
+          "answer": 0,
+          "explanation": "Kerana frekuensi f kekal malar, v1 / λ1 = v2 / λ2 -> 1.2 / 6.0 = 0.8 / λ2, maka λ2 = (0.8 × 6.0) / 1.2 = 4.0 cm.",
+          "spokenText": "Uji kemahiran mengira pembiasan gelombang menggunakan nisbah halaju per panjang gelombang yang malar. Jika panjang gelombang enam sentimeter berhalaju satu perpuluhan dua meter sesaat memasuki kawasan cetek berhalaju sifar perpuluhan lapan meter sesaat, berapakah panjang gelombang baharunya?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Ombak Tanjung-Teluk & Pembiasan Bunyi (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Sebuah rumah peranginan pantai yang dibina di kawasan teluk mengalami ombak jauh lebih tenang berbanding di kawasan tanjung bersebelahan. Jelaskan fenomena ini menggunakan konsep pembiasan gelombang dan cadangkan satu struktur perlindungan pantai di tanjung. [4 markah]",
+          "steps": [
+            {
+              "code": "T1",
+              "label": "Kedalaman Tanjung vs Teluk:",
+              "text": "Kawasan di hadapan tanjung adalah lebih cetek berbanding kawasan teluk yang lebih dalam."
+            },
+            {
+              "code": "T2",
+              "label": "Kesan Pembiasan ke atas Muka Gelombang:",
+              "text": "Apabila gelombang laut menghampiri pantai, bahagian di tanjung perlahan dahulu (v dan λ berkurang), menyebabkan muka gelombang membengkok mengikut kontur pantai."
+            },
+            {
+              "code": "T3",
+              "label": "Penumpuan vs Penyebaran Tenaga:",
+              "text": "Tenaga ombak ditumpukan di tanjung menghasilkan ombak tinggi dan kuat, manakala tenaga disebarkan ke kawasan lebih luas di teluk menjadikan air tenang."
+            },
+            {
+              "code": "C1",
+              "label": "Cadangan Perlindungan:",
+              "text": "Bina benteng pemecah ombak (penghalang konkrit bercerelah) atau tembok penahan hakisan di hadapan kawasan tanjung."
+            }
+          ],
+          "tip": "Dalam jawapan teluk dan tanjung, wajib sebut dua kata kunci perbandingan: 'tenaga ditumpukan di tanjung' dan 'tenaga disebarkan di teluk'.",
+          "spokenText": "Dalam soalan kertas dua tentang ombak di tanjung dan teluk, pastikan kamu membandingkan kedalaman kedua dua kawasan dahulu. Terangkan bahawa kawasan tanjung yang cetek memperlahankan ombak dan membengkokkan muka gelombang sehingga tenaga ditumpukan di tanjung, manakala tenaga disebarkan di teluk yang dalam menghasilkan air yang tenang."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menilai Pengaruh Kedalaman & Suhu ke atas Bunyi Malam",
+          "q": "Mengapakah tiupan wisel di kawasan lapang kedengaran jauh lebih kuat kepada pendengar berjarak 300 m pada waktu malam yang dingin berbanding tengah hari terik?",
+          "options": [
+            "Kerana frekuensi wisel menjadi dua kali ganda pada waktu malam",
+            "Kerana lapisan udara sejuk dekat permukaan Bumi memperlahankan bunyi di bawah lalu membias gelombang bunyi mendekati permukaan Bumi",
+            "Kerana bunyi mengalami pantulan dalam penuh pada bulan",
+            "Kerana gelombang bunyi menjadi gelombang elektromagnet pada waktu malam"
+          ],
+          "answer": 1,
+          "explanation": "Pada waktu malam, udara berhampiran permukaan Bumi lebih sejuk (ketumpatan lebih tinggi, halaju bunyi lebih rendah) berbanding udara di atas, menyebabkan gelombang bunyi dibiaskan ke bawah menuju permukaan Bumi.",
+          "spokenText": "Soalan kei bat ini menguji kefahaman pembiasan bunyi. Mengapakah tiupan wisel pada jarak tiga ratus meter lebih jelas dan kuat kedengaran pada waktu malam yang dingin berbanding tengah hari yang panas terik?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 2",
+          "title": "Rumusan: Pantulan & Pembiasan Gelombang",
+          "takeaways": [
+            "Pantulan (i = r): arah berubah tetapi λ, f dan v kekal sama; digunakan dalam ultrasonik perubatan, parabola dan SONAR (2d = v t).",
+            "Pembiasan: dari dalam ke cetek menyebabkan v & λ berkurang dan membias mendekati normal (r < i), sementara frekuensi f kekal malar (v1/λ1 = v2/λ2).",
+            "Pembiasan alam: bunyi waktu malam dibias mendekati Bumi (kuat); ombak bertenaga tumpu di tanjung (cetek) dan tersebar tenang di teluk (dalam)."
+          ],
+          "mnemonic": "Pantulan: f, λ, v KEKAL | Pembiasan: HANYA f KEKAL | SONAR: 2d = vt.",
+          "examReminder": "Fokus SPM: Jangan keliru kuantiti yang kekal — pantulan kekalkan f, λ, v; pembiasan hanya kekalkan f.",
+          "nextLessonId": "fz4-5-3",
+          "nextLessonLabel": "Teruskan ke 5.5–5.7 · Pembelauan, Interferens & Spektrum EM",
+          "spokenText": "Syabas kerana telah menguasai subtopik pantulan dan pembiasan gelombang. Ingat perbezaan kuantiti yang malar antara kedua dua fenomena serta rumus sonar. Pada pelajaran terakhir bab lima, kita akan mengkaji pembelauan, interferens dwicelah Young, dan tujuh jalur spektrum gelombang elektromagnet.",
+          "image": {
+            "src": "images/fizik/fz4-5-2-c12.webp",
+            "alt": "Rumusan: Pantulan & Pembiasan Gelombang",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz4-5-3",
+      "code": "5.5–5.7",
+      "title": "Pembelauan, Interferens Dwicelah Young & Spektrum Elektromagnet",
+      "shortTitle": "Pembelauan, Interferens & Spektrum EM",
+      "pages": "m.s. 202–225",
+      "sp": "SP 5.5.1 – 5.7.3",
+      "durationMin": 9,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Gajah Berkomunikasi Jauh Melalui Hutan Menggunakan Bunyi Infrasonik?",
+          "diagramType": "f4-b05-pembelauan-celah",
+          "diagramCaption": "Rajah 5.48 & 5.52: Pembelauan lebih ketara apabila saiz celah sempit (hampir sama dengan λ) atau apabila panjang gelombang lebih panjang.",
+          "hook": "Kamu boleh mendengar rakan memanggil dari sebalik dinding walaupun tidak melihatnya, kapal moden menggunakan luan bebuli untuk membatalkan ombak haluan, dan cahaya laser pula bertukar menjadi pinggir cerah-gelap apabila melepasi dua celah halus.",
+          "objectives": [
+            "Menghuraikan faktor yang mempengaruhi pembelauan (saiz celah dan panjang gelombang λ) serta kesannya ke atas ciri gelombang.",
+            "Menerangkan interferens membina (antinod) dan memusnah (nod) berdasarkan Prinsip Superposisi serta menggunakan rumus Young λ = a x / D.",
+            "Menyenaraikan 5 sifat gelombang elektromagnet serta tertib dan kegunaan 7 jalur spektrum dari Radio hingga Gama."
+          ],
+          "spokenText": "Selamat datang ke pelajaran penutup bab lima mengenai pembelauan, interferens, dan gelombang elektromagnet. Mengapakah kita dapat mendengar suara rakan dari sebalik pintu walaupun tidak nampak kelibatnya, dan bagaimana fon kepala pembatal hingar mampu menenangkan bunyi enjin kapal terbang? Hari ini kita akan mengupas ketiga tiga fenomena ini hingga tuntas.",
+          "image": {
+            "src": "images/fizik/fz4-5-3-c1.webp",
+            "alt": "Mengapa Gajah Berkomunikasi Jauh Melalui Hutan Menggunakan Bunyi Infrasonik?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Pembelauan Gelombang",
+          "title": "Ciri Pembelauan (Jadual 5.7), Faktor Saiz Celah & Aplikasi",
+          "facts": [
+            {
+              "lead": "Kesan ke atas Ciri Gelombang (Jadual 5.7):",
+              "text": "Selepas melepasi celah atau penghalang, panjang gelombang λ, laju v dan frekuensi f TIDAK berubah; arah perambatan bertukar dari satu arah ke banyak arah, manakala amplitud berkurang kerana tenaga tersebar."
+            },
+            {
+              "lead": "Dua Faktor Pembelauan Ketara:",
+              "text": "Penyebaran paling ketara apabila saiz celah SEMPIT (hampir sama dengan λ) atau apabila panjang gelombang PANJANG. Cahaya berpanjang gelombang amat kecil (nanometer) sukar dibelau di pintu biasa berbanding bunyi (meter)."
+            },
+            {
+              "lead": "Aplikasi Pembelauan (Rajah 5.53):",
+              "text": "Benteng pemecah ombak di Pantai Kok Langkawi menghasilkan kawasan air tenang berhampiran pantai, hologram keselamatan kad bank, dan gajah menjana infrasonik ber-λ panjang supaya bunyi mudah dibelau melepasi pokok hutan."
+            }
+          ],
+          "mnemonic": "Pembelauan: Celah sempit + λ panjang = Sebar KETARA | f, λ, v KEKAL, hanya A turun & arah berubah.",
+          "spokenText": "Pembelauan ialah penyebaran gelombang apabila melalui satu celah atau pinggir penghalang. Selepas pembelauan, panjang gelombang, laju dan frekuensi kekal tidak berubah, tetapi amplitud berkurang kerana tenaga tersebar ke banyak arah. Pembelauan paling ketara apabila celah sempit atau panjang gelombang panjang, sebab itulah gajah menggunakan bunyi infrasonik untuk menembusi halangan pokok di hutan.",
+          "image": {
+            "src": "images/fizik/fz4-5-3-c2.webp",
+            "alt": "Ciri Pembelauan (Jadual 5.7), Faktor Saiz Celah & Aplikasi",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Superposisi & Sumber Koheren",
+          "title": "Bagaimana Sumber Koheren Membentuk Garis Antinod dan Nod?",
+          "chain": [
+            {
+              "step": "Dua Sumber Koheren",
+              "text": "Dua sumber (seperti dua penggetar sfera atau dua pembesar suara pada penjana audio 1 000 Hz sama) bergetar dengan frekuensi sama dan beza fasa tetap."
+            },
+            {
+              "step": "Interferens Membina (Antinod)",
+              "text": "Apabila puncak bertemu puncak (+A + A = +2A) atau lembangan bertemu lembangan (-2A), terhasil pinggir cerah cahaya atau bunyi kuat."
+            },
+            {
+              "step": "Interferens Memusnah (Nod)",
+              "text": "Apabila puncak bertemu lembangan (+A - A = 0), gelombang saling menghapuskan menghasilkan pinggir gelap cahaya atau bunyi perlahan/senyap."
+            }
+          ],
+          "analogy": "Dalam permainan tali dua orang: jika kedua-duanya menarik ke atas serentak, tali melambung dua kali lebih tinggi (antinod); jika seorang tarik atas dan seorang tolak bawah serentak, tali kekal mendatar (nod).",
+          "spokenText": "Interferens ialah hasil superposisi dua atau lebih gelombang daripada sumber koheren yang mempunyai frekuensi sama dan beza fasa tetap. Apabila puncak bertemu puncak atau lembangan bertemu lembangan, berlaku interferens membina pada garis antinod yang menghasilkan bunyi kuat atau pinggir cerah. Apabila puncak bertemu lembangan, berlaku interferens memusnah pada garis nod."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Dwicelah Young & Aplikasi",
+          "title": "Rumus Interferens Young (λ = ax/D) & 3 Aplikasi Interferens Memusnah",
+          "diagramType": "f4-b05-interferens-young",
+          "diagramCaption": "Rajah 5.63 & 5.65: Hubungan panjang gelombang λ, jarak antara dua sumber a, jarak dua pinggir bersebelahan x dan jarak ke skrin D.",
+          "clauses": [
+            {
+              "clause": "Empat Pemboleh Ubah Rumus Young (λ = a x / D):",
+              "text": "λ = panjang gelombang, a = jarak antara dua sumber koheren/dwicelah, x = jarak antara dua garis antinod/nod (atau pinggir cerah/gelap) bersebelahan, dan D = jarak tegak dari sumber ke kedudukan x."
+            },
+            {
+              "clause": "Hubungan Kadar x dengan λ, D dan a:",
+              "text": "Dari x = (λ D) / a: jika λ atau D bertambah, jarak x bertambah; jika jarak pemisahan sumber a diperkecilkan, jarak x bertambah lebar."
+            },
+            {
+              "clause": "3 Aplikasi Interferens Memusnah (Rajah 5.66):",
+              "text": "(1) Luan bebuli di haluan kapal membatalkan gelombang haluan dan mengurangkan seretan air; (2) Salutan anti-pantulan kanta menghalang silau; (3) Fon kepala pesawat menjana gelombang anti-fasa membatalkan bunyi hingar enjin."
+            }
+          ],
+          "spokenText": "Rumus dwicelah Young menghubungkan empat kuantiti iaitu panjang gelombang lamda sama dengan jarak pemisahan sumber ei darab jarak dua pinggir bersebelahan eks dibahagi jarak ke skrin di. Berhati hati jika soalan memberi jarak merentasi enam pinggir cerah berturutan, bahagikan dahulu jumlah jarak itu dengan lima untuk mendapat nilai satu selang eks.",
+          "image": {
+            "src": "images/fizik/fz4-5-3-c4.webp",
+            "alt": "Rumus Interferens Young (λ = ax/D) & 3 Aplikasi Interferens Memusnah",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Pengiraan Dwicelah Young dengan Bilangan Pinggir",
+          "q": "Dalam eksperimen dwicelah Young, jarak antara dua celah ialah a = 0.5 mm dan skrin diletakkan pada D = 2.0 m. Jarak merentasi 6 pinggir cerah berturutan ialah 12.5 mm. Berapakah panjang gelombang cahaya yang digunakan?",
+          "options": [
+            "5.20 × 10⁻⁷ m",
+            "6.25 × 10⁻⁷ m",
+            "1.25 × 10⁻⁶ m",
+            "3.13 × 10⁻⁶ m"
+          ],
+          "answer": 1,
+          "explanation": "6 pinggir cerah berturutan mempunyai 5 selang: x = 12.5 mm / 5 = 2.5 mm = 2.5 × 10⁻³ m. Tukar a = 0.5 × 10⁻³ m. λ = (a x) / D = (0.5 × 10⁻³ × 2.5 × 10⁻³) / 2.0 = 6.25 × 10⁻⁷ m.",
+          "spokenText": "Mari uji rumus dwicelah Young dengan berhati hati. Jarak antara dua celah ialah sifar perpuluhan lima milimeter, jarak ke skrin dua meter, dan jarak merentasi enam pinggir cerah berturutan ialah dua belas perpuluhan lima milimeter. Bahagi jarak itu dengan lima selang dahulu sebelum menghitung panjang gelombang."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Gelombang Elektromagnet",
+          "title": "Sejarah Young–Maxwell–Hertz, Medan E ⊥ B & 5 Sifat Spektrum EM",
+          "clauses": [
+            {
+              "clause": "Sejarah & Struktur Medan (Rajah 5.68–5.69):",
+              "text": "Thomas Young (1801: interferens cahaya), James Clerk Maxwell (1862: cahaya ialah gelombang EM) dan Heinrich Hertz (1887: menjana gelombang radio). Gelombang EM terbina daripada ayunan medan elektrik E dan medan magnet B yang berserenjang antara satu sama lain dan berserenjang dengan arah rambatan."
+            },
+            {
+              "clause": "5 Sifat Wajib Gelombang EM:",
+              "text": "(1) Gelombang melintang; (2) tidak memerlukan medium (merambat dalam vakum); (3) laju sama c = 3.00 × 10⁸ m s⁻¹ dalam vakum; (4) mengalami pantulan, pembiasan, pembelauan dan interferens; (5) tenaga foton berkadar terus dengan frekuensi (E ∝ f)."
+            },
+            {
+              "clause": "Persamaan Asas Spektrum EM:",
+              "text": "c = f λ = 3.00 × 10⁸ m s⁻¹. Apabila frekuensi f meningkat dari Radio ke Gama, panjang gelombang λ menurun tetapi tenaga gelombang meningkat."
+            }
+          ],
+          "mnemonic": "Tertib Frekuensi Naik (λ Turun): Radio -> Mikro -> Inframerah -> Cahaya Nampak -> Ultraungu -> Sinar-X -> Gama.",
+          "spokenText": "Gelombang elektromagnet terdiri daripada ayunan medan elektrik dan medan magnet yang saling berserenjang. Ia bersifat gelombang melintang, boleh merambat dalam vakum tanpa medium dengan kelajuan sama iaitu tiga darab sepuluh kuasa lapan meter sesaat, serta menunjukkan pantulan, pembiasan, pembelauan dan interferens. Semakin tinggi frekuensi, semakin tinggi tenaga tetapi semakin pendek panjang gelombang.",
+          "image": {
+            "src": "images/fizik/fz4-5-3-c6.webp",
+            "alt": "Sejarah Young–Maxwell–Hertz, Medan E ⊥ B & 5 Sifat Spektrum EM",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza 7 Jalur EM",
+          "title": "Perbandingan Aplikasi & Risiko 7 Jalur Spektrum Elektromagnet",
+          "diagramType": "f4-b05-spektrum-em",
+          "diagramCaption": "Rajah 5.70: Spektrum selanjar tujuh jalur gelombang elektromagnet mengikut susunan kenaikan frekuensi f dan pengurangan panjang gelombang λ.",
+          "columns": [
+            "Jalur Frekuensi Rendah–Sederhana",
+            "Jalur Frekuensi Tinggi & Perubatan"
+          ],
+          "rows": [
+            {
+              "aspect": "Radio & Gelombang Mikro",
+              "left": "Radio: Siaran TV/radio, WiFi, Bluetooth. Mikro: Satelit, telefon bimbit, radar pesawat, ketuhar mikro.",
+              "right": "Ultraungu (UV): Rawat penyakit kuning bayi, penulenan air, sahkan wang kertas, keraskan tampalan gigi."
+            },
+            {
+              "aspect": "Inframerah & Cahaya Nampak",
+              "left": "Inframerah: Kawalan jauh TV, kamera malam, rawatan otot. Cahaya: Penglihatan, fotosintesis, gentian optik, laser.",
+              "right": "Sinar-X: Kesan retakan/patah tulang, imbas bagasi lapangan terbang, periksa kimpalan logam."
+            },
+            {
+              "aspect": "Risiko & Langkah Kawalan",
+              "left": "Penembusan sederhana; elak pendedahan lama kepada gelombang mikro berkuasa tinggi.",
+              "right": "Sinar Gama: Bunuh sel kanser (radioterapi) & steril alatan bedah. Sinar-X & Gama berisiko mutasi -> guna perisai plumbum."
+            }
+          ],
+          "analogy": "Spektrum EM ibarat tangga tenaga: di anak tangga bawah (Radio) langkahnya panjang dan lembut; di puncak tangga (Sinar Gama) langkahnya sangat pendek tetapi bertenaga tinggi.",
+          "spokenText": "Jadual pada kad tujuh membahagikan tujuh jalur spektrum elektromagnet mengikut kegunaannya. Gelombang radio dan mikro memacu komunikasi dan radar, inframerah untuk kawalan jauh dan kamera malam, manakala cahaya nampak untuk penglihatan serta gentian optik. Di hujung bertenaga tinggi pula, ultraungu merawat kuning bayi, sinar eks mengesan tulang patah, dan sinar gama memusnahkan sel kanser."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Interferens & Pelabuhan",
+          "title": "Membaca Warna Cahaya dalam Dwicelah & Reka Bentuk Pelabuhan",
+          "facts": [
+            {
+              "lead": "Merah vs Biru/Ungu dalam Dwicelah Young:",
+              "text": "Cahaya merah mempunyai panjang gelombang λ lebih besar (≈ 700 nm) berbanding cahaya biru/ungu (≈ 450 nm). Mengikut x = λD/a, cahaya merah menghasilkan jarak pinggir cerah x yang LEBIH LEBAR!"
+            },
+            {
+              "lead": "Benteng Pelabuhan (Gabungan Pantulan & Pembelauan):",
+              "text": "Tembok penahan di pintu masuk pelabuhan dibina dengan bukaan sempit dan bentuk melengkung/berrongga supaya sebahagian tenaga ombak dipantulkan, manakala ombak yang masuk dibelau menyebar dengan amplitud jauh lebih kecil di kawasan kapal berlabuh."
+            }
+          ],
+          "mnemonic": "Merah λ panjang -> x lebar (interferens) & pembelauan lebih ketara | Celah sempit pelabuhan -> amplitud ombak tenang.",
+          "spokenText": "Dua soalan kei bat yang sering muncul menggabungkan warna cahaya dengan dwicelah Young serta reka bentuk pelabuhan. Cahaya merah berpanjang gelombang lebih besar berbanding cahaya biru, maka jarak antara pinggir cerahnya lebih lebar. Bagi pelabuhan pula, pintu masuk yang sempit membelau dan menyebarkan tenaga ombak supaya kapal berlabuh dalam air yang tenang.",
+          "image": {
+            "src": "images/fizik/fz4-5-3-c8.webp",
+            "alt": "Membaca Warna Cahaya dalam Dwicelah & Reka Bentuk Pelabuhan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Mengenal Pasti Jalur Spektrum EM & Frekuensi",
+          "q": "Antara padanan berikut, manakah yang tepat menyusun gelombang elektromagnet mengikut urutan PENINGKATAN tenaga foton dan menunjukkan kegunaannya?",
+          "options": [
+            "Sinar gama -> Cahaya nampak -> Gelombang mikro; Sinar-X merawat penyakit kuning bayi",
+            "Gelombang radio -> Inframerah -> Ultraungu -> Sinar gama; Ultraungu menulenkan air dan merawat penyakit kuning bayi",
+            "Ultraungu -> Gelombang mikro -> Sinar-X; Inframerah mengesan patah tulang",
+            "Gelombang mikro -> Sinar gama -> Inframerah; Sinar gama digunakan dalam kawalan jauh televisyen"
+          ],
+          "answer": 1,
+          "explanation": "Urutan peningkatan frekuensi dan tenaga ialah Radio -> Mikro -> Inframerah -> Cahaya nampak -> Ultraungu -> Sinar-X -> Sinar gama. Ultraungu digunakan untuk penulenan air dan rawatan penyakit kuning bayi.",
+          "spokenText": "Uji ingatan kamu tentang spektrum tujuh jalur gelombang elektromagnet. Padanan manakah yang betul mengikut susunan peningkatan tenaga foton berserta kegunaan perubatannya?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Pelabuhan & Interferens Bunyi (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Dua pembesar suara yang disambungkan kepada penjana isyarat audio 1 000 Hz diletakkan berjarak a = 1.2 m. Seorang murid berjalan selari pada jarak D = 4.0 m dan mendengar bunyi kuat dan perlahan berselang-seli sejauh x = 1.1 m. (a) Mengapakah kedua-dua pembesar suara perlu disambung pada penjana yang sama? (b) Hitung laju bunyi di udara. [4 markah]",
+          "steps": [
+            {
+              "code": "K1",
+              "label": "Syarat Sumber Koheren:",
+              "text": "Supaya kedua-dua pembesar suara merupakan sumber koheren yang menghasilkan gelombang bunyi berfrekuensi sama dan berbeza fasa tetap."
+            },
+            {
+              "code": "I1",
+              "label": "Superposisi Kuat vs Perlahan:",
+              "text": "Bunyi kuat terhasil daripada interferens membina di garis antinod, manakala bunyi perlahan daripada interferens memusnah di garis nod."
+            },
+            {
+              "code": "H1",
+              "label": "Cari Panjang Gelombang λ:",
+              "text": "λ = (a x) / D = (1.2 × 1.1) / 4.0 = 0.33 m."
+            },
+            {
+              "code": "H2",
+              "label": "Hitung Laju Bunyi v:",
+              "text": "v = f λ = 1 000 × 0.33 = 330 m s⁻¹."
+            }
+          ],
+          "tip": "Soalan gabungan dua langkah (λ = ax/D diikuti v = fλ) sangat digemari dalam Kertas 2 Bahagian A dan C!",
+          "spokenText": "Perhatikan bagaimana soalan kertas dua menggabungkan interferens bunyi dengan rumus halaju gelombang. Terangkan dahulu bahawa penyambungan pada penjana audio yang sama menghasilkan dua sumber koheren yang berfrekuensi sama dan berbeza fasa tetap. Kemudian hitung panjang gelombang menggunakan rumus Young dan darabkan dengan frekuensi untuk memperoleh laju bunyi."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Mengubah Suai Corak Interferens & Pembelauan di Makmal",
+          "q": "Dalam eksperimen dwicelah Young menggunakan cahaya merah, apakah dua perubahan yang dapat MELEBARKAN jarak antara pinggir cerah bersebelahan x di atas skrin?",
+          "options": [
+            "Menggantikan cahaya merah dengan cahaya biru dan mendekatkan skrin",
+            "Mengurangkan jarak pemisahan dua celah a dan menjauhkan skrin D daripada celah",
+            "Menambahkan jarak pemisahan dua celah a dan menggunakan cahaya ultraungu",
+            "Menambahkan keamatan cahaya merah tanpa mengubah kedudukan celah dan skrin"
+          ],
+          "answer": 1,
+          "explanation": "Daripada rumus x = (λ D) / a, jarak x berkadar terus dengan λ dan D serta berkadar songsang dengan a. Oleh itu, mengurangkan a dan menjauhkan skrin D akan melebarkan jarak x.",
+          "spokenText": "Soalan kei bat penutup bab lima ini menguji kebolehan kamu memanipulasi rumus dwicelah Young. Bagaimanakah jarak antara dua pinggir cerah bersebelahan di atas skrin dapat dilebarkan dengan lebih jelas?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Bab 5",
+          "title": "Rumusan Lengkap Bab 5: Gelombang",
+          "takeaways": [
+            "5.1–5.2: v = fλ (f = 1/T); pelembapan menurunkan amplitud (f malar), manakala resonans memaksimumkan amplitud apabila f daya luar = f asli.",
+            "5.3–5.4: Pantulan (i = r, f/λ/v malar, SONAR 2d = vt); pembiasan dalam ke cetek mengurangkan v & λ (dekati normal) dengan f kekal malar.",
+            "5.5–5.7: Pembelauan ketara bila celah sempit & λ panjang; interferens dwicelah Young λ = ax/D; spektrum EM (c = 3.00 × 10⁸ m s⁻¹) dari Radio hingga Gama."
+          ],
+          "mnemonic": "v = fλ | 2d = vt | λ = ax/D | Radio -> Mikro -> Infra -> Cahaya -> UV -> X -> Gama.",
+          "examReminder": "Fokus SPM Bab 5: Ingat kuantiti yang kekal bagi setiap fenomena, bahagi (N - 1) selang untuk x atau λ, dan kuasai 7 jalur spektrum EM!",
+          "nextLessonId": null,
+          "nextLessonLabel": "Latih Tubi KSSM Fizik T4 Bab 5",
+          "spokenText": "Tahniah kerana berjaya menyempurnakan keseluruhan bab lima mengenai gelombang. Kamu kini menguasai asas gelombang, pelembapan dan resonans, pantulan dan pembiasan, serta pembelauan, interferens dan tujuh jalur gelombang elektromagnet. Teruskan ke latihan tubi untuk mengukuhkan kemahiran es pi em kamu.",
+          "image": {
+            "src": "images/fizik/fz4-5-3-c12.webp",
+            "alt": "Rumusan Lengkap Bab 5: Gelombang",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "chapterId": "matematik-t4-bab09",
+  "form": 4,
+  "subject": "Matematik",
+  "bab": 9,
+  "title": "Kebarangkalian Peristiwa Bergabung",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 4 (m.s. 242–269)",
+  "practiceUrl": "../kssm/tingkatan-4/matematik/bab-9/",
+  "lessons": [
+    {
+      "id": "9-1a",
+      "code": "9.1A",
+      "title": "Peristiwa Bergabung, Pasangan Bertertib & Ruang Sampel S",
+      "shortTitle": "Peristiwa Bergabung & Ruang Sampel",
+      "pages": "m.s. 245–246",
+      "sp": "SP 9.1.1",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Menilai Risiko Dengan Menggabungkan Dua Peristiwa",
+          "hook": "Daripada taktikal jurulatih bola sepak hinggalah penentuan premium insurans dan pengurusan risiko perniagaan, setiap keputusan dalam ketidakpastian melibatkan gabungan beberapa kesudahan serentak.",
+          "objectives": [
+            "Memerihalkan maksud peristiwa bergabung yang terhasil daripada satu atau lebih eksperimen rawak.",
+            "Mewakilkan kesudahan peristiwa bergabung menggunakan pasangan bertertib (x, y) dalam ruang sampel S.",
+            "Menghitung bilangan kesudahan n(S) menggunakan prinsip pendaraban n(S) = n(A) × n(B) bagi kes dengan dan tanpa pemulangan."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Hadi untuk Matematik Tingkatan Empat, Bab Sembilan. Hari ini kita mulakan sembilan perpuluhan satu ei mengikut buku teks muka surat dua ratus empat puluh lima hingga dua ratus empat puluh enam. Kita akan belajar mewakilkan peristiwa bergabung sebagai pasangan bertertib serta mengira saiz ruang sampel dengan tepat."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Pasangan Bertertib, Ruang Sampel S & Prinsip n(S) = n(A) × n(B)",
+          "diagramType": "prob-sample-space",
+          "diagramCaption": "Rajah 9.1A: Jadual dua hala menyusun setiap pasangan bertertib (x, y) secara teratur supaya jumlah kesudahan n(S) = n(A) × n(B) tepat tanpa tertinggal.",
+          "formulaBox": "Ruang Sampel: S = { (x, y), ... }   |   Dengan Pemulangan: n(S) = n(A) × n(B)   |   Tanpa Pemulangan N Kad Berbeza: N × (N − 1)",
+          "diagramSpoken": "Perhatikan jadual dua hala pada kad dua. Baris dan lajur menyusun semua pasangan bertertib hasil gabungan dua eksperimen supaya tiada satu kesudahan pun tercicir. Jika kedua dua eksperimen serentak atau dengan pemulangan, semua petak diambil kira.",
+          "conceptsSpoken": "Kad tiga merumuskan empat asas penting. Peristiwa bergabung menggabungkan dua atau lebih peristiwa dalam satu kesudahan. Setiap kesudahan ditulis dalam bentuk pasangan bertertib. Saiz ruang sampel diperoleh melalui pendaraban bilangan pilihan setiap eksperimen, dan bagi kes tanpa pemulangan, pilihan kedua berkurang satu.",
+          "concepts": [
+            { "term": "Definisi Peristiwa Bergabung", "desc": "Gabungan dua atau lebih peristiwa dalam satu kesudahan yang terhasil daripada satu atau beberapa eksperimen rawak." },
+            { "term": "Pasangan Bertertib (x, y)", "desc": "Setiap kesudahan ditulis mengikut urutan eksperimen pertama (x) dan kedua (y), cth. (Gunting, Batu) atau (A, G)." },
+            { "term": "Prinsip n(S) = n(A) × n(B)", "desc": "Mengira jumlah kesudahan dengan pantas: cth. syiling dan dadu memberi 2 × 6 = 12 kesudahan; dua dadu memberi 6 × 6 = 36." },
+            { "term": "Tanpa Pemulangan & Syarat Tamat", "desc": "Jika kad pertama tidak dikembalikan, pilihan kedua berkurang 1 (pasangan sama spt. (T, T) tiada). Perlawanan bersyarat tamat apabila skor sasaran dicapai." }
+          ],
+          "spokenText": "Lihat pada rajah konsep di papan putih. Ruang sampel sentiasa ditulis dalam tatatanda set berkerinting yang menyenaraikan semua pasangan bertertib. Sentiasa semak syarat soalan sama ada objek dikembalikan semula ataupun tidak, kerana tanpa pemulangan menggugurkan pasangan yang berulang."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 1 & Praktis 9.1a: Ruang Sampel & Syarat Tamat",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 246): Kad {T, E, K, U, N} Tanpa Pemulangan & Dua Syiling",
+              "problem": "Tulis ruang sampel S dan nyatakan n(S) bagi: (a) 2 kad dipilih satu demi satu tanpa pemulangan daripada {T, E, K, U, N}  (b) dua syiling adil dilambung.",
+              "steps": [
+                { "label": "Langkah 1 — Kira bilangan kesudahan (a)", "math": "Kad pertama ada 5 pilihan; tanpa pemulangan, kad kedua tinggal 4 -> n(S) = 5 × 4 = 20", "note": "Pasangan huruf sama seperti (T, T) tidak wujud." },
+                { "label": "Langkah 2 — Senarai ruang sampel (a)", "math": "S = {(T,E), (T,K), (T,U), (T,N), (E,T), ..., (N,U)}", "note": "Susun ikut huruf pertama dari T ke N supaya tiada tercicir." },
+                { "label": "Langkah 3 — Senarai ruang sampel (b)", "math": "S = {(A, A), (A, G), (G, A), (G, G)} -> n(S) = 2 × 2 = 4", "note": "A mewakili Angka dan G mewakili Gambar; urutan (A,G) berbeza dengan (G,A)." }
+              ],
+              "answer": "(a) n(S) = 20 pasangan bertertib   (b) n(S) = 4 pasangan bertertib",
+              "spokenText": "Pada kad empat, lima kad huruf berbeza dicabut satu demi satu tanpa pemulangan. Pilihan pertama ada lima, manakala pilihan kedua tinggal empat, memberi dua puluh pasangan bertertib tanpa ulangan huruf sama. Untuk dua syiling pula, terdapat empat pasangan kesudahan."
+            },
+            {
+              "title": "Rangsangan Minda 1 & Praktis 9.1a (m.s. 245–246): Syiling & Perlawanan 5 Set",
+              "problem": "(a) Pasangan murid memilih sekeping syiling daripada {10, 20, 50 sen} dengan pemulangan. Cari n(S). (b) Azhar (A) dan Kai Ming (K) bermain maksimum 5 set badminton; pemenang 3 set juara. Cari kesudahan tamat pada set ke-4.",
+              "steps": [
+                { "label": "Langkah 1 — Kira n(S) pilihan syiling (a)", "math": "n(S) = 3 × 3 = 9 pasangan bertertib", "note": "Kerana syiling pertama dikembalikan ke kotak sebelum pilihan kedua." },
+                { "label": "Langkah 2 — Analisis syarat tamat set ke-4 (b)", "math": "Juara mesti menang set ke-4 DAN tepat 2 daripada 3 set awal (skor 3–1)", "note": "Perlawanan berhenti sebaik pemain mencapai 3 kemenangan." },
+                { "label": "Langkah 3 — Senarai kesudahan tepat set ke-4", "math": "Azhar: (K,A,A,A), (A,K,A,A), (A,A,K,A);  Kai Ming: (A,K,K,K), (K,A,K,K), (K,K,A,K)", "note": "Terdapat 3 + 3 = 6 kesudahan yang berakhir tepat pada set ke-4." }
+              ],
+              "answer": "(a) n(S) = 9 kesudahan   (b) 6 kesudahan tamat tepat pada set ke-4",
+              "spokenText": "Lihat kad lima untuk soalan berbentuk perlawanan bersyarat. Supaya perlawanan badminton berakhir tepat pada set keempat, pemenang mesti memenangi set keempat dan telah memenangi tepat dua daripada tiga set awal. Terdapat tiga turutan untuk Azhar dan tiga turutan untuk Kai Ming."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh pada zon tiga. Apabila menyenaraikan pasangan bertertib, susun mengikut turutan sistematik supaya tiada kombinasi terlepas. Ingat juga bahawa susunan dalam pasangan bertertib adalah penting, maka pasangan pertama kedua tidak sama dengan pasangan kedua pertama."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 9.1A Sebelum Teruskan",
+          "checks": [
+            {
+              "q": "Kotak mengandungi 4 keping kad berlabel {M, A, J, U}. Dua keping kad dikeluarkan secara rawak satu demi satu tanpa pemulangan. Berapakah bilangan kesudahan n(S)?",
+              "options": [
+                "16",
+                "12",
+                "8",
+                "24"
+              ],
+              "answer": 1,
+              "explanation": "Cabutan pertama mempunyai 4 pilihan. Tanpa pemulangan, cabutan kedua tinggal 3 pilihan, maka n(S) = 4 × 3 = 12 kesudahan.",
+              "spokenText": "Soalan pada kad enam menguji pengiraan saiz ruang sampel bagi empat keping kad tanpa pemulangan. Darabkan bilangan pilihan cabutan pertama dengan baki kad untuk cabutan kedua sebelum memilih jawapan yang tepat."
+            },
+            {
+              "q": "Antara pasangan bertertib berikut, yang manakah TERMASUK dalam ruang sampel apabila dua keping kad dipilih satu demi satu tanpa pemulangan daripada {R, A, J, I, N}?",
+              "options": [
+                "(R, R)",
+                "(A, A)",
+                "(J, N)",
+                "(N, N)"
+              ],
+              "answer": 2,
+              "explanation": "Kerana setiap huruf hanya ada sekeping kad dan dipilih tanpa pemulangan, pasangan huruf berulang seperti (R, R) mustahil muncul; hanya (J, N) yang sah.",
+              "spokenText": "Pada kad tujuh, fikirkan kesan syarat tanpa pemulangan ke atas pasangan bertertib yang terhasil. Oleh sebab setiap huruf hanya muncul sekali sahaja dalam kotak, singkirkan semua pasangan huruf yang berulang."
+            }
+          ],
+          "spokenText": "Kini cuba jawab dua soalan di zon empat untuk memastikan kamu benar benar menguasai cara menyenaraikan ruang sampel dan menghitung bilangan kesudahannya. Perhatikan kata kunci dengan pemulangan atau tanpa pemulangan dalam setiap soalan."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 9.1A & Langkah Seterusnya",
+          "takeaways": [
+            "Kesudahan peristiwa bergabung diwakilkan sebagai pasangan bertertib (x, y) dalam set ruang sampel S.",
+            "Gunakan rumus n(S) = n(A) × n(B) untuk menyemak jumlah kesudahan dengan tepat.",
+            "Bagi pemilihan tanpa pemulangan daripada N objek berbeza, pilihan kedua berkurang menjadi (N − 1)."
+          ],
+          "examReminder": "Awas jika ada objek berulang dalam soalan (cth. 2 buku Sejarah yang serupa) — labelkan S1 dan S2 supaya pasangan (S1, S2) tidak tersilap digugurkan.",
+          "nextLessonId": "9-2a",
+          "nextLessonLabel": "Sambung Kelas 9.2A: Peristiwa Bersandar, Tak Bersandar & Rajah Pokok",
+          "spokenText": "Syabas, kamu sudah kuasai asas peristiwa bergabung dan cara menulis ruang sampel dalam sembilan perpuluhan satu ei! Klik terus ke Kelas sembilan perpuluhan dua ei untuk membezakan peristiwa bersandar dengan tak bersandar serta melukis gambar rajah pokok."
+        }
+      }
+    },
+    {
+      "id": "9-2a",
+      "code": "9.2A",
+      "title": "Peristiwa Bersandar, Tak Bersandar & Gambar Rajah Pokok",
+      "shortTitle": "Bersandar vs Tak & Pokok",
+      "pages": "m.s. 247–253",
+      "sp": "SP 9.2.1 – 9.2.3",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Adakah Cabutan Pertama Mengubah Peluang Cabutan Kedua?",
+          "hook": "Apabila anda memulangkan semula kad ke dalam kotak, peluang cabutan kedua kekal sama. Tetapi jika kad itu disimpan di luar atau dipindahkan ke kotak lain, penyebut cabutan kedua serta-merta berubah.",
+          "objectives": [
+            "Membezakan peristiwa bersandar dengan peristiwa tak bersandar secara tepat.",
+            "Membuat dan menentusahkan Hukum Pendaraban Kebarangkalian P(A ∩ B) = P(A) × P(B).",
+            "Melukis gambar rajah pokok untuk menghitung kebarangkalian peristiwa bersandar dan tak bersandar."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke Kelas sembilan perpuluhan dua ei mengikut buku teks muka surat dua ratus empat puluh tujuh hingga dua ratus lima puluh tiga. Hari ini kita akan bezakan peristiwa bersandar dengan tak bersandar, tentu sahkan hukum pendaraban, dan lukis gambar rajah pokok."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Hukum Pendaraban & Peraturan Gambar Rajah Pokok",
+          "diagramType": "prob-tree",
+          "diagramCaption": "Rajah 9.2A: Pada gambar rajah pokok, jumlah kebarangkalian daripada satu nod ialah 1; darabkan pecahan sepanjang cabang untuk mendapat kebarangkalian laluan.",
+          "formulaBox": "Tak Bersandar: P(A ∩ B) = P(A) × P(B)   |   Bersandar: P(A ∩ B) = P(A) × P(B | A)",
+          "diagramSpoken": "Perhatikan gambar rajah pokok pada kad dua. Setiap nod bercabang kepada semua kesudahan yang mungkin dengan pecahan kebarangkalian masing masing. Apabila cabutan dibuat tanpa pemulangan, perhatikan bagaimana pengangka dan penyebut pada cabang kedua berkurang satu.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan teras. Peristiwa tak bersandar mengekalkan peluang kedua sama seperti asal. Peristiwa bersandar mengubah komposisi sampel seterusnya. Hukum pendaraban mendarab kebarangkalian persilangan peristiwa tak bersandar. Pada rajah pokok, darab sepanjang laluan cabang dan jumlahkan jika beberapa laluan memenuhi syarat.",
+          "concepts": [
+            { "term": "Peristiwa Tak Bersandar", "desc": "Kejadian A tidak mempengaruhi B — cth. dua objek berasingan (syiling & dadu) atau cabutan DENGAN pemulangan." },
+            { "term": "Peristiwa Bersandar", "desc": "Kejadian A mengubah kebarangkalian B — cth. cabutan TANPA pemulangan atau memindahkan objek dari Kotak P ke Kotak Q." },
+            { "term": "Hukum Pendaraban", "desc": "Bagi peristiwa tak bersandar, P(A ∩ B) = P(A) × P(B), sentiasa sama dengan nisbah n(A ∩ B) / n(S) daripada ruang sampel." },
+            { "term": "3 Hukum Rajah Pokok", "desc": "(1) Setiap cabang bawa pecahan peluangnya; (2) Jumlah cabang dari satu nod = 1; (3) Darab sepanjang laluan, tambah jika lebih 1 laluan sah." }
+          ],
+          "spokenText": "Lihat pada rajah konsep di papan putih. Tanya satu soalan mudah sebelum mengira: adakah kejadian pertama mengubah bilangan atau komposisi baki objek dalam bekas? Jika ya, ia peristiwa bersandar dan wajib laraskan pecahan cabang kedua sebelum mendarab sepanjang laluan."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 3, 4 & 5: Penentusahan & Rajah Pokok",
+          "examples": [
+            {
+              "title": "Contoh 4 (Buku Teks m.s. 251–252): Kotak A & B (Tak Bersandar)",
+              "problem": "Kotak A = {3, 5, 7, 9} dan Kotak B = {X, Y, Z}. Sekeping kad dipilih dari setiap kotak. Hitung P(faktor bagi 9 dan huruf Z) serta tentu sahkan.",
+              "steps": [
+                { "label": "Langkah 1 — Kira kebarangkalian individu", "math": "Faktor bagi 9 = {3, 9} -> P = 2/4;   P(huruf Z) = 1/3", "note": "Pemilihan dari Kotak A dan B adalah tak bersandar." },
+                { "label": "Langkah 2 — Guna Hukum Pendaraban", "math": "P(faktor 9 ∩ Z) = 2/4 × 1/3 = 2/12 = 1/6", "note": "Darabkan kedua-dua kebarangkalian peristiwa." },
+                { "label": "Langkah 3 — Tentu sahkan daripada ruang sampel", "math": "n(S) = 4 × 3 = 12;  kesudahan sah = {(3, Z), (9, Z)} -> 2/12 = 1/6", "note": "Jawapan kedua-dua kaedah adalah sama." }
+              ],
+              "answer": "P(faktor bagi 9 dan huruf Z) = 1/6",
+              "spokenText": "Pada kad empat, pemilihan kad dari kotak ei dan kotak bi ialah peristiwa tak bersandar. Darabkan kebarangkalian mendapat faktor sembilan iaitu dua per empat dengan satu per tiga untuk mendapat satu per enam, sama tepat dengan senarai dua per dua belas dalam ruang sampel."
+            },
+            {
+              "title": "Contoh 5 (Buku Teks m.s. 252): Guli Tanpa Pemulangan & Rajah Pokok",
+              "problem": "Beg mengandungi 8 guli hijau (H) dan 1 guli merah (M). Dua guli dipilih satu demi satu tanpa pemulangan. Cari P(guli kedua merah) dan P(kedua-dua hijau).",
+              "steps": [
+                { "label": "Langkah 1 — Cabang guli pertama (N = 9)", "math": "P(H) = 8/9;   P(M) = 1/9", "note": "Jumlah pecahan pada nod pertama = 8/9 + 1/9 = 1." },
+                { "label": "Langkah 2 — Cabang kedua tanpa pemulangan (N = 8)", "math": "Selepas H: P(H) = 7/8, P(M) = 1/8;   Selepas M: P(H) = 8/8 = 1", "note": "Jika guli merah tunggal sudah keluar, tiada baki merah lagi." },
+                { "label": "Langkah 3 — Hitung kebarangkalian cabang", "math": "P(kedua merah) = 8/9 × 1/8 = 1/9;   P(H, H) = 8/9 × 7/8 = 7/9", "note": "Darab pecahan di sepanjang laluan cabang berkaitan." }
+              ],
+              "answer": "(i) P(guli kedua merah) = 1/9   (ii) P(kedua-dua hijau) = 7/9",
+              "spokenText": "Kad lima menunjukkan cabutan guli tanpa pemulangan menggunakan gambar rajah pokok. Selepas sebiji guli hijau keluar, baki guli tinggal lapan biji iaitu tujuh hijau dan satu merah. Darabkan lapan per sembilan dengan satu per lapan untuk guli kedua merah."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh pada zon tiga. Dalam contoh penentusahan, kamu mesti menunjukkan hasil darab hukum pendaraban sepadan dengan nisbah ruang sampel. Dalam gambar rajah pokok pula, semak supaya jumlah pecahan pada setiap cabang keluar dari satu titik sentiasa menyamai satu."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 9.2A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Sebuah kotak mengandungi 12 biji mentol dengan 2 daripadanya terbakar. Dua biji mentol dipilih secara rawak satu demi satu tanpa pemulangan. Hitung kebarangkalian kedua-dua mentol terbakar. (Buku Teks m.s. 253)",
+              "options": [
+                "1/66",
+                "1/36",
+                "1/33",
+                "2/66"
+              ],
+              "answer": 0,
+              "explanation": "Cabutan pertama mentol terbakar = 2/12. Tanpa pemulangan, tinggal 1 mentol terbakar daripada 11 baki mentol. Maka P = 2/12 × 1/11 = 2/132 = 1/66.",
+              "spokenText": "Pada kad enam, dua daripada dua belas biji mentol telah terbakar dan dipilih tanpa pemulangan. Ingat kedua dua pengangka dan penyebut berkurang satu pada cabutan kedua sebelum kamu mendarab dan mempermudahkan pecahan."
+            },
+            {
+              "q": "Antara berikut, yang manakah merupakan PERISTIWA BERSANDAR?",
+              "options": [
+                "Melambung syiling adil dan dadu adil serentak",
+                "Memilih 2 kad daripada {B, A, I, K} dengan pemulangan",
+                "Mengambil kad dari Kotak P lalu memasukkannya ke Kotak Q sebelum mencabut kad di Q",
+                "Memutar roda bertuah dua kali berturut-turut"
+              ],
+              "answer": 2,
+              "explanation": "Memindahkan kad dari Kotak P ke Kotak Q mengubah bilangan serta komposisi kad dalam Kotak Q, jadi peluang cabutan di Q bergantung kepada kad dari P.",
+              "spokenText": "Soalan pada kad tujuh menguji kepekaan kamu terhadap peristiwa bersandar. Cari situasi di mana tindakan pertama mengubah komposisi ataupun jumlah pilihan yang wujud untuk tindakan kedua."
+            }
+          ],
+          "spokenText": "Cuba selesaikan kedua dua soalan di zon empat untuk mengesahkan penguasaan hukum pendaraban dan cabutan tanpa pemulangan. Jangan lupa permudahkan pecahan jawapan akhir kepada bentuk termudah."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 9.2A & Langkah Seterusnya",
+          "takeaways": [
+            "Cabutan tanpa pemulangan atau pemindahan antara bekas ialah peristiwa bersandar kerana penyebut cabang kedua berubah.",
+            "Hukum Pendaraban bagi peristiwa tak bersandar ialah P(A ∩ B) = P(A) × P(B).",
+            "Pada rajah pokok, darabkan pecahan sepanjang cabang dan tambahkan laluan jika lebih daripada satu laluan memenuhi syarat."
+          ],
+          "examReminder": "Dalam soalan peratus atau jadual besar (cth. ahli sesi pagi dan petang), kekalkan pecahan tepat sehingga langkah akhir sebelum membundarkan kepada 4 angka bererti.",
+          "nextLessonId": "9-3a",
+          "nextLessonLabel": "Sambung Kelas 9.3A: Peristiwa Saling Eksklusif & Rumus Penambahan",
+          "spokenText": "Bagus! Kamu telah menguasai perbezaan peristiwa bersandar dengan tak bersandar serta gambar rajah pokok. Teruskan ke Kelas sembilan perpuluhan tiga ei untuk mempelajari peristiwa saling eksklusif, gambar rajah Venn dan rumus penambahan kebarangkalian."
+        }
+      }
+    },
+    {
+      "id": "9-3a",
+      "code": "9.3A",
+      "title": "Peristiwa Saling Eksklusif & Rumus Penambahan",
+      "shortTitle": "Saling Eksklusif & Venn",
+      "pages": "m.s. 254–262",
+      "sp": "SP 9.3.1 – 9.3.3",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bila Dua Bulatan Venn Terasing vs Bertindih?",
+          "hook": "Seorang pelancong Malaysia di KLIA berasal dari ASEAN dan negara Komanwel serentak! Jika anda mengira peluang 'ASEAN atau Komanwel' tanpa menolak kawasan bertindih, beliau dikira dua kali.",
+          "objectives": [
+            "Membezakan peristiwa saling eksklusif (A ∩ B = ∅) dengan peristiwa tidak saling eksklusif.",
+            "Mengesahkan dan menggunakan Rumus Penambahan P(A ∪ B) = P(A) + P(B) − P(A ∩ B).",
+            "Menghitung kebarangkalian menggunakan gambar rajah Venn, rajah pokok dan hukum pelengkap."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas sembilan perpuluhan tiga ei mengikut buku teks muka surat dua ratus lima puluh empat hingga dua ratus enam puluh dua. Kita akan bezakan peristiwa saling eksklusif dengan peristiwa bertindih menggunakan gambar rajah Venn, serta mengaplikasikan rumus penambahan kebarangkalian."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Venn Saling Eksklusif, Bertindih & Rumus Penambahan",
+          "diagramType": "prob-venn-mutex",
+          "diagramCaption": "Rajah 9.3A: Kiri — bulatan terasing (Saling Eksklusif, P(A ∩ B) = 0). Kanan — bulatan bertindih (Tidak Saling Eksklusif, wajib tolak P(A ∩ B)).",
+          "formulaBox": "Tidak Saling Eksklusif: P(A ∪ B) = P(A) + P(B) − P(A ∩ B)   |   Saling Eksklusif: P(A ∪ B) = P(A) + P(B)",
+          "diagramSpoken": "Perhatikan dua gambar rajah Venn pada kad dua. Di sebelah kiri, dua bulatan terasing tanpa persilangan menunjukkan peristiwa saling eksklusif. Di sebelah kanan, dua bulatan bertindih berkongsi kawasan persilangan yang mesti ditolak sekali supaya tidak dikira dua kali.",
+          "conceptsSpoken": "Kad tiga merumuskan empat hukum utama. Saling eksklusif bererti kedua duanya mustahil berlaku serentak. Tidak saling eksklusif mempunyai unsur sepunya. Kata hubung atau menggunakan rumus penambahan. Jika kedua dua peristiwa tak bersandar dipaparkan dalam Venn, cari persilangan melalui pendaraban dahulu.",
+          "concepts": [
+            { "term": "Saling Eksklusif (A ∩ B = ∅)", "desc": "Dua peristiwa yang tidak boleh berlaku serentak (tiada unsur sepunya), cth. telur gred A vs gred C." },
+            { "term": "Tidak Saling Eksklusif", "desc": "Mempunyai sekurang-kurangnya satu kesudahan sepunya, cth. nombor genap dan kuasa dua sempurna berkongsi {4}." },
+            { "term": "Rumus Penambahan (ATAU)", "desc": "Kata hubung 'atau' merujuk kesatuan (∪). Sentiasa tolak P(A ∩ B) jika bertindih supaya kawasan tengah tidak dikira dua kali." },
+            { "term": "Venn Peristiwa Tak Bersandar", "desc": "Jika A dan B tak bersandar dalam Venn, cari persilangan P(A ∩ B) = P(A) × P(B) dahulu sebelum menolak daripada P(A) dan P(B)." }
+          ],
+          "spokenText": "Lihat pada rajah konsep di papan putih. Bezakan kata hubung dan dengan kata hubung atau. Perkataan atau merujuk kepada kesatuan dua set melalui rumus penambahan, manakala peristiwa tak bersandar bukan saling eksklusif kerana nilai persilangannya tidak sifar."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 8 & 10: Kad Nombor & Venn Jamuan Cendol",
+          "examples": [
+            {
+              "title": "Contoh 8 (Buku Teks m.s. 258–259): Kad Nombor {4, 5, 6, 7, 8, 9, 10, 11}",
+              "problem": "Sekeping kad dipilih secara rawak. A = nombor > 8, B = nombor perdana, C = nombor genap. Tentu sahkan dan hitung P(A atau B) serta P(B atau C).",
+              "steps": [
+                { "label": "Langkah 1 — Senaraikan unsur setiap set", "math": "A = {9, 10, 11} (3/8);   B = {5, 7, 11} (3/8);   C = {4, 6, 8, 10} (4/8)", "note": "Jumlah kesudahan ruang sampel ialah 8." },
+                { "label": "Langkah 2 — Hitung P(A atau B) (bertindih)", "math": "A ∩ B = {11} -> P(A ∪ B) = 3/8 + 3/8 − 1/8 = 5/8", "note": "Tolak 1/8 kerana nombor 11 berada dalam A dan B serentak." },
+                { "label": "Langkah 3 — Hitung P(B atau C) (saling eksklusif)", "math": "B ∩ C = ∅ -> P(B ∪ C) = 3/8 + 4/8 = 7/8", "note": "Tiada unsur sepunya antara B dan C." }
+              ],
+              "answer": "P(A atau B) = 5/8,   P(B atau C) = 7/8",
+              "spokenText": "Pada kad empat, kita selesaikan kes bertindih dan kes saling eksklusif. Antara set ei dan bi, nombor sebelas bertindih, jadi tolak satu perlapan supaya mendapat lima perlapan. Antara set bi dan si pula tiada unsur sepunya, maka terus tambah tiga perlapan dengan empat perlapan."
+            },
+            {
+              "title": "Contoh 10 (Buku Teks m.s. 260–261): Venn Jamuan Cendol Zalifah & Maran",
+              "problem": "Kebarangkalian Zalifah (Z) dan Maran (M) makan cendol masing-masing ialah 5/7 dan 3/5 (tak bersandar). Hitung P(hanya Maran) dan P(Zalifah atau Maran).",
+              "steps": [
+                { "label": "Langkah 1 — Cari persilangan P(Z ∩ M)", "math": "P(Z ∩ M) = 5/7 × 3/5 = 3/7", "note": "Guna Hukum Pendaraban untuk kawasan tengah gambar rajah Venn." },
+                { "label": "Langkah 2 — Cari P(hanya Maran)", "math": "P(hanya Maran) = 3/5 − 3/7 = 6/35", "note": "Tolak kawasan bertindih daripada kebarangkalian Maran." },
+                { "label": "Langkah 3 — Hitung P(Z atau M)", "math": "P(Z ∪ M) = 5/7 + 3/5 − 3/7 = 2/7 + 3/5 = 31/35", "note": "Boleh juga disemak melalui 2/7 + 3/7 + 6/35 = 31/35." }
+              ],
+              "answer": "P(hanya Maran) = 6/35,   P(Zalifah atau Maran) = 31/35",
+              "spokenText": "Kad lima menunjukkan cara menggabungkan hukum pendaraban dengan gambar rajah Venn. Cari dahulu kebarangkalian kedua duanya makan cendol dengan mendarab lima pertujuh dan tiga perlima. Kemudian tolak nilai persilangan tersebut untuk memperoleh bahagian eksklusif dan kesatuan."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh pada zon tiga. Apabila menguruskan soalan gambar rajah Venn, mulakan pengiraan dari kawasan persilangan di tengah terlebih dahulu. Selepas kawasan tengah diperoleh, barulah bahagian eksklusif di kiri dan kanan serta kawasan luar mudah ditentukan."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 9.3A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Diberi peristiwa A dan B ialah saling eksklusif dengan P(A) = 1/3. Nyatakan nilai maksimum bagi P(B), serta nilai P(B) jika P(A ∪ B) = 7/9. (Buku Teks m.s. 267)",
+              "options": [
+                "Maksimum P(B) = 2/3,  P(B) = 4/9",
+                "Maksimum P(B) = 1/3,  P(B) = 4/9",
+                "Maksimum P(B) = 2/3,  P(B) = 10/9",
+                "Maksimum P(B) = 1,  P(B) = 5/9"
+              ],
+              "answer": 0,
+              "explanation": "Kerana A dan B saling eksklusif, P(A) + P(B) ≤ 1. Jadi maksimum P(B) = 1 − 1/3 = 2/3. Jika P(A ∪ B) = 7/9, maka P(B) = 7/9 − 1/3 = 4/9.",
+              "spokenText": "Pada kad enam, gunakan sifat peristiwa saling eksklusif di mana hasil tambah kebarangkalian kesatuan tidak boleh melebihi satu. Tolak satu pertiga daripada satu untuk nilai maksimum, dan tolak satu pertiga daripada tujuh persembilan bagi bahagian kedua."
+            },
+            {
+              "q": "Antara pasangan peristiwa berikut, yang manakah merupakan peristiwa TIDAK SALING EKSKLUSIF?",
+              "options": [
+                "Memilih telur gred A vs memilih telur gred C",
+                "Dadu dilambung: nombor > 4 vs nombor kuasa dua sempurna",
+                "Pelancong di KLIA berasal dari negara ASEAN vs negara Komanwel",
+                "Pekerja bergaji < RM2 500 vs pekerja wajib bayar cukai pendapatan"
+              ],
+              "answer": 2,
+              "explanation": "Malaysia, Singapura dan Brunei menganggotai ASEAN dan Komanwel serentak, maka persilangan tidak kosong (tidak saling eksklusif).",
+              "spokenText": "Soalan pada kad tujuh menguji pengenalan situasi harian. Semak keempat empat pasangan untuk mencari pasangan yang masih boleh berlaku secara serentak oleh seorang individu yang sama."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan di zon empat untuk mengesahkan pemahaman kamu tentang peristiwa saling eksklusif dan rumus penambahan. Ingat sentiasa menyemak persilangan sebelum menjumlahkan kebarangkalian."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 9.3A & Langkah Seterusnya",
+          "takeaways": [
+            "Saling eksklusif bermaksud A ∩ B = ∅ dan menggunakan rumus ringkas P(A ∪ B) = P(A) + P(B).",
+            "Jika peristiwa bertindih (A ∩ B ≠ ∅), wajib tolak P(A ∩ B) dalam Rumus Penambahan.",
+            "Peristiwa tak bersandar BUKAN saling eksklusif kerana P(A ∩ B) = P(A) × P(B) ≠ 0."
+          ],
+          "examReminder": "Soalan 'hanya seorang daripada A atau B' bermaksud [P(A) − P(A ∩ B)] + [P(B) − P(A ∩ B)], bukan P(A ∪ B) penuh.",
+          "nextLessonId": "9-4a",
+          "nextLessonLabel": "Sambung Kelas 9.4A: Aplikasi Kebarangkalian & Masalah KBAT",
+          "spokenText": "Mantap! Kamu telah menguasai perbezaan peristiwa saling eksklusif dengan peristiwa bertindih serta penggunaan gambar rajah Venn. Teruskan ke kelas terakhir Bab Sembilan iaitu sembilan perpuluhan empat ei untuk menyelesaikan masalah aplikasi harian dan soalan kei bat."
+        }
+      }
+    },
+    {
+      "id": "9-4a",
+      "code": "9.4A",
+      "title": "Aplikasi Kebarangkalian Peristiwa Bergabung",
+      "shortTitle": "Aplikasi & Strategi Polya",
+      "pages": "m.s. 263–269",
+      "sp": "SP 9.4.1",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Meramal Kekerapan & Menyelesaikan Syarat Hibrid",
+          "hook": "Di sebuah pasar raya, roda bertuah mengarah pelanggan ke dua kotak baucar berbeza, manakala dalam kotak guli hanya warna biru dipulangkan. Model Polya dan kaedah pelengkap menjadikan masalah kompleks mudah diselesaikan.",
+          "objectives": [
+            "Menghitung jangkaan kekerapan peristiwa dalam N percubaan melalui rumus n = P(A) × N.",
+            "Menyelesaikan masalah pemulangan bersyarat dengan gambar rajah pokok berpenyebut berbeza.",
+            "Menggunakan kaedah pelengkap 1 − P(tiada satu pun) serta menyusun strategi 3 peristiwa dan keputusan berisiko."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Bab Sembilan, sembilan perpuluhan empat ei mengikut buku teks muka surat dua ratus enam puluh tiga hingga dua ratus enam puluh sembilan. Di sini kita gabungkan strategi Polya, jangkaan kekerapan, pemulangan bersyarat dan kaedah pelengkap."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Strategi Polya, Jangkaan n = P × N & Pemulangan Bersyarat",
+          "diagramType": "prob-app-grid",
+          "diagramCaption": "Rajah 9.4A: Strategi Polya (Fahami -> Rancang -> Laksana -> Semak Pelengkap) menyatukan jangkaan kekerapan n = P × N dan cabang bersyarat.",
+          "formulaBox": "Jangkaan Kekerapan: n = P(A) × N   |   Pelengkap: P(≥ 1) = 1 − P(0)   |   Berlainan Warna = 1 − ∑P(warna sama)",
+          "diagramSpoken": "Perhatikan grid aplikasi pada kad dua. Setiap masalah diselesaikan mengikut empat langkah Polya iaitu memahami masalah, merancang strategi dengan rajah pokok, melaksanakan pengiraan, dan menyemak semula dengan kaedah pelengkap untuk memastikan tiada kecuaian.",
+          "conceptsSpoken": "Kad tiga merumuskan empat alat pantas aplikasi. Pertama, darab kebarangkalian dengan bilangan ulangan untuk jangkaan kekerapan. Kedua, guna kaedah pelengkap bagi soalan sekurang kurangnya satu. Ketiga, periksa syarat pemulangan mengikut warna. Keempat, senaraikan semua turutan sah bagi masalah tiga peristiwa.",
+          "concepts": [
+            { "term": "Jangkaan Kekerapan (n = P × N)", "desc": "Darabkan kebarangkalian satu percubaan dengan bilangan ulangan N untuk menganggar kekerapan kejadian atau bajet baucar." },
+            { "term": "Kaedah Pelengkap Pantas", "desc": "Untuk 'sekurang-kurangnya satu' atau 'berlainan warna', hitung 1 tolak pelengkapnya agar hanya sedikit cabang perlu dikira." },
+            { "term": "Pemulangan Bersyarat", "desc": "Baca syarat setiap warna: jika biru dipulangkan tetapi merah tidak, cabang selepas biru kekal N manakala selepas merah menjadi N − 1." },
+            { "term": "3 Peristiwa & Pilihan Terbaik", "desc": "Untuk 'tepat dua daripada tiga', jumlahkan 3 turutan (LLG + LGL + GLL). Untuk memilih lokasi terbaik, bandingkan kedua-dua nilai P." }
+          ],
+          "spokenText": "Teliti empat strategi penyelesaian masalah pada zon dua. Apabila soalan menyebut dua guli berlainan warna daripada tiga warna berbeza, kaedah terus memerlukan enam laluan cabang, tetapi kaedah pelengkap hanya memerlukan tiga laluan warna sama sahaja sebelum ditolak daripada satu."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 12 & 13: Jangkaan & Pemulangan Bersyarat",
+          "examples": [
+            {
+              "title": "Contoh 12 (Buku Teks m.s. 263): Jangkaan 540 Lambungan Dadu",
+              "problem": "Sebiji dadu adil dilambung dua kali berturut-turut sebanyak 540 kali. Berapa kalikah sekurang-kurangnya satu nombor kuasa dua sempurna diperoleh?",
+              "steps": [
+                { "label": "Langkah 1 — Kenal pasti peristiwa K", "math": "Nombor kuasa dua sempurna = {1, 4} -> P(K) = 2/6 = 1/3;  P(K') = 2/3", "note": "Hanya 1 dan 4 ialah kuasa dua sempurna pada dadu enam muka." },
+                { "label": "Langkah 2 — Guna kaedah pelengkap", "math": "P(sekurang-kurangnya satu K) = 1 − P(K', K') = 1 − (2/3 × 2/3) = 5/9", "note": "Sama dengan jumlah cabang (K,K) + (K,K') + (K',K)." },
+                { "label": "Langkah 3 — Hitung jangkaan kekerapan", "math": "n = 5/9 × 540 = 300 kali", "note": "Darabkan kebarangkalian 5/9 dengan jumlah eksperimen 540." }
+              ],
+              "answer": "Sebanyak 300 kali.",
+              "spokenText": "Pada kad empat, hanya nombor satu dan empat merupakan kuasa dua sempurna pada dadu, memberi peluang satu pertiga. Dengan kaedah pelengkap, satu tolak empat persembilan ialah lima persembilan, dan apabila didarab dengan lima ratus empat puluh memberi tiga ratus kali."
+            },
+            {
+              "title": "Contoh 13 (Buku Teks m.s. 264): Pemulangan Bersyarat 15 Guli",
+              "problem": "Kotak mengandungi 7 Merah (M), 5 Kuning (K) dan 3 Biru (B) = 15 guli. Dua guli diambil satu demi satu: jika guli pertama B, ia dipulangkan; jika bukan B, tidak dipulangkan. Cari P(berlainan warna).",
+              "steps": [
+                { "label": "Langkah 1 — Semak penyebut cabang kedua", "math": "Selepas M atau K -> baki 14 guli;   Selepas B -> kekal 15 guli", "note": "Penyebut cabang kedua bergantung kepada warna guli pertama!" },
+                { "label": "Langkah 2 — Hitung tiga cabang warna sama", "math": "P(M,M) = 7/15 × 6/14 = 1/5;  P(K,K) = 5/15 × 4/14 = 2/21;  P(B,B) = 3/15 × 3/15 = 1/25", "note": "Kaedah pelengkap hanya mengira 3 laluan berbanding 6 laluan." },
+                { "label": "Langkah 3 — Tolak daripada 1", "math": "P(berlainan warna) = 1 − (1/5 + 2/21 + 1/25) = 1 − 176/525 = 349/525", "note": "Permudahkan pecahan kepada penyebut sepunya 525." }
+              ],
+              "answer": "P(kedua-dua guli berlainan warna) = 349/525",
+              "spokenText": "Kad lima menguji pemulangan bersyarat lima belas guli. Awas perbezaan penyebut! Cabang selepas merah atau kuning berpenyebut empat belas, manakala cabang selepas biru kekal lima belas kerana dipulangkan. Tolak jumlah tiga cabang warna sama daripada satu."
+            }
+          ],
+          "spokenText": "Perhatikan bagaimana kaedah pelengkap menjimatkan masa dan mengurangkan ralat dalam kedua dua contoh pada zon tiga. Sentiasa baca arahan pemulangan baris demi baris dalam soalan kertas dua supaya penyebut bagi setiap cabang pokok adalah tepat."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 9.4A & Masalah KBAT",
+          "checks": [
+            {
+              "q": "Roda bertuah 6 sektor sama ada 2 sektor merah ke Kotak A (20 RM50, 5 RM10) dan 4 sektor kuning ke Kotak B (10 RM50, 20 RM10), dengan baucar diganti semula. Bagi 450 pelanggan, berapa baucar RM10 diperlukan? (Buku Teks m.s. 265)",
+              "options": [
+                "230 keping",
+                "260 keping",
+                "270 keping",
+                "300 keping"
+              ],
+              "answer": 0,
+              "explanation": "P(RM10) = (2/6 × 5/25) + (4/6 × 20/30) = 1/15 + 4/9 = 23/45. Bilangan baucar RM10 bagi 450 pelanggan = 23/45 × 450 = 230 keping.",
+              "spokenText": "Pada kad enam, hitung dahulu kebarangkalian pelanggan memenangi baucar sepuluh ringgit melalui dua laluan iaitu sektor merah ke kotak ei ataupun sektor kuning ke kotak bi. Kemudian darabkan jumlah kebarangkalian itu dengan empat ratus lima puluh pelanggan."
+            },
+            {
+              "q": "Kebarangkalian Fatimah mendapat tawaran kerja dari Syarikat X, Y dan Z secara tak bersandar ialah 3/5, 4/9 dan 5/12. Hitung kebarangkalian dia mendapat sekurang-kurangnya satu tawaran. (Buku Teks m.s. 266)",
+              "options": [
+                "7/54",
+                "47/54",
+                "1/9",
+                "41/54"
+              ],
+              "answer": 1,
+              "explanation": "P(ditolak ketiga-tiga syarikat) = (1 − 3/5) × (1 − 4/9) × (1 − 5/12) = 2/5 × 5/9 × 7/12 = 7/54. Maka P(sekurang-kurangnya satu tawaran) = 1 − 7/54 = 47/54.",
+              "spokenText": "Soalan pada kad tujuh melibatkan tiga syarikat yang tak bersandar. Cara terpantas ialah mencari kebarangkalian ditolak oleh kesemua tiga syarikat iaitu dua perlima darab lima persembilan darab tujuh perduabelas, kemudian tolak hasilnya daripada satu."
+            }
+          ],
+          "spokenText": "Lengkapkan kedua dua soalan akhir pada zon empat ini untuk mengesahkan keupayaan kamu menyelesaikan masalah aplikasi Bab Sembilan. Semak semula setiap pecahan sebelum memilih jawapan."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 9! Sedia Untuk Latihan Topikal",
+          "takeaways": [
+            "Jangkaan kekerapan n = P(A) × N digunakan untuk meramal kekerapan eksperimen serta bajet hadiah atau baucar.",
+            "Dalam pemulangan bersyarat, sentiasa semak perubahan penyebut bagi setiap cabang warna atau kesudahan.",
+            "Kaedah pelengkap 1 − P(tiada satu pun) mempercepat pengiraan soalan 'sekurang-kurangnya satu' dan 'berlainan warna'."
+          ],
+          "examReminder": "Dalam soalan keputusan KBAT ('tempat mana patut dipilih'), wajib nyatakan nilai kebarangkalian kedua-dua pilihan terlebih dahulu sebelum menulis justifikasi.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Latihan Topikal Bab 9 (Kebarangkalian Peristiwa Bergabung)",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua empat kelas dalam Bab Sembilan Kebarangkalian Peristiwa Bergabung. Klik terus ke halaman Latihan Topikal Bab Sembilan untuk mengukuhkan kemahiran dengan soalan objektif dan kertas dua berformat es pi em."
+        }
+      }
+    }
+  ]
+}

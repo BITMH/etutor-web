@@ -1,0 +1,478 @@
+{
+  "chapterId": "matematik-t4-bab01",
+  "form": 4,
+  "subject": "Matematik",
+  "bab": 1,
+  "title": "Fungsi dan Persamaan Kuadratik dalam Satu Pemboleh Ubah",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 4 (m.s. 1–29)",
+  "practiceUrl": "../kssm/tingkatan-4/matematik/bab-1/",
+  "lessons": [
+    {
+      "id": "1-1a",
+      "code": "1.1A",
+      "title": "Bentuk Am Kuadratik (a, b, c) & Graf Parabola",
+      "shortTitle": "Bentuk Am & Graf Parabola",
+      "pages": "m.s. 2–10",
+      "sp": "SP 1.1.1 – 1.1.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Kenapa Jambatan & Lontaran Bola Melengkung?",
+          "hook": "Pernahkah kamu perhatikan lengkungan jambatan Pulau Warisan di Kuala Terengganu atau lintasan bola yang ditendang ke udara? Dalam matematik, lengkungan simetri ini ialah parabola yang diterangkan oleh fungsi kuadratik.",
+          "objectives": [
+            "Mengenal pasti ungkapan kuadratik dalam satu pemboleh ubah dengan kuasa tertinggi 2.",
+            "Menentukan nilai pemalar a, b dan c daripada bentuk am ax² + bx + c.",
+            "Membezakan graf parabola senyum (a > 0, titik minimum) dengan masam (a < 0, titik maksimum) serta paksi simetri x = -b / (2a)."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Empat, Bab Satu. Hari ini kita mulakan satu perpuluhan satu ei mengikut buku teks muka surat dua hingga sepuluh. Cuba bayangkan lintasan bola yang ditendang atau lengkungan jambatan. Bentuk melengkung itu digelar parabola. Dalam kelas ini, kita akan kenal pasti bentuk am kuadratik, nilai ei, bi dan si, serta bentuk graf senyum atau masam."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Syarat Ungkapan Kuadratik, Hubungan & Ciri Graf",
+          "diagramType": "parabola-shape",
+          "diagramCaption": "Rajah 1.1A: Apabila a > 0, graf berbentuk U (titik minimum). Apabila a < 0, graf berbentuk n (titik maksimum). Paksi simetri x = -b / (2a) sentiasa selari dengan paksi-y.",
+          "formulaBox": "Bentuk Am: ax² + bx + c  (a ≠ 0)   |   Fungsi: f(x) = ax² + bx + c   |   Paksi Simetri: x = -b / (2a)",
+          "diagramSpoken": "Perhatikan rajah parabola pada kad dua. Bentuk am kuadratik ialah ei eks kuasa dua tambah bi eks tambah si. Apabila nilai ei positif, graf berbentuk yu dengan titik minimum. Apabila ei negatif, graf berbentuk en terbalik dengan titik maksimum, manakala paksi simetrinya ialah eks sama dengan negatif bi bahagi dua ei.",
+          "conceptsSpoken": "Kad tiga merumuskan empat syarat penting. Pertama, kuasa tertinggi tepat dua tanpa kuasa negatif atau pecahan. Kedua, susun sebutan dahulu untuk kenal ei, bi dan si. Ketiga, graf kuadratik ialah hubungan banyak kepada satu, dan paksi simetrinya membahagi parabola dengan seimbang.",
+          "concepts": [
+            { "term": "Kuasa Tertinggi Tepat 2", "desc": "Hanya satu pemboleh ubah (cth. x), kuasa tertingginya wajib 2, tiada kuasa negatif (x⁻²) dan tiada punca atau pecahan kuasa (x¹/²)." },
+            { "term": "Nilai Pekali a, b dan c", "desc": "Susun semula ungkapan mengikut urutan x², x dan pemalar c. Jika tiada sebutan x maka b = 0; jika tiada pemalar maka c = 0." },
+            { "term": "Hubungan Banyak kepada Satu", "desc": "Garis mengufuk selari paksi-x memotong graf pada dua titik berlainan x yang berkongsi koordinat-y yang sama." },
+            { "term": "Titik Pusingan & Paksi Simetri", "desc": "a > 0 memberi titik minimum; a < 0 memberi titik maksimum. Paksi simetri membahagi graf kepada dua bahagian yang kongruen." }
+          ],
+          "spokenText": "Lihat pada rajah konsep di papan putih. Ungkapan kuadratik mesti ada satu pemboleh ubah sahaja dan kuasa tertingginya tepat dua, iaitu ei eks kuasa dua tambah bi eks tambah si, dengan syarat ei tidak sama dengan sifar. Apabila ei positif, graf berbentuk yu dan mempunyai satu titik minimum. Apabila ei negatif, graf terbalik dan mempunyai titik maksimum. Persamaan paksi simetri pula ialah eks sama dengan negatif bi bahagi dua ei."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks: Kenal Pasti Kuadratik & Cari a, b, c",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 4–6): Menguji Ungkapan Kuadratik",
+              "problem": "Tentukan sama ada ungkapan berikut kuadratik dalam satu pemboleh ubah atau bukan: (a) 2x² + 5  (b) 3x² + 2y + 1  (c) 2r(r - 3)",
+              "steps": [
+                { "label": "Langkah 1 — Semak (a) 2x² + 5", "math": "Satu pemboleh ubah x, kuasa tertinggi 2 -> YA (a = 2, b = 0, c = 5)", "note": "Sebutan x tiada, jadi b = 0." },
+                { "label": "Langkah 2 — Semak (b) 3x² + 2y + 1", "math": "Ada dua pemboleh ubah (x dan y) -> BUKAN kuadratik dalam satu pemboleh ubah", "note": "Sentiasa periksa huruf pemboleh ubah!" },
+                { "label": "Langkah 3 — Kembang (c) 2r(r - 3)", "math": "2r(r - 3) = 2r² - 6r -> YA (a = 2, b = -6, c = 0)", "note": "Kembangkan kurungan dahulu sebelum tentukan a, b, c." }
+              ],
+              "answer": "(a) & (c) ialah ungkapan kuadratik; (b) bukan.",
+              "spokenText": "Pada kad empat, kita uji ungkapan kuadratik. Bahagian ei sah kuadratik dengan nilai bi sifar. Bahagian bi pula bukan kuadratik kerana ada dua pemboleh ubah iaitu eks dan wai. Untuk bahagian si, kembangkan dahulu dua ar darab dalam kurungan ar tolak tiga menjadi dua ar kuasa dua tolak enam ar."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 5–10): Menyusun 1 - x - 2x² & Paksi Simetri",
+              "problem": "Nyatakan nilai a, b, c dan persamaan paksi simetri bagi f(x) = -2x² + 4x + 2 serta susun 1 - x - 2x² dalam bentuk am.",
+              "steps": [
+                { "label": "Langkah 1 — Susun bentuk am", "math": "1 - x - 2x² = -2x² - x + 1 -> a = -2, b = -1, c = 1", "note": "a sentiasa pekali bagi x², bukan nombor pertama di hadapan!" },
+                { "label": "Langkah 2 — Kenal bentuk f(x) = -2x² + 4x + 2", "math": "a = -2 (< 0, bentuk n / maksimum), b = 4, c = 2", "note": "Graf ada satu titik maksimum." },
+                { "label": "Langkah 3 — Kira paksi simetri", "math": "x = -b / (2a) = -4 / (2 × -2) = -4 / -4 = 1", "note": "Persamaan paksi simetri ialah garis tegak x = 1." }
+              ],
+              "answer": "a = -2, b = -1, c = 1; paksi simetri f(x) ialah x = 1.",
+              "spokenText": "Lihat kad lima dan awas perangkap susunan terbalik! Nilai ei sentiasa duduk di hadapan eks kuasa dua, bukan nombor pertama di hadapan. Jadi untuk satu tolak eks tolak dua eks kuasa dua, nilai ei ialah negatif dua. Bagi fungsi ef eks pula, paksi simetrinya ialah eks sama dengan satu."
+            }
+          ],
+          "spokenText": "Sekarang perhatikan contoh kerja pada zon tiga. Dalam contoh pertama, dua ar darab dalam kurungan ar tolak tiga mesti dikembangkan dahulu menjadi dua ar kuasa dua tolak enam ar, barulah jelas nilai ei ialah dua, bi negatif enam dan si sifar. Dalam contoh kedua pula, awas perangkap susunan terbalik! Nilai ei sentiasa duduk di hadapan eks kuasa dua, bukannya nombor pertama yang ditulis. Jadi bagi ef eks sama dengan negatif dua eks kuasa dua tambah empat eks tambah dua, paksi simetrinya ialah eks sama dengan satu."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 1.1A Sebelum Teruskan",
+          "checks": [
+            {
+              "q": "Ungkapan 5 - 3x - 2x² ditulis dalam bentuk am ax² + bx + c. Apakah nilai a, b dan c?",
+              "options": [
+                "a = 5, b = -3, c = -2",
+                "a = -2, b = -3, c = 5",
+                "a = 2, b = 3, c = 5",
+                "a = -3, b = -2, c = 5"
+              ],
+              "answer": 1,
+              "explanation": "Susun mengikut kuasa menurun x: -2x² - 3x + 5, maka pekali x² ialah a = -2, pekali x ialah b = -3, dan pemalar c = 5.",
+              "spokenText": "Soalan pertama pada kad enam menguji kebolehan kamu menyusun bentuk am. Susun sebutan eks kuasa dua dahulu supaya jelas nilai ei ialah negatif dua, bi negatif tiga dan si lima. Klik pilihan jawapan yang betul."
+            },
+            {
+              "q": "Apakah persamaan paksi simetri dan jenis titik pusingan bagi graf fungsi kuadratik f(x) = 2x² - 8x + 3?",
+              "options": [
+                "x = 2, titik minimum",
+                "x = -2, titik minimum",
+                "x = 2, titik maksimum",
+                "x = 4, titik minimum"
+              ],
+              "answer": 0,
+              "explanation": "Nilai a = 2 (> 0) menghasilkan graf bentuk U dengan titik minimum. Paksi simetri x = -(-8) / (2 × 2) = 8 / 4 = 2.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, perhatikan tanda ei bernilai dua iaitu positif, jadi titiknya ialah titik minimum. Kemudian gantikan negatif lapan dengan cermat ke dalam rumus paksi simetri untuk dapatkan nilai eks sama dengan dua."
+            }
+          ],
+          "spokenText": "Jom semak kefahaman kamu di zon empat. Cuba jawab dua soalan pantas ini. Ingat, susun sebutan eks kuasa dua dahulu untuk dapatkan nilai ei, dan gantikan dengan cermat ke dalam rumus paksi simetri negatif bi bahagi dua ei. Klik pilihan jawapan untuk semakan serta-merta."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 1.1A & Langkah Seterusnya",
+          "takeaways": [
+            "Ungkapan kuadratik satu pemboleh ubah mesti berkuasa tepat 2 dengan a ≠ 0 dan boleh diuji selepas kembangan.",
+            "a menentukan arah lengkungan: a > 0 senyum (minimum), a < 0 masam (maksimum).",
+            "Rumus wajib hafal: Paksi simetri x = -b / (2a), sentiasa melalui titik pusingan."
+          ],
+          "examReminder": "Elakkan kesilapan SPM tersalah ambil nombor hadapan sebagai a apabila ungkapan ditulis sebagai c + bx + ax².",
+          "nextLessonId": "1-1b",
+          "nextLessonLabel": "Sambung Kelas 1.1B: Kesan a, b, c & Bina Persamaan",
+          "spokenText": "Syabas, kamu sudah kuasai asas bentuk am dan ciri graf parabola dalam satu perpuluhan satu ei! Ingat tiga perkara utama: kuasa tertinggi mesti dua, tanda nilai ei menentukan bentuk yu atau en, dan paksi simetri eks sama dengan negatif bi bahagi dua ei. Bila sudah bersedia, klik terus ke Kelas satu perpuluhan satu bi untuk pelajari kesan perubahan nilai ei, bi dan si serta cara membentuk persamaan kuadratik."
+        }
+      }
+    },
+    {
+      "id": "1-1b",
+      "code": "1.1B",
+      "title": "Kesan Nilai a, b, c & Membentuk Persamaan Kuadratik",
+      "shortTitle": "Kesan a, b, c & Bina Persamaan",
+      "pages": "m.s. 11–18",
+      "sp": "SP 1.1.3 – 1.1.4",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana a, b dan c Mengubah Wajah Graf Parabola?",
+          "hook": "Jika kamu ubah kelebaran tali air terjun atau tinggi awal sebuah jambatan, parameter matematik a, b dan c lah yang berubah. Mari kita teroka tugas khusus setiap pemalar mengikut Rangsangan Minda 7 hingga 9.",
+          "objectives": [
+            "Menghuraikan kesan perubahan nilai a terhadap kelebaran lengkok graf.",
+            "Menentukan kedudukan paksi simetri (kiri/kanan paksi-y) berdasarkan tanda a dan b.",
+            "Menghubungkan nilai c dengan pintasan-y serta membentuk persamaan kuadratik ax² + bx + c = 0 daripada masalah harian."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke Kelas satu perpuluhan satu bi mengikut buku teks muka surat sebelas hingga lapan belas. Dalam kelas ini, kita akan fahami bagaimana perubahan nilai ei mengawal kelebaran lengkok graf, nilai bi mengalih paksi simetri ke kiri atau ke kanan, dan nilai si menaik atau menurunkan pintasan wai. Selepas itu, kita akan tukar ayat masalah harian menjadi persamaan kuadratik bentuk am."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Peranan Khusus Pemalar a, b dan c pada Graf f(x)",
+          "diagramType": "abc-effect",
+          "diagramCaption": "Rajah 1.1B: Nilai |a| lebih kecil menjadikan lengkok graf lebih lebar; |a| lebih besar menjadikannya lebih tirus. Nilai c ialah pintasan pada paksi-y di koordinat (0, c).",
+          "formulaBox": "|a| kecil -> Graf lebih lebar   |   Tanda a & b sama -> Paksi simetri kiri paksi-y   |   Pintasan-y = c   |   Luas -> ax² + bx + c = 0",
+          "diagramSpoken": "Rajah pada kad dua menunjukkan kesan perubahan nilai ei terhadap kelebaran graf. Semakin kecil nilai mutlak ei, semakin lebar lengkok parabola. Ingat juga pintasan paksi wai sentiasa sama dengan nilai si.",
+          "conceptsSpoken": "Pada kad tiga, pegang empat tip mudah ini. Nilai mutlak ei mengawal lebar bukaan graf. Jika tanda ei dan bi sama, paksi simetri di kiri paksi wai; jika berlainan tanda, paksi simetri berada di kanan. Jangan lupa persamaan kuadratik wajib disamakan dengan sifar.",
+          "concepts": [
+            { "term": "Kesan Nilai a (Kelebaran)", "desc": "Semakin kecil magnitud |a|, semakin lebar bukaan lengkok parabola (cth. f(x) = 1/2 x² lebih lebar daripada g(x) = 3x²)." },
+            { "term": "Kesan Nilai b (Kedudukan Simetri)", "desc": "Jika a dan b sama tanda (kedua-dua + atau kedua-dua -), paksi simetri di kiri paksi-y. Jika berlainan tanda, paksi simetri di kanan paksi-y. Jika b = 0, paksi simetri ialah paksi-y." },
+            { "term": "Kesan Nilai c (Pintasan-y)", "desc": "Nilai c ialah titik persilangan graf dengan paksi-y pada (0, c). Menaikkan c menganjak seluruh graf ke atas." },
+            { "term": "Fungsi vs Persamaan Kuadratik", "desc": "Fungsi ditulis f(x) = ax² + bx + c, manakala persamaan kuadratik disamakan dengan sifar: ax² + bx + c = 0." }
+          ],
+          "spokenText": "Teliti rajah perbandingan lengkok pada zon dua. Semakin kecil nilai mutlak ei, semakin lebar bukaan parabola tersebut. Untuk kesan bi, cara mudah mengingat ialah formula paksi simetri. Jika ei dan bi mempunyai tanda yang sama, paksi simetri berada di sebelah kiri paksi wai. Jika tandanya berlainan, paksi simetri berada di sebelah kanan paksi wai. Nilai pemalar si pula sentiasa menunjukkan pintasan wai graf."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 2–4: Mencari c, Julat p & Luas Taman",
+          "examples": [
+            {
+              "title": "Contoh 2 & 3 (Buku Teks m.s. 14–15): Mencari Pemalar c & Julat a",
+              "problem": "(i) f(x) = x² - 3x + c melalui titik A(-1, 3). Cari nilai c.  (ii) Diberi g(x) = px² lebih lebar daripada f(x) = 3x² (kedua-dua bentuk U). Nyatakan julat p.",
+              "steps": [
+                { "label": "Langkah 1 — Ganti titik A(-1, 3)", "math": "3 = (-1)² - 3(-1) + c -> 3 = 1 + 3 + c -> c = -1", "note": "Ganti x = -1 dan f(x) = 3 dengan tanda kurungan." },
+                { "label": "Langkah 2 — Banding kelebaran graf", "math": "Bentuk U bermakna p > 0. Bukaan lebih lebar daripada 3 bermakna p < 3.", "note": "Lebih lebar bererti pekali a lebih kecil." },
+                { "label": "Langkah 3 — Gabung ketaksamaan", "math": "0 < p < 3", "note": "Wajib nyatakan had bawah p > 0 kerana graf masih berbentuk U." }
+              ],
+              "answer": "(i) c = -1   (ii) 0 < p < 3",
+              "spokenText": "Kad empat menunjukkan cara mencari pemalar si dan julat kelebaran graf. Gantikan koordinat titik negatif satu, tiga ke dalam fungsi untuk mendapatkan si sama dengan negatif satu. Untuk graf bentuk yu lebih lebar daripada tiga, nilai pekali mesti di antara sifar hingga tiga."
+            },
+            {
+              "title": "Contoh 4 (Buku Teks m.s. 16): Membentuk Persamaan Luas Tanah",
+              "problem": "Sekeping tanah berbentuk segi empat tepat mempunyai panjang (x + 20) m dan lebar (x + 5) m. Jika luasnya ialah 250 m², bentuk satu persamaan kuadratik dalam sebutan x.",
+              "steps": [
+                { "label": "Langkah 1 — Tulis ungkapan luas L", "math": "L = (x + 20)(x + 5) = x² + 5x + 20x + 100 = x² + 25x + 100", "note": "Kembang setiap sebutan kurungan dengan teliti." },
+                { "label": "Langkah 2 — Samakan dengan luas diberi", "math": "x² + 25x + 100 = 250", "note": "Gantikan L = 250." },
+                { "label": "Langkah 3 — Tulis dalam bentuk am = 0", "math": "x² + 25x + 100 - 250 = 0 -> x² + 25x - 150 = 0", "note": "Pastikan ruas kanan ialah 0." }
+              ],
+              "answer": "x² + 25x - 150 = 0",
+              "spokenText": "Dalam kad lima, kita bina persamaan kuadratik daripada luas tanah segi empat tepat. Kembangkan panjang eks tambah dua puluh darab lebar eks tambah lima, samakan dengan dua ratus lima puluh, lalu pindahkan ke sebelah kiri menjadi sifar di ruas kanan."
+            }
+          ],
+          "spokenText": "Lihat contoh kerja pada zon tiga. Apabila diberi satu titik di atas graf seperti negatif satu, tiga, gantikan eks sama dengan negatif satu dan ef eks sama dengan tiga ke dalam fungsi untuk mendapatkan nilai si sama dengan negatif satu. Seterusnya bagi membentuk persamaan kuadratik daripada luas segi empat tepat, kembangkan panjang darab lebar iaitu eks tambah dua puluh darab eks tambah lima, kemudian pindahkan dua ratus lima puluh ke sebelah kiri supaya ruas kanan menjadi sifar."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 1.1B Dalam Kelas",
+          "checks": [
+            {
+              "q": "Antara fungsi kuadratik berikut, yang manakah mempunyai bukaan graf berbentuk U yang paling lebar serta paksi simetri di sebelah kanan paksi-y?",
+              "options": [
+                "f(x) = 4x² - 8x + 1",
+                "f(x) = 0.5x² + 4x - 2",
+                "f(x) = 0.5x² - 4x + 3",
+                "f(x) = -0.5x² + 4x + 3"
+              ],
+              "answer": 2,
+              "explanation": "Bentuk U paling lebar memerlukan nilai positif terkecil (a = 0.5). Paksi simetri di kanan paksi-y memerlukan b bertanda lawan dengan a (iaitu b = -4 < 0), memberi x = 4.",
+              "spokenText": "Uji pemahaman kamu pada kad enam. Cari fungsi yang mempunyai nilai ei positif terkecil untuk bukaan paling lebar, dan tanda bi yang berlawanan dengan ei supaya paksi simetrinya berada di sebelah kanan paksi wai."
+            },
+            {
+              "q": "Aiman berumur 4 tahun lebih tua daripada adiknya yang berumur p tahun. Hasil darab umur mereka ialah 48 tahun. Persamaan kuadratik manakah yang betul?",
+              "options": [
+                "p² + 4p - 48 = 0",
+                "p² - 4p - 48 = 0",
+                "p² + 4p + 48 = 0",
+                "2p + 4 - 48 = 0"
+              ],
+              "answer": 0,
+              "explanation": "Umur Aiman = p + 4. Hasil darab p(p + 4) = 48 dikembangkan menjadi p² + 4p - 48 = 0.",
+              "spokenText": "Untuk soalan kad tujuh ini, terjemahkan umur Aiman sebagai pi tambah empat, darabkan dengan umur adiknya pi, samakan dengan empat puluh lapan dan susun semula ke bentuk am."
+            }
+          ],
+          "spokenText": "Kini masa untuk semak kefahaman anda pada zon empat. Baca setiap syarat soalan dengan teliti sebelum memilih jawapan terbaik."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 1.1B & Persediaan ke Punca",
+          "takeaways": [
+            "|a| mengawal kelebaran lengkok; |a| kecil = lengkok lebih lebar.",
+            "Tanda a dan b bersama-sama menentukan sama ada paksi simetri di kiri atau kanan paksi-y; c sentiasa pintasan-y.",
+            "Untuk membentuk persamaan kuadratik, kembangkan model situasi dan susun kepada ax² + bx + c = 0."
+          ],
+          "examReminder": "Soalan KBAT Praktis Kendiri 1.1d kerap menggabungkan dua kurungan atau pecahan — jangan lupa pindah semua sebutan ke satu sisi hingga ruas kanan = 0.",
+          "nextLessonId": "1-1c",
+          "nextLessonLabel": "Sambung Kelas 1.1C: Punca & Pemfaktoran",
+          "spokenText": "Bagus! Kamu sudah memahami peranan tepat ei, bi dan si serta cara menterjemah masalah teks kepada persamaan kuadratik. Teruskan ke Kelas satu perpuluhan satu si untuk belajar cara mencari punca persamaan melalui kaedah pemfaktoran dan pembacaan graf."
+        }
+      }
+    },
+    {
+      "id": "1-1c",
+      "code": "1.1C",
+      "title": "Punca Persamaan Kuadratik, Pemfaktoran & Graf",
+      "shortTitle": "Punca & Kaedah Pemfaktoran",
+      "pages": "m.s. 18–24",
+      "sp": "SP 1.1.5 – 1.1.6",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Di Manakah Bola Menyentuh Tanah Semula?",
+          "hook": "Apabila bola ditendang dan jatuh semula ke padang (ketinggian y = 0), titik sentuhan dengan tanah itu ialah 'punca' persamaan kuadratik. Dalam bab ini kita belajar mengesahkan dan mencari nilai tepat punca tersebut.",
+          "objectives": [
+            "Menjelaskan maksud punca persamaan kuadratik sebagai nilai pemboleh ubah yang memuaskan persamaan.",
+            "Mengenal pasti punca pada graf sebagai pintasan-x (titik persilangan graf dengan paksi-x).",
+            "Menentukan punca persamaan kuadratik dengan kaedah pemfaktoran serta menukar persamaan pecahan ke bentuk am dahulu."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas satu perpuluhan satu si mengikut buku teks muka surat lapan belas hingga dua puluh empat. Apabila persamaan kuadratik disamakan dengan sifar, nilai pemboleh ubah yang memuaskan persamaan itu dipanggil punca. Pada graf pula, punca terletak tepat di atas pintasan paksi eks. Mari kita kuasai kaedah menguji punca dan menyelesaikan persamaan melalui pemfaktoran."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Punca = Pintasan-x & Aliran Penyelesaian Pemfaktoran",
+          "diagramType": "roots-graph",
+          "diagramCaption": "Rajah 1.1C: Bagi f(x) = x² - 5x + 6, graf memotong paksi-x pada x = 2 dan x = 3. Maka punca bagi x² - 5x + 6 = 0 ialah x = 2 atau x = 3.",
+          "formulaBox": "Bentuk Am: ax² + bx + c = 0   ->   Faktor: (px + q)(rx + s) = 0   ->   Punca: x = -q/p atau x = -s/r",
+          "diagramSpoken": "Rajah pada kad dua menunjukkan punca persamaan sebagai pintasan paksi eks. Bagi graf eks kuasa dua tolak lima eks tambah enam, lengkok memotong paksi eks di titik dua dan tiga. Jadi puncanya ialah eks sama dengan dua atau tiga.",
+          "conceptsSpoken": "Kad tiga merumuskan syarat wajib pemfaktoran. Susun dahulu persamaan menjadi ei eks kuasa dua tambah bi eks tambah si sama dengan sifar sebelum memfaktor. Selepas mendapat dua kurungan faktor, samakan setiap kurungan dengan sifar untuk memperoleh punca.",
+          "concepts": [
+            { "term": "Definisi Punca", "desc": "Nilai x yang menjadikan nilai ungkapan kiri sama dengan nilai kanan (biasanya 0). Satu persamaan kuadratik mempunyai satu atau dua punca." },
+            { "term": "Punca pada Graf = Pintasan-x", "desc": "Di paksi-x, koordinat-y = 0. Titik persilangan antara parabola dengan paksi-x memberikan punca secara terus." },
+            { "term": "Syarat Wajib Sebelum Memfaktor", "desc": "Jangan sesekali memfaktor sebelum persamaan ditulis dalam bentuk am ax² + bx + c = 0!" },
+            { "term": "Prinsip Hasil Darab Sifar", "desc": "Jika AB = 0, maka A = 0 atau B = 0. Jadi (2x - 1)(x + 4) = 0 memberi 2x - 1 = 0 atau x + 4 = 0." }
+          ],
+          "spokenText": "Perhatikan rajah pada zon dua. Graf fungsi ef eks sama dengan eks kuasa dua tolak lima eks tambah enam memotong paksi eks di dua titik iaitu eks sama dengan dua dan eks sama dengan tiga. Kedua-dua nilai itulah punca persamaan. Sebelum melakukan pemfaktoran, pastikan kamu susun dahulu persamaan kepada bentuk am ei eks kuasa dua tambah bi eks tambah si sama dengan sifar, barulah pecahkan kepada dua kurungan faktor."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 6 & 7: Menguji Nilai & Pemfaktoran Pecahan",
+          "examples": [
+            {
+              "title": "Contoh 6 (Buku Teks m.s. 20): Menentukan Sama Ada Nilai x Ialah Punca",
+              "problem": "Tentukan sama ada x = 1 atau x = 3 ialah punca bagi 2x² - 7x + 3 = 0.",
+              "steps": [
+                { "label": "Langkah 1 — Uji x = 1 pada ruas kiri", "math": "2(1)² - 7(1) + 3 = 2 - 7 + 3 = -2 (≠ 0)", "note": "Tidak sama dengan 0, maka x = 1 BUKAN punca." },
+                { "label": "Langkah 2 — Uji x = 3 pada ruas kiri", "math": "2(3)² - 7(3) + 3 = 18 - 21 + 3 = 0 (= 0)", "note": "Memuaskan ruas kanan = 0, maka x = 3 IALAH punca." }
+              ],
+              "answer": "x = 3 ialah punca; x = 1 bukan punca.",
+              "spokenText": "Pada kad empat, cara menguji punca ialah menggantikan nilai eks ke ruas kiri persamaan. Apabila eks diganti satu, nilainya negatif dua iaitu tidak sama dengan sifar. Apabila eks diganti tiga, hasilnya sifar, maka tiga ialah punca."
+            },
+            {
+              "title": "Contoh 7(b) & (c) (Buku Teks m.s. 22): Pemfaktoran Bentuk Pecahan",
+              "problem": "Selesaikan dengan kaedah pemfaktoran: (i) x² + (7/2)x = 2   (ii) x/2 = (5x - 24)/(x - 4)",
+              "steps": [
+                { "label": "Langkah 1 — Darab 2 untuk (i) & susun bentuk am", "math": "2x² + 7x = 4 -> 2x² + 7x - 4 = 0", "note": "Hapuskan penyebut 2 dan pindahkan 4 ke kiri." },
+                { "label": "Langkah 2 — Faktorkan 2x² + 7x - 4 = 0", "math": "(2x - 1)(x + 4) = 0 -> x = 1/2 atau x = -4", "note": "Semak: 2x(4) - 1(x) = +7x, tepat!" },
+                { "label": "Langkah 3 — Darab silang (ii) & faktorkan", "math": "x(x - 4) = 2(5x - 24) -> x² - 14x + 48 = 0 -> (x - 8)(x - 6) = 0", "note": "Maka x = 8 atau x = 6." }
+              ],
+              "answer": "(i) x = 1/2, x = -4   (ii) x = 6, x = 8",
+              "spokenText": "Lihat kad lima untuk soalan berbentuk pecahan. Darabkan persamaan pertama dengan dua untuk hapuskan pecahan menjadi dua eks kuasa dua tambah tujuh eks tolak empat sama dengan sifar, kemudian faktorkan. Bagi soalan kedua, darab silang dahulu sebelum memfaktor."
+            }
+          ],
+          "spokenText": "Perhatikan contoh kerja di papan putih zon tiga. Untuk soalan pecahan seperti eks kuasa dua tambah tujuh per dua eks sama dengan dua, jangan panik melihat pecahan! Darabkan keseluruhan persamaan dengan dua supaya menjadi nombor bulat dua eks kuasa dua tambah tujuh eks tolak empat sama dengan sifar. Selepas itu faktorkan kepada dua eks tolak satu dan eks tambah empat untuk memperoleh punca satu per dua dan negatif empat."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 1.1C Dalam Kelas",
+          "checks": [
+            {
+              "q": "Cari semua punca bagi persamaan kuadratik 2x² + 3x - 9 = 0 melalui kaedah pemfaktoran.",
+              "options": [
+                "x = -3/2 atau x = 3",
+                "x = 3/2 atau x = -3",
+                "x = -2/3 atau x = 3",
+                "x = 3/2 atau x = 3"
+              ],
+              "answer": 1,
+              "explanation": "Pemfaktoran memberi (2x - 3)(x + 3) = 0. Maka 2x - 3 = 0 -> x = 3/2, atau x + 3 = 0 -> x = -3.",
+              "spokenText": "Cuba soalan pemfaktoran pada kad enam ini. Faktorkan dua eks kuasa dua tambah tiga eks tolak sembilan kepada dua kurungan, dan semak sebutan tengah sebelum memilih punca yang tepat."
+            },
+            {
+              "q": "Diberi satu daripada punca persamaan kuadratik x² + px - 18 = 0 ialah x = 2. Hitung nilai p.",
+              "options": [
+                "p = 7",
+                "p = -7",
+                "p = 9",
+                "p = -14"
+              ],
+              "answer": 0,
+              "explanation": "Gantikan x = 2 ke dalam persamaan: (2)² + p(2) - 18 = 0 -> 4 + 2p - 18 = 0 -> 2p = 14 -> p = 7.",
+              "spokenText": "Pada kad tujuh, nilai satu punca iaitu eks sama dengan dua sudah diberi. Gantikan eks dengan dua terus ke dalam persamaan, kemudian permudahkan untuk mencari nilai pemalar pi."
+            }
+          ],
+          "spokenText": "Sekarang uji penguasaan pemfaktoran kamu di zon empat. Ingat langkah semakan pantas: kembangkan semula dua kurungan yang kamu pilih untuk pastikan sebutan tengahnya sepadan tepat sebelum menjawab."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 1.1C & Langkah Akhir",
+          "takeaways": [
+            "Punca persamaan kuadratik ax² + bx + c = 0 bersamaan dengan pintasan-x graf f(x).",
+            "Sentiasa tukar bentuk pecahan atau kurungan kepada ax² + bx + c = 0 sebelum memfaktor.",
+            "Jika satu punca diberi (cth. x = k), terus gantikan x = k ke dalam persamaan untuk mencari pemalar tak diketahui."
+          ],
+          "examReminder": "Calon sering hilang markah kaedah K1 dalam SPM kerana terus menulis punca kalkulator tanpa memaparkan dua kurungan pemfaktoran.",
+          "nextLessonId": "1-1d",
+          "nextLessonLabel": "Sambung Kelas 1.1D: Lakar Graf & Masalah KBAT",
+          "spokenText": "Mantap! Kamu kini mahir menentukan punca persamaan kuadratik menggunakan kaedah pemfaktoran dan pembacaan graf. Mari tamatkan Bab Satu di Kelas satu perpuluhan satu di untuk mempelajari strategi melakar graf dan menyelesaikan masalah kei bat gaya peperiksaan es pi em."
+        }
+      }
+    },
+    {
+      "id": "1-1d",
+      "code": "1.1D",
+      "title": "Melakar Graf Fungsi Kuadratik & Masalah KBAT",
+      "shortTitle": "Lakar Graf & Masalah KBAT",
+      "pages": "m.s. 24–29",
+      "sp": "SP 1.1.7 – 1.1.8",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Dari Persamaan Ke Lakaran Graf & Keputusan Sebenar",
+          "hook": "Dalam ujian dan situasi sebenar seperti pengiraan bajet bingkai kayu atau ukuran taman bunga, pelajar bukan sekadar mencari nilai x — kamu perlu melakar graf yang kemas dan menolak nilai negatif yang tidak bermakna.",
+          "objectives": [
+            "Melakar graf fungsi kuadratik bagi Kes 1 (bersilang paksi-x) dan Kes 2 (tidak bersilang paksi-x).",
+            "Menunjukkan 3 ciri wajib pada lakaran graf: bentuk parabola, pintasan-y, serta pintasan-x atau satu titik panduan.",
+            "Menyelesaikan masalah KBAT persamaan kuadratik serta mentafsir punca positif berbanding punca negatif yang perlu ditolak."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Bab Satu, satu perpuluhan satu di mengikut buku teks muka surat dua puluh empat hingga dua puluh sembilan. Di sini kita akan gabungkan semua ilmu Bab Satu untuk melakar graf fungsi kuadratik mengikut piawaian penuh peperiksaan serta menyelesaikan masalah harian berbentuk kei bat termasuk menyaring jawapan yang munasabah."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "3 Ciri Wajib Lakaran Graf: Kes 1 vs Kes 2",
+          "diagramType": "sketch-steps",
+          "diagramCaption": "Rajah 1.1D: Kes 1 memotong paksi-x (tandakan pintasan-x & pintasan-y c). Kes 2 tidak memotong paksi-x (tandakan titik pegun (0, c) dan satu titik lagi apabila f(x) diganti x pilihan).",
+          "formulaBox": "Semak 3 Perkara Wajib: (1) Bentuk a > 0 / a < 0   (2) Pintasan-y = c   (3) Pintasan-x ATAU 1 titik lain pada graf",
+          "diagramSpoken": "Rajah pada kad dua membezakan kes satu dengan kes dua lakaran graf. Kes satu bersilang dengan paksi eks, jadi kita labelkan pintasan eks. Kes dua pula tidak memotong paksi eks, maka kita tandakan titik minimum atau maksimum berserta satu titik panduan.",
+          "conceptsSpoken": "Kad tiga mengingatkan tiga syarat wajib markah penuh lakaran graf. Pertama, lukis lengkung yu atau en mengikut tanda ei. Kedua, labelkan pintasan wai iaitu nilai si. Ketiga, tandakan pintasan eks atau ganti satu nilai eks mudah bagi kes dua.",
+          "concepts": [
+            { "term": "Ciri 1: Bentuk Graf", "desc": "Tentukan nilai a dahulu: a > 0 dilukis melengkung ke atas (U); a < 0 dilukis melengkung ke bawah (n)." },
+            { "term": "Ciri 2: Pintasan-y", "desc": "Terus baca nilai c pada fungsi f(x) = ax² + bx + c dan tandakan pada paksi-y." },
+            { "term": "Ciri 3a: Kes 1 (Ada Pintasan-x)", "desc": "Selesaikan f(x) = 0 dengan pemfaktoran untuk menanda punca pada paksi-x (sama ada dua pintasan berbeza atau satu titik sentuhan)." },
+            { "term": "Ciri 3b: Kes 2 (Tiada Pintasan-x)", "desc": "Contoh f(x) = x² + 1 atau -x² - 3 tidak memotong paksi-x. Cari koordinat titik pusingan (0, c) dan gantikan satu nilai x mudah (cth. x = 2) untuk plot titik sokongan." }
+          ],
+          "spokenText": "Lihat rajah perbandingan di zon dua. Untuk dapat markah penuh lakaran graf kuadratik, tiga ciri mesti jelas kelihatan: pertama bentuk lengkungan yang betul, kedua pintasan wai iaitu nilai si, dan ketiga pintasan eks. Sekiranya graf berada dalam kes dua yang tidak memotong paksi eks seperti eks kuasa dua tambah satu, gantikan saja satu nilai eks mudah untuk melabel satu titik panduan tambahan pada graf."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 8, 9 & 10: Lakaran Graf & Bajet Kuboid Joseph",
+          "examples": [
+            {
+              "title": "Contoh 8 & 9 (Buku Teks m.s. 24–26): Lakar f(x) = -x² + 2x + 15 & f(x) = x² + 1",
+              "problem": "Nyatakan langkah lakaran bagi (a) f(x) = -x² + 2x + 15 (Kes 1) dan (b) f(x) = x² + 1 (Kes 2).",
+              "steps": [
+                { "label": "Langkah 1 — Analisis (a)", "math": "a = -1 (< 0, bentuk n), pintasan-y = c = 15", "note": "Lengkung terbuka ke bawah." },
+                { "label": "Langkah 2 — Pintasan-x (a)", "math": "-x² + 2x + 15 = 0 -> x² - 2x - 15 = 0 -> (x - 5)(x + 3) = 0 -> x = -3, 5", "note": "Graf memotong paksi-x di -3 dan 5." },
+                { "label": "Langkah 3 — Analisis (b) Kes 2", "math": "a = 1 (> 0, bentuk U), b = 0, c = 1 -> titik minimum (0, 1); apabila x = 2, f(2) = 5", "note": "Label titik (2, 5) dan (-2, 5) pada lakaran." }
+              ],
+              "answer": "(a) Graf n, pintasan-y = 15, pintasan-x = -3, 5. (b) Graf U, minimum (0, 1), melalui (2, 5).",
+              "spokenText": "Kad empat membimbing dua contoh lakaran graf buku teks. Untuk bahagian ei, nilai ei negatif satu memberi graf bentuk en dengan pintasan wai lima belas serta pintasan eks negatif tiga dan lima. Bagi kes dua eks kuasa dua tambah satu pula, plotkan titik tambahan pada dua, lima."
+            },
+            {
+              "title": "Contoh 10 (Buku Teks m.s. 27): Rangka Kotak Kuboid Joseph",
+              "problem": "Tapak kuboid segi empat sama bersisi x cm dan tinggi (x + 30) cm. Jumlah luas permukaan = 4 800 cm². Rod kayu berharga RM5/m dan bajet Joseph ialah RM15. Cukupkah bajet?",
+              "steps": [
+                { "label": "Langkah 1 — Persamaan luas permukaan", "math": "2x² + 4x(x + 30) = 4800 -> 6x² + 120x - 4800 = 0 -> x² + 20x - 800 = 0", "note": "Bahagi semua sebutan dengan 6 untuk memudahkan." },
+                { "label": "Langkah 2 — Faktorkan & pilih x sah", "math": "(x + 40)(x - 20) = 0 -> x = -40 (ditolak) atau x = 20 cm", "note": "Panjang tidak boleh negatif, maka x = 20 cm dan tinggi = 50 cm." },
+                { "label": "Langkah 3 — Kira panjang rod & kos", "math": "Jumlah rod = 8(20) + 4(50) = 360 cm = 3.6 m -> Kos = 3.6 × RM5 = RM18", "note": "Bandingkan RM18 dengan bajet RM15." }
+              ],
+              "answer": "Tidak mencukupi kerana kos sebenar ialah RM18 berbanding bajet RM15.",
+              "spokenText": "Pada kad lima, kita selesaikan masalah bajet kuboid Joseph. Bahagikan persamaan enam eks kuasa dua tambah seratus dua puluh eks sama dengan empat ribu lapan ratus dengan enam dahulu. Tolak nilai negatif empat puluh, dan tukar tiga ratus enam puluh sentimeter kepada meter sebelum mengira kos."
+            }
+          ],
+          "spokenText": "Teliti contoh sepuluh daripada buku teks di zon tiga. Masalah kotak kuboid Joseph ini ialah model soalan kei bat es pi em yang paling popular. Selepas membentuk enam eks kuasa dua tambah seratus dua puluh eks sama dengan empat ribu lapan ratus, permudahkan dengan membahagi enam supaya menjadi persamaan mudah. Apabila memfaktor, tolak nilai negatif empat puluh kerana panjang sentiasa positif, dan jangan lupa menukar tiga ratus enam puluh sentimeter kepada tiga perpuluhan enam meter sebelum mengira kos rod kayu."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 1.1D & KBAT",
+          "checks": [
+            {
+              "q": "Panjang segi empat tepat ialah (x + 1) cm dan lebarnya ialah 5 cm kurang daripada panjangnya. Jika luasnya ialah 24 cm², berapakah panjang segi empat itu? (Buku Teks m.s. 29)",
+              "options": [
+                "6 cm",
+                "8 cm",
+                "9 cm",
+                "12 cm"
+              ],
+              "answer": 1,
+              "explanation": "Lebar = (x + 1) - 5 = x - 4. Luas: (x + 1)(x - 4) = 24 -> x² - 3x - 28 = 0 -> (x - 7)(x + 4) = 0 -> x = 7 cm. Maka panjang = x + 1 = 8 cm dan lebar = 3 cm (8 × 3 = 24).",
+              "spokenText": "Uji strategi kei bat pada kad enam ini. Ungkapkan lebar sebagai eks tolak empat, darabkan dengan panjang eks tambah satu untuk samakan dengan dua puluh empat, dan jangan terkeliru antara nilai eks dengan ukuran panjang akhir."
+            },
+            {
+              "q": "Fungsi kuadratik f(x) = -2x² + 8 hendak dilakar. Ciri manakah yang TEPAT untuk dilabel pada graf?",
+              "options": [
+                "Bentuk U, pintasan-y = 8, pintasan-x = -4 dan 4",
+                "Bentuk n, pintasan-y = 8, pintasan-x = -2 dan 2",
+                "Bentuk n, pintasan-y = -2, pintasan-x = 8",
+                "Bentuk U, pintasan-y = -8, tiada pintasan-x"
+              ],
+              "answer": 1,
+              "explanation": "a = -2 (< 0) memberi bentuk n dengan paksi simetri pada paksi-y (b = 0). Pintasan-y = c = 8. Apabila -2x² + 8 = 0 -> x² = 4 -> x = -2 dan 2.",
+              "spokenText": "Soalan terakhir pada kad tujuh meminta ciri lakaran bagi negatif dua eks kuasa dua tambah lapan. Semak bentuk en kerana ei negatif, pintasan wai lapan, serta selesaikan pintasan eks untuk mendapatkan negatif dua dan dua."
+            }
+          ],
+          "spokenText": "Cubalah dua soalan akhir dalam zon empat ini untuk mengesahkan penguasaan melakar graf serta penyelesaian masalah kei bat Bab Satu. Berhati-hati membezakan antara nilai eks yang diperoleh dengan ukuran panjang yang diminta oleh soalan."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 1! Sedia Untuk Ujian Topikal SPM",
+          "takeaways": [
+            "Sentiasa pamerkan bentuk graf, pintasan-y dan pintasan-x (atau titik panduan bagi Kes 2) pada lakaran.",
+            "Dalam masalah KBAT, tolak nilai punca negatif jika mewakili panjang, lebar, masa atau umur, serta semak unit (cm vs m).",
+            "Anda telah melengkapkan keseluruhan Bab 1 Tingkatan 4 (1.1A hingga 1.1D) mengikut buku teks!"
+          ],
+          "examReminder": "Selepas tamat kelas ini, terus uji kecekapan anda dengan 20 soalan MCQ dan 6 soalan Kertas 2 TP1–TP6 di halaman Ujian Topikal Bab 1.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Ujian Topikal Bab 1 (20 MCQ + 6 Kertas 2 TP1–TP6)",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua empat kelas dalam Bab Satu Fungsi dan Persamaan Kuadratik. Sebagai langkah seterusnya, cikgu syorkan kamu klik terus ke halaman Ujian Topikal Bab Satu untuk menguji kefahaman dengan dua puluh soalan objektif dan enam soalan kertas dua bersama semakan Cikgu ei ai."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,858 @@
+{
+  "chapterId": "fizik-t5-bab02",
+  "form": 5,
+  "subject": "Fizik",
+  "subjectCode": "4531",
+  "bab": 2,
+  "title": "Tekanan",
+  "pages": "38-89",
+  "spRange": "SP 2.1.1 – 2.6.2",
+  "summary": "Kuasai keenam-enam subtopik Tekanan KSSM Tingkatan 5: tekanan cecair (P = hρg) dan tekanan sebenar, tekanan atmosfera (760 mm Hg ≈ 101.4 kPa) serta barometer Fortin dan Aneroid, pengukuran tekanan gas menggunakan manometer tiub-U dan tolok Bourdon, Prinsip Pascal dalam sistem hidraulik (F₁/A₁ = F₂/A₂), Prinsip Archimedes dan daya apungan (FB = ρVg), serta Prinsip Bernoulli pada tiub Venturi dan aerofoil.",
+  "practiceUrl": "../nota-interaktif/fizik-t5-bab02/",
+  "lessons": [
+    {
+      "id": "fz5-2-1",
+      "code": "2.1–2.3",
+      "title": "Tekanan Cecair, Tekanan Atmosfera & Tekanan Gas",
+      "shortTitle": "Tekanan Cecair, Atmosfera & Gas",
+      "pages": "m.s. 40–59",
+      "sp": "SP 2.1.1 – 2.3.2",
+      "durationMin": 9,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Dinding Empangan Lebih Tebal di Dasar dan Telinga Berdesing di Puncak Gunung?",
+          "diagramType": "f5-b02-tekanan-cecair",
+          "diagramCaption": "Rajah 2.1: Tekanan cecair P = hρg yang meningkat mengikut kedalaman h dan reka bentuk dinding empangan.",
+          "hook": "Penyelam laut dalam merasai tekanan air yang menghempap semakin kuat setiap meter dia turun, sedangkan pendaki Gunung Kinabalu merasai tekanan udara semakin menipis. Apakah rumus yang menghubungkan kedua-duanya?",
+          "objectives": [
+            "Menerbitkan dan menggunakan rumus tekanan cecair P = hρg serta mengira tekanan sebenar pada kedalaman h.",
+            "Menghuraikan tekanan atmosfera (760 mm Hg ≈ 101.4 kPa), barometer merkuri/Aneroid dan kesan altitud serta kedalaman laut.",
+            "Menentukan tekanan gas menggunakan manometer tiub-U (air atau merkuri) dan membandingkannya dengan tolok Bourdon."
+          ],
+          "spokenText": "Selamat datang ke kelas Fizik tingkatan lima bab dua mengenai tekanan. Pernahkah kamu terfikir mengapa dinding empangan hidroelektrik dibina jauh lebih tebal di bahagian dasar berbanding bahagian atas? Dan mengapa telinga kita berdesing apabila mendaki gunung tinggi? Hari ini kita akan meneroka tekanan cecair, tekanan atmosfera, serta cara mengukur tekanan gas.",
+          "image": {
+            "src": "images/fizik/fz5-2-1-c1.webp",
+            "alt": "Mengapa Dinding Empangan Lebih Tebal di Dasar dan Telinga Berdesing di Puncak Gunung?",
+            "credit": "Wikimedia Commons (CC BY 2.0)"
+          },
+          "video": {
+            "src": "video/fizik/fz5-2-1.mp4",
+            "poster": "images/fizik/fz5-2-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Tekanan Cecair",
+          "title": "Penerbitan P = hρg dan Ciri Tekanan Dalam Cecair",
+          "facts": [
+            {
+              "lead": "Penerbitan Rumus (Aktiviti 2.1):",
+              "text": "Turus cecair berluas tapak A dan ketinggian h mempunyai isi padu V = Ah, jisim m = ρAh dan berat W = ρAhg. Maka P = W/A = hρg (unit S.I.: Pa atau N m⁻²)."
+            },
+            {
+              "lead": "Faktor Penentu (Eksperimen 2.1 & 2.2):",
+              "text": "Tekanan cecair hanya bergantung pada kedalaman menegak h dan ketumpatan cecair ρ (pada medan graviti g malar); ia TIDAK bergantung pada bentuk atau saiz bekas."
+            },
+            {
+              "lead": "Tekanan Sebenar di Dalam Cecair:",
+              "text": "Oleh sebab atmosfera menekan permukaan terbuka cecair, jumlah tekanan sebenar pada kedalaman h ialah P_sebenar = hρg + P_atm."
+            }
+          ],
+          "mnemonic": "Kunci Cecair: P = hρg bergantung pada KEDALAMAN dan KETUMPATAN sahaja — bentuk bekas pelik tetap aras sama!",
+          "spokenText": "Tekanan di dalam sesuatu cecair terhasil daripada berat turus cecair di atas titik tersebut dan dirumuskan sebagai kedalaman darab ketumpatan cecair darab pecutan graviti. Mengikut eksperimen buku teks, tekanan cecair tidak bergantung pada bentuk, lebar atau kecondongan bekas. Pada aras ufuk yang sama dalam cecair statik, tekanannya sentiasa sama ke semua arah. Untuk mencari tekanan sebenar, jangan lupa tambah tekanan atmosfera.",
+          "image": {
+            "src": "images/fizik/fz5-2-1-c2.webp",
+            "alt": "Penerbitan P = hρg dan Ciri Tekanan Dalam Cecair",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Aplikasi Tekanan Cecair & Altitud",
+          "title": "Dari Tangki Air Rumah ke Perubahan Tekanan Atmosfera di Altitud Tinggi",
+          "chain": [
+            {
+              "step": "Tangki Air & Botol Infusi",
+              "text": "Meletakkan tangki air di bumbung rumah atau menggantung botol infusi lebih tinggi daripada pesakit meningkatkan kedalaman h, menghasilkan tekanan aliran yang lebih kuat."
+            },
+            {
+              "step": "Tekanan Atmosfera di Paras Laut",
+              "text": "Berat lapisan udara atmosfera menekan semua objek di Bumi: P_atm = 760 mm Hg = 0.76 × 13 600 × 9.81 = 101 396 Pa (≈ 101.4 kPa)."
+            },
+            {
+              "step": "Kesan Altitud Tinggi",
+              "text": "Semakin tinggi altitud (gunung atau pesawat), lapisan udara di atas semakin nipis dan kurang tumpat, maka tekanan atmosfera menurun mendadak."
+            }
+          ],
+          "analogy": "Bayangkan timbunan buku yang tinggi: buku di bahagian paling bawah menanggung berat kesemua buku di atasnya, sama seperti udara di paras laut berbanding di puncak gunung.",
+          "spokenText": "Konsep ketinggian dan kedalaman menjelaskan banyak aplikasi harian. Tangki air diletakkan di bumbung rumah dan beg infusi hospital digantung tinggi supaya perbezaan ketinggian menghasilkan tekanan yang mencukupi untuk pengaliran cecair. Begitu juga dengan atmosfera kita. Pada paras laut, lapisan udara yang tebal menekan dengan tekanan seratus satu perpuluhan empat kilopascal, namun di puncak gunung yang tinggi tekanan udara menurun."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Barometer Merkuri & Aneroid",
+          "title": "Mengukur Tekanan Atmosfera: Barometer Merkuri vs Barometer Aneroid",
+          "diagramType": "f5-b02-barometer-atm",
+          "diagramCaption": "Rajah 2.2: Barometer merkuri ringkas dengan turus 760 mm Hg (ruang vakum Torricelli di atas turus) dan nilai piawai 101.4 kPa.",
+          "clauses": [
+            {
+              "clause": "Prinsip Barometer Merkuri (Fortin):",
+              "text": "Tekanan atmosfera di luar takung mengimbangi berat turus merkuri setinggi h = 760 mm (0.76 m) dengan ruang vakum di hujung atas tiub."
+            },
+            {
+              "clause": "Ciri Penting Turus Barometer:",
+              "text": "Ketinggian menegak h kekal 760 mm walaupun tiub berdiameter berbeza atau dicondongkan! Namun jika udara terperangkap di ruang vakum, bacaan h akan berkurang."
+            },
+            {
+              "clause": "Barometer Aneroid:",
+              "text": "Menggunakan kotak logam separa vakum yang fleksibel tanpa sebarang cecair; ringan, lasak dan mudah alih sebagai altimeter pesawat."
+            }
+          ],
+          "mnemonic": "Barometer Merkuri = Jitu makmal (h menegak kekal 760 mm bila condong); Barometer Aneroid = Mudah alih tanpa cecair.",
+          "spokenText": "Barometer ialah alat untuk mengukur tekanan atmosfera. Dalam barometer merkuri, tekanan udara luar menyokong turus merkuri setinggi tujuh ratus enam puluh milimeter dengan ruang vakum di bahagian atas tiub. Satu fakta penting ialah ketinggian menegak turus merkuri tetap sama walaupun tiub kaca itu dicondongkan. Untuk kegunaan lapangan dan pesawat, barometer aneroid lebih sesuai kerana ringan dan tidak menggunakan cecair merkuri yang toksik.",
+          "image": {
+            "src": "images/fizik/fz5-2-1-c4.webp",
+            "alt": "Mengukur Tekanan Atmosfera: Barometer Merkuri vs Barometer Aneroid",
+            "credit": "Wikimedia Commons (CC BY 4.0)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Menilai Faktor Ketinggian Turus Barometer Merkuri",
+          "q": "Sebuah barometer merkuri menunjukkan bacaan ketinggian menegak 760 mm di makmal. Apakah yang berlaku kepada ketinggian menegak turus merkuri jika tiub kaca tersebut dicondongkan sedikit pada sudut 30°?",
+          "options": [
+            "Ketinggian menegak berkurang menjadi 658 mm",
+            "Ketinggian menegak bertambah menjadi 880 mm",
+            "Ketinggian menegak kekal 760 mm kerana tekanan atmosfera tidak berubah",
+            "Semua merkuri tumpah keluar daripada tiub kaca"
+          ],
+          "answer": 2,
+          "explanation": "Tekanan turus cecair P = hρg bergantung pada ketinggian MENEGAK h. Apabila tiub dicondongkan, panjang merkuri di sepanjang tiub bertambah tetapi ketinggian menegak h kekal 760 mm selagi panjang tiub mencukupi.",
+          "spokenText": "Uji kefahaman kamu tentang barometer merkuri. Jika tiub kaca barometer dicondongkan sebanyak tiga puluh darjah di dalam makmal yang sama, apakah yang berlaku kepada ketinggian menegak turus merkuri itu?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Penukaran Unit Tekanan & Keselamatan Ekstrem",
+          "title": "Unit Tekanan SPM & Penyesuaian Tekanan Ekstrem",
+          "clauses": [
+            {
+              "clause": "Penukaran Unit Tekanan Penting:",
+              "text": "1 atm = 760 mm Hg = 76 cm Hg ≈ 101.4 kPa ≈ 10.3 m air. Dalam rumus Fizik (seperti P = hρg), sentiasa tukar cm/mm kepada meter untuk mendapat unit Pascal (Pa)!"
+            },
+            {
+              "clause": "Penyesuaian Altitud Tinggi (Pendaki & Pesawat):",
+              "text": "Kabin pesawat bertekanan mengekalkan tekanan selesa dan topeng oksigen membekalkan oksigen mencukupi ketika tekanan udara luar rendah."
+            },
+            {
+              "clause": "Penyesuaian Laut Dalam (Penyelam & Kapal Selam):",
+              "text": "Penyelam naik secara berperingkat untuk mengelakkan penyakit penyahmampatan (gelembung nitrogen dalam darah), manakala badan kapal selam diperbuat daripada aloi keluli tebal."
+            }
+          ],
+          "mnemonic": "Hafal penukaran piawai: 76 cm Hg = 760 mm Hg = 101.4 kPa; sentiasa tukar h ke METER sebelum darab ρg.",
+          "spokenText": "Sebelum mengira soalan tekanan, sentiasa semak unit yang digunakan. Tekanan atmosfera piawai ialah tujuh ratus enam puluh milimeter merkuri atau seratus satu perpuluhan empat kilopascal. Pastikan ketinggian turus ditukar kepada meter sebelum dimasukkan ke dalam rumus tekanan cecair. Kita juga perlu faham bahawa tubuh manusia memerlukan kabin bertekanan di altitud tinggi dan naik secara perlahan dari laut dalam untuk mengelakkan gelembung gas dalam darah.",
+          "image": {
+            "src": "images/fizik/fz5-2-1-c6.webp",
+            "alt": "Unit Tekanan SPM & Penyesuaian Tekanan Ekstrem",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Manometer & Tolok Bourdon",
+          "title": "Mengukur Tekanan Gas: Manometer Tiub-U vs Tolok Bourdon",
+          "diagramType": "f5-b02-manometer-gas",
+          "diagramCaption": "Rajah 2.3: Tiga keadaan bacaan Manometer Tiub-U bagi membandingkan tekanan gas dengan tekanan atmosfera.",
+          "columns": [
+            "Manometer Tiub-U (Cecair Air / Merkuri)",
+            "Tolok Bourdon (Tiub Kuprum Melengkung)"
+          ],
+          "rows": [
+            {
+              "aspect": "Prinsip Kerja",
+              "left": "Membandingkan tekanan gas P_gas dengan P_atm melalui beza ketinggian turus h: P_gas = P_atm ± hρg.",
+              "right": "Tiub kuprum melengkung menegak sedikit apabila tekanan gas meningkat lalu memutarkan jarum penunjuk."
+            },
+            {
+              "aspect": "Julat & Ketepatan",
+              "left": "Sesuai untuk tekanan gas rendah hingga sederhana (guna air untuk beza kecil; merkuri untuk tekanan lebih tinggi).",
+              "right": "Sesuai untuk mengukur tekanan gas SANGAT TINGGI (seperti silinder oksigen, tayar atau dandang)."
+            },
+            {
+              "aspect": "Kelebihan / Kekangan",
+              "left": "Ringkas dan jitu tetapi mudah pecah (tiub kaca) dan kurang sesuai untuk tekanan sangat tinggi.",
+              "right": "Tahan lasak, mudah dibaca terus pada skala tanpa mengira beza aras cecair."
+            }
+          ],
+          "analogy": "Manometer tiub-U umpama jongkang-jongket: sebelah mana tekanan lebih kuat akan menolak turun aras cecair di sebelahnya!",
+          "spokenText": "Untuk mengukur tekanan gas di makmal dan industri, dua alat utama digunakan iaitu manometer tiub yu dan tolok Bourdon. Dalam manometer tiub yu, jika tekanan gas melebihi tekanan atmosfera, gas menekan cecair turun di cabang kiri dan menaikkan aras di cabang kanan, maka tekanan gas ialah tekanan atmosfera tambah tekanan turus. Tolok Bourdon pula menggunakan tiub logam melengkung untuk membaca tekanan gas yang sangat tinggi."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Manometer Tiub-U",
+          "title": "Cara Tepat Menentukan + h atau − h Pada Manometer",
+          "facts": [
+            {
+              "lead": "Peraturan Aras Lebih Rendah:",
+              "text": "Cecair sentiasa ditolak ke bawah pada sisi yang bertekanan LEBIH TINGGI! Jika cabang gas lebih rendah, P_gas > P_atm (+ hρg); jika cabang atmosfera lebih rendah, P_gas < P_atm (− hρg)."
+            },
+            {
+              "lead": "Unit Manometer Merkuri:",
+              "text": "Jika P_atm diberi dalam cm Hg (76 cm Hg) dan cecair manometer ialah merkuri dengan beza aras h = 12 cm, anda boleh terus kira P_gas = 76 + 12 = 88 cm Hg, kemudian tukar ke Pa jika diminta!"
+            }
+          ],
+          "mnemonic": "Sisi mana aras cecair LEBIH RENDAH, sisi itulah tekanan LEBIH KUAT!",
+          "spokenText": "Ramai pelajar keliru menentukan sama ada perlu menambah atau menolak beza ketinggian turus dalam manometer tiub yu. Petuanya mudah sahaja: sisi yang paras cecairnya lebih rendah mengalami tekanan yang lebih tinggi. Jika sisi yang disambung ke bekalan gas lebih rendah, maka tekanan gas melebihi tekanan atmosfera dan kita menambah nilai turus tersebut.",
+          "image": {
+            "src": "images/fizik/fz5-2-1-c8.webp",
+            "alt": "Cara Tepat Menentukan + h atau − h Pada Manometer",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menghitung Tekanan Gas Dengan Manometer Merkuri",
+          "q": "Sebuah manometer merkuri disambungkan ke bekalan gas makmal. Paras merkuri di cabang terbuka ke atmosfera adalah 15 cm lebih tinggi daripada paras merkuri di cabang bekalan gas. Jika tekanan atmosfera ialah 76 cm Hg, berapakah tekanan gas itu?",
+          "options": [
+            "15 cm Hg",
+            "61 cm Hg",
+            "76 cm Hg",
+            "91 cm Hg"
+          ],
+          "answer": 3,
+          "explanation": "Paras merkuri di cabang gas adalah 15 cm lebih RENDAH (cabang atmosfera lebih tinggi 15 cm). Ini bermakna tekanan gas lebih besar daripada tekanan atmosfera: P_gas = P_atm + h = 76 + 15 = 91 cm Hg.",
+          "spokenText": "Uji kemahiran pengiraan manometer kamu. Jika paras merkuri di cabang terbuka ke atmosfera adalah lima belas sentimeter lebih tinggi daripada cabang bekalan gas, dan tekanan atmosfera ialah tujuh puluh enam sentimeter merkuri, berapakah tekanan gas tersebut?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Tekanan Sebenar Penyelam di Dalam Laut (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Seorang penyelam berada pada kedalaman 20 m di bawah permukaan air laut yang berketumpatan 1030 kg m⁻³. Jika tekanan atmosfera di permukaan ialah 101 kPa, hitung (a) tekanan air laut ke atas penyelam, dan (b) jumlah tekanan sebenar yang dialami penyelam. [g = 9.81 m s⁻²] [4 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Rumus Tekanan Cecair:",
+              "text": "P_air = h ρ g."
+            },
+            {
+              "code": "K1",
+              "label": "Kira Tekanan Air Laut:",
+              "text": "P_air = 20 × 1030 × 9.81 = 202 086 Pa (≈ 202.1 kPa)."
+            },
+            {
+              "code": "F2",
+              "label": "Rumus Tekanan Sebenar:",
+              "text": "P_sebenar = P_air + P_atm (pastikan unit seragam dalam Pa atau kPa!)."
+            },
+            {
+              "code": "J1",
+              "label": "Nilai & Unit Akhir:",
+              "text": "P_sebenar = 202 086 + 101 000 = 303 086 Pa (atau 303.1 kPa)."
+            }
+          ],
+          "tip": "Perangkap unit klasik: P_atm sering diberi dalam kPa (101 kPa) manakala hρg menghasilkan Pa! Tukar kPa kepada Pa (× 1000) sebelum menjumlahkannya.",
+          "spokenText": "Dalam bengkel kertas dua ini, kita mengira tekanan sebenar yang dialami penyelam pada kedalaman dua puluh meter di dalam air laut. Pertama, kira tekanan air laut sahaja menggunakan kedalaman darab ketumpatan air laut darab pecutan graviti dalam unit pascal. Kedua, tukar tekanan atmosfera daripada kilopascal kepada pascal sebelum menjumlahkannya untuk mendapat tekanan sebenar."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Memilih Cecair Manometer Untuk Mengukur Perbezaan Tekanan Kecil",
+          "q": "Seorang murid ingin mengukur perubahan tekanan udara yang sangat kecil daripada paru-paru menggunakan manometer tiub-U. Mengapakah air lebih sesuai digunakan berbanding merkuri dalam penyiasatan ini?",
+          "options": [
+            "Kerana ketumpatan air jauh lebih rendah daripada merkuri, menghasilkan perbezaan ketinggian turus h yang lebih besar dan lebih mudah dibaca dengan tepat",
+            "Kerana air tidak menyejat langsung pada suhu bilik berbanding merkuri",
+            "Kerana ketumpatan air lebih tinggi supaya tiub-U tidak perlu terlalu panjang",
+            "Kerana air menukar tekanan gas kepada tenaga elektrik secara automatik"
+          ],
+          "answer": 0,
+          "explanation": "Untuk tekanan P = hρg yang kecil, cecair berketumpatan ρ rendah (air: 1000 kg m⁻³ berbanding merkuri: 13 600 kg m⁻³) menghasilkan ketinggian h yang 13.6 kali lebih besar, meningkatkan kepekaan bacaan dan mengurangkan ralat pengukuran.",
+          "spokenText": "Soalan kei bat ini menguji pemilihan radas eksperimen. Mengapakah air lebih sesuai digunakan berbanding merkuri dalam manometer tiub yu apabila kita hendak mengukur perbezaan tekanan gas yang sangat kecil?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 1",
+          "title": "Rumusan: Tekanan Cecair, Atmosfera & Gas",
+          "takeaways": [
+            "Tekanan cecair P = hρg bergantung hanya pada kedalaman h dan ketumpatan ρ; tekanan sebenar = hρg + P_atm.",
+            "Tekanan atmosfera piawai ialah 760 mm Hg ≈ 101.4 kPa; ketinggian menegak barometer merkuri kekal sama walaupun tiub dicondongkan.",
+            "Manometer tiub-U mengukur beza tekanan gas berbanding atmosfera (P_gas = P_atm ± hρg), manakala tolok Bourdon mengukur tekanan gas sangat tinggi."
+          ],
+          "mnemonic": "Cecair P = hρg, Atmosfera 760 mm Hg = 101.4 kPa, Manometer sisi RENDAH tekanan TINGGI.",
+          "examReminder": "Fokus SPM: Sentiasa seragamkan unit kepada meter dan Pascal (Pa) sebelum menggantikan nilai dalam rumus!",
+          "nextLessonId": "fz5-2-2",
+          "nextLessonLabel": "Teruskan ke 2.4–2.5 · Prinsip Pascal & Prinsip Archimedes",
+          "spokenText": "Tahniah kerana menamatkan pelajaran pertama bab dua. Kamu kini menguasai tekanan cecair, barometer tekanan atmosfera, serta manometer dan tolok Bourdon untuk tekanan gas. Seterusnya, kita akan mengkaji prinsip Pascal dalam sistem hidraulik dan prinsip Archimedes mengenai daya apungan.",
+          "image": {
+            "src": "images/fizik/fz5-2-1-c12.webp",
+            "alt": "Rumusan: Tekanan Cecair, Atmosfera & Gas",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz5-2-2",
+      "code": "2.4–2.5",
+      "title": "Prinsip Pascal & Prinsip Archimedes",
+      "shortTitle": "Prinsip Pascal & Archimedes",
+      "pages": "m.s. 60–77",
+      "sp": "SP 2.4.1 – 2.5.4",
+      "durationMin": 9,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bagaimana Jek Hidraulik Mengangkat Kereta 1500 kg Dengan Satu Tangan?",
+          "diagramType": "f5-b02-prinsip-pascal",
+          "diagramCaption": "Rajah 2.4: Sistem pengganda daya hidraulik berpandukan Prinsip Pascal (P₁ = P₂ dan F₁/A₁ = F₂/A₂).",
+          "hook": "Dengan hanya menekan pedal brek atau tuas jek hidraulik menggunakan daya kecil, daya output berganda berpuluh kali ganda mampu memberhentikan kenderaan berat. Di laut pula, kapal keluli puluhan ribu tan terapung dengan megah!",
+          "objectives": [
+            "Menyatakan Prinsip Pascal dan menyelesaikan masalah sistem pengganda daya hidraulik (F₁/A₁ = F₂/A₂ dan A₁d₁ = A₂d₂).",
+            "Menyatakan Prinsip Archimedes dan mengira daya apungan FB = ρVg serta membezakan tiga keadaan keapungan objek.",
+            "Menerangkan aplikasi Prinsip Archimedes pada hidrometer, garis Plimsoll, kapal selam dan belon udara panas."
+          ],
+          "spokenText": "Selamat kembali ke pelajaran kedua bab dua. Pernahkah kamu melihat mekanik menaikkan sebuah kereta berat hanya dengan memicit tuas jek hidraulik menggunakan satu tangan? Atau bagaimana kapal kargo besi yang sangat berat boleh terapung di lautan? Rahsianya terletak pada prinsip Pascal dan prinsip Archimedes yang akan kita kupas hari ini.",
+          "image": {
+            "src": "images/fizik/fz5-2-2-c1.webp",
+            "alt": "Bagaimana Jek Hidraulik Mengangkat Kereta 1500 kg Dengan Satu Tangan?",
+            "credit": "Wikimedia Commons (CC BY 2.5)"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Prinsip Pascal",
+          "title": "Pemindahan Tekanan Seragam Dalam Bendalir Tertutup",
+          "facts": [
+            {
+              "lead": "Pernyataan Prinsip Pascal:",
+              "text": "Tekanan yang dikenakan ke atas permukaan suatu bendalir tertutup akan dipindahkan secara SERAGAM ke semua arah di dalam bendalir tersebut."
+            },
+            {
+              "lead": "Rumus Pengganda Daya Hidraulik:",
+              "text": "Oleh sebab P₁ = P₂, maka F₁ / A₁ = F₂ / A₂. Jika luas keratan omboh besar A₂ adalah 20 kali ganda A₁, daya output F₂ juga 20 kali ganda daya input F₁!"
+            },
+            {
+              "lead": "Keabadian Isi Padu & Kerja:",
+              "text": "Isi padu bendalir yang disesarkan adalah sama (A₁ d₁ = A₂ d₂): omboh kecil bergerak jarak jauh d₁ untuk menaikkan omboh besar pada jarak pendek d₂."
+            }
+          ],
+          "mnemonic": "Pascal = TEKANAN sama (P₁ = P₂), BUKAN daya sama! Luas besar -> Daya besar -> Jarak gerak pendek.",
+          "spokenText": "Prinsip Pascal menyatakan bahawa tekanan yang dikenakan ke atas suatu bendalir tertutup akan dipindahkan secara seragam ke semua arah. Dalam sistem hidraulik, tekanan pada omboh kecil sama dengan tekanan pada omboh besar. Oleh kerana luas keratan omboh besar jauh lebih besar, daya output turut digandakan mengikut nisbah luas tersebut, namun jarak pergerakan omboh besar menjadi lebih pendek.",
+          "image": {
+            "src": "images/fizik/fz5-2-2-c2.webp",
+            "alt": "Pemindahan Tekanan Seragam Dalam Bendalir Tertutup",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Syarat Bendalir & Sistem Brek Hidraulik",
+          "title": "Mengapa Minyak Hidraulik Tanpa Gelembung Udara Wajib Digunakan?",
+          "chain": [
+            {
+              "step": "Sifat Bendalir Tak Boleh Dimampat",
+              "text": "Minyak hidraulik hampir tidak boleh dimampatkan, memastikan tekanan dipindahkan serta-merta dan sepenuhnya dari omboh induk ke omboh brek."
+            },
+            {
+              "step": "Jika Ada Gelembung Udara Terperangkap",
+              "text": "Gas boleh dimampatkan! Sebahagian kerja menekan pedal akan terbazir untuk memampatkan gelembung udara, menyebabkan brek terasa 'span' dan daya F₂ berkurang."
+            },
+            {
+              "step": "Kelebihan Minyak Berbanding Air",
+              "text": "Minyak mempunyai takat didih tinggi (tidak meruap apabila brek panas), tidak mengaratkan komponen keluli, dan bertindak sebagai pelincir."
+            }
+          ],
+          "analogy": "Menekan brek bergelembung udara umpama menolak pintu berat menggunakan penyedut minuman lembut — ia melentur dan menyerap daya sebelum sempat menggerakkan pintu!",
+          "spokenText": "Dalam peperiksaan kertas dua, soalan sering menanya sebab minyak hidraulik digunakan dan bukannya air atau gas. Minyak hidraulik tidak boleh dimampatkan supaya tekanan dipindahkan serta merta ke semua silinder brek, mempunyai takat didih yang tinggi, dan tidak mengaratkan paip logam. Jika ada gelembung udara terperangkap, daya input akan terbazir untuk memampatkan udara lalu mengurangkan kecekapan brek."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Prinsip Archimedes & Daya Apungan",
+          "title": "Prinsip Archimedes, Eksperimen Tin Eureka & Tiga Keadaan Keapungan",
+          "diagramType": "f5-b02-archimedes-apung",
+          "diagramCaption": "Rajah 2.5: Daya apungan FB = ρVg (berat bendalir disesarkan) serta tiga keadaan keapungan jasad terendam.",
+          "clauses": [
+            {
+              "clause": "Pernyataan Prinsip Archimedes:",
+              "text": "Sesuatu objek yang terendam sepenuhnya atau sebahagiannya di dalam bendalir mengalami daya apungan FB yang sama dengan BERAT bendalir yang disesarkan (FB = ρ V g)."
+            },
+            {
+              "clause": "Eksperimen 2.3 (Tin Eureka & Neraca Spring):",
+              "text": "FB = Berat objek di udara − Berat ketara di dalam air = Berat air yang melimpah keluar ke dalam bikar (ρ V g)."
+            },
+            {
+              "clause": "Tiga Keadaan Keapungan (Rajah 2.30–2.31):",
+              "text": "Terapung atau pegun terendam apabila FB = W; naik ke atas apabila FB > W; tenggelam ke dasar apabila W > FB."
+            }
+          ],
+          "mnemonic": "FB = ρ V g = Berat bendalir disesarkan! Dalam rumus ini, ρ = ketumpatan BENDALIR, dan V = isi padu objek yang TERENDAM.",
+          "spokenText": "Prinsip Archimedes menyatakan bahawa daya apungan ke atas objek yang terendam sebahagian atau sepenuhnya adalah sama dengan berat bendalir yang disesarkan. Dalam eksperimen tin Eureka, daya apungan sama dengan susutan berat objek di dalam air. Pastikan kamu ingat bahawa ketumpatan dalam rumus daya apungan ialah ketumpatan cecair dan isi padu ialah bahagian objek yang terendam.",
+          "image": {
+            "src": "images/fizik/fz5-2-2-c4.webp",
+            "alt": "Prinsip Archimedes, Eksperimen Tin Eureka & Tiga Keadaan Keapungan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Menghitung Daya Output Sistem Jek Hidraulik",
+          "q": "Luas keratan rentas omboh kecil dan omboh besar sebuah jek hidraulik masing-masing ialah 5 cm² dan 150 cm². Jika daya 40 N dikenakan ke atas omboh kecil, berapakah beban maksimum yang boleh diangkat oleh omboh besar?",
+          "options": [
+            "120 N",
+            "600 N",
+            "1200 N",
+            "1500 N"
+          ],
+          "answer": 2,
+          "explanation": "Mengikut Prinsip Pascal, F₁/A₁ = F₂/A₂. Oleh sebab A₁ dan A₂ berkongsi unit sama (cm²), 40 / 5 = F₂ / 150 → F₂ = 8 × 150 = 1200 N.",
+          "spokenText": "Mari uji kefahaman prinsip Pascal. Luas omboh kecil ialah lima sentimeter persegi dan omboh besar ialah seratus lima puluh sentimeter persegi. Jika daya empat puluh Newton dikenakan pada omboh kecil, berapakah beban maksimum yang dapat diangkat?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Pengiraan Jitu Keapungan Kapal & Blok Kayu",
+          "title": "Syarat Terapung Pegun: Berat Objek = Daya Apungan (W = FB)",
+          "clauses": [
+            {
+              "clause": "Kapal Kargo Keluli Terapung:",
+              "text": "Walaupun keluli lebih tumpat daripada air laut, bentuk badan kapal yang berongga besar menyesarkan isi padu air yang amat besar supaya FB = W_kapal."
+            },
+            {
+              "clause": "Kes Kapal Berpindah dari Air Laut ke Air Sungai:",
+              "text": "Berat kapal W tidak berubah (maka FB kekal sama). Oleh sebab ketumpatan air sungai ρ lebih kecil daripada air laut, kapal perlu tenggelam LEBIH DALAM (V terendam bertambah) untuk mengekalkan FB = ρVg = W."
+            },
+            {
+              "clause": "Belon Udara Panas & Belon Gas Helium:",
+              "text": "Daya apungan oleh udara sekeliling = ρ_udara × V_belon × g. Belon naik ke atas apabila FB > (Berat fabrik + beban + berat gas dalam belon)."
+            }
+          ],
+          "mnemonic": "Kapal terapung sentiasa penuhi FB = W: bila air KURANG tumpat (air tawar/suam), kapal tenggelam LEBIH DALAM untuk ganti!",
+          "spokenText": "Satu soalan kegemaran peperiksaan ialah kapal yang berlayar dari air laut masuk ke muara sungai berair tawar. Berat kapal tidak berubah, jadi daya apungan yang diperlukan tetap sama. Oleh sebab air tawar kurang tumpat berbanding air laut, kapal akan tenggelam sedikit lebih dalam untuk menyesarkan isi padu air yang lebih besar supaya daya apungan kekal mengimbangi beratnya.",
+          "image": {
+            "src": "images/fizik/fz5-2-2-c6.webp",
+            "alt": "Syarat Terapung Pegun: Berat Objek = Daya Apungan (W = FB)",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Aplikasi Prinsip Archimedes",
+          "title": "Empat Aplikasi Teras Prinsip Archimedes Dalam Kehidupan",
+          "diagramType": "f5-b02-aplikasi-apung",
+          "diagramCaption": "Rajah 2.6: Ringkasan fungsi hidrometer, garis Plimsoll, tangki balast kapal selam dan belon udara panas.",
+          "columns": [
+            "Hidrometer & Garis Plimsoll",
+            "Kapal Selam & Belon Udara Panas"
+          ],
+          "rows": [
+            {
+              "aspect": "Cara Kawalan / Pengukuran",
+              "left": "Hidrometer mengapung tinggi dalam cecair lebih tumpat (skala rapat di bawah); Garis Plimsoll menanda had muatan kapal mengikut suhu & kemasinan air.",
+              "right": "Kapal selam mengisi/mengosongkan air tangki balast untuk mengubah berat W; belon memanaskan udara untuk mengurangkan ketumpatan udara dalam belon."
+            },
+            {
+              "aspect": "Pemboleh Ubah yang Berubah",
+              "left": "Isi padu terendam V berubah secara songsang dengan ketumpatan cecair ρ apabila berat objek tetap.",
+              "right": "Kapal selam: Isi padu V tetap, berat W berubah. Belon udara panas: Isi padu V tetap, berat udara dalam belon berkurang."
+            },
+            {
+              "aspect": "Tujuan Kejuruteraan",
+              "left": "Mengukur ketumpatan susu/asid bateri dengan jitu dan memastikan kapal tidak karam akibat terlebih muatan.",
+              "right": "Membolehkan kapal selam menyelam atau timbul di permukaan dan belon naik mengatasi graviti."
+            }
+          ],
+          "analogy": "Pemberat plumbum di dasar hidrometer bertindak seperti tumit kasut pemberat supaya tiub hidrometer sentiasa tegak menegak di dalam cecair.",
+          "spokenText": "Jadual ini meringkaskan empat aplikasi penting prinsip Archimedes. Hidrometer mempunyai bebuli besar berisi udara supaya terapung dan butiran plumbum di bawah supaya tegak, dengan skala ketumpatan tinggi di bahagian bawah. Garis Plimsoll mengawal had muatan kapal mengikut ketumpatan air. Kapal selam pula mengubah beratnya menggunakan tangki balast manakala belon udara panas memanaskan udara supaya kurang tumpat."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Unit & Prinsip",
+          "title": "Dua Perangkap Pengiraan Pascal dan Archimedes",
+          "facts": [
+            {
+              "lead": "Perangkap 1 — Penukaran cm³ kepada m³:",
+              "text": "Dalam F₁/A₁ = F₂/A₂, cm² boleh dibiar dalam cm² jika kedua-duanya sama. Tetapi dalam FB = ρ V g, jika V diberi dalam cm³, MESTI darab 10⁻⁶ untuk tukar ke m³!"
+            },
+            {
+              "lead": "Perangkap 2 — Berat Diangkat vs FB:",
+              "text": "Jika blok digantung pada neraca spring lalu direndam dalam air, bacaan neraca spring ialah (W_udara − FB), bukan FB semata-mata!"
+            }
+          ],
+          "mnemonic": "1 m³ = 1 000 000 cm³ (darab 10⁻⁶); 1 liter = 10⁻³ m³!",
+          "spokenText": "Awas dengan dua perangkap pengiraan ini. Dalam rumus sistem hidraulik, luas keratan rentas boleh dikekalkan dalam sentimeter persegi selagi kedua duanya menggunakan unit yang sama. Namun dalam rumus daya apungan, isi padu dalam sentimeter padu wajib ditukar kepada meter padu dengan mendarab sepuluh kuasa negatif enam. Juga ingat bahawa bacaan neraca spring di dalam air ialah berat ketara iaitu berat asal tolak daya apungan.",
+          "image": {
+            "src": "images/fizik/fz5-2-2-c8.webp",
+            "alt": "Dua Perangkap Pengiraan Pascal dan Archimedes",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menghitung Daya Apungan & Bacaan Neraca Spring",
+          "q": "Sebuah bongkah logam berjisim 2.0 kg dan berketumpatan tinggi mempunyai isi padu 400 cm³. Ia digantung pada neraca spring dan ditenggelamkan sepenuhnya di dalam air berketumpatan 1000 kg m⁻³. Berapakah daya apungan FB yang bertindak ke atas bongkah itu? [g = 9.81 m s⁻²]",
+          "options": [
+            "0.40 N",
+            "3.92 N",
+            "15.70 N",
+            "19.62 N"
+          ],
+          "answer": 1,
+          "explanation": "Tukarkan isi padu: V = 400 cm³ = 400 × 10⁻⁶ m³ = 4.0 × 10⁻⁴ m³. Maka FB = ρ_air × V × g = 1000 × 4.0 × 10⁻⁴ × 9.81 = 3.924 N ≈ 3.92 N.",
+          "spokenText": "Cuba hitung daya apungan bagi bongkah logam berisipadu empat ratus sentimeter padu yang tenggelam sepenuhnya di dalam air. Jangan lupa tukar sentimeter padu kepada meter padu sebelum mendarab ketumpatan air dan pecutan graviti."
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Jek Hidraulik & Jarak Pergerakan Omboh (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Dalam sebuah sistem hidraulik, luas omboh input A₁ ialah 0.002 m² dan luas omboh output A₂ ialah 0.050 m². Daya input 60 N dikenakan dan omboh input ditekan ke bawah sejauh 25 cm. Hitung (a) daya output F₂, dan (b) jarak naik omboh output d₂. [4 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Rumus Prinsip Pascal:",
+              "text": "F₁ / A₁ = F₂ / A₂."
+            },
+            {
+              "code": "K1",
+              "label": "Kira Daya Output F₂:",
+              "text": "60 / 0.002 = F₂ / 0.050 → F₂ = 30 000 × 0.050 = 1500 N."
+            },
+            {
+              "code": "F2",
+              "label": "Keabadian Isi Padu:",
+              "text": "A₁ d₁ = A₂ d₂ (kerana isi padu minyak disesarkan adalah sama)."
+            },
+            {
+              "code": "J1",
+              "label": "Kira Jarak Naik d₂:",
+              "text": "0.002 × 25 = 0.050 × d₂ → d₂ = 0.050 / 0.050 = 1.0 cm."
+            }
+          ],
+          "tip": "Untuk menyemak jawapan, kira kerja input = F₁d₁ (60 × 0.25 = 15 J) dan kerja output = F₂d₂ (1500 × 0.01 = 15 J) — kedua-duanya mesti sama bagi sistem tanpa geseran!",
+          "spokenText": "Dalam soalan kertas dua sistem hidraulik ini, langkah pertama ialah menyamakan tekanan input dengan tekanan output untuk mencari daya output yang bernilai seribu lima ratus Newton. Langkah kedua ialah menggunakan prinsip keabadian isi padu iaitu luas darab jarak omboh pertama sama dengan luas darab jarak omboh kedua, menghasilkan jarak kenaikan omboh besar hanya satu sentimeter."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menganalisis Skala Hidrometer Dalam Dua Cecair Berbeza",
+          "q": "Sebatang hidrometer yang sama diletakkan secara bergilir di dalam minyak (ρ = 800 kg m⁻³) dan air laut (ρ = 1030 kg m⁻³). Pernyataan manakah yang benar tentang kedalaman tenggelam hidrometer itu?",
+          "options": [
+            "Hidrometer tenggelam lebih dalam di dalam minyak kerana minyak lebih kurang tumpat, maka lebih banyak isi padu perlu disesarkan untuk mencapai FB = W",
+            "Hidrometer tenggelam lebih dalam di dalam air laut kerana air laut memberi daya apungan lebih besar",
+            "Hidrometer tenggelam pada aras yang sama di kedua-dua cecair kerana beratnya tetap",
+            "Daya apungan ke atas hidrometer di dalam air laut adalah lebih besar daripada beratnya"
+          ],
+          "answer": 0,
+          "explanation": "Oleh sebab hidrometer terapung pegun dalam kedua-dua cecair, FB = W tetap sama. Kerana FB = ρVg, dalam cecair berketumpatan ρ lebih rendah (minyak), isi padu terendam V mestilah lebih besar — jadi hidrometer tenggelam lebih dalam.",
+          "spokenText": "Soalan kei bat ini menguji konsep hidrometer. Apabila hidrometer yang sama diletakkan di dalam minyak berbanding air laut, di cecair manakah ia tenggelam lebih dalam dan apakah sebab fiziknya?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 2",
+          "title": "Rumusan: Prinsip Pascal & Prinsip Archimedes",
+          "takeaways": [
+            "Prinsip Pascal: Tekanan dalam bendalir tertutup dipindah seragam (F₁/A₁ = F₂/A₂; A₁d₁ = A₂d₂), menggunakan bendalir tak boleh dimampat tanpa gelembung udara.",
+            "Prinsip Archimedes: Daya apungan FB = Berat bendalir disesarkan = ρ V g (ρ cecair, V terendam dalam m³).",
+            "Objek terapung apabila FB = W; aplikasi termasuk hidrometer, garis Plimsoll, kapal selam dan belon udara panas."
+          ],
+          "mnemonic": "Pascal P₁ = P₂ (F₁/A₁ = F₂/A₂), Archimedes FB = ρVg = W_udara − W_cecair.",
+          "examReminder": "Fokus SPM: Jangan lupa tukar V dari cm³ ke m³ (× 10⁻⁶) apabila mengira FB = ρVg!",
+          "nextLessonId": "fz5-2-3",
+          "nextLessonLabel": "Teruskan ke 2.6 · Prinsip Bernoulli & Aplikasi Aerodinamik",
+          "spokenText": "Syabas kerana menamatkan pelajaran kedua bab dua. Kamu kini menguasai prinsip Pascal dalam sistem hidraulik serta prinsip Archimedes bagi daya apungan dan keapungan. Dalam pelajaran terakhir bab dua, kita akan meneroka prinsip Bernoulli dan cara kapal terbang menjana daya angkat.",
+          "image": {
+            "src": "images/fizik/fz5-2-2-c12.webp",
+            "alt": "Rumusan: Prinsip Pascal & Prinsip Archimedes",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz5-2-3",
+      "code": "2.6",
+      "title": "Prinsip Bernoulli & Aplikasi Aerodinamik",
+      "shortTitle": "Prinsip Bernoulli",
+      "pages": "m.s. 78–85",
+      "sp": "SP 2.6.1 – 2.6.2",
+      "durationMin": 7,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bagaimana Udara Mengangkat Pesawat Ratusan Tan dan Boleh Menarik Penumpang ke Arah Kereta Api?",
+          "diagramType": "f5-b02-tiub-venturi",
+          "diagramCaption": "Rajah 2.7: Tiub Venturi menunjukkan aras air paling rendah pada bahagian paling sempit kerana halaju aliran paling tinggi menghasilkan tekanan paling rendah.",
+          "hook": "Cuba tiup udara laju di antara dua helai kertas yang tergantung selari — bukannya berpisah jauh, kedua-dua kertas itu tiba-tiba melekat rapat! Mengapa bendalir yang laju menghasilkan tekanan rendah?",
+          "objectives": [
+            "Menyatakan Prinsip Bernoulli dengan tepat dan mentafsir aras turus cecair di dalam tiub Venturi.",
+            "Menerangkan penghasilan daya angkat oleh sayap berbentuk aerofoil (termasuk kesan sudut serang).",
+            "Menghuraikan aplikasi harian Prinsip Bernoulli seperti penunu Bunsen, penyembur racun dan garisan keselamatan kereta api."
+          ],
+          "spokenText": "Selamat datang ke pelajaran ketiga bab dua mengenai prinsip Bernoulli. Pernahkah kamu meniup udara di antara dua helai kertas yang tergantung dan melihat kedua duanya bergerak merapat? Atau terfikir mengapa kita dilarang berdiri melepasi garisan kuning ketika kereta api laju melintas? Hari ini kita akan memahami prinsip Bernoulli serta aplikasi aerodinamik.",
+          "image": {
+            "src": "images/fizik/fz5-2-3-c1.webp",
+            "alt": "Bagaimana Udara Mengangkat Pesawat Ratusan Tan dan Boleh Menarik Penumpang ke Arah Kereta Api?",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Pernyataan Prinsip Bernoulli",
+          "title": "Hubungan Antara Halaju Bendalir dengan Tekanan Bendalir",
+          "facts": [
+            {
+              "lead": "Pernyataan Prinsip Bernoulli:",
+              "text": "Apabila halaju pengaliran sesuatu bendalir (cecair atau gas) BERTAMBAH, tekanan di dalam bendalir itu akan BERKURANG, dan sebaliknya."
+            },
+            {
+              "lead": "Pemerhatian Tiub Venturi:",
+              "text": "Apabila air mengalir dari paip lebar ke bahagian paling sempit, halajunya menjadi paling tinggi lalu menyebabkan tekanan di bahagian sempit paling rendah (turus air menegak paling rendah)."
+            },
+            {
+              "lead": "Awas Perubahan Aras dari Kiri ke Kanan:",
+              "text": "Untuk paip seragam berterusan tanpa bahagian sempit, aras turus menurun secara sekata dari hulu ke hilir kerana kehilangan tekanan akibat geseran."
+            }
+          ],
+          "mnemonic": "Kunci Bernoulli: LAJU TINGGI -> TEKANAN RENDAH; LAJU PERLAHAN -> TEKANAN TINGGI (Daya menolak dari P tinggi ke P rendah!).",
+          "spokenText": "Prinsip Bernoulli menyatakan bahawa apabila halaju pengaliran sesuatu bendalir bertambah, tekanan di dalam bendalir itu akan berkurang, dan sebaliknya. Dalam tiub Venturi, apabila air memasuki bahagian paip yang sempit, halaju air meningkat mendadak lalu menghasilkan kawasan bertekanan paling rendah. Oleh itu, ketinggian turus air di atas bahagian sempit adalah paling rendah berbanding bahagian paip yang lebar.",
+          "image": {
+            "src": "images/fizik/fz5-2-3-c2.webp",
+            "alt": "Hubungan Antara Halaju Bendalir dengan Tekanan Bendalir",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Mekanisme Tiupan Kertas & Bumbung Rumah",
+          "title": "Bagaimana Perbezaan Tekanan Menghasilkan Daya Paduan",
+          "chain": [
+            {
+              "step": "Aliran Udara Laju di Satu Sisi",
+              "text": "Angin ribut bergerak sangat laju di atas bumbung zink rumah atau udara ditiup laju di celah antara dua bola pingpong yang tergantung."
+            },
+            {
+              "step": "Penurunan Tekanan Setempat",
+              "text": "Menurut Prinsip Bernoulli, kawasan udara yang bergerak laju tersebut mengalami tekanan udara yang RENDAH."
+            },
+            {
+              "step": "Tolakan dari Kawasan Tekanan Tinggi",
+              "text": "Udara pegun di dalam rumah (atau di luar dua bola) masih berada pada tekanan atmosfera yang TINGGI — menghasilkan daya bersih ke atas yang menerbangkan bumbung atau merapatkan kedua-dua bola!"
+            }
+          ],
+          "analogy": "Bendalir laju tidak 'menyedut' secara magis — sebaliknya kawasan bertekanan tinggi di sebelahlah yang MENOLAK objek ke arah kawasan bertekanan rendah!",
+          "spokenText": "Ingat konsep fizik yang tepat: kawasan bertekanan rendah tidak menyedut objek, sebaliknya kawasan bertekanan lebih tinggi di sebelahnya yang menolak objek ke arah tekanan rendah. Semasa ribut kencang, angin laju di atas bumbung menurunkan tekanan udara di luar, manakala udara pegun di dalam rumah mengekalkan tekanan tinggi lalu menolak bumbung terangkat ke atas."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Bentuk Aerofoil & Daya Angkat",
+          "title": "Bagaimana Sayap Aerofoil Kapal Terbang Menjana Daya Angkat?",
+          "diagramType": "f5-b02-aerofoil-angkat",
+          "diagramCaption": "Rajah 2.8: Aliran udara di sekeliling keratan rentas aerofoil menghasilkan perbezaan tekanan dan daya angkat ke atas.",
+          "clauses": [
+            {
+              "clause": "1. Profil Melengkung di Atas & Rata di Bawah:",
+              "text": "Garis aliran udara di atas permukaan melengkung aerofoil bergerak lebih laju berbanding di permukaan bawah yang lebih rata."
+            },
+            {
+              "clause": "2. Perbezaan Tekanan (Bernoulli):",
+              "text": "Halaju tinggi di atas menghasilkan tekanan RENDAH; halaju lebih perlahan di bawah menghasilkan tekanan TINGGI."
+            },
+            {
+              "clause": "3. Peranan Sudut Serang (Angle of Attack):",
+              "text": "Sayap dicondongkan sedikit ke atas pada sudut serang tertentu untuk memaksimumkan daya angkat (namun sudut terlalu besar menyebabkan aliran bergelora dan kehilangan angkat/stall)."
+            }
+          ],
+          "mnemonic": "Aerofoil: Atas MELENGKUNG (udara laju, P rendah); Bawah RATA (udara perlahan, P tinggi) -> Daya angkat ke ATAS!",
+          "spokenText": "Sayap kapal terbang direka berbentuk aerofoil dengan permukaan atas lebih melengkung dan permukaan bawah lebih rata. Apabila pesawat memecut ke hadapan, udara yang melalui bahagian atas bergerak lebih laju menghasilkan tekanan rendah, manakala udara di bawah lebih perlahan menghasilkan tekanan lebih tinggi. Perbezaan tekanan ini bersama sudut serang yang sesuai menjana daya angkat ke atas.",
+          "image": {
+            "src": "images/fizik/fz5-2-3-c4.webp",
+            "alt": "Bagaimana Sayap Aerofoil Kapal Terbang Menjana Daya Angkat?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mentafsir Aras Air Dalam Tiub Venturi",
+          "q": "Air mengalir secara mantap melalui sebuah tiub Venturi mendatar dari bahagian lebar P ke bahagian sempit Q, dan seterusnya ke bahagian sederhana R. Susunan ketinggian turus air daripada yang PALING TINGGI ke PALING RENDAH ialah:",
+          "options": [
+            "Q, R, P",
+            "P, R, Q",
+            "R, P, Q",
+            "Semua aras turus adalah sama tinggi"
+          ],
+          "answer": 1,
+          "explanation": "Bahagian paling lebar P mempunyai halaju air paling rendah dan tekanan paling tinggi (turus paling tinggi). Bahagian paling sempit Q mempunyai halaju paling tinggi dan tekanan paling rendah (turus paling rendah). Maka susunan tinggi ke rendah ialah P, R, Q.",
+          "spokenText": "Uji kefahaman kamu tentang tiub Venturi. Jika air mengalir dari bahagian lebar pi ke bahagian paling sempit kiu dan kemudian ke bahagian sederhana ar, susunan manakah menunjukkan turus air daripada paling tinggi ke paling rendah?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Spoiler Kereta Lumba vs Sayap Pesawat",
+          "title": "Aerofoil Tersongsang pada Kereta Lumba Formula 1",
+          "clauses": [
+            {
+              "clause": "Kereta Lumba Berkelajuan Tinggi:",
+              "text": "Spoiler belakang kereta lumba berbentuk aerofoil TERSONGANG (permukaan melengkung di bawah, permukaan rata di atas)."
+            },
+            {
+              "clause": "Penghasilan Daya Mendap (Downforce):",
+              "text": "Udara di bawah spoiler bergerak lebih laju (tekanan rendah), manakala udara di atas lebih perlahan (tekanan tinggi), menekan kereta ke bawah jalan raya."
+            },
+            {
+              "clause": "Manfaat Keselamatan:",
+              "text": "Daya mendap meningkatkan cengkaman tayar di selekoh laju tanpa menambah jisim kereta!"
+            }
+          ],
+          "mnemonic": "Pesawat mahu TERBANG = lengkung di ATAS (Daya Angkat); Kereta F1 mahu CENGKAM = lengkung di BAWAH (Daya Mendap).",
+          "spokenText": "Tahukah kamu bahawa prinsip aerofoil juga digunakan secara terbalik pada kereta lumba? Spoiler di belakang kereta lumba berbentuk aerofoil tersongsang iaitu melengkung di bahagian bawah. Udara di bawah spoiler mengalir lebih laju dan bertekanan rendah, manakala tekanan lebih tinggi di atas menghasilkan daya mendap ke bawah supaya tayar mencengkam kuat jalan raya di selekoh laju.",
+          "image": {
+            "src": "images/fizik/fz5-2-3-c6.webp",
+            "alt": "Aerofoil Tersongsang pada Kereta Lumba Formula 1",
+            "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Aplikasi Harian Prinsip Bernoulli",
+          "title": "Penunu Bunsen, Penyembur Racun & Garis Kuning Kereta Api",
+          "diagramType": "f5-b02-aplikasi-bernoulli",
+          "diagramCaption": "Rajah 2.9: Tiga aplikasi Prinsip Bernoulli dalam makmal, peralatan rumah dan keselamatan pengangkutan.",
+          "columns": [
+            "Aplikasi Makmal & Peralatan (Bunsen & Penyembur)",
+            "Keselamatan Pengangkutan (Kereta Api & Bot)"
+          ],
+          "rows": [
+            {
+              "aspect": "Kawasan Halaju Tinggi (P Rendah)",
+              "left": "Penunu Bunsen: pancutan gas laju di jet sempit; Penyembur: aliran udara laju di muncung atas tiub menegak.",
+              "right": "Udara/air yang bergerak laju di celah antara dua kenderaan atau antara penumpang dengan kereta api laju."
+            },
+            {
+              "aspect": "Kesan Tekanan Tinggi Sekeliling",
+              "left": "Udara luar masuk ke lubang udara penunu Bunsen (nyalaan biru panas); cecair racun ditolak naik ke tiub penyembur.",
+              "right": "Tekanan udara tinggi di belakang penumpang menolak penumpang ke arah landasan jika berdiri terlalu dekat."
+            },
+            {
+              "aspect": "Langkah Kawalan / Reka Bentuk",
+              "left": "Laraskan gelang udara penunu Bunsen untuk mengawal pembakaran lengkap atau tak lengkap.",
+              "right": "Sentiasa berdiri di belakang garisan keselamatan kuning di platform stesen kereta api laju."
+            }
+          ],
+          "analogy": "Setiap kali sesuatu bendalir dipancut laju melalui muncung sempit, ia mencipta 'poket tekanan rendah' yang menyebabkan udara atau cecair berdekatan ditolak masuk ke dalam aliran itu.",
+          "spokenText": "Prinsip Bernoulli mudah ditemui dalam kehidupan seharian. Dalam penunu Bunsen, gas yang memancut laju melalui jet mewujudkan tekanan rendah lalu udara luar ditolak masuk melalui lubang udara untuk pembakaran lengkap yang menghasilkan nyalaan biru. Dalam penyembur racun, udara laju di hujung muncung menarik cecair naik ke atas. Di stesen kereta api pula, kita mesti berdiri di belakang garisan kuning."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Membezakan Keempat-Empat Prinsip Bab 2",
+          "title": "Peta Pembezaan Pantas SPM: Cecair vs Pascal vs Archimedes vs Bernoulli",
+          "facts": [
+            {
+              "lead": "1. Tekanan Cecair (hρg) vs Pascal:",
+              "text": "Jika bendalir STATIK dan berbeza kedalaman h, guna P = hρg. Jika bendalir TERTUTUP dikenakan daya pada omboh, guna Prinsip Pascal (F₁/A₁ = F₂/A₂)."
+            },
+            {
+              "lead": "2. Archimedes vs Bernoulli:",
+              "text": "Jika objek TERENDAM dalam bendalir statik (kapal, belon pegun), guna Prinsip Archimedes (FB = ρVg). Jika bendalir MENGALIR pada halaju berbeza (tiub sempit, sayap terbang, angin ribut), guna Prinsip Bernoulli!"
+            }
+          ],
+          "mnemonic": "Kedalaman = hρg; Omboh tertutup = Pascal; Sesaran terendam = Archimedes; Bendalir bergerak laju = Bernoulli!",
+          "spokenText": "Sebelum menjawab peperiksaan bab dua, pastikan kamu tahu membezakan keempat empat prinsip tekanan. Jika melibatkan kedalaman cecair statik, gunakan tekanan cecair. Jika melibatkan omboh dan bendalir tertutup, gunakan prinsip Pascal. Jika melibatkan objek terendam atau terapung, gunakan prinsip Archimedes. Akhir sekali, jika melibatkan bendalir yang mengalir pada halaju berbeza, jawapannya ialah prinsip Bernoulli.",
+          "image": {
+            "src": "images/fizik/fz5-2-3-c8.webp",
+            "alt": "Peta Pembezaan Pantas SPM: Cecair vs Pascal vs Archimedes vs Bernoulli",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menjelaskan Fungsi Penunu Bunsen Dengan Prinsip Bernoulli",
+          "q": "Ketika lubang udara penunu Bunsen dibuka, udara luar dapat masuk dan bercampur dengan gas untuk menghasilkan nyalaan biru yang lebih panas. Mengapakah udara luar masuk ke dalam cerobong penunu Bunsen?",
+          "options": [
+            "Kerana gas bergerak perlahan melalui jet lalu meningkatkan tekanan di dasar cerobong",
+            "Kerana pancutan gas berkelajuan tinggi melalui jet sempit menghasilkan kawasan bertekanan rendah di dasar cerobong, menyebabkan tekanan atmosfera di luar menolak udara masuk",
+            "Kerana haba nyalaan menyejukkan gas di dalam cerobong menjadi cecair",
+            "Kerana tekanan atmosfera di luar lebih rendah daripada tekanan gas di dalam jet"
+          ],
+          "answer": 1,
+          "explanation": "Gas yang memancut keluar dengan halaju tinggi daripada jet sempit menghasilkan tekanan yang lebih rendah daripada tekanan atmosfera di luar (Prinsip Bernoulli). Oleh itu udara luar ditolak masuk melalui lubang udara.",
+          "spokenText": "Uji pemahaman kamu tentang aplikasi harian prinsip Bernoulli. Mengapakah udara dari luar masuk ke dalam cerobong penunu Bunsen apabila gas dipancutkan melalui jet sempit?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Struktur Daya Angkat Aerofoil (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Terangkan bagaimana sayap kapal terbang yang berbentuk aerofoil dapat menghasilkan daya angkat ke atas apabila pesawat bergerak laju di landasan. [4 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Bentuk & Kelajuan Aliran Udara:",
+              "text": "Bahagian atas aerofoil lebih melengkung menyebabkan aliran udara di bahagian atas bergerak lebih laju berbanding aliran udara di bahagian bawah."
+            },
+            {
+              "code": "P1",
+              "label": "Kaitkan Dengan Prinsip Bernoulli:",
+              "text": "Menurut Prinsip Bernoulli, halaju udara yang lebih tinggi di atas menghasilkan kawasan tekanan udara yang lebih rendah."
+            },
+            {
+              "code": "P2",
+              "label": "Tekanan di Bahagian Bawah:",
+              "text": "Halaju udara yang lebih perlahan di bahagian bawah menghasilkan tekanan udara yang lebih tinggi."
+            },
+            {
+              "code": "J1",
+              "label": "Daya Paduan ke Atas:",
+              "text": "Perbezaan tekanan antara bahagian bawah dengan bahagian atas menghasilkan daya paduan ke atas iaitu daya angkat."
+            }
+          ],
+          "tip": "Pastikan anda menyebut kedua-dua perbandingan (laju atas > laju bawah, dan tekanan bawah > tekanan atas) sebelum menyatakan daya angkat terhasil!",
+          "spokenText": "Untuk soalan esei pendek empat markah tentang daya angkat aerofoil, pastikan jawapan kamu tersusun mengikut empat poin ini. Pertama, nyatakan udara di atas permukaan melengkung bergerak lebih laju daripada di bawah. Kedua, nyatakan tekanan di atas lebih rendah mengikut prinsip Bernoulli. Ketiga, tekanan di bawah lebih tinggi. Keempat, perbezaan tekanan menghasilkan daya angkat ke atas."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menilai Bahaya Dua Buah Bot Laju Bergerak Berhampiran Selari",
+          "q": "Dua buah bot laju bergerak selari dan terlalu rapat antara satu sama lain di laut tenang. Apakah bahaya yang mungkin berlaku dan mengapakah?",
+          "options": [
+            "Kedua-dua bot akan tertolak menjauhi satu sama lain kerana air di tengah menjadi pegun",
+            "Kedua-dua bot boleh tertarik dan berlanggar kerana aliran air di celah antara bot bergerak lebih laju, menurunkan tekanan air di tengah berbanding tekanan di bahagian luar",
+            "Kedua-dua bot akan tenggelam serta-merta kerana Prinsip Archimedes terhenti",
+            "Bot yang lebih kecil akan memecut ke belakang akibat tolakan angin"
+          ],
+          "answer": 1,
+          "explanation": "Air yang mengalir melalui ruang sempit di antara kedua-dua bot menjadi lebih laju. Mengikut Prinsip Bernoulli, tekanan air di celah bot berkurang berbanding tekanan lebih tinggi di bahagian luar bot, menolak kedua-dua bot merapat dan berisiko berlanggar.",
+          "spokenText": "Soalan kei bat ini menguji aplikasi prinsip Bernoulli dalam situasi maritim. Apakah yang akan berlaku jika dua buah bot laju belayar selari dan terlalu rapat antara satu sama lain?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 3 & Bab 2",
+          "title": "Rumusan: Prinsip Bernoulli & Penguasaan Bab 2",
+          "takeaways": [
+            "Prinsip Bernoulli: Halaju bendalir bertambah -> tekanan bendalir berkurang (aras turus tiub Venturi paling rendah di bahagian sempit).",
+            "Sayap aerofoil (lengkung atas, rata bawah) + sudut serang menjana daya angkat ke atas; spoiler F1 terbalik menjana daya mendap.",
+            "Aplikasi harian: penunu Bunsen, penyembur racun serangga, dan mematuhi garisan kuning di stesen kereta api."
+          ],
+          "mnemonic": "Laju TINGGI -> Tekanan RENDAH; Kawasan Tekanan Tinggi menolak ke arah Tekanan Rendah!",
+          "examReminder": "Fokus SPM Bab 2: Bezakan dengan jelas antara hρg (kedalaman), Pascal (F₁/A₁ = F₂/A₂), Archimedes (FB = ρVg) dan Bernoulli (halaju bendalir).",
+          "nextLessonId": null,
+          "nextLessonLabel": "Teruskan ke Latih Tubi Interaktif Bab 2",
+          "spokenText": "Tahniah kerana berjaya menamatkan bab dua mengenai tekanan. Kamu telah menguasai kesemua enam subtopik daripada tekanan cecair, tekanan atmosfera, tekanan gas, prinsip Pascal, prinsip Archimedes hingga prinsip Bernoulli. Teruskan ke nota interaktif untuk latihan pengukuhan dan cabaran kertas dua.",
+          "image": {
+            "src": "images/fizik/fz5-2-3-c12.webp",
+            "alt": "Rumusan: Prinsip Bernoulli & Penguasaan Bab 2",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

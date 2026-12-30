@@ -1,0 +1,623 @@
+{
+  "chapterId": "matematik-tambahan-t4-bab04",
+  "form": 4,
+  "subject": "Matematik Tambahan",
+  "bab": 4,
+  "title": "Indeks, Surd dan Logaritma",
+  "textbookRef": "Buku Teks KSSM Matematik Tambahan Tingkatan 4 (m.s. 90–127)",
+  "practiceUrl": "../kssm/tingkatan-4/matematik-tambahan/bab-4/",
+  "lessons": [
+    {
+      "id": "amt4-4-1",
+      "code": "4.1",
+      "title": "Hukum Indeks & Persamaan Indeks",
+      "shortTitle": "Hukum Indeks",
+      "pages": "m.s. 90–95",
+      "sp": "SP 4.1.1 – 4.1.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Pelaburan Berganda dan Kuasa Pecahan Dikira?",
+          "hook": "Apabila wang dilaburkan dengan pulangan 6% setahun selama 20 tahun, pengiraannya menggunakan kuasa indeks J = p(1 + k)ⁿ. Hari ini kita menguasai hukum indeks pecahan, negatif serta teknik pemfaktoran untuk menyelesaikan persamaan indeks.",
+          "objectives": [
+            "Mempermudah ungkapan algebra yang melibatkan indeks positif, negatif, sifar dan pecahan.",
+            "Menyelesaikan persamaan indeks dengan kaedah menyamakan asas atau pemfaktoran faktor sepunya.",
+            "Menyelesaikan masalah aplikasi harian yang melibatkan rumus pertumbuhan eksponen."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tambahan Tingkatan Empat, Bab Empat. Hari ini kita belajar empat perpuluhan satu mengikut buku teks muka surat sembilan puluh hingga sembilan puluh lima mengenai Hukum Indeks. Mari kita ulang kaji hukum kuasa pecahan serta pelajari teknik pemfaktoran untuk menyelesaikan persamaan indeks."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Tujuh Hukum Indeks Wajib & Persamaan Indeks",
+          "diagramType": "am-indices-laws",
+          "diagramCaption": "Rajah 4.1: Tujuh hukum indeks merangkumi darab, bahagi, kuasa, indeks sifar, indeks negatif dan indeks pecahan, serta strategi menyamakan asas (aˣ = aʸ => x = y).",
+          "formulaBox": "aᵐ × aⁿ = aᵐ⁺ⁿ   |   a⁻ⁿ = 1/aⁿ   |   aᵐ/ⁿ = (ⁿ√a)ᵐ   |   aˣ = aʸ ⇒ x = y",
+          "diagramSpoken": "Perhatikan rajah tujuh hukum indeks wajib pada kad dua. Apabila asasnya sama, pendaraban menambah kuasa manakala pembahagian menolak kuasa. Indeks sifar sentiasa bernilai satu, indeks negatif menjadi salingan, dan indeks pecahan em per en bermaksud punca kuasa ke en bagi ei kuasa em. Untuk menyelesaikan persamaan, samakan asas di kedua dua belah.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan penting indeks. Pertama, gabungkan operasi darab, bahagi dan kuasa apabila asas sama. Kedua, tukar indeks negatif kepada pecahan positif dan indeks pecahan kepada punca kuasa. Ketiga, samakan asas kedua dua belah persamaan. Keempat, faktorkan kuasa terkecil dahulu jika terdapat tanda tambah atau tolak.",
+          "concepts": [
+            {
+              "term": "Hukum Darab, Bahagi & Kuasa",
+              "desc": "Bagi asas a ≠ 0: aᵐ × aⁿ = aᵐ⁺ⁿ, aᵐ ÷ aⁿ = aᵐ⁻ⁿ dan (aᵐ)ⁿ = aᵐⁿ."
+            },
+            {
+              "term": "Indeks Sifar, Negatif & Pecahan",
+              "desc": "a⁰ = 1, a⁻ⁿ = 1/aⁿ dan aᵐ/ⁿ = (ⁿ√a)ᵐ. Contohnya 27²/³ = (³√27)² = 3² = 9."
+            },
+            {
+              "term": "Menyamakan Asas (aˣ = aʸ)",
+              "desc": "Jika aˣ = aʸ (a > 0, a ≠ 1), maka x = y. Tukar nombor seperti 8 = 2³, 27 = 3³ dan 1/16 = 2⁻⁴."
+            },
+            {
+              "term": "Pemfaktoran Sebutan (+ atau -)",
+              "desc": "Jika persamaan ada tanda + atau -, JANGAN terus samakan indeks! Faktorkan kuasa sepunya terlebih dahulu."
+            }
+          ],
+          "spokenText": "Lihat rajah tujuh hukum indeks di zon dua. Ingat peraturan paling penting dalam peperiksaan: apabila persamaan indeks mempunyai operasi tambah atau tolak di antara sebutan, jangan sesekali terus menyamakan indeksnya. Faktorkan kuasa sepunya terlebih dahulu sebelum menyamakan asas."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 1–4: Permudah Ungkapan & Persamaan Indeks",
+          "examples": [
+            {
+              "title": "Contoh 1 & 2 (Buku Teks m.s. 91): Mempermudah Ungkapan Indeks",
+              "problem": "Permudahkan ungkapan algebra berikut: (a) (3ᵐ⁺² - 3ᵐ) / 3ᵐ  (b) a⁻¹/²(a³/² + 2a¹/² - 3a⁻¹/²).",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Faktorkan 3ᵐ bagi (a)",
+                  "math": "(3ᵐ · 3² - 3ᵐ) / 3ᵐ = 3ᵐ(9 - 1) / 3ᵐ = 8",
+                  "note": "Asingkan 3ᵐ⁺² kepada 3ᵐ × 3² dahulu."
+                },
+                {
+                  "label": "Langkah 2 — Kembangkan & tambah indeks bagi (b)",
+                  "math": "a⁻¹/²⁺³/² + 2a⁻¹/²⁺¹/² - 3a⁻¹/²⁻¹/² = a¹ + 2a⁰ - 3a⁻¹",
+                  "note": "Gunakan a⁰ = 1 dan tukar indeks negatif kepada pecahan."
+                },
+                {
+                  "label": "Langkah 3 — Tulis jawapan dengan indeks positif",
+                  "math": "a + 2 - 3/a",
+                  "note": "Semak setiap sebutan telah dipermudahkan."
+                }
+              ],
+              "answer": "(a) 8   (b) a + 2 - 3/a",
+              "spokenText": "Pada kad empat, kita selesaikan Contoh Satu dan Dua buku teks. Untuk soalan ei, pecahkan tiga kuasa em tambah dua menjadi tiga kuasa em darab tiga kuasa dua, lalu faktorkan tiga kuasa em untuk mendapat lapan. Bagi soalan bi, kembangkan kurungan dengan menambah setiap indeks dan gantikan ei kuasa sifar dengan satu."
+            },
+            {
+              "title": "Contoh 4 & Latih Diri 4.2 (m.s. 93–94): Selesaikan Persamaan Indeks",
+              "problem": "Selesaikan setiap persamaan berikut: (a) 32ˣ = 1 / 8ˣ⁻¹  (b) 3ˣ⁺³ - 3ˣ⁺² = 2.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tukar 32 dan 8 kepada asas 2 bagi (a)",
+                  "math": "(2⁵)ˣ = 2⁻³⁽ˣ⁻¹⁾  ⇒  5x = -3x + 3  ⇒  8x = 3  ⇒  x = 3/8",
+                  "note": "Asas 2 sama di kedua-dua belah membolehkan indeks disamakan."
+                },
+                {
+                  "label": "Langkah 2 — Faktorkan 3ˣ⁺² bagi (b)",
+                  "math": "3ˣ⁺²(3¹ - 1) = 2  ⇒  3ˣ⁺²(2) = 2  ⇒  3ˣ⁺² = 1 = 3⁰",
+                  "note": "Bahagi kedua-dua belah dengan 2, kemudian tulis 1 sebagai 3⁰."
+                },
+                {
+                  "label": "Langkah 3 — Samakan indeks untuk (b)",
+                  "math": "x + 2 = 0  ⇒  x = -2",
+                  "note": "Semak: 3¹ - 3⁰ = 3 - 1 = 2 (tepat!)."
+                }
+              ],
+              "answer": "(a) x = 3/8   (b) x = -2",
+              "spokenText": "Kad lima menunjukkan cara menyelesaikan dua jenis persamaan indeks. Pertama, tukarkan tiga puluh dua kepada dua kuasa lima dan lapan kepada dua kuasa tiga supaya asasnya seragam. Kedua, apabila terdapat tanda tolak antara tiga kuasa eks tambah tiga dan tiga kuasa eks tambah dua, faktorkan dahulu sebelum menyamakan satu sebagai tiga kuasa sifar."
+            }
+          ],
+          "spokenText": "Perhatikan langkah kerja di zon tiga. Sama ada mempermudah ungkapan atau menyelesaikan persamaan indeks, sentiasa tukar nombor kepada asas perdana terkecil seperti dua, tiga atau lima dan gunakan pemfaktoran apabila melihat operasi tambah atau tolak."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 4.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Selesaikan persamaan indeks 4²ˣ⁻¹ + 4²ˣ = 5.",
+              "options": [
+                "x = 1/2",
+                "x = 1",
+                "x = 1/4",
+                "x = 2"
+              ],
+              "answer": 0,
+              "explanation": "Faktorkan 4²ˣ: 4²ˣ(4⁻¹ + 1) = 5 ⇒ 4²ˣ(5/4) = 5 ⇒ 4²ˣ = 4¹ ⇒ 2x = 1 ⇒ x = 1/2.",
+              "spokenText": "Soalan pertama pada kad enam menguji teknik pemfaktoran. Faktorkan empat kuasa dua eks daripada sebelah kiri supaya tinggal satu per empat tambah satu di dalam kurungan, kemudian selesaikan untuk nilai eks."
+            },
+            {
+              "q": "Cari nilai x bagi persamaan 27(81³ˣ) = 1. (Contoh 4c m.s. 93)",
+              "options": [
+                "x = 1/4",
+                "x = -1/4",
+                "x = -3/4",
+                "x = -1/12"
+              ],
+              "answer": 1,
+              "explanation": "Tukar ke asas 3: 3³ · (3⁴)³ˣ = 3⁰ ⇒ 3³⁺¹²ˣ = 3⁰ ⇒ 3 + 12x = 0 ⇒ 12x = -3 ⇒ x = -1/4.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, tukarkan dua puluh tujuh kepada tiga kuasa tiga, lapan puluh satu kepada tiga kuasa empat, dan nilai satu di kanan kepada tiga kuasa sifar sebelum menyamakan indeksnya."
+            }
+          ],
+          "spokenText": "Masa untuk menguji kefahaman kamu dalam zon empat. Teliti asas setiap nombor dan pastikan tiada kesilapan tanda apabila menyamakan indeks."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 4.1 & Jambatan ke Hukum Surd",
+          "takeaways": [
+            "Tukar nombor kepada asas perdana yang sama sebelum menggabung atau membandingkan indeks.",
+            "Gunakan pemfaktoran kuasa terendah apabila ungkapan atau persamaan indeks mempunyai tanda + atau -.",
+            "Nilai 1 boleh ditulis sebagai a⁰ bagi mana-mana asas bukan sifar untuk menyamakan indeks."
+          ],
+          "examReminder": "Dalam Kertas 2 SPM, soalan pembuktian seperti 'tunjukkan boleh dibahagi tepat dengan 25' sentiasa diselesaikan dengan memfaktorkan kuasa terendah seperti 3ˣ(81 + 243 + 1) = 325 · 3ˣ.",
+          "nextLessonId": "amt4-4-2",
+          "nextLessonLabel": "Sambung Kelas 4.2: Hukum Surd & Konjugat",
+          "spokenText": "Syabas, kamu sudah menguasai hukum indeks dan penyelesaian persamaan indeks dalam empat perpuluhan satu. Sentiasa ingat teknik pemfaktoran apabila berjumpa operasi tambah atau tolak. Klik ke Kelas empat perpuluhan dua untuk meneroka dunia surd dan penisbahan penyebut."
+        }
+      }
+    },
+    {
+      "id": "amt4-4-2",
+      "code": "4.2",
+      "title": "Hukum Surd & Penisbahan Penyebut (Konjugat)",
+      "shortTitle": "Hukum Surd & Konjugat",
+      "pages": "m.s. 96–108",
+      "sp": "SP 4.2.1 – 4.2.5",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengapa Penyebut Pecahan Tidak Dibiarkan dalam Bentuk Punca?",
+          "hook": "Punca kuasa dua bagi sembilan ialah 3 (nombor nisbah), tetapi √5 menghasilkan perpuluhan tak terhingga yang tidak berulang — itulah surd! Dalam jawapan akhir Matematik Tambahan, penyebut bersurd wajib dinisbahkan menggunakan pasangan konjugat.",
+          "objectives": [
+            "Membezakan antara nombor nisbah (termasuk perpuluhan berulang) dengan nombor tak nisbah (surd).",
+            "Mempermudah ungkapan yang melibatkan surd menggunakan hukum surd dan konsep surd serupa.",
+            "Menisbahkan penyebut pecahan bersurd menggunakan surd konjugat serta menyelesaikan persamaan surd."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke Kelas empat perpuluhan dua mengikut buku teks muka surat sembilan puluh enam hingga seratus lapan. Hari ini kita mengenali perbezaan nombor nisbah dengan surd, mempermudah ungkapan surd serupa, dan mempelajari teknik konjugat untuk menisbahkan penyebut."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Hukum Asas Surd & Formula Konjugat Penyebut",
+          "diagramType": "am-surds-conjugate",
+          "diagramCaption": "Rajah 4.2: Hukum asas √(ab) = √a × √b dan √a × √a = a, serta pasangan konjugat (a + √b)(a - √b) = a² - b yang menghapuskan tanda punca pada penyebut.",
+          "formulaBox": "√(ab) = √a × √b   |   (√a)² = a   |   (a + √b)(a - √b) = a² - b",
+          "diagramSpoken": "Rajah pada kad dua memaparkan dua bahagian utama. Di sebelah kiri ialah hukum asas surd iaitu punca ei bi sama dengan punca ei darab punca bi, dan awas punca ei tambah bi tidak sama dengan punca ei tambah punca bi. Di sebelah kanan, mendarab penyebut ei tambah punca bi dengan konjugatnya ei tolak punca bi menghasilkan ei kuasa dua tolak bi tanpa sebarang surd.",
+          "conceptsSpoken": "Kad tiga merumuskan empat konsep utama surd. Pertama, surd ialah punca nombor tak nisbah berperpuluhan tidak berulang. Kedua, hanya punca yang dikecilkan kepada faktor kuasa dua sempurna boleh dipermudah. Ketiga, hanya surd serupa boleh ditambah atau ditolak. Keempat, konjugat menyongsangkan tanda tengah untuk menghapuskan punca di penyebut.",
+          "concepts": [
+            {
+              "term": "Nombor Nisbah vs Surd",
+              "desc": "Nombor nisbah boleh ditulis sebagai pecahan a/b (cth. √16 = 4, 0.5656... = 56/99). Surd ialah punca tak nisbah seperti √2, √5 dan ³√10."
+            },
+            {
+              "term": "Hukum Darab & Bahagi Surd",
+              "desc": "√(ab) = √a × √b dan √(a/b) = √a / √b. Awas: √(a + b) ≠ √a + √b!"
+            },
+            {
+              "term": "Surd Serupa",
+              "desc": "Hanya surd yang berkongsi nombor sama di bawah tanda punca boleh ditambah atau ditolak, cth. 5√3 + 2√3 = 7√3."
+            },
+            {
+              "term": "Konjugat Penisbahan Penyebut",
+              "desc": "Konjugat bagi (m√a + n√b) ialah (m√a - n√b). Darab pengangka dan penyebut dengan konjugat supaya penyebut menjadi m²a - n²b."
+            }
+          ],
+          "spokenText": "Teliti rajah hukum surd dan konjugat di zon dua. Perangkap paling lazim ialah menyangka punca bagi hasil tambah boleh dipisahkan begitu sahaja. Ingat, untuk menisbahkan penyebut dua sebutan, tukar tanda tambah atau tolak di antara kedua dua sebutan itu untuk membentuk konjugatnya."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 12–15: Surd Serupa & Penisbahan Konjugat",
+          "examples": [
+            {
+              "title": "Contoh 12 & 13 (m.s. 103): Permudah Surd Serupa & Kembangan",
+              "problem": "Permudahkan: (a) √75 + √12 - √27   (b) (3 + √5)(4 - √5).",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Pecah faktor kuasa dua sempurna bagi (a)",
+                  "math": "√(25×3) + √(4×3) - √(9×3) = 5√3 + 2√3 - 3√3",
+                  "note": "Pilih faktor kuasa dua sempurna terbesar (25, 4, 9)."
+                },
+                {
+                  "label": "Langkah 2 — Gabungkan surd serupa bagi (a)",
+                  "math": "(5 + 2 - 3)√3 = 4√3",
+                  "note": "Tambah dan tolak pekali di hadapan √3 sahaja."
+                },
+                {
+                  "label": "Langkah 3 — Kembangkan hasil darab bagi (b)",
+                  "math": "12 - 3√5 + 4√5 - (√5)² = 12 + √5 - 5 = 7 + √5",
+                  "note": "Ingat (√5)² = 5."
+                }
+              ],
+              "answer": "(a) 4√3   (b) 7 + √5",
+              "spokenText": "Kad empat menunjukkan cara mempermudah surd. Untuk soalan ei, pecahkan tujuh puluh lima, dua belas dan dua puluh tujuh kepada faktor kuasa dua sempurna supaya semuanya berkongsi surd serupa punca tiga, memberi jawapan empat punca tiga. Untuk soalan bi, kembangkan seperti biasa dan gantikan punca lima darab punca lima dengan lima."
+            },
+            {
+              "title": "Contoh 14 & 15 (m.s. 104–105): Penisbahan Penyebut",
+              "problem": "Nisbahkan penyebut dan permudahkan: (a) 1 / (7√2 + 5√3)   (b) (1 + √3) / (1 - √3).",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Darab konjugat (7√2 - 5√3) bagi (a)",
+                  "math": "[7√2 - 5√3] / [(7√2)² - (5√3)²] = (7√2 - 5√3) / (98 - 75)",
+                  "note": "(7√2)² = 49 × 2 = 98 dan (5√3)² = 25 × 3 = 75."
+                },
+                {
+                  "label": "Langkah 2 — Ringkaskan penyebut (a)",
+                  "math": "(7√2 - 5√3) / 23",
+                  "note": "Penyebut kini ialah nombor nisbah 23."
+                },
+                {
+                  "label": "Langkah 3 — Darab konjugat (1 + √3) bagi (b)",
+                  "math": "(1 + √3)² / (1 - 3) = (1 + 2√3 + 3) / (-2) = (4 + 2√3)/(-2) = -2 - √3",
+                  "note": "Bahagikan kedua-dua sebutan pengangka dengan -2."
+                }
+              ],
+              "answer": "(a) (7√2 - 5√3)/23   (b) -2 - √3",
+              "spokenText": "Pada kad lima, kita aplikasikan konjugat untuk Contoh Empat Belas dan Lima Belas. Bagi satu per tujuh punca dua tambah lima punca tiga, darab dengan konjugatnya tujuh punca dua tolak lima punca tiga supaya penyebut menjadi sembilan puluh lapan tolak tujuh puluh lima iaitu dua puluh tiga. Kaedah sama mempermudahkan soalan bi menjadi negatif dua tolak punca tiga."
+            }
+          ],
+          "spokenText": "Teliti contoh papan putih di zon tiga. Semasa mengira kuasa dua bagi sebutan seperti tujuh punca dua, jangan lupa mengkuasadua kedua dua bahagian iaitu tujuh kuasa dua menjadi empat puluh sembilan dan punca dua kuasa dua menjadi dua."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 4.2 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Nisbahkan penyebut dan permudahkan 6 / (√5 - √2).",
+              "options": [
+                "2(√5 - √2)",
+                "6(√5 + √2)/7",
+                "2(√5 + √2)",
+                "3(√5 + √2)"
+              ],
+              "answer": 2,
+              "explanation": "Darab dengan konjugat (√5 + √2): penyebut menjadi 5 - 2 = 3. Maka 6(√5 + √2) / 3 = 2(√5 + √2).",
+              "spokenText": "Soalan pertama pada kad enam meminta kamu menisbahkan penyebut bagi enam bahagi punca lima tolak punca dua. Darabkan atas dan bawah dengan pasangan konjugat punca lima tambah punca dua, lalu permudahkan penyebutnya."
+            },
+            {
+              "q": "Selesaikan persamaan bersurd x - 4√x + 3 = 0. (Contoh 18 m.s. 107)",
+              "options": [
+                "x = 3 atau x = 1",
+                "x = 9 atau x = 1",
+                "x = 9 sahaja",
+                "x = -3 atau x = -1"
+              ],
+              "answer": 1,
+              "explanation": "Faktorkan (√x - 3)(√x - 1) = 0 ⇒ √x = 3 atau √x = 1. Kuasa duakan kedua-dua belah memberi x = 9 atau x = 1.",
+              "spokenText": "Pada kad tujuh, anggap ungkapan eks tolak empat punca eks tambah tiga sama dengan sifar sebagai kuadratik dalam punca eks. Faktorkan menjadi dua kurungan dahulu sebelum mengkuasadua kedua dua belah untuk mencari nilai eks."
+            }
+          ],
+          "spokenText": "Sekarang uji kemahiran surd dan konjugat kamu dalam zon empat. Pastikan semua jawapan akhir bebas daripada tanda punca pada penyebut."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 4.2 & Jambatan ke Hukum Logaritma",
+          "takeaways": [
+            "Surd ialah punca kuasa nombor tak nisbah dengan perpuluhan tak terhingga yang tidak berulang.",
+            "Hanya surd serupa (nombor di bawah tanda punca sama) boleh ditambah atau ditolak.",
+            "Untuk menghapuskan penyebut berbentuk a ± √b, darabkan pengangka dan penyebut dengan konjugatnya a ∓ √b."
+          ],
+          "examReminder": "Dalam soalan penyemakan nombor nisbah seperti √75 / √3, permudahkan dahulu menjadi √25 = 5 sebelum membuat kesimpulan — jangan tertipu dengan simbol punca semata-mata!",
+          "nextLessonId": "amt4-4-3",
+          "nextLessonLabel": "Sambung Kelas 4.3: Hukum Logaritma & Penukaran Asas",
+          "spokenText": "Bagus sekali! Kamu kini mahir mempermudah surd dan menisbahkan penyebut menggunakan konjugat dalam empat perpuluhan dua. Dalam Kelas empat perpuluhan tiga seterusnya, kita akan mempelajari fungsi songsang kepada indeks iaitu Hukum Logaritma dan cara menukar asas logaritma."
+        }
+      }
+    },
+    {
+      "id": "amt4-4-3",
+      "code": "4.3",
+      "title": "Hukum Logaritma & Penukaran Asas",
+      "shortTitle": "Hukum Logaritma",
+      "pages": "m.s. 109–121",
+      "sp": "SP 4.3.1 – 4.3.5",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Logaritma Menurunkan Kuasa Yang Sukar Disamakan?",
+          "hook": "Apabila berdepan persamaan seperti 3ˣ⁻⁴ = 50ˣ⁻³, asas 3 dan 50 mustahil disamakan! Logaritma bertindak sebagai songsangan kepada indeks untuk menurunkan eksponen ke hadapan dan menyelesaikan persamaan rumit dengan mudah.",
+          "objectives": [
+            "Menukarkan bentuk indeks aˣ = N kepada bentuk logaritma logₐ N = x dan sebaliknya.",
+            "Mempermudah ungkapan dan membuktikan identiti menggunakan tiga hukum asas logaritma.",
+            "Menggunakan hukum penukaran asas (termasuk log₁₀ dan log jati ln) untuk menilai dan menyelesaikan persamaan."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas empat perpuluhan tiga mengikut buku teks muka surat seratus sembilan hingga seratus dua puluh satu mengenai Hukum Logaritma. Di sini kita akan menguasai hubungan songsangan antara indeks dengan logaritma, tiga hukum teras logaritma serta penukaran asas."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Tiga Hukum Logaritma, Log Jati (ln) & Tukar Asas",
+          "diagramType": "am-log-laws",
+          "diagramCaption": "Rajah 4.3: Hubungan N = aˣ ⇔ logₐ N = x, tiga hukum asas (darab → tambah, bahagi → tolak, kuasa → darab di depan) serta rumus penukaran asas logₐ b = log_c b / log_c a.",
+          "formulaBox": "logₐ(xy) = logₐx + logₐy   |   logₐ(x/y) = logₐx - logₐy   |   logₐb = log_c b / log_c a",
+          "diagramSpoken": "Rajah pada kad dua merumuskan struktur lengkap logaritma. Di sebelah kiri ialah penukaran asas indeks ke logaritma bersama tiga hukum hasil darab, hasil bahagi dan penurunan kuasa. Di sebelah kanan ialah hukum penukaran asas yang menukar sebarang asas ei kepada asas baharu si, serta nilai khas log ei bagi ei bersamaan satu dan log ei bagi satu bersamaan sifar.",
+          "conceptsSpoken": "Kad tiga menekankan empat fakta teras logaritma. Pertama, asas mesti positif dan bukan satu, manakala nilai di dalam logaritma wajib positif. Kedua, darab menjadi tambah, bahagi menjadi tolak dan kuasa turun ke depan. Ketiga, log jati ialah logaritma berasas pemalar Euler. Keempat, tukar asas apabila asas tidak seragam.",
+          "concepts": [
+            {
+              "term": "Takrif & Syarat Domain",
+              "desc": "N = aˣ ⇔ logₐ N = x dengan syarat a > 0, a ≠ 1 dan N > 0. Logaritma bagi 0 atau nombor negatif tidak tertakrif!"
+            },
+            {
+              "term": "3 Hukum Asas Logaritma",
+              "desc": "logₐ(xy) = logₐ x + logₐ y; logₐ(x/y) = logₐ x - logₐ y; logₐ xᵏ = k logₐ x."
+            },
+            {
+              "term": "Log Biasa & Log Jati (ln)",
+              "desc": "log₁₀ ditulis sebagai log, manakala log_e ditulis sebagai ln (e ≈ 2.718). Nilai khas: log₁₀ 10 = 1, ln e = 1, ln eˣ = x."
+            },
+            {
+              "term": "Hukum Penukaran Asas",
+              "desc": "logₐ b = (log_c b) / (log_c a) dan kes khas salingan logₐ b = 1 / log_b a."
+            }
+          ],
+          "spokenText": "Perhatikan hukum logaritma pada rajah zon dua. Sentiasa berwaspada terhadap dua kesilapan paling kerap dalam peperiksaan: log bagi hasil tambah eks tambah wai tidak sama dengan log eks tambah log wai, dan hasil bahagi dua log berasingan ialah penukaran asas, bukannya penolakan log."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 31–33: Penukaran Asas & Persamaan Log",
+          "examples": [
+            {
+              "title": "Contoh 26 & 31 (m.s. 114, 118): Log Tunggal & Ungkapan Asas",
+              "problem": "(a) Tulis 2 + log₄ √x - 3 log₄ y sebagai satu logaritma tunggal.  (b) Diberi log₅ x = p, ungkapkan log_x(25x³) dalam sebutan p.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tukar pemalar 2 kepada log₄ bagi (a)",
+                  "math": "2 = 2 log₄ 4 = log₄ 16  ⇒  log₄ 16 + log₄ √x - log₄ y³",
+                  "note": "Samakan asas semua sebutan kepada asas 4 dahulu."
+                },
+                {
+                  "label": "Langkah 2 — Gabung menjadi log tunggal bagi (a)",
+                  "math": "log₄ (16√x / y³)",
+                  "note": "Tambah menjadi darab di pengangka, tolak menjadi bahagi di penyebut."
+                },
+                {
+                  "label": "Langkah 3 — Tukar asas kepada asas 5 bagi (b)",
+                  "math": "log₅(25x³) / log₅ x = (log₅ 5² + 3 log₅ x) / p = (2 + 3p) / p",
+                  "note": "Guna hukum penukaran asas daripada asas x ke asas 5."
+                }
+              ],
+              "answer": "(a) log₄(16√x / y³)   (b) (2 + 3p)/p",
+              "spokenText": "Pada kad empat, kita selesaikan dua kemahiran teras. Pertama, untuk menggabung pemalar dua ke dalam log asas empat, tukarkannya menjadi log asas empat bagi enam belas sebelum menggabung hasil tambah dan tolak. Kedua, tukar log asas eks kepada asas lima supaya kita dapat menggantikan log asas lima bagi eks dengan pemalar pi."
+            },
+            {
+              "title": "Contoh 32 & 33 (m.s. 119): Selesaikan Persamaan Eksponen & ln",
+              "problem": "Selesaikan betul kepada 3 tempat perpuluhan: (a) 3ˣ⁻⁴ = 50ˣ⁻³   (b) 10e²ˣ = 35.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Ambil log₁₀ kedua-dua belah bagi (a)",
+                  "math": "(x - 4) log 3 = (x - 3) log 50  ⇒  x(log 3 - log 50) = 4 log 3 - 3 log 50",
+                  "note": "Kumpul semua sebutan ber-x di sebelah kiri."
+                },
+                {
+                  "label": "Langkah 2 — Bahagi untuk nilai x bagi (a)",
+                  "math": "x = (4 log 3 - 3 log 50) / (log 3 - log 50) = 2.610",
+                  "note": "Guna kurungan penuh apabila menekan kalkulator."
+                },
+                {
+                  "label": "Langkah 3 — Ambil log jati ln bagi (b)",
+                  "math": "e²ˣ = 3.5  ⇒  ln(e²ˣ) = ln 3.5  ⇒  2x = ln 3.5  ⇒  x = (ln 3.5)/2 = 0.626",
+                  "note": "Ingat identiti ln e = 1."
+                }
+              ],
+              "answer": "(a) x = 2.610   (b) x = 0.626",
+              "spokenText": "Kad lima menunjukkan penyelesaian Contoh Tiga Puluh Dua dan Tiga Puluh Tiga. Apabila asas tiga dan lima puluh tidak dapat disamakan, ambil log asas sepuluh pada kedua dua belah dan faktorkan eks. Bagi persamaan yang mengandungi pemalar eksponen, bahagikan sepuluh dahulu lalu ambil log jati."
+            }
+          ],
+          "spokenText": "Teliti langkah penyelesaian logaritma di zon tiga. Apabila menyelesaikan persamaan logaritma yang menghasilkan jawapan kuadratik, sentiasa semak semula jawapan ke dalam persamaan asal untuk memastikan setiap hujah logaritma kekal positif."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 4.3 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Diberi log₃ x = p dan log₃ y = q. Ungkapkan log₉ (27x / y²) dalam sebutan p dan q.",
+              "options": [
+                "3 + p - 2q",
+                "(3 + p - 2q) / 2",
+                "(27 + p - 2q) / 2",
+                "(3 + p + 2q) / 2"
+              ],
+              "answer": 1,
+              "explanation": "Tukar ke asas 3: log₃(27x / y²) / log₃ 9 = (log₃ 3³ + log₃ x - 2 log₃ y) / 2 = (3 + p - 2q) / 2.",
+              "spokenText": "Soalan pertama pada kad enam menguji hukum penukaran asas. Tukarkan log asas sembilan kepada asas tiga dengan membahagikan ungkapan dengan log asas tiga bagi sembilan iaitu dua, kemudian pecahkan hasil darab dan bahagi di pengangka."
+            },
+            {
+              "q": "Selesaikan persamaan logaritma log₂(x + 1) + log₂ 3 = log₂ 15.",
+              "options": [
+                "x = 5",
+                "x = 11",
+                "x = 4",
+                "x = 3"
+              ],
+              "answer": 2,
+              "explanation": "Gabung sebelah kiri: log₂[3(x + 1)] = log₂ 15 ⇒ 3(x + 1) = 15 ⇒ x + 1 = 5 ⇒ x = 4.",
+              "spokenText": "Untuk soalan kedua pada kad tujuh, gabungkan hasil tambah dua log asas dua di sebelah kiri menjadi satu logaritma hasil darab tiga kali kurungan eks tambah satu, kemudian samakan dengan lima belas."
+            }
+          ],
+          "spokenText": "Uji ketepatan hukum logaritma kamu dalam zon empat ini. Pastikan asas telah disamakan sebelum menggabungkan atau membandingkan logaritma."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 4.3 & Jambatan ke Aplikasi Logaritma",
+          "takeaways": [
+            "Tiga hukum log: log(xy) = log x + log y, log(x/y) = log x - log y dan log(xᵏ) = k log x.",
+            "Gunakan hukum penukaran asas logₐ b = (log_c b)/(log_c a) untuk menyamakan asas berlainan.",
+            "Persamaan aˣ = b dan persamaan melibatkan e diselesaikan dengan mengambil log₁₀ atau ln pada kedua-dua belah."
+          ],
+          "examReminder": "Sentiasa tolak calon jawapan x yang menjadikan nilai di dalam logaritma sifar atau negatif, kerana logₐ N hanya tertakrif bagi N > 0!",
+          "nextLessonId": "amt4-4-4",
+          "nextLessonLabel": "Sambung Kelas 4.4: Aplikasi Eksponen & Logaritma",
+          "spokenText": "Hebat! Kamu sudah menguasai hukum logaritma, log jati dan penukaran asas dalam empat perpuluhan tiga. Mari ke kelas terakhir Bab Empat iaitu empat perpuluhan empat untuk menyelesaikan masalah aplikasi dunia sebenar dan soalan kei bat."
+        }
+      }
+    },
+    {
+      "id": "amt4-4-4",
+      "code": "4.4",
+      "title": "Aplikasi Indeks, Surd & Logaritma (KBAT)",
+      "shortTitle": "Aplikasi Eksponen & Log",
+      "pages": "m.s. 122",
+      "sp": "SP 4.4.1",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Saintis Meramal Penyebaran Wabak dan Susut Nilai Aset?",
+          "hook": "Daripada rebakan wabak belalang tanaman sehingga susut nilai kereta tahunan dan pelaburan faedah kompaun, fenomena dunia nyata dimodelkan menggunakan fungsi eksponen A = P(1 ± r)ᵗ dan diselesaikan dengan logaritma!",
+          "objectives": [
+            "Mentafsir model matematik eksponen untuk nilai awal (t = 0) dan nilai selepas tempoh tertentu.",
+            "Menghitung tempoh masa atau bilangan tahun menggunakan logaritma biasa atau logaritma jati.",
+            "Menyelesaikan ketaksamaan eksponen dengan berwaspada apabila membahagi logaritma bernilai negatif."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Bab Empat, empat perpuluhan empat mengikut buku teks muka surat seratus dua puluh dua. Kita akan menggunakan segala kemahiran indeks, surd dan logaritma untuk menyelesaikan masalah aplikasi kehidupan sebenar dan soalan kei bat."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Strategi Menyelesaikan Model Pertumbuhan & Susutan Eksponen",
+          "diagramType": "am-log-apps",
+          "diagramCaption": "Rajah 4.4: Lengkung pertumbuhan A = P(1 + r)ᵗ serta tiga langkah menyelesaikan kuasa t menggunakan log₁₀ atau ln, dengan amaran arah tanda apabila membahagi log(< 1).",
+          "formulaBox": "A = P(1 ± r)ᵗ   |   Jika kᵗ = M ⇒ t = log M / log k   |   Awas: 0 < k < 1 ⇒ log k < 0 (terbalikkan < / >)",
+          "diagramSpoken": "Rajah pada kad dua memaparkan graf lengkung pertumbuhan eksponen serta tiga langkah utama mencari masa ti. Pertama, ambil log asas sepuluh atau log jati pada kedua dua belah. Kedua, turunkan eksponen ti ke hadapan. Ketiga, berhati hati membalikkan simbol ketaksamaan jika membahagi dengan log bagi nombor kurang daripada satu.",
+          "conceptsSpoken": "Kad tiga menekankan empat panduan penting aplikasi. Pertama, nilai awal diperoleh dengan menggantikan pemboleh ubah masa sama dengan sifar. Kedua, cari nilai masa depan dengan menggantikan terus nilai masa. Ketiga, gunakan logaritma apabila pemboleh ubah berada pada kuasa. Keempat, semak sama ada pembahagi logaritma bernilai negatif dalam soalan ketaksamaan.",
+          "concepts": [
+            {
+              "term": "Nilai Awal (t = 0)",
+              "desc": "Nilai permulaan diperoleh dengan menggantikan t = 0 (atau n = 0), di mana a⁰ = 1 memberikan nilai pekali di hadapan."
+            },
+            {
+              "term": "Model Pertumbuhan vs Susutan",
+              "desc": "Faktor > 1 (cth. 1.09ᵗ atau 2⁰·²ⁿ) menunjukkan pertumbuhan; faktor < 1 (cth. 0.9ˣ atau (7/8)ⁿ) menunjukkan susutan."
+            },
+            {
+              "term": "Menurunkan Kuasa Menggunakan Log",
+              "desc": "Jika aᵗ = B, ambil log kedua-dua belah supaya t log a = log B, lalu bahagi untuk memperoleh t = log B / log a."
+            },
+            {
+              "term": "Perangkap Ketaksamaan (log < 0)",
+              "desc": "Bagi 0 < k < 1, log₁₀(k) adalah NEGATIF! Apabila membahagi ketaksamaan dengan log(k), WAJIB terbalikkan simbol < atau >."
+            }
+          ],
+          "spokenText": "Lihat graf dan langkah kerja di zon dua. Kesilapan paling kerap dalam soalan ketaksamaan susut nilai ialah terlupa membalikkan tanda ketaksamaan apabila membahagi dengan logaritma asas pecahan seperti log tujuh perlapan yang bernilai negatif."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 35 & Susut Nilai: Wabak Belalang & Nilai Kereta",
+          "examples": [
+            {
+              "title": "Contoh 35 (Buku Teks m.s. 122): Luas Wabak Belalang",
+              "problem": "Luas wabak belalang diberi oleh A(n) = 1 000 × 2⁰·²ⁿ ekar selepas n minggu. Cari (a) luas asal dan (b) masa untuk merebak ke 8 000 ekar.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari luas asal pada n = 0",
+                  "math": "A(0) = 1 000 × 2⁰ = 1 000 × 1 = 1 000 ekar",
+                  "note": "Sebarang asas kuasa sifar bernilai 1."
+                },
+                {
+                  "label": "Langkah 2 — Ganti A(n) = 8 000 dan permudah",
+                  "math": "8 000 = 1 000 × 2⁰·²ⁿ  ⇒  2⁰·²ⁿ = 8 = 2³",
+                  "note": "Bahagikan kedua-dua belah dengan 1 000 dahulu."
+                },
+                {
+                  "label": "Langkah 3 — Samakan indeks untuk mencari n",
+                  "math": "0.2n = 3  ⇒  n = 3 / 0.2 = 15 minggu",
+                  "note": "Asas 2 dapat disamakan terus tanpa logaritma!"
+                }
+              ],
+              "answer": "(a) 1 000 ekar   (b) 15 minggu",
+              "spokenText": "Pada kad empat, kita teliti Contoh Tiga Puluh Lima buku teks tentang wabak belalang. Untuk mencari luas asal, gantikan en sama dengan sifar untuk mendapat seribu ekar. Bagi mencari masa mencapai lapan ribu ekar, bahagi dengan seribu menjadi dua kuasa sifar perpuluhan dua en bersamaan dua kuasa tiga, lalu mendapat lima belas minggu."
+            },
+            {
+              "title": "Latihan Pengukuhan Q7 (m.s. 124): Susut Nilai Kereta (< RM20 000)",
+              "problem": "Harga kereta RM60 000 menyusut mengikut V = 60 000(7/8)ⁿ selepas n tahun. Cari bilangan tahun penuh minimum agar nilainya kurang daripada RM20 000.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bentukkan ketaksamaan & ringkaskan",
+                  "math": "60 000(7/8)ⁿ < 20 000  ⇒  (7/8)ⁿ < 1/3",
+                  "note": "Bahagi dengan 60 000 terlebih dahulu."
+                },
+                {
+                  "label": "Langkah 2 — Ambil log₁₀ & bahagi dengan log(7/8)",
+                  "math": "n log(7/8) < log(1/3)  ⇒  n > log(1/3) / log(7/8)",
+                  "note": "Awas: log(7/8) = -0.0580 < 0, maka '<' dibalikkan menjadi '>'!"
+                },
+                {
+                  "label": "Langkah 3 — Kira nilai & bundar ke atas",
+                  "math": "n > 8.23  ⇒  n = 9 tahun",
+                  "note": "Tahun penuh minimum yang melebihi 8.23 ialah tahun ke-9."
+                }
+              ],
+              "answer": "9 tahun",
+              "spokenText": "Kad lima menunjukkan masalah ketaksamaan susut nilai kereta daripada buku teks. Selepas membahagi dengan enam puluh ribu, kita mendapat tujuh perlapan kuasa en kurang daripada satu pertiga. Apabila membahagi kedua dua belah dengan log tujuh perlapan yang bernilai negatif, tanda ketaksamaan wajib diterbalikkan kepada lebih besar daripada lapan perpuluhan dua tiga, maka jawapannya sembilan tahun."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh aplikasi di zon tiga. Sentiasa bahagikan pemalar awal di hadapan eksponen terlebih dahulu sebelum menyamakan asas atau mengambil logaritma, dan semak tanda logaritma apabila melibatkan ketaksamaan."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 4.4 & KBAT",
+          "checks": [
+            {
+              "q": "Suhu sebongkah logam menyusut mengikut T = 100(0.9)ˣ °C selepas x saat. Cari nilai x apabila suhu menyusut kepada 81 °C.",
+              "options": [
+                "x = 1.9 saat",
+                "x = 2 saat",
+                "x = 3 saat",
+                "x = 9 saat"
+              ],
+              "answer": 1,
+              "explanation": "81 = 100(0.9)ˣ ⇒ (0.9)ˣ = 0.81 = (0.9)² ⇒ x = 2 saat.",
+              "spokenText": "Uji kefahaman kamu pada kad enam ini. Gantikan suhu dengan lapan puluh satu, bahagi kedua dua belah dengan seratus, dan tukarkan sifar perpuluhan lapan satu kepada bentuk kuasa sifar perpuluhan sembilan."
+            },
+            {
+              "q": "Encik Ramasamy menyimpan RM1 000 dengan jumlah wang meningkat mengikut W = 1 000(1.09)ᵗ selepas t tahun. Hitung masa t (betul kepada 2 tempat perpuluhan) untuk wang meningkat kepada RM1 200. (Latihan Pengukuhan 1 m.s. 123)",
+              "options": [
+                "1.98 tahun",
+                "2.00 tahun",
+                "2.12 tahun",
+                "2.22 tahun"
+              ],
+              "answer": 2,
+              "explanation": "1 200 = 1 000(1.09)ᵗ ⇒ (1.09)ᵗ = 1.2 ⇒ t = log 1.2 / log 1.09 = 2.1156 ≈ 2.12 tahun.",
+              "spokenText": "Soalan kei bat terakhir pada kad tujuh menguji simpanan Encik Ramasamy. Bahagikan seribu dua ratus dengan seribu untuk memperoleh satu perpuluhan kosong sembilan kuasa ti bersamaan satu perpuluhan dua, kemudian gunakan logaritma asas sepuluh untuk mencari tempoh masa ti."
+            }
+          ],
+          "spokenText": "Cuba selesaikan kedua dua soalan aplikasi dalam zon empat ini untuk mengesahkan penguasaan kamu terhadap keseluruhan Bab Empat."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 4! Sedia Untuk Latihan Topikal",
+          "takeaways": [
+            "Gantikan pemboleh ubah masa t = 0 untuk nilai asal dan gunakan logaritma apabila t berada pada kedudukan indeks.",
+            "Balikkan simbol ketaksamaan (< atau >) apabila membahagi dengan logaritma asas kurang daripada 1.",
+            "Anda telah menamatkan keseluruhan Bab 4 Indeks, Surd dan Logaritma (4.1 hingga 4.4) mengikut buku teks KSSM!"
+          ],
+          "examReminder": "Dalam soalan KBAT Bab 4, tulis jawapan akhir mengikut ketepatan yang diminta (contohnya 3 tempat perpuluhan atau bilangan tahun penuh terhampir selepas ketaksamaan).",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Latihan Topikal Bab 4 Matematik Tambahan",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua empat pelajaran dalam Bab Empat Indeks, Surd dan Logaritma. Sebagai langkah seterusnya, teruskan ke latihan topikal Bab Empat untuk mengukuhkan kemahiran menjawab soalan kertas satu dan kertas dua es pi em."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "chapterId": "matematik-t3-bab05",
+  "form": 3,
+  "subject": "Matematik",
+  "subjectCode": "1449",
+  "bab": 5,
+  "title": "Nisbah Trigonometri",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 3",
+  "pages": "Subtopik 5.1",
+  "spRange": "SP 5.1.1 – 5.1.7",
+  "summary": "Fahami pengenalan sisi hipotenus, bertentangan dan bersebelahan, takrifan sinus, kosinus dan tangen, nilai sudut khas 30°, 45°, 60° serta penyelesaian masalah segi tiga bersudut tegak.",
+  "practiceUrl": "../flashcard/",
+  "lessons": [
+    {
+      "id": "m3-5-1",
+      "code": "5.1A",
+      "title": "Hipotenus, Sisi Bertentangan, Bersebelahan & Sin, Kos, Tan",
+      "shortTitle": "Sisi & Takrifan Sin, Kos, Tan",
+      "pages": "Subtopik 5.1",
+      "sp": "SP 5.1.1 – 5.1.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengapa Nisbah Sisi Segi Tiga Bersudut Tegak Kekal Sama Walaupun Saiznya Berubah?",
+          "hook": "Sama ada mengukur kecerunan tanjakan kerusi roda di hospital atau ketinggian menara KLCC dari jauh, segi tiga bersudut tegak dengan sudut tirus yang sama sentiasa menghasilkan nisbah sisi yang tetap. Mari kenali sisi dan takrifan sinus, kosinus serta tangen.",
+          "objectives": [
+            "Mengenal pasti sisi hipotenus, sisi bertentangan dan sisi bersebelahan berdasarkan suatu sudut tirus dalam segi tiga bersudut tegak.",
+            "Membuat dan menentusahkan konjektur bahawa nisbah sisi adalah tetap bagi sudut tirus yang sama.",
+            "Mentakrifkan dan menghitung nilai sinus, kosinus dan tangen bagi suatu sudut tirus."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Tiga, Bab Lima iaitu Nisbah Trigonometri. Dalam pelajaran lima perpuluhan satu ei ini, kita belajar mengenal pasti tiga jenis sisi dalam segi tiga bersudut tegak serta mentakrifkan nisbah sinus, kosinus dan tangen."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Label Sisi Relatif kepada θ & Rumus Sin, Kos, Tan",
+          "diagramType": "m3-trig-sides",
+          "diagramCaption": "Rajah 5.1A: Hipotenus (H) sentiasa bertentangan dengan sudut 90°, manakala sisi bertentangan (O) dan sisi bersebelahan (A) bergantung pada kedudukan sudut tirus θ.",
+          "formulaBox": "sin θ = Bertentangan / Hipotenus   |   kos θ = Bersebelahan / Hipotenus   |   tan θ = Bertentangan / Bersebelahan",
+          "diagramSpoken": "Perhatikan segi tiga bersudut tegak pada kad dua. Hipotenus ialah sisi terpanjang yang menghadap sudut sembilan puluh darjah. Relatif kepada sudut tirus teta di bucu kanan, sisi menegak yang menghadap teta ialah sisi bertentangan, manakala sisi mengufuk di sebelah teta ialah sisi bersebelahan. Kotak kanan memaparkan rumus sinus, kosinus dan tangen.",
+          "conceptsSpoken": "Kad tiga merumuskan empat asas trigonometri. Pertama, kedudukan hipotenus sentiasa tetap menghadap sudut tegak. Kedua, sisi bertentangan dan sisi bersebelahan akan bertukar tempat jika sudut tirus rujukan berubah. Ketiga, ingat singkatan soh kah toa untuk rumus nisbah. Keempat, nisbah trigonometri tidak bergantung pada saiz segi tiga.",
+          "concepts": [
+            {
+              "term": "Hipotenus (H)",
+              "desc": "Sisi terpanjang dalam segi tiga bersudut tegak dan sentiasa terletak bertentangan dengan sudut tegak 90°."
+            },
+            {
+              "term": "Sisi Bertentangan (O) & Bersebelahan (A)",
+              "desc": "Bergantung pada sudut tirus θ yang dipilih: O menghadap θ secara terus, manakala A menyentuh θ selain hipotenus."
+            },
+            {
+              "term": "Rumus Sin, Kos & Tan (SOH CAH TOA)",
+              "desc": "sin θ = O/H, kos θ = A/H, dan tan θ = O/A (juga bersamaan sin θ / kos θ)."
+            },
+            {
+              "term": "Ketekalan Nisbah Segi Tiga Serupa",
+              "desc": "Jika sudut tirus θ tetap, membesarkan atau mengecilkan segi tiga tidak mengubah nilai sin θ, kos θ dan tan θ."
+            }
+          ],
+          "spokenText": "Pastikan kamu mahir melabelkan sisi bertentangan dan bersebelahan berdasarkan sudut tirus yang ditanya pada zon dua sebelum memasukkan panjang sisi ke dalam rumus sinus, kosinus atau tangen."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Menghitung Sin, Kos & Tan Menggunakan Teorem Pythagoras",
+          "examples": [
+            {
+              "title": "Contoh 1: Mencari Ketiga-tiga Nisbah Trigonometri",
+              "problem": "Dalam segi tiga bersudut tegak PQR dengan ∠Q = 90°, diberi PQ = 5 cm dan QR = 12 cm. Hitung nilai sin θ, kos θ dan tan θ bagi sudut tirus θ = ∠PRQ.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari panjang hipotenus PR",
+                  "math": "PR = √(5² + 12²) = √(25 + 144) = √169 = 13 cm",
+                  "note": "Guna Teorem Pythagoras kerana PQ dan QR ialah dua sisi serenjang."
+                },
+                {
+                  "label": "Langkah 2 — Label sisi relatif kepada ∠PRQ dan kira nisbah",
+                  "math": "O = PQ = 5 cm, A = QR = 12 cm, H = PR = 13 cm  ->  sin θ = 5/13, kos θ = 12/13, tan θ = 5/12",
+                  "note": "Sisi bertentangan bagi sudut di bucu R ialah sisi PQ."
+                }
+              ],
+              "answer": "sin θ = 5/13, kos θ = 12/13, tan θ = 5/12.",
+              "spokenText": "Pada kad empat, kita cari ketiga tiga nisbah bagi sudut di bucu ar. Guna Teorem Pythagoras ke atas lima dan dua belas untuk mendapat hipotenus pi ar tiga belas sentimeter. Seterusnya, lima sentimeter ialah sisi bertentangan dan dua belas sentimeter ialah sisi bersebelahan, memberi sinus lima per tiga belas, kosinus dua belas per tiga belas dan tangen lima per dua belas."
+            },
+            {
+              "title": "Contoh 2: Mencari Panjang Sisi & Nisbah Lain Daripada Nilai Diberi",
+              "problem": "Dalam segi tiga bersudut tegak ABC dengan ∠B = 90°, diberi sin ∠A = 8/17 dan panjang AB = 30 cm. Cari panjang BC dan AC, seterusnya nyatakan nilai tan ∠A.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hubungkan nisbah sin ∠A = O / H dengan trirangkap (8, 15, 17)",
+                  "math": "O = BC berkadaran 8, H = AC berkadaran 17  ->  A = AB berkadaran √(17² - 8²) = 15",
+                  "note": "Trirangkap Pythagoras 8, 15, 17 memudahkan pengiraan."
+                },
+                {
+                  "label": "Langkah 2 — Skala kepada AB = 30 cm dan cari tan ∠A",
+                  "math": "Faktor darab = 30 ÷ 15 = 2  ->  BC = 8 × 2 = 16 cm, AC = 17 × 2 = 34 cm  |  tan ∠A = 16/30 = 8/15",
+                  "note": "Semak: sin ∠A = 16/34 = 8/17."
+                }
+              ],
+              "answer": "BC = 16 cm, AC = 34 cm, tan ∠A = 8/15.",
+              "spokenText": "Kad lima mencari panjang sisi apabila sinus sudut ei diberi sebagai lapan per tujuh belas. Mengikut trirangkap lapan, lima belas dan tujuh belas, sisi bersebelahan ei bi bernisbah lima belas. Kerana ei bi sebenar ialah tiga puluh sentimeter iaitu dua kali ganda, maka bi si ialah enam belas sentimeter, ei si tiga puluh empat sentimeter, dan tangen sudut ei ialah lapan per lima belas."
+            }
+          ],
+          "spokenText": "Perhatikan bagaimana Teorem Pythagoras sering digabungkan dengan takrifan nisbah trigonometri pada zon tiga. Apabila nilai pecahan nisbah diberi, berhati hati kerana pecahan itu mungkin sudah dipermudahkan daripada panjang sisi sebenar."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 5.1A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Dalam segi tiga bersudut tegak KLM dengan ∠L = 90°, diberi KL = 9 cm dan KM = 15 cm. Apakah nilai bagi kos ∠K?",
+              "options": [
+                "3/5",
+                "4/5",
+                "3/4",
+                "4/3"
+              ],
+              "answer": 0,
+              "explanation": "Hipotenus ialah KM = 15 cm (menghadap ∠L = 90°). Relatif kepada ∠K, sisi bersebelahan ialah KL = 9 cm. Maka kos ∠K = 9/15 = 3/5.",
+              "spokenText": "Soalan pertama pada kad enam menguji pengiraan kosinus bagi sudut kei. Diberi sudut tegak di el, panjang kei el ialah sembilan sentimeter dan hipotenus kei em ialah lima belas sentimeter. Bahagikan sisi bersebelahan dengan hipotenus dan permudahkan pecahan tersebut."
+            },
+            {
+              "q": "Dalam segi tiga bersudut tegak DEF dengan ∠E = 90°, sisi manakah yang merupakan sisi bertentangan bagi sudut ∠F?",
+              "options": [
+                "EF",
+                "DF",
+                "DE",
+                "Mana-mana sisi yang paling pendek"
+              ],
+              "answer": 2,
+              "explanation": "Sudut ∠F terletak di bucu F. Sisi yang menghadap terus bucu F ialah sisi DE, manakala DF ialah hipotenus dan EF ialah sisi bersebelahan.",
+              "spokenText": "Pada kad tujuh, kenal pasti sisi bertentangan bagi sudut ef dalam segi tiga bersudut tegak di ii ef yang bersudut tegak di bucu ii. Bayangkan arah pandangan dari bucu ef untuk memilih sisi yang menghadapnya."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan pada zon empat ini dengan teliti untuk memastikan kamu benar benar cekap mengenal pasti hipotenus, sisi bertentangan dan sisi bersebelahan dalam segi tiga bersudut tegak."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 5.1A & Jambatan Ke Sudut Khas",
+          "takeaways": [
+            "Hipotenus selalu menghadap sudut 90°; sisi bertentangan dan bersebelahan bergantung pada sudut tirus rujukan.",
+            "sin θ = O / H, kos θ = A / H, dan tan θ = O / A.",
+            "Gunakan Teorem Pythagoras untuk mencari sisi ketiga sebelum menghitung nisbah trigonometri."
+          ],
+          "examReminder": "Jangan tertukar sisi bertentangan dan bersebelahan apabila soalan bertukar daripada mengira sudut di satu bucu ke bucu tirus yang satu lagi.",
+          "nextLessonId": "m3-5-2",
+          "nextLessonLabel": "Sambung Kelas 5.1B: Kesan Perubahan Sudut & Sudut Khas 30°, 45°, 60°",
+          "spokenText": "Bagus! Kamu telah menguasai asas label sisi dan takrifan sinus, kosinus serta tangen dalam lima perpuluhan satu ei. Dalam kelas lima perpuluhan satu bi selepas ini, kita akan meneroka bagaimana nilai nisbah berubah apabila sudut membesar serta menghafal nilai tepat sudut khas tanpa kalkulator."
+        }
+      }
+    },
+    {
+      "id": "m3-5-2",
+      "code": "5.1B",
+      "title": "Kesan Perubahan Sudut & Sudut Khas 30°, 45°, 60°",
+      "shortTitle": "Perubahan Sudut & Sudut Khas",
+      "pages": "Subtopik 5.1",
+      "sp": "SP 5.1.3 – 5.1.5",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Mengira Nilai Sinus, Kosinus & Tangen Sudut 30°, 45° dan 60° Tanpa Kalkulator?",
+          "hook": "Jika sudut suatu tanjakan semakin curam, nilai tangennya melonjak tinggi tetapi kosinusnya semakin mengecil ke sifar. Dengan hanya dua segi tiga asas, kita juga boleh menerbitkan nilai tepat bagi sudut 30°, 45° dan 60° di luar kepala!",
+          "objectives": [
+            "Membuat dan menentusahkan konjektur tentang kesan perubahan saiz sudut tirus terhadap nilai sinus, kosinus dan tangen.",
+            "Menentukan nilai sin, kos dan tan bagi sudut khas 30°, 45° dan 60° tanpa menggunakan kalkulator.",
+            "Menukar unit sudut antara darjah perpuluhan dan darjah minit serta membuat pengiraan tepat."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas lima perpuluhan satu bi. Hari ini kita akan memahami kesan perubahan saiz sudut tirus terhadap nilai nisbah trigonometri serta cara menerbitkan nilai tepat sudut khas tiga puluh, empat puluh lima dan enam puluh darjah tanpa kalkulator."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Segi Tiga Sudut Khas & Arah Perubahan Sin, Kos, Tan",
+          "diagramType": "m3-trig-special",
+          "diagramCaption": "Rajah 5.1B: Segi tiga 1-√3-2 menerbitkan sudut 30° dan 60°, segi tiga 1-1-√2 menerbitkan sudut 45°, dan kotak kuning meringkaskan arah perubahan nilai apabila sudut θ bertambah.",
+          "formulaBox": "0° < θ < 90°:  θ ↑  =>  sin θ ↑ (0→1),  tan θ ↑ (0→∞),  kos θ ↓ (1→0)   |   1° = 60'",
+          "diagramSpoken": "Teliti dua segi tiga di sebelah kiri kad dua. Segi tiga hijau mempunyai sisi satu, punca kuasa dua tiga dan dua untuk menghasilkan nisbah tiga puluh dan enam puluh darjah. Segi tiga biru bersisi satu, satu dan punca kuasa dua dua pula memberi nisbah empat puluh lima darjah. Jadual di kanan memaparkan kesemua nilai tepat, manakala jalur kuning mengingatkan kesan kenaikan sudut teta.",
+          "conceptsSpoken": "Kad tiga menyusun empat fakta teras. Pertama, apabila sudut tirus membesar, sinus dan tangen meningkat tetapi kosinus menurun. Kedua, sudut tiga puluh dan enam puluh darjah datang daripada separuh segi tiga sama sisi. Ketiga, sudut empat puluh lima darjah datang daripada segi tiga sama kaki. Keempat, satu darjah bersamaan enam puluh minit.",
+          "concepts": [
+            {
+              "term": "Kesan Perubahan Saiz Sudut θ",
+              "desc": "Apabila θ bertambah dari 0° ke 90°, sin θ meningkat (0 ke 1), tan θ meningkat (0 ke infiniti), tetapi kos θ berkurang (1 ke 0)."
+            },
+            {
+              "term": "Sudut Khas 30° & 60° (1 : √3 : 2)",
+              "desc": "sin 30° = kos 60° = 1/2; sin 60° = kos 30° = √3/2; tan 30° = 1/√3 dan tan 60° = √3."
+            },
+            {
+              "term": "Sudut Khas 45° (1 : 1 : √2)",
+              "desc": "sin 45° = kos 45° = 1/√2 dan tan 45° = 1 kerana sisi bertentangan dan bersebelahan sama panjang."
+            },
+            {
+              "term": "Penukaran Darjah dan Minit (1° = 60')",
+              "desc": "Untuk menukar minit kepada darjah, bahagi 60 (cth. 24' = 24 ÷ 60 = 0.4°). Untuk darjah perpuluhan ke minit, darab 60."
+            }
+          ],
+          "spokenText": "Kuasai jadual sudut khas pada zon dua dengan melukis dua segi tiga asas tersebut. Perhatikan juga hubungan pelengkap iaitu sinus tiga puluh darjah sentiasa sama dengan kosinus enam puluh darjah."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Pengiraan Ungkapan Sudut Khas & Penukaran Minit",
+          "examples": [
+            {
+              "title": "Contoh 1: Menilai Ungkapan Sudut Khas Tanpa Kalkulator",
+              "problem": "Tanpa menggunakan kalkulator, hitung nilai tepat bagi: (a) 2 sin 30° + tan 45° − (kos 60°)², dan (b) sin 60° × kos 30° + sin 30° × kos 60°.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Gantikan nilai sudut khas dalam (a)",
+                  "math": "2(1/2) + 1 - (1/2)² = 1 + 1 - 1/4 = 2 - 1/4 = 7/4 (atau 1 3/4)",
+                  "note": "(kos 60°)² bermaksud nilai kos 60° dikuasaduakan."
+                },
+                {
+                  "label": "Langkah 2 — Gantikan nilai sudut khas dalam (b)",
+                  "math": "(√3/2)(√3/2) + (1/2)(1/2) = 3/4 + 1/4 = 4/4 = 1",
+                  "note": "√3 × √3 = 3 dan 2 × 2 = 4."
+                }
+              ],
+              "answer": "(a) 7/4 (atau 1.75); (b) 1.",
+              "spokenText": "Pada kad empat, kita selesaikan ungkapan sudut khas tanpa kalkulator. Bagi soalan ei, dua darab satu per dua tambah satu tolak satu per dua kuasa dua menghasilkan satu tambah satu tolak satu per empat iaitu tujuh per empat. Bagi soalan bi pula, punca kuasa dua tiga per dua dikuasaduakan menjadi tiga per empat, lalu ditambah satu per empat menjadi satu."
+            },
+            {
+              "title": "Contoh 2: Penukaran Unit Minit & Perbandingan Nilai Sudut",
+              "problem": "(a) Tukarkan 38° 24' kepada darjah perpuluhan dan hitung sin 38° 24' betul kepada 4 tempat perpuluhan. (b) Tanpa kalkulator, tentukan yang mana lebih besar antara kos 25° dengan kos 65°.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tukar 24 minit kepada darjah",
+                  "math": "24' = 24 ÷ 60 = 0.4°  ->  38° 24' = 38.4°  ->  sin 38.4° ≈ 0.6211",
+                  "note": "Sentiasa semak mod kalkulator berada dalam Deg (darjah)."
+                },
+                {
+                  "label": "Langkah 2 — Bandingkan kos 25° dan kos 65°",
+                  "math": "Apabila θ bertambah, nilai kos θ berkurang  ->  kos 25° > kos 65°",
+                  "note": "Kerana 25° < 65°, maka nilai kosinus bagi 25° lebih besar."
+                }
+              ],
+              "answer": "(a) 38.4° dan 0.6211; (b) kos 25° lebih besar daripada kos 65°.",
+              "spokenText": "Kad lima membincangkan penukaran minit dan perbandingan sudut. Dua puluh empat minit dibahagi enam puluh menjadi sifar perpuluhan empat darjah, jadi sinus tiga puluh lapan perpuluhan empat darjah ialah sifar perpuluhan enam dua satu satu. Untuk membandingkan kosinus dua puluh lima dengan enam puluh lima darjah, ingat kosinus menurun apabila sudut naik, maka kosinus dua puluh lima darjah lebih besar."
+            }
+          ],
+          "spokenText": "Teliti langkah penggantian pecahan dan punca kuasa dua dalam zon tiga. Jangan gantikan punca kuasa dua tiga dengan perpuluhan sekiranya soalan meminta nilai tepat tanpa kalkulator."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 5.1B Dalam Kelas",
+          "checks": [
+            {
+              "q": "Tanpa menggunakan kalkulator, apakah nilai tepat bagi (tan 60° × sin 60°) − kos 60°?",
+              "options": [
+                "0",
+                "1/2",
+                "1",
+                "3/2"
+              ],
+              "answer": 2,
+              "explanation": "tan 60° = √3, sin 60° = √3/2 dan kos 60° = 1/2. Maka (√3 × √3/2) - 1/2 = 3/2 - 1/2 = 1.",
+              "spokenText": "Soalan pertama pada kad enam meminta kamu mengira hasil tolak tangen enam puluh darjah darab sinus enam puluh darjah dengan kosinus enam puluh darjah tanpa kalkulator. Gantikan setiap sudut khas dengan nilai tepat punca kuasa dua tiga dan satu per dua."
+            },
+            {
+              "q": "Apabila sudut tirus θ bertambah daripada 15° kepada 75°, bagaimanakah perubahan nilai bagi sin θ, kos θ dan tan θ?",
+              "options": [
+                "sin θ bertambah, kos θ bertambah, tan θ berkurang",
+                "sin θ berkurang, kos θ bertambah, tan θ berkurang",
+                "Ketiga-tiga nilai bertambah bersama-sama",
+                "sin θ bertambah, kos θ berkurang, tan θ bertambah"
+              ],
+              "answer": 3,
+              "explanation": "Dari 0° ke 90°, apabila sudut tirus membesar, panjang sisi bertentangan bertambah dan sisi bersebelahan berkurang, menyebabkan sin θ dan tan θ bertambah manakala kos θ berkurang.",
+              "spokenText": "Pada kad tujuh, fikirkan kesan apabila sudut tirus teta meningkat daripada lima belas darjah kepada tujuh puluh lima darjah. Ingat bahawa hanya kosinus yang menurun apabila sudut bertambah, manakala kedua dua nisbah yang lain semakin membesar."
+            }
+          ],
+          "spokenText": "Uji ingatan kamu terhadap nilai sudut khas tiga puluh, empat puluh lima dan enam puluh darjah serta arah perubahan nisbah trigonometri pada kedua dua soalan di zon empat ini."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 5.1B & Jambatan Ke Masalah Harian",
+          "takeaways": [
+            "Apabila θ bertambah (0°–90°): sin θ naik, tan θ naik, kos θ turun.",
+            "Hafal dua segi tiga asas (1, √3, 2) dan (1, 1, √2) untuk menerbitkan semua nilai 30°, 45° dan 60°.",
+            "1° = 60': bahagi 60 untuk tukar minit ke darjah, dan darab 60 untuk tukar perpuluhan darjah ke minit."
+          ],
+          "examReminder": "Dalam soalan bertulis 'tanpa menggunakan kalkulator', tinggalkan jawapan dalam bentuk pecahan atau surd (seperti √3/2), bukan nombor perpuluhan.",
+          "nextLessonId": "m3-5-3",
+          "nextLessonLabel": "Sambung Kelas 5.1C: Mencari Panjang Sisi, Sudut & Masalah Harian",
+          "spokenText": "Syabas! Kamu telah menguasai kesan perubahan sudut serta nilai sudut khas tiga puluh, empat puluh lima dan enam puluh darjah dalam lima perpuluhan satu bi. Dalam pelajaran terakhir Bab Lima iaitu lima perpuluhan satu si, kita akan mengaplikasikan nisbah trigonometri untuk mencari panjang sisi, sudut dan menyelesaikan masalah harian."
+        }
+      }
+    },
+    {
+      "id": "m3-5-3",
+      "code": "5.1C",
+      "title": "Mencari Panjang Sisi, Sudut & Penyelesaian Masalah Harian",
+      "shortTitle": "Cari Sisi, Sudut & Aplikasi",
+      "pages": "Subtopik 5.1",
+      "sp": "SP 5.1.6 – 5.1.7",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Mengukur Tinggi Tiang Bendera & Sudut Tangga Tanpa Memanjat?",
+          "hook": "Ahli ukur tanah, jurubina bumbung dan anggota bomba hanya perlukan satu jarak di tanah dan satu ukuran sudut untuk menghitung ketinggian bangunan atau kecuraman tangga dengan tepat. Mari kuasai teknik mencari sisi, sudut dan aplikasi dunia sebenar.",
+          "objectives": [
+            "Menghitung panjang sisi yang tidak diketahui menggunakan sinus, kosinus atau tangen apabila sudut tirus diberi.",
+            "Menentukan saiz sudut tirus menggunakan fungsi songsang trigonometri (sin⁻¹, kos⁻¹, tan⁻¹).",
+            "Menyelesaikan masalah harian dan rajah gabungan yang melibatkan segi tiga bersudut tegak."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas lima perpuluhan satu si, pelajaran terakhir bagi Bab Lima Nisbah Trigonometri. Hari ini kita belajar mencari panjang sisi, mengira sudut menggunakan fungsi songsang serta menyelesaikan masalah harian seperti tangga bersandar dan tiang bendera."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Strategi Memilih Rumus Mencari Sisi & Sudut Songsang",
+          "diagramType": "m3-trig-solve",
+          "diagramCaption": "Rajah 5.1C: Pilih nisbah yang menghubungkan sisi diberi dengan sisi yang dicari untuk menghitung panjang, dan gunakan fungsi songsang (sin⁻¹, kos⁻¹, tan⁻¹) untuk mencari sudut.",
+          "formulaBox": "Cari Sisi: Sisi = Diberi × (atau ÷) Nisbah θ   |   Cari Sudut: θ = tan⁻¹(O/A) atau sin⁻¹(O/H) atau kos⁻¹(A/H)",
+          "diagramSpoken": "Lihat rajah tangga yang disandarkan pada dinding di kad dua. Panjang tangga lima meter ialah hipotenus, tinggi dinding ialah sisi bertentangan bagi sudut teta, dan jarak tapak ialah sisi bersebelahan. Kotak di kanan meringkaskan dua strategi utama iaitu memilih nisbah yang menggabungkan sisi diberi dan sisi dicari, serta menggunakan fungsi songsang untuk mencari sudut.",
+          "conceptsSpoken": "Kad tiga menyusun empat langkah penyelesaian masalah. Pertama, lukis dan label sisi mengikut sudut rujukan. Kedua, pilih satu nisbah sahaja daripada sinus, kosinus atau tangen. Ketiga, tekan fungsi songsang pada kalkulator untuk mencari sudut. Keempat, dalam rajah bercantum, cari sisi sepunya dahulu sebelum berpindah ke segi tiga sebelah.",
+          "concepts": [
+            {
+              "term": "Memilih Nisbah Untuk Mencari Sisi",
+              "desc": "Kenal pasti sisi yang diketahui dan sisi yang hendak dicari (O, A atau H), kemudian pilih rumus yang mengandungi kedua-duanya."
+            },
+            {
+              "term": "Berhati-hati Apabila Sisi Dicari di Bawah (Penyebut)",
+              "desc": "Jika sin 30° = 8 / x, susun semula menjadi x = 8 ÷ sin 30° = 16, bukan 8 × sin 30°."
+            },
+            {
+              "term": "Mencari Sudut Dengan Fungsi Songsang",
+              "desc": "Hitung nilai nisbah dahulu (cth. tan θ = 0.75), kemudian tekan SHIFT tan (tan⁻¹) pada kalkulator saintifik."
+            },
+            {
+              "term": "Masalah Rajah Gabungan",
+              "desc": "Bagi dua segi tiga bercantum, selesaikan segi tiga yang cukup maklumat dahulu untuk mencari sisi kongsi sebelum bergerak ke segi tiga kedua."
+            }
+          ],
+          "spokenText": "Teliti strategi pada zon dua. Kesalahan paling biasa semasa mencari sisi berlaku apabila pemboleh ubah berada di bahagian penyebut pecahan, jadi sentiasa susun persamaan algebra dengan cermat."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Masalah Tangga Keselamatan & Sudut Dongakan Tiang Bendera",
+          "examples": [
+            {
+              "title": "Contoh 1: Mencari Tinggi Dinding & Tapak Tangga",
+              "problem": "Sebatang tangga sepanjang 5 m disandarkan pada dinding menegak dengan sudut 60° antara tangga dan lantai mengufuk. Hitung tinggi dinding yang dicapai dan jarak tapak tangga dari dinding (ambil √3 ≈ 1.732).",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari tinggi dinding h (sisi bertentangan)",
+                  "math": "sin 60° = h / 5  ->  h = 5 × sin 60° = 5 × (√3/2) = 2.5√3 ≈ 4.33 m",
+                  "note": "Guna sinus kerana melibatkan sisi bertentangan (h) dan hipotenus (5 m)."
+                },
+                {
+                  "label": "Langkah 2 — Cari jarak tapak d (sisi bersebelahan)",
+                  "math": "kos 60° = d / 5  ->  d = 5 × kos 60° = 5 × 0.5 = 2.5 m",
+                  "note": "Guna kosinus kerana melibatkan sisi bersebelahan (d) dan hipotenus (5 m)."
+                }
+              ],
+              "answer": "Tinggi dinding = 4.33 m dan jarak tapak = 2.5 m.",
+              "spokenText": "Pada kad empat, kita selesaikan masalah tangga lima meter yang bersudut enam puluh darjah dengan lantai. Tinggi dinding ialah sisi bertentangan, jadi darab lima dengan sinus enam puluh darjah untuk memperoleh empat perpuluhan tiga tiga meter. Jarak tapak tangga pula ialah lima darab kosinus enam puluh darjah iaitu dua perpuluhan lima meter."
+            },
+            {
+              "title": "Contoh 2: Mencari Sudut Dalam Rajah Gabungan Tiang Bendera",
+              "problem": "Tiang bendera PQ setinggi 12 m berdiri tegak di atas tanah mengufuk QR. Titik S berada di antara Q dan R dengan QS = 5 m dan SR = 11 m. Hitung sudut ∠PRQ dalam darjah dan minit.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung jumlah panjang tapak QR",
+                  "math": "QR = QS + SR = 5 + 11 = 16 m",
+                  "note": "Fokus pada segi tiga bersudut tegak PQR yang bersudut tegak di Q."
+                },
+                {
+                  "label": "Langkah 2 — Guna tangen songsang untuk mencari ∠PRQ",
+                  "math": "tan ∠PRQ = PQ / QR = 12 / 16 = 0.75  ->  ∠PRQ = tan⁻¹(0.75) = 36.87° = 36° 52'",
+                  "note": "0.87° × 60 = 52.2', dibundarkan kepada 52 minit."
+                }
+              ],
+              "answer": "∠PRQ = 36° 52'.",
+              "spokenText": "Kad lima menunjukkan cara mencari sudut dongakan puncak tiang bendera dari titik ar. Jumlah jarak tapak kiu ar ialah lima tambah sebelas iaitu enam belas meter. Tangen sudut ialah dua belas per enam belas bersamaan sifar perpuluhan tujuh lima, lalu tekan tangen songsang untuk mendapat tiga puluh enam darjah lima puluh dua minit."
+            }
+          ],
+          "spokenText": "Perhatikan bagaimana kita memilih sinus atau kosinus apabila hipotenus diberi dalam contoh pertama, dan tangen songsang apabila tinggi serta tapak diberi dalam contoh kedua pada zon tiga."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 5.1C & Aplikasi KBAT",
+          "checks": [
+            {
+              "q": "Sebuah segi tiga bersudut tegak ABC mempunyai ∠B = 90°, AB = 9 cm dan tan ∠C = 3/4. Hitung panjang BC dan AC.",
+              "options": [
+                "BC = 12 cm, AC = 15 cm",
+                "BC = 6.75 cm, AC = 11.25 cm",
+                "BC = 15 cm, AC = 18 cm",
+                "BC = 12 cm, AC = 21 cm"
+              ],
+              "answer": 0,
+              "explanation": "Relatif kepada ∠C, sisi bertentangan ialah AB = 9 cm dan sisi bersebelahan ialah BC. Maka 9 / BC = 3/4 memberi BC = 12 cm, dan AC = √(9² + 12²) = 15 cm.",
+              "spokenText": "Soalan pertama pada kad enam memberi panjang sisi ei bi sembilan sentimeter dan tangen sudut si ialah tiga per empat. Kenal pasti ei bi sebagai sisi bertentangan bagi sudut si, cari panjang bi si, kemudian gunakan Teorem Pythagoras untuk mencari hipotenus ei si."
+            },
+            {
+              "q": "Sebuah layang-layang terbang pada ketinggian menegak 24 m dengan tali tegang sepanjang 48 m yang dipegang di aras tanah. Berapakah sudut yang dibentuk antara tali layang-layang dengan tanah mengufuk?",
+              "options": [
+                "15°",
+                "30°",
+                "45°",
+                "60°"
+              ],
+              "answer": 1,
+              "explanation": "Ketinggian menegak 24 m ialah sisi bertentangan dan tali 48 m ialah hipotenus. sin θ = 24 / 48 = 1/2, maka θ = 30°.",
+              "spokenText": "Soalan kedua pada kad tujuh melibatkan layang layang setinggi dua puluh empat meter dengan panjang tali tegang empat puluh lapan meter. Bahagikan tinggi dengan panjang tali untuk memperoleh nilai sinus, lalu tentukan sudut khas yang sepadan."
+            }
+          ],
+          "spokenText": "Lengkapkan kedua dua soalan aplikasi di zon empat ini untuk menguji kemahiran mengira panjang sisi dan menentukan saiz sudut tirus sebelum mengakhiri Bab Lima Nisbah Trigonometri."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 5 Nisbah Trigonometri!",
+          "takeaways": [
+            "Pilih sin, kos atau tan berdasarkan dua sisi yang terlibat (yang diberi dan yang dicari).",
+            "Gunakan sin⁻¹, kos⁻¹ atau tan⁻¹ untuk menentukan saiz sudut tirus daripada nisbah sisinya.",
+            "Dalam masalah harian dan rajah gabungan, sentiasa lakar segi tiga bersudut tegak dengan label O, A dan H yang jelas."
+          ],
+          "examReminder": "Pastikan kalkulator berada dalam mod 'D' (Degrees) semasa ujian dan berikan sudut dalam darjah dan minit atau 1 tempat perpuluhan mengikut arahan soalan.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Tamat Bab 5! Cuba Kad Imbas & Teruskan ke Bab 6 Sudut dan Tangen bagi Bulatan",
+          "spokenText": "Tahniah! Kamu telah melengkapkan keseluruhan Bab Lima Nisbah Trigonometri. Teruskan berlatih dengan kad imbas dan bersedia untuk meneroka Bab Enam mengenai Sudut dan Tangen bagi Bulatan."
+        }
+      }
+    }
+  ]
+}

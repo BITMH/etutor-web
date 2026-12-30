@@ -1,0 +1,444 @@
+{
+  "chapterId": "matematik-t1-bab09",
+  "form": 1,
+  "subject": "Matematik",
+  "subjectCode": "1449",
+  "bab": 9,
+  "title": "Poligon Asas",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 1",
+  "pages": "Subtopik 9.1 – 9.3",
+  "spRange": "SP 9.1.1 – 9.3.4",
+  "summary": "Kenali ciri asas poligon termasuk bilangan sisi, bucu dan pepenjuru, serta sifat geometri, sudut pedalaman dan sudut peluaran bagi segi tiga dan sisi empat.",
+  "practiceUrl": "../flashcard/",
+  "lessons": [
+    {
+      "id": "m1-9-1",
+      "code": "9.1",
+      "title": "Poligon: Sisi, Bucu & Bilangan Pepenjuru",
+      "shortTitle": "Sisi, Bucu & Pepenjuru",
+      "pages": "Subtopik 9.1",
+      "sp": "SP 9.1.1 – 9.1.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengapa Sarang Lebah Berbentuk Heksagon & Papan Tanda Berhenti Berbentuk Oktagon?",
+          "hook": "Daripada papan tanda berhenti berlapan sisi hingga rekaan jubin lantai, bentuk tertutup bersisi lurus dikenali sebagai poligon. Mari pelajari hubungan antara bilangan sisi, bucu dan cara cepat mengira bilangan pepenjuru tanpa melukis satu demi satu.",
+          "objectives": [
+            "Menamakan poligon daripada 3 hingga 10 sisi serta melabel bucu mengikut urutan.",
+            "Menyatakan hubungan antara bilangan sisi dengan bilangan bucu poligon.",
+            "Menghitung bilangan pepenjuru suatu poligon menggunakan rumus n(n - 3) / 2."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Satu, Bab Sembilan iaitu Poligon Asas. Dalam pelajaran sembilan perpuluhan satu ini, kita akan menamakan poligon daripada tiga hingga sepuluh sisi serta mengira bilangan pepenjuru menggunakan rumus yang tepat."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Nama Poligon, Bucu & Rumus Bilangan Pepenjuru",
+          "diagramType": "m1-polygon-diagonals",
+          "diagramCaption": "Rajah 9.1: Poligon mempunyai bilangan sisi yang sama dengan bilangan bucu (n), manakala bilangan pepenjuru diberi oleh rumus n(n - 3) / 2.",
+          "formulaBox": "Bilangan Bucu = Bilangan Sisi = n   |   Bilangan Pepenjuru = n(n - 3) / 2",
+          "diagramSpoken": "Perhatikan rajah pentagon pada kad dua yang mempunyai lima sisi dan lima bucu. Dari satu bucu atas, hanya dua pepenjuru boleh dilukis ke bucu bertentangan bukan bersebelahan. Kotak kanan memaparkan rumus bilangan pepenjuru iaitu en darab en tolak tiga bahagi dua serta senarai nama poligon hingga sepuluh sisi.",
+          "conceptsSpoken": "Kad tiga merumuskan empat fakta asas poligon. Pertama, poligon mestilah bentuk tertutup bersisi lurus dengan sekurang kurangnya tiga sisi. Kedua, bilangan bucu sentiasa sama dengan bilangan sisi. Ketiga, pepenjuru menyambungkan dua bucu yang tidak bersebelahan. Keempat, hafal nama poligon dari segi tiga hingga dekagon berserta rumus pepenjurunya.",
+          "concepts": [
+            {
+              "term": "Syarat Poligon",
+              "desc": "Bentuk satah tertutup yang terdiri daripada 3 atau lebih sisi garis lurus tanpa sisi melengkung."
+            },
+            {
+              "term": "Hubungan Sisi & Bucu",
+              "desc": "Bagi sebarang poligon ber-n sisi, bilangan bucu adalah tepat sama dengan n."
+            },
+            {
+              "term": "Definisi Pepenjuru",
+              "desc": "Garis lurus yang menyambungkan dua bucu yang bukan bersebelahan di dalam poligon; segi tiga mempunyai 0 pepenjuru."
+            },
+            {
+              "term": "Nama Poligon (3 – 10 Sisi)",
+              "desc": "3 Segi tiga, 4 Sisi empat, 5 Pentagon, 6 Heksagon, 7 Heptagon, 8 Oktagon, 9 Nonagon, 10 Dekagon."
+            }
+          ],
+          "spokenText": "Fahami asal usul rumus pepenjuru pada zon dua: setiap bucu tidak boleh disambung ke dirinya sendiri atau dua bucu bersebelahan, jadi hanya tinggal en tolak tiga bucu lain, lalu dibahagi dua supaya setiap garis tidak dikira dua kali."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh 1 & 2: Menghitung Pepenjuru & Mengenal Pasti Poligon",
+          "examples": [
+            {
+              "title": "Contoh 1: Bilangan Bucu & Pepenjuru Taman Berbentuk Oktagon",
+              "problem": "Sebuah taman mini dibina berbentuk oktagon (8 sisi). Hitung bilangan bucu dan bilangan pepenjuru bagi poligon tersebut.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tentukan bilangan bucu",
+                  "math": "n = 8  ->  Bilangan bucu = 8",
+                  "note": "Bilangan bucu sentiasa sama dengan bilangan sisi."
+                },
+                {
+                  "label": "Langkah 2 — Ganti n = 8 ke dalam rumus pepenjuru",
+                  "math": "Bilangan pepenjuru = 8(8 - 3) / 2 = (8 × 5) / 2 = 20",
+                  "note": "Setiap daripada 8 bucu disambung kepada 5 bucu lain dan dibahagi 2."
+                }
+              ],
+              "answer": "8 bucu dan 20 pepenjuru.",
+              "spokenText": "Pada kad empat, kita mengira bucu dan pepenjuru bagi sebuah oktagon berlapan sisi. Bilangan bucunya terus sama dengan bilangan sisi iaitu lapan. Apabila menggantikan en sama dengan lapan ke dalam rumus en darab en tolak tiga bahagi dua, lapan darab lima bahagi dua menghasilkan dua puluh pepenjuru."
+            },
+            {
+              "title": "Contoh 2: Menamakan Poligon Daripada Bilangan Pepenjuru",
+              "problem": "Sebuah poligon mempunyai 9 pepenjuru. Namakan poligon tersebut dan nyatakan bilangan sisinya.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bentukkan persamaan daripada rumus",
+                  "math": "n(n - 3) / 2 = 9  ->  n(n - 3) = 18",
+                  "note": "Darab kedua-dua belah dengan 2."
+                },
+                {
+                  "label": "Langkah 2 — Cari nilai integer n yang memenuhi hasil darab",
+                  "math": "Uji n = 6: 6(6 - 3) = 6 × 3 = 18",
+                  "note": "Poligon dengan 6 sisi ialah heksagon."
+                }
+              ],
+              "answer": "Heksagon (6 sisi).",
+              "spokenText": "Kad lima menerbalikkan soalan dengan memberi sembilan pepenjuru terlebih dahulu. Darab sembilan dengan dua untuk mendapat hasil darab en dengan en tolak tiga sama dengan lapan belas. Dengan menguji nombor, enam darab tiga sama dengan lapan belas, maka poligon itu mempunyai enam sisi iaitu heksagon."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh pada zon tiga. Pastikan langkah pembahagian dengan dua tidak dilupakan ketika menggunakan rumus pepenjuru."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 9.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Berapakah bilangan pepenjuru bagi sebuah pentagon (5 sisi)?",
+              "options": [
+                "2",
+                "5",
+                "7",
+                "10"
+              ],
+              "answer": 1,
+              "explanation": "Ganti n = 5 ke dalam rumus n(n - 3) / 2: 5(5 - 3) / 2 = (5 × 2) / 2 = 5 pepenjuru.",
+              "spokenText": "Soalan pertama pada kad enam menguji penggunaan rumus pepenjuru bagi sebuah pentagon lima sisi. Gantikan en sama dengan lima ke dalam rumus en darab en tolak tiga kemudian bahagikan dengan dua."
+            },
+            {
+              "q": "Antara berikut, padanan nama poligon dan bilangan sisinya yang manakah BETUL?",
+              "options": [
+                "Heptagon — 6 sisi",
+                "Nonagon — 8 sisi",
+                "Dekagon — 9 sisi",
+                "Oktagon — 8 sisi"
+              ],
+              "answer": 3,
+              "explanation": "Oktagon mempunyai 8 sisi. (Heptagon = 7, Nonagon = 9, Dekagon = 10, Heksagon = 6).",
+              "spokenText": "Pada kad tujuh, pilih satu padanan nama poligon dan bilangan sisinya yang tepat. Semak perbezaan antara heksagon, heptagon, oktagon, nonagon dan dekagon."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan dalam zon empat ini untuk menguji kecekapan kamu menggunakan rumus bilangan pepenjuru serta mengenali nama poligon mengikut bilangan sisinya."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 9.1 & Jambatan Ke Sifat Segi Tiga",
+          "takeaways": [
+            "Poligon ber-n sisi sentiasa mempunyai n bucu dan n(n - 3) / 2 pepenjuru.",
+            "Segi tiga ialah satu-satunya poligon yang mempunyai 0 pepenjuru.",
+            "Hafal urutan nama poligon daripada 3 (segi tiga) hingga 10 sisi (dekagon)."
+          ],
+          "examReminder": "Jangan tertukar antara heptagon (7 sisi) dengan heksagon (6 sisi) dan nonagon (9 sisi) dengan oktagon (8 sisi).",
+          "nextLessonId": "m1-9-2",
+          "nextLessonLabel": "Sambung Kelas 9.2: Sifat Segi Tiga, Sudut Pedalaman & Sudut Peluaran",
+          "spokenText": "Syabas! Kamu telah menguasai asas poligon dan pengiraan pepenjuru dalam sembilan perpuluhan satu. Dalam pelajaran sembilan perpuluhan dua seterusnya, kita akan mengkaji sifat pelbagai jenis segi tiga serta sudut pedalaman dan peluarannya."
+        }
+      }
+    },
+    {
+      "id": "m1-9-2",
+      "code": "9.2",
+      "title": "Sifat Segi Tiga, Sudut Pedalaman & Sudut Peluaran",
+      "shortTitle": "Sifat & Sudut Segi Tiga",
+      "pages": "Subtopik 9.2",
+      "sp": "SP 9.2.1 – 9.2.3",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengapa Kekuda Bumbung Rumah & Jambatan Menggunakan Bentuk Segi Tiga?",
+          "hook": "Segi tiga ialah poligon paling tegar dalam kejuruteraan struktur bumbung rumah dan jambatan. Dengan mengenali sifat sisi serta dua teorem sudut pedalaman dan peluaran segi tiga, anda boleh menyelesaikan pelbagai soalan geometri bertingkat.",
+          "objectives": [
+            "Mengelaskan segi tiga mengikut panjang sisi (sama sisi, sama kaki, tak sama sisi) dan saiz sudut (tirus, tegak, cakah).",
+            "Mengaplikasikan sifat hasil tambah sudut pedalaman segi tiga ialah 180°.",
+            "Menggunakan hubungan sudut peluaran segi tiga sama dengan hasil tambah dua sudut pedalaman bertentangan."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke pelajaran sembilan perpuluhan dua iaitu Sifat Segi Tiga dan Sudut Pedalaman serta Sudut Peluaran Segi Tiga. Hari ini kita belajar mengelaskan jenis segi tiga dan mengira sudut menggunakan teorem sudut pedalaman dan sudut peluaran."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Pengelasan Segi Tiga & Teorem Sudut Pedalaman / Peluaran",
+          "diagramType": "m1-triangle-angles",
+          "diagramCaption": "Rajah 9.2: Hasil tambah sudut pedalaman segi tiga ialah a + b + c = 180°, manakala sudut peluaran d menyamai hasil tambah dua sudut pedalaman bertentangan (d = a + b).",
+          "formulaBox": "a + b + c = 180°   |   c + d = 180°   |   Sudut peluaran: d = a + b",
+          "diagramSpoken": "Teliti rajah segi tiga pada kad dua dengan sudut pedalaman ei, bi dan si serta sisi tapak yang dipanjangkan membentuk sudut peluaran di. Hasil tambah ei, bi dan si ialah seratus lapan puluh darjah. Manakala sudut peluaran di ialah sama dengan ei tambah bi.",
+          "conceptsSpoken": "Kad tiga merumuskan empat teras segi tiga. Pertama, segi tiga dikelas mengikut sisi kepada sama sisi dengan sudut enam puluh darjah, sama kaki dengan dua sudut tapak sama, dan tak sama sisi. Kedua, pengelasan mengikut sudut ialah tirus, tegak atau cakah. Ketiga, jumlah sudut pedalaman sentiasa seratus lapan puluh darjah. Keempat, sudut peluaran menyamai jumlah dua sudut pedalaman yang bertentangan dengannya.",
+          "concepts": [
+            {
+              "term": "Pengelasan Mengikut Sisi",
+              "desc": "Sama sisi (3 sisi sama, semua sudut 60°, 3 paksi simetri); Sama kaki (2 sisi sama, 2 sudut tapak sama); Tak sama sisi (0 paksi simetri)."
+            },
+            {
+              "term": "Pengelasan Mengikut Sudut",
+              "desc": "Bersudut tirus (semua < 90°); Bersudut tegak (satu sudut 90°); Bersudut cakah (satu sudut > 90°)."
+            },
+            {
+              "term": "Sudut Pedalaman (180°)",
+              "desc": "Hasil tambah ketiga-tiga sudut di dalam sebarang segi tiga sentiasa tepat 180°."
+            },
+            {
+              "term": "Sudut Peluaran Segi Tiga",
+              "desc": "Terbentuk apabila satu sisi dipanjangkan; nilainya sama dengan hasil tambah dua sudut pedalaman bertentangan (d = a + b)."
+            }
+          ],
+          "spokenText": "Perhatikan tanda garis kecil pada sisi rajah segi tiga untuk mengenal pasti segi tiga sama sisi atau sama kaki dalam zon dua. Petua pantas: sudut di sebelah luar sentiasa sama dengan jumlah dua sudut jauh di dalam."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh 1 & 2: Segi Tiga Sama Kaki & Sudut Peluaran",
+          "examples": [
+            {
+              "title": "Contoh 1: Sudut Tapak Segi Tiga Sama Kaki",
+              "problem": "Segi tiga PQR ialah segi tiga sama kaki dengan PQ = PR. Jika sudut puncak ∠QPR = 44°, hitung sudut tapak ∠PQR.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tandakan sudut tapak yang sama",
+                  "math": "PQ = PR  ->  ∠PQR = ∠PRQ = x",
+                  "note": "Sudut yang bertentangan dengan dua sisi sama panjang adalah sama saiz."
+                },
+                {
+                  "label": "Langkah 2 — Guna jumlah sudut pedalaman 180°",
+                  "math": "44° + x + x = 180°  ->  2x = 136°  ->  x = 68°",
+                  "note": "Tolak 44° daripada 180° lalu bahagi 2."
+                }
+              ],
+              "answer": "∠PQR = 68°.",
+              "spokenText": "Pada kad empat, segi tiga pi kiu ar ialah sama kaki dengan sisi pi kiu sama panjang dengan pi ar. Oleh itu, kedua dua sudut tapaknya adalah sama besar. Tolak sudut puncak empat puluh empat daripada seratus lapan puluh untuk mendapat seratus tiga puluh enam, lalu bahagi dua untuk memperoleh enam puluh lapan darjah."
+            },
+            {
+              "title": "Contoh 2: Menggunakan Teorem Sudut Peluaran Segi Tiga",
+              "problem": "Sisi QR bagi segi tiga PQR dipanjangkan ke S membentuk sudut peluaran ∠PRS = 132°. Jika ∠PQR = 55°, hitung ∠QPR dan ∠PRQ.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Guna sifat sudut peluaran (d = a + b)",
+                  "math": "132° = 55° + ∠QPR  ->  ∠QPR = 132° - 55° = 77°",
+                  "note": "Sudut peluaran ∠PRS sama dengan hasil tambah dua sudut pedalaman bertentangan ∠PQR dan ∠QPR."
+                },
+                {
+                  "label": "Langkah 2 — Hitung sudut pedalaman bersebelahan ∠PRQ",
+                  "math": "∠PRQ = 180° - 132° = 48°",
+                  "note": "Semakan: 55° + 77° + 48° = 180°."
+                }
+              ],
+              "answer": "∠QPR = 77°, ∠PRQ = 48°.",
+              "spokenText": "Kad lima menggunakan teorem sudut peluaran apabila sisi kiu ar dipanjangkan menjadi seratus tiga puluh dua darjah. Tolak sudut pedalaman bertentangan lima puluh lima daripada seratus tiga puluh dua untuk mendapat tujuh puluh tujuh darjah. Sudut di sebelahnya pada garis lurus ialah seratus lapan puluh tolak seratus tiga puluh dua, iaitu empat puluh lapan darjah."
+            }
+          ],
+          "spokenText": "Teliti kedua dua teknik penyelesaian pada zon tiga. Kamu sentiasa boleh menyemak jawapan akhir dengan memastikan ketiga tiga sudut pedalaman berjumlah seratus lapan puluh darjah."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 9.2 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Tiga sudut pedalaman sebuah segi tiga ialah 2x°, 3x° dan 55°. Hitung nilai x dan kelaskan segi tiga tersebut mengikut sudutnya.",
+              "options": [
+                "x = 25, segi tiga bersudut tegak",
+                "x = 35, segi tiga bersudut cakah",
+                "x = 25, segi tiga bersudut tirus",
+                "x = 20, segi tiga sama sisi"
+              ],
+              "answer": 2,
+              "explanation": "2x + 3x + 55 = 180 -> 5x = 125 -> x = 25. Ketiga-tiga sudutnya ialah 50°, 75° dan 55° (semua kurang daripada 90°), maka ia segi tiga bersudut tirus.",
+              "spokenText": "Soalan pertama pada kad enam menggabungkan algebra dan pengelasan segi tiga. Jumlahkan dua eks, tiga eks dan lima puluh lima menjadi seratus lapan puluh untuk mendapat nilai eks, kemudian kira setiap sudut bagi menentukan sama ada ia bersudut tirus, tegak atau cakah."
+            },
+            {
+              "q": "Sudut peluaran bagi satu bucu sebuah segi tiga ialah 118°. Jika satu daripada sudut pedalaman bertentangannya ialah 46°, berapakah sudut pedalaman bertentangan yang satu lagi?",
+              "options": [
+                "72°",
+                "62°",
+                "108°",
+                "164°"
+              ],
+              "answer": 0,
+              "explanation": "Sudut peluaran = hasil tambah dua sudut pedalaman bertentangan: 118° = 46° + y -> y = 118° - 46° = 72°.",
+              "spokenText": "Pada kad tujuh, sudut peluaran ialah seratus lapan belas darjah dan satu sudut pedalaman bertentangannya ialah empat puluh enam darjah. Ingat teorem bahawa sudut peluaran sama dengan hasil tambah dua sudut dalam yang jauh."
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan dalam zon empat ini untuk mengukuhkan kefahaman kamu tentang hasil tambah sudut pedalaman serta hubungan sudut peluaran segi tiga."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 9.2 & Jambatan Ke Sisi Empat",
+          "takeaways": [
+            "Jumlah sudut pedalaman semua segi tiga ialah 180°.",
+            "Sudut peluaran segi tiga = hasil tambah dua sudut pedalaman bertentangan.",
+            "Segi tiga sama sisi mempunyai tiga sudut 60°; segi tiga sama kaki mempunyai dua sudut tapak sama."
+          ],
+          "examReminder": "Pastikan anda mengenal pasti pasangan sisi yang sama panjang terlebih dahulu supaya tidak tersilap menamakan sudut tapak dalam segi tiga sama kaki.",
+          "nextLessonId": "m1-9-3",
+          "nextLessonLabel": "Sambung Kelas 9.3: Sifat Sisi Empat, Sudut Pedalaman & Gabungan Poligon",
+          "spokenText": "Cemerlang! Kamu telah menguasai sifat segi tiga serta sudut pedalaman dan peluarannya dalam sembilan perpuluhan dua. Dalam pelajaran terakhir sembilan perpuluhan tiga nanti, kita akan mengkaji enam jenis sisi empat serta masalah gabungan segi tiga dan sisi empat."
+        }
+      }
+    },
+    {
+      "id": "m1-9-3",
+      "code": "9.3",
+      "title": "Sifat Sisi Empat, Sudut Pedalaman & Gabungan Poligon",
+      "shortTitle": "Sisi Empat & Gabungan",
+      "pages": "Subtopik 9.3",
+      "sp": "SP 9.3.1 – 9.3.4",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Apakah Bezanya Rombus Dengan Segi Empat Sama & Lelayang?",
+          "hook": "Wau bulan tradisional berbentuk lelayang, tingkap berbentuk segi empat tepat dan corak songket kerap memaparkan rombus. Setiap sisi empat mempunyai sifat unik pada sisi, sudut serta pepenjuru, dan jumlah sudut pedalamannya sentiasa 360°!",
+          "objectives": [
+            "Menghuraikan dan membezakan sifat geometri enam jenis sisi empat (sisi, sudut dan pepenjuru).",
+            "Mengaplikasikan sifat jumlah sudut pedalaman sisi empat (360°) dan sudut bertentangan segi empat selari.",
+            "Menyelesaikan masalah gabungan segi tiga dan sisi empat."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Matematik Tingkatan Satu Bab Sembilan, iaitu sembilan perpuluhan tiga mengenai Sifat Sisi Empat dan Gabungan Poligon. Mari kita bezakan keenam enam jenis sisi empat serta menyelesaikan masalah sudut dalam bentuk gabungan."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Pengelasan 6 Sisi Empat & Sifat Sudut Pedalaman 360°",
+          "diagramType": "m1-quadrilateral-types",
+          "diagramCaption": "Rajah 9.3: Enam jenis sisi empat utama bersama sifat sisi, sudut dan pepenjuru; hasil tambah keempat-empat sudut pedalaman sisi empat sentiasa 360°.",
+          "formulaBox": "Jumlah Sudut Pedalaman Sisi Empat = 360°  |  Sudut Pedalaman + Sudut Peluaran = 180°",
+          "diagramSpoken": "Perhatikan rajah pada kad dua yang menyusun enam jenis sisi empat utama. Segi empat sama dan tepat mempunyai semua sudut sembilan puluh darjah. Segi empat selari dan rombus mempunyai sudut bertentangan yang sama. Trapezium ada sepasang sisi selari manakala lelayang mempunyai pepenjuru yang bersilang sembilan puluh darjah.",
+          "conceptsSpoken": "Kad tiga merumuskan empat perkara penting sisi empat. Pertama, bezakan segi empat tepat, sama, selari dan rombus mengikut sudut tepat dan panjang sisi. Kedua, pepenjuru rombus dan lelayang bersilang sembilan puluh darjah. Ketiga, jumlah sudut pedalaman sisi empat ialah tiga ratus enam puluh darjah. Keempat, pecahkan bentuk gabungan kepada segi tiga dan sisi empat.",
+          "concepts": [
+            {
+              "term": "Segi Empat Sama & Tepat",
+              "desc": "Keempat-empat sudut ialah 90° dan kedua-dua pepenjuru sama panjang serta membahagi dua sama."
+            },
+            {
+              "term": "Segi Empat Selari & Rombus",
+              "desc": "Dua pasang sisi selari dan sudut bertentangan sama; rombus mempunyai 4 sisi sama panjang dan pepenjuru bersilang pada 90°."
+            },
+            {
+              "term": "Trapezium & Lelayang",
+              "desc": "Trapezium hanya ada 1 pasang sisi selari; lelayang ada 2 pasang sisi bersebelahan sama panjang dengan pepenjuru bersilang 90°."
+            },
+            {
+              "term": "Sudut Pedalaman & Peluaran",
+              "desc": "Jumlah sudut pedalaman ialah 360° (kerana terbahagi kepada 2 segi tiga = 2 × 180°), dan sudut bertentangan segi empat selari adalah sama."
+            }
+          ],
+          "spokenText": "Cara paling mudah memahami mengapa jumlah sudut sisi empat ialah tiga ratus enam puluh darjah adalah dengan melukis satu pepenjuru yang membahagikannya kepada dua buah segi tiga seperti asas di zon dua."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh 1 & 2: Sudut Rombus & Gabungan Segi Empat-Segi Tiga",
+          "examples": [
+            {
+              "title": "Contoh 1: Sudut Pedalaman Dalam Sebuah Rombus",
+              "problem": "Dalam rombus ABCD, diberi ∠ABC = 112°. Hitung nilai ∠ADC dan ∠DAB.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Guna sifat sudut bertentangan",
+                  "math": "∠ADC = ∠ABC = 112°",
+                  "note": "Rombus ialah sejenis segi empat selari, maka sudut bertentangan adalah sama saiz."
+                },
+                {
+                  "label": "Langkah 2 — Hitung sudut bersebelahan antara sisi selari",
+                  "math": "∠DAB = 180° - 112° = 68°",
+                  "note": "Sudut pedalaman antara dua sisi selari berjumlah 180° (atau semak: 112° + 112° + 68° + 68° = 360°)."
+                }
+              ],
+              "answer": "∠ADC = 112°, ∠DAB = 68°.",
+              "spokenText": "Pada kad empat, kita selesaikan sudut dalam rombus ei bi si di yang diberi sudut ei bi si seratus dua belas darjah. Kerana rombus mewarisi sifat segi empat selari, sudut bertentangannya ei di si juga seratus dua belas darjah. Sudut di sebelah antara sisi selari ialah seratus lapan puluh tolak seratus dua belas, iaitu enam puluh lapan darjah."
+            },
+            {
+              "title": "Contoh 2: Gabungan Segi Empat Tepat & Segi Tiga Sama Sisi",
+              "problem": "Sebuah bumbung gazebo dibentuk daripada segi empat tepat PQRS yang disambung pada sisi PQ dengan sebuah segi tiga sama sisi PQT di luarnya. Jika pepenjuru PR membentuk sudut ∠RPS = 35°, hitung ∠QPR dan ∠TQR.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Guna sifat sudut bucu 90° segi empat tepat",
+                  "math": "∠QPS = 90°  ->  ∠QPR = 90° - 35° = 55°",
+                  "note": "Setiap sudut pedalaman segi empat tepat ialah 90°."
+                },
+                {
+                  "label": "Langkah 2 — Gabungkan sudut pada bucu Q",
+                  "math": "∠PQT = 60° (segi tiga sama sisi)  ->  ∠TQR = ∠PQR + ∠PQT = 90° + 60° = 150°",
+                  "note": "Ketiga-tiga sudut dalam segi tiga sama sisi PQT ialah 60°."
+                }
+              ],
+              "answer": "∠QPR = 55°, ∠TQR = 150°.",
+              "spokenText": "Kad lima membimbing soalan gabungan segi empat tepat pi kiu ar es dan segi tiga sama sisi pi kiu ti. Pada bucu pi, sudut sembilan puluh tolak tiga puluh lima memberi lima puluh lima darjah. Pada bucu kiu pula, tambahkan sudut tepat sembilan puluh darjah dengan sudut segi tiga sama sisi enam puluh darjah untuk mendapat seratus lima puluh darjah."
+            }
+          ],
+          "spokenText": "Gunakan strategi menanda semua sudut diketahui yang tersirat seperti sembilan puluh darjah bagi segi empat tepat dan enam puluh darjah bagi segi tiga sama sisi sebelum mula mengira di zon tiga."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 9.3 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Sisi empat manakah yang mempunyai keempat-empat sisi sama panjang, tetapi pepenjurunya bersilang secara serenjang dan TIDAK semestinya sama panjang?",
+              "options": [
+                "Segi empat tepat",
+                "Rombus",
+                "Trapezium",
+                "Segi empat sama"
+              ],
+              "answer": 1,
+              "explanation": "Rombus mempunyai 4 sisi sama panjang dan pepenjuru yang bersilang pada 90°, tetapi pepenjurunya tidak semestinya sama panjang (hanya segi empat sama mempunyai pepenjuru sama panjang dan serenjang).",
+              "spokenText": "Soalan pertama pada kad enam menguji perbezaan sifat pepenjuru sisi empat. Kenal pasti sisi empat yang mempunyai keempat empat sisi sama panjang dengan pepenjuru bersilang sembilan puluh darjah tetapi panjang kedua dua pepenjurunya boleh berbeza."
+            },
+            {
+              "q": "Empat sudut pedalaman sebuah sisi empat ialah 85°, 110°, x° dan (2x - 15)°. Hitung nilai x.",
+              "options": [
+                "45",
+                "50",
+                "55",
+                "60"
+              ],
+              "answer": 3,
+              "explanation": "Jumlah sudut pedalaman sisi empat ialah 360°: 85 + 110 + x + 2x - 15 = 360 -> 180 + 3x = 360 -> 3x = 180 -> x = 60.",
+              "spokenText": "Pada kad tujuh, jumlahkan kesemua empat sudut pedalaman sisi empat iaitu lapan puluh lima, seratus sepuluh, eks dan dua eks tolak lima belas lalu samakan dengan tiga ratus enam puluh darjah untuk mencari nilai eks."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan dalam zon empat ini dengan membandingkan sifat pepenjuru sisi empat serta menggunakan jumlah sudut tiga ratus enam puluh darjah untuk menutup Bab Sembilan."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 9! Sedia Untuk Latihan Poligon Asas",
+          "takeaways": [
+            "Jumlah sudut pedalaman semua sisi empat ialah 360° dan sudut bersebelahan di antara sisi selari berjumlah 180°.",
+            "Rombus dan lelayang mempunyai pepenjuru yang bersilang serenjang (90°).",
+            "Tahniah, anda telah menamatkan keseluruhan Bab 9 Poligon Asas (9.1 – 9.3)!"
+          ],
+          "examReminder": "Dalam soalan gabungan poligon, nyatakan sifat geometri yang anda guna (seperti 'sudut pedalaman sisi empat = 360°' atau 'segi tiga sama kaki') untuk memudahkan semakan langkah kerja.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Teruskan ke Kad Imbasan Matematik Tingkatan 1 untuk uji kelajuan",
+          "spokenText": "Tahniah! Kamu telah melengkapkan keseluruhan Bab Sembilan Poligon Asas daripada sifat poligon, segi tiga sehinggalah sisi empat dan bentuk gabungan. Klik ke halaman Kad Imbasan untuk terus memantapkan penguasaan kamu."
+        }
+      }
+    }
+  ]
+}

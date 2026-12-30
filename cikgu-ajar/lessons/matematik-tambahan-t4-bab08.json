@@ -1,0 +1,470 @@
+{
+  "chapterId": "matematik-tambahan-t4-bab08",
+  "form": 4,
+  "subject": "Matematik Tambahan",
+  "bab": 8,
+  "title": "Vektor",
+  "textbookRef": "Buku Teks KSSM Matematik Tambahan Tingkatan 4 (m.s. 212–235)",
+  "practiceUrl": "../kssm/tingkatan-4/matematik-tambahan/bab-8/",
+  "lessons": [
+    {
+      "id": "amt4-8-1",
+      "code": "8.1",
+      "title": "Vektor, Magnitud, Arah & Vektor Selari",
+      "shortTitle": "Konsep & Vektor Selari",
+      "pages": "m.s. 212–220",
+      "sp": "SP 8.1.1 – 8.1.4",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Apakah Beza Kuantiti Skalar dengan Vektor?",
+          "hook": "Sebuah kereta yang dipandu 90 km/j ke arah selatan mempunyai kedua-dua laju dan arah — itulah kuantiti vektor! Dalam pelajaran ini, kita teroka tatatanda vektor, magnitud, vektor negatif serta syarat vektor selari dan titik segaris.",
+          "objectives": [
+            "Membezakan kuantiti skalar (magnitud sahaja) daripada kuantiti vektor (magnitud dan arah) serta mewakilkannya.",
+            "Menentukan magnitud vektor, vektor sama, vektor sifar dan vektor negatif (BA = -AB).",
+            "Menggunakan syarat vektor selari (u = kv) untuk membuktikan titik segaris dan menyelesaikan ungkapan vektor tak selari."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tambahan Tingkatan Empat, Bab Lapan. Hari ini kita belajar lapan perpuluhan satu iaitu Vektor, Magnitud, Arah dan Vektor Selari mengikut buku teks muka surat dua ratus dua belas hingga dua ratus dua puluh. Bezakan antara skalar yang hanya ada nilai dengan vektor yang wajib mempunyai arah. Mari kita kuasai konsep asas vektor dan syarat keselarasan."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Sifat Asas Vektor, Vektor Negatif & Syarat Selari",
+          "diagramType": "am-vector-basics",
+          "diagramCaption": "Rajah 8.1: Tembereng berarah AB mewakili magnitud dan arah. Vektor selari memenuhi gandaan skalar ka, manakala AB = k BC dengan titik sepunya B membuktikan segaris.",
+          "formulaBox": "BA = -AB   |   Selari: u = k v   |   Segaris: AB = k BC (kongsi B)   |   Tak selari: ha = kb => h = k = 0",
+          "diagramSpoken": "Rajah pada kad dua memaparkan tembereng garis beranak panah bagi vektor ei bi bersamaan ei kecil. Garis putus putus di bawahnya menunjukkan vektor selari iaitu gandaan skalar kei ei. Di sebelah kanan pula diringkaskan sifat teras iaitu vektor mempunyai magnitud dan arah, vektor bi ei ialah negatif ei bi, dan titik segaris berlaku apabila wujud titik sepunya bi.",
+          "conceptsSpoken": "Kad tiga merumuskan empat konsep asas vektor. Pertama, bezakan skalar daripada vektor yang mempunyai arah. Kedua, vektor negatif mempunyai magnitud sama tetapi arah bertentangan. Ketiga, dua vektor selari sentiasa boleh ditulis sebagai gandaan skalar antara satu sama lain. Keempat, jika dua vektor tidak selari disamakan, pekali kedua duanya mesti bernilai sifar.",
+          "concepts": [
+            {
+              "term": "Skalar vs Vektor",
+              "desc": "Skalar hanya ada magnitud (jarak, laju, jisim, suhu). Vektor wajib ada magnitud DAN arah (sesaran, halaju, daya, berat)."
+            },
+            {
+              "term": "Vektor Negatif & Vektor Sama",
+              "desc": "Vektor BA = -AB (magnitud sama, arah bertentangan). Dua vektor sama jika kedua-dua magnitud dan arahnya sepadan."
+            },
+            {
+              "term": "Vektor Selari (u = kv) & Segaris",
+              "desc": "u dan v selari jika u = kv (k > 0 searah; k < 0 berlawanan arah). Jika AB = kBC dengan titik sepunya B, maka A, B, C segaris."
+            },
+            {
+              "term": "Teorem Vektor Tidak Selari",
+              "desc": "Jika a dan b bukan sifar dan tidak selari dengan ha = kb, maka satu-satunya penyelesaian ialah h = 0 dan k = 0."
+            }
+          ],
+          "spokenText": "Perhatikan rajah dan empat peraturan teras di zon dua. Untuk membuktikan tiga titik segaris dalam peperiksaan, sentiasa nyatakan dua fakta wajib iaitu pertama satu vektor ialah gandaan skalar vektor yang lain dan kedua kedua duanya berkongsi satu titik sepunya."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 7 & 8: Titik Segaris & Vektor Tak Selari",
+          "examples": [
+            {
+              "title": "Contoh 7 & Aplikasi (Buku Teks): Membuktikan Titik Segaris",
+              "problem": "Diberi vektor AB = 4u + 6v dan BC = 6u + 9v. Tunjukkan bahawa titik-titik A, B dan C adalah segaris.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Faktorkan kedua-dua ungkapan vektor",
+                  "math": "AB = 2(2u + 3v)   dan   BC = 3(2u + 3v)",
+                  "note": "Cari faktor sepunya bagi u dan v supaya kurungan sepadan."
+                },
+                {
+                  "label": "Langkah 2 — Ungkapkan hubungan gandaan skalar",
+                  "math": "AB = (2/3) BC",
+                  "note": "Oleh sebab k = 2/3 > 0, AB selari dan searah dengan BC."
+                },
+                {
+                  "label": "Langkah 3 — Nyatakan titik sepunya untuk kesimpulan",
+                  "math": "Kerana AB selari dengan BC dan B ialah titik sepunya, maka A, B dan C adalah segaris.",
+                  "note": "Jangan lupa menulis 'B ialah titik sepunya' untuk markah penuh!"
+                }
+              ],
+              "answer": "AB = (2/3)BC dan B titik sepunya => A, B, C segaris.",
+              "spokenText": "Pada kad empat, kita buktikan tiga titik ei, bi dan si adalah segaris. Mulakan dengan memfaktorkan ei bi menjadi dua darab kurungan dua yu tambah tiga vi, dan bi si menjadi tiga darab kurungan yang sama. Dari situ kita peroleh ei bi sama dengan dua per tiga bi si yang membuktikan kedua duanya selari, dan kerana bi ialah titik sepunya, maka ketiga tiga titik adalah segaris."
+            },
+            {
+              "title": "Contoh 8 (Buku Teks): Mencari Pemalar Vektor Tidak Selari",
+              "problem": "Diberi vektor bukan sifar a dan b adalah tidak selari serta (h - 1)a = (k + 5)b, dengan h dan k ialah pemalar. Cari nilai h dan k.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Semak syarat vektor a dan b",
+                  "math": "a dan b bukan sifar dan tidak selari",
+                  "note": "Maka kedua-dua pekali di kiri dan kanan mesti sifar."
+                },
+                {
+                  "label": "Langkah 2 — Samakan pekali kepada sifar",
+                  "math": "h - 1 = 0   dan   k + 5 = 0",
+                  "note": "Jika ha = kb untuk vektor tak selari, maka h = 0 dan k = 0."
+                },
+                {
+                  "label": "Langkah 3 — Selesaikan nilai h dan k",
+                  "math": "h = 1   dan   k = -5",
+                  "note": "Gantikan semula: 0a = 0b (memenuhi persamaan)."
+                }
+              ],
+              "answer": "h = 1, k = -5",
+              "spokenText": "Kad lima menunjukkan Contoh Lapan daripada buku teks. Kerana vektor ei dan bi adalah bukan sifar dan tidak selari, persamaan hec tolak satu darab ei sama dengan kei tambah lima darab bi hanya boleh dipenuhi apabila kedua dua pekalinya sifar. Ini memberi nilai hec sama dengan satu dan kei sama dengan negatif lima."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh kerja di zon tiga. Dua kemahiran ini iaitu pemfaktoran nisbah keselarasan dan penyamaan pekali vektor tak selari adalah antara soalan paling kerap muncul dalam kertas satu dan dua."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 8.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Antara kuantiti berikut, yang manakah merupakan kuantiti vektor?",
+              "options": [
+                "Suhu bilik makmal ialah 27 °C",
+                "Jisim sebuah kotak logam ialah 15 kg",
+                "Sesaran kapal ialah 12 km pada bearing 060°",
+                "Jarak larian mengelilingi padang ialah 400 m"
+              ],
+              "answer": 2,
+              "explanation": "Sesaran mempunyai kedua-dua magnitud (12 km) dan arah (bearing 060°), manakala suhu, jisim dan jarak ialah kuantiti skalar.",
+              "spokenText": "Soalan pertama pada kad enam menguji perbezaan antara skalar dengan vektor. Kenal pasti pilihan jawapan yang menyatakan kedua dua nilai magnitud dan arah pergerakan dengan jelas."
+            },
+            {
+              "q": "Diberi vektor AB = 6a - 2b dan CD = -9a + 3b. Apakah hubungan antara AB dan CD?",
+              "options": [
+                "CD = (3/2)AB; selari dan searah",
+                "CD = -(3/2)AB; selari dan bertentangan arah",
+                "CD dan AB berserenjang",
+                "CD tidak selari dengan AB"
+              ],
+              "answer": 1,
+              "explanation": "CD = -9a + 3b = -(3/2)(6a - 2b) = -(3/2)AB. Pemalar negatif k = -3/2 bermaksud kedua-duanya selari tetapi berlawanan arah.",
+              "spokenText": "Pada kad tujuh, faktorkan vektor si di iaitu negatif sembilan ei tambah tiga bi supaya sepadan dengan ungkapan vektor ei bi. Perhatikan tanda negatif pada pemalar skalar yang menentukan sama ada arahnya sama atau bertentangan."
+            }
+          ],
+          "spokenText": "Uji kefahaman asas vektor kamu dalam zon empat sebelum melangkah ke operasi penambahan dan penolakan vektor."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 8.1 & Menuju Operasi Vektor",
+          "takeaways": [
+            "Vektor mempunyai magnitud dan arah; vektor negatif -AB = BA membalikkan arah asal.",
+            "Vektor u dan v adalah selari jika u = kv (k > 0 searah; k < 0 bertentangan arah).",
+            "Jika a dan b bukan sifar serta tidak selari dengan ha = kb, maka h = 0 dan k = 0."
+          ],
+          "examReminder": "Untuk soalan bukti tiga titik P, Q, R segaris, pelajar kerap hilang 1 markah kerana terlupa menulis 'Q ialah titik sepunya' selepas menunjukkan PQ = k QR.",
+          "nextLessonId": "amt4-8-2",
+          "nextLessonLabel": "Sambung Kelas 8.2: Penambahan, Penolakan & Hukum Segi Tiga",
+          "spokenText": "Bagus! Kamu telah menguasai konsep asas vektor, vektor selari, pembuktian titik segaris dan teorem vektor tidak selari. Jom teruskan ke kelas lapan perpuluhan dua untuk belajar penambahan dan penolakan vektor menggunakan hukum segi tiga."
+        }
+      }
+    },
+    {
+      "id": "amt4-8-2",
+      "code": "8.2",
+      "title": "Penambahan, Penolakan & Hukum Segi Tiga Vektor",
+      "shortTitle": "Operasi & Hukum Segi Tiga",
+      "pages": "m.s. 221–226",
+      "sp": "SP 8.2.1 – 8.2.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Menghitung Vektor Paduan Dari Pangkal ke Hujung?",
+          "hook": "Apabila Hamzah mendayung perahunya ke utara merentasi sungai yang berarus ke timur, halaju sebenar perahu itu ialah vektor paduan! Mari kita kuasai Hukum Segi Tiga, Hukum Segi Empat Selari, Hukum Poligon dan penolakan vektor.",
+          "objectives": [
+            "Melakukan penambahan vektor tidak selari menggunakan Hukum Segi Tiga, Hukum Segi Empat Selari dan Hukum Poligon.",
+            "Melakukan penolakan vektor sebagai a - b = a + (-b) serta rumus kedudukan AB = OB - OA.",
+            "Menyelesaikan masalah geometri vektor dan halaju paduan yang melibatkan gandaan skalar dan titik segaris."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas lapan perpuluhan dua iaitu Penambahan, Penolakan dan Hukum Segi Tiga Vektor mengikut buku teks muka surat dua ratus dua puluh satu hingga dua ratus dua puluh enam. Dalam pelajaran ini, kita belajar menyambungkan laluan vektor dari pangkal ke hujung bagi mencari vektor paduan serta mengira halaju sebenar merentas arus."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Hukum Segi Tiga, Poligon & Rumus Hujung Tolak Pangkal",
+          "diagramType": "am-vector-add",
+          "diagramCaption": "Rajah 8.2: Dalam Hukum Segi Tiga AB + BC = AC, huruf tengah B yang bersebelahan bergabung menghasilkan laluan terus dari A ke C.",
+          "formulaBox": "Hukum Segi Tiga: AB + BC = AC   |   Vektor Kedudukan: AB = OB - OA   |   Penolakan: a - b = a + (-b)",
+          "diagramSpoken": "Rajah pada kad dua memaparkan segi tiga ei, bi dan si. Vektor dari ei ke bi ialah ei kecil dan dari bi ke si ialah bi kecil, maka vektor paduan dari ei terus ke si ialah ei tambah bi. Di sebelah kanan ditegaskan rumus utama iaitu huruf tengah yang sama bersebelahan bergabung, dan vektor ei bi sama dengan oo bi tolak oo ei.",
+          "conceptsSpoken": "Kad tiga merumuskan empat hukum operasi vektor. Pertama, hukum segi tiga menggabungkan hujung vektor pertama dengan pangkal vektor kedua. Kedua, hukum segi empat selari menggunakan pepenjuru bagi dua vektor dari titik sepunya. Ketiga, hukum poligon menyambungkan banyak vektor berantai dan menjadi sifar jika tertutup. Keempat, tolak vektor kedudukan mengikut susunan akhir tolak awal.",
+          "concepts": [
+            {
+              "term": "Hukum Segi Tiga (AB + BC = AC)",
+              "desc": "Sambung pangkal-ke-hujung: huruf tengah yang sama dan bersebelahan (B) terhapus menjadi AC."
+            },
+            {
+              "term": "Hukum Segi Empat Selari",
+              "desc": "Jika OA = a dan OB = b bermula dari titik sepunya O, maka vektor paduan a + b ialah pepenjuru OC dari O."
+            },
+            {
+              "term": "Hukum Poligon & Gelung Tertutup",
+              "desc": "AB + BC + CD + DE = AE. Jika laluan kembali ke titik mula (AB + BC + CA), jumlahnya ialah vektor sifar 0."
+            },
+            {
+              "term": "Penolakan (AB = OB - OA)",
+              "desc": "Untuk vektor kedudukan dari asalan O, AB = AO + OB = -OA + OB = OB - OA (titik akhir tolak titik awal)."
+            }
+          ],
+          "spokenText": "Perhatikan hukum segi tiga pada zon dua. Sentiasa pastikan huruf hujung vektor pertama bertemu dengan huruf pangkal vektor kedua sebelum menggabungkannya. Jika tanda tolak wujud, tukarkan arah vektor tersebut seperti negatif bi ei menjadi ei bi."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 10 & 12: Laluan Poligon & Nilai Pemalar Segaris",
+          "examples": [
+            {
+              "title": "Contoh 10 (Buku Teks): Laluan Vektor dalam Pentagon ABCDE",
+              "problem": "Dalam pentagon ABCDE, diberi BC = (1/3)AE, ED = (1/2)AB, AB = a dan AE = b. Ungkapkan CD dalam sebutan a dan b.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Pilih laluan dari C ke D melalui vektor diketahui",
+                  "math": "CD = CB + BA + AE + ED",
+                  "note": "Pastikan huruf bersebelahan bersambung dari C hingga D."
+                },
+                {
+                  "label": "Langkah 2 — Gantikan arah berlawanan dengan tanda negatif",
+                  "math": "CB = -BC = -(1/3)b,   BA = -AB = -a,   AE = b,   ED = (1/2)a",
+                  "note": "Perhatikan arah anak panah bagi CB dan BA yang terbalik."
+                },
+                {
+                  "label": "Langkah 3 — Kumpulkan sebutan a dan b",
+                  "math": "CD = -(1/3)b - a + b + (1/2)a = (2/3)b - (1/2)a",
+                  "note": "Permudahkan pecahan (-1 + 1/2 = -1/2) dan (-1/3 + 1 = 2/3)."
+                }
+              ],
+              "answer": "CD = (2/3)b - (1/2)a",
+              "spokenText": "Pada kad empat, kita ikuti laluan poligon Contoh Sepuluh dalam buku teks untuk mencari vektor si di. Laluan sah dari si ke di ialah si bi tambah bi ei tambah ei ee tambah ee di. Kerana arah si bi dan bi ei berlawanan dengan vektor asal, kedua duanya bertanda negatif sebelum kita kumpulkan sebutan ei dan bi untuk mendapat dua per tiga bi tolak setengah ei."
+            },
+            {
+              "title": "Contoh 12 (Buku Teks): Mencari Pemalar h Bagi Titik Segaris",
+              "problem": "Diberi OA = a + b, OB = 3a - 2b dan OC = ha + 7b. Cari nilai h jika A, B dan C terletak pada satu garis lurus.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari AB dan AC menggunakan akhir tolak awal",
+                  "math": "AB = OB - OA = (3a - 2b) - (a + b) = 2a - 3b;  AC = OC - OA = (h - 1)a + 6b",
+                  "note": "Buka kurungan bagi -OA dengan berhati-hati."
+                },
+                {
+                  "label": "Langkah 2 — Tulis hubungan keselarasan AC = k AB",
+                  "math": "(h - 1)a + 6b = k(2a - 3b) = (2k)a - (3k)b",
+                  "note": "Gunakan pemalar skalar k kerana A, B, C segaris."
+                },
+                {
+                  "label": "Langkah 3 — Bandingkan pekali a dan b",
+                  "math": "6 = -3k => k = -2;   h - 1 = 2k = 2(-2) = -4 => h = -3",
+                  "note": "Semak: AC = -4a + 6b = -2(2a - 3b) = -2AB."
+                }
+              ],
+              "answer": "h = -3",
+              "spokenText": "Kad lima memaparkan Contoh Dua Belas yang sering keluar dalam peperiksaan. Cari dahulu vektor ei bi dan ei si dengan menolak oo ei daripada oo bi dan oo si. Kemudian tulis ei si sama dengan kei darab ei bi dan bandingkan pekali bi untuk mendapat kei bersamaan negatif dua, seterusnya menghasilkan nilai hec sama dengan negatif tiga."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua teknik di zon tiga. Apabila menerbitkan laluan dalam poligon, sentiasa semak arah anak panah sebelum menukar tanda tambah kepada tolak."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 8.2 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Dalam segi tiga OAB, OA = 3a dan OB = 6b. Titik P terletak pada AB dengan nisbah AP : PB = 1 : 2. Ungkapkan OP dalam sebutan a dan b.",
+              "options": [
+                "2a + 2b",
+                "a + 4b",
+                "a + 2b",
+                "2a + 4b"
+              ],
+              "answer": 0,
+              "explanation": "AB = OB - OA = 6b - 3a. Oleh sebab AP : AB = 1 : 3, OP = OA + (1/3)AB = 3a + (1/3)(6b - 3a) = 3a + 2b - a = 2a + 2b.",
+              "spokenText": "Soalan pada kad enam menguji gabungan hukum segi tiga dan nisbah tembereng. Cari dahulu vektor ei bi iaitu oo bi tolak oo ei, kemudian hitung oo pi sebagai oo ei tambah satu per tiga daripada ei bi."
+            },
+            {
+              "q": "Hamzah mendayung perahunya ke utara pada halaju 5 km/j manakala arus sungai mengalir ke timur pada halaju 10 km/j. Hitung laju paduan perahu itu. (Contoh 11)",
+              "options": [
+                "5.00 km/j",
+                "11.18 km/j",
+                "15.00 km/j",
+                "8.66 km/j"
+              ],
+              "answer": 1,
+              "explanation": "Kerana utara dan timur berserenjang (90°), magnitud halaju paduan = √(5² + 10²) = √125 = 11.18 km/j.",
+              "spokenText": "Kad tujuh menguji Contoh Sebelas tentang halaju paduan merentas arus sungai. Oleh sebab arah utara dan timur berserenjang pada sudut tepat, gunakan teorem Pythagoras untuk mencari magnitud bagi jumlah kedua dua halaju."
+            }
+          ],
+          "spokenText": "Cuba jawab kedua dua soalan di zon empat untuk memantapkan kemahiran operasi vektor sebelum masuk ke satah Cartes."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 8.2 & Menuju Vektor Satah Cartes",
+          "takeaways": [
+            "Hukum Segi Tiga AB + BC = AC dan Hukum Poligon menyambungkan vektor dari pangkal ke hujung.",
+            "Vektor penghubung dua titik kedudukan ialah AB = OB - OA (akhir tolak awal).",
+            "Masalah segaris dengan vektor kedudukan diselesaikan dengan membandingkan pekali a dan b dalam AC = k AB."
+          ],
+          "examReminder": "Jangan tulis AB = OA - OB! Sentiasa semak menggunakan Hukum Segi Tiga: OA + AB = OB, maka AB = OB - OA.",
+          "nextLessonId": "amt4-8-3",
+          "nextLessonLabel": "Sambung Kelas 8.3: Vektor dalam Satah Cartes & Vektor Unit",
+          "spokenText": "Tahniah! Kamu kini cekap menggunakan hukum segi tiga, hukum poligon dan penolakan vektor kedudukan. Klik ke kelas terakhir Bab Lapan iaitu lapan perpuluhan tiga untuk mewakilkan vektor dalam komponen ai dan jei pada satah Cartes."
+        }
+      }
+    },
+    {
+      "id": "amt4-8-3",
+      "code": "8.3",
+      "title": "Vektor dalam Satah Cartes & Vektor Unit",
+      "shortTitle": "Satah Cartes & Vektor Unit",
+      "pages": "m.s. 227–235",
+      "sp": "SP 8.3.1 – 8.3.4",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Mengira Magnitud dan Vektor Unit Menggunakan Komponen i dan j?",
+          "hook": "Pada grid satah Cartes, setiap pergerakan ke kanan dan ke atas boleh ditulis dengan kemas sebagai gabungan vektor unit i dan j atau vektor lajur. Mari kita pelajari cara mengira panjang vektor, menormalkannya menjadi vektor unit serta menjejak kedudukan zarah bergerak.",
+          "objectives": [
+            "Mewakilkan vektor dalam satah Cartes sebagai xi + yj dan vektor lajur, serta menghitung magnitud √(x² + y²).",
+            "Menentukan vektor unit r^ = r / |r| dalam arah suatu vektor dan membina vektor baharu dengan magnitud tertentu.",
+            "Melaksanakan gabungan operasi aritmetik vektor Cartes untuk menyelesaikan masalah gerakan dan daya paduan."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Bab Lapan iaitu lapan perpuluhan tiga, Vektor dalam Satah Cartes dan Vektor Unit mengikut buku teks muka surat dua ratus dua puluh tujuh hingga dua ratus tiga puluh lima. Di sini kita menggabungkan koordinat eks dan wai dengan vektor unit ai dan jei untuk pengiraan yang lebih pantas."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Komponen xi + yj, Magnitud |r| & Vektor Unit r^",
+          "diagramType": "am-vector-cartes",
+          "diagramCaption": "Rajah 8.3: Vektor r = xi + yj mempunyai komponen mengufuk x i dan mencancang y j dengan magnitud |r| = √(x² + y²) serta vektor unit panjang 1.",
+          "formulaBox": "|r| = √(x² + y²)   |   Vektor Unit r^ = (xi + yj) / √(x² + y²)   |   Vektor Magnitud M: M × r^",
+          "diagramSpoken": "Rajah pada kad dua memaparkan vektor dalam satah Cartes yang terurai kepada komponen mengufuk eks ai dan komponen mencancang wai jei. Magnitud vektor dikira menggunakan teorem Pythagoras iaitu punca kuasa dua bagi eks kuasa dua tambah wai kuasa dua. Untuk memperoleh vektor unit berpanjang satu unit, bahagikan vektor tersebut dengan magnitudnya.",
+          "conceptsSpoken": "Kad tiga meringkaskan empat konsep penting vektor Cartes. Pertama, vektor boleh ditulis dalam bentuk ai dan jei atau vektor lajur. Kedua, vektor kedudukan dari titik ei ke bi dikira dengan menolak koordinat ei daripada bi. Ketiga, jumlah kuasa dua komponen vektor unit sentiasa bersamaan satu. Keempat, operasi tambah dan skalar dilakukan secara berasingan pada komponen eks dan wai.",
+          "concepts": [
+            {
+              "term": "Bentuk xi + yj & Vektor Lajur",
+              "desc": "i = (1; 0) selari paksi-x positif dan j = (0; 1) selari paksi-y positif. Operasi tambah, tolak dan darab skalar dibuat mengikut komponen."
+            },
+            {
+              "term": "Magnitud & Vektor AB",
+              "desc": "Magnitud |r| = √(x² + y²). Bagi A(x1, y1) dan B(x2, y2), vektor AB = (x2 - x1)i + (y2 - y1)j."
+            },
+            {
+              "term": "Vektor Unit (|r^| = 1)",
+              "desc": "r^ = r / |r|. Jika xi + yj ialah vektor unit, maka x² + y² = 1. Untuk magnitud M dalam arah r, kira M × r^."
+            },
+            {
+              "term": "Gerakan Zarah r(t) = r0 + tv",
+              "desc": "Kedudukan selepas masa t ialah kedudukan awal r0 tambah t darab vektor halaju v; selari paksi-x bermaksud komponen-j = 0."
+            }
+          ],
+          "spokenText": "Teliti rajah komponen ai dan jei di zon dua. Ingat bahawa sebarang vektor unit wajib mempunyai panjang tepat satu unit, maka jika soalan meminta kamu membina vektor baharu bermagnitud em dalam arah vektor tertentu, bahagikan dahulu dengan magnitud asal kemudian barulah darab dengan em."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 15, 16 & 21: Vektor Unit & Zarah Bergerak",
+          "examples": [
+            {
+              "title": "Contoh 15 & 16 (Buku Teks): Vektor Unit & Pemalar k",
+              "problem": "(a) Diberi A(4, 3), cari vektor unit dalam arah OA. (b) Diberi (-1/3)i + kj ialah vektor unit, cari nilai k.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kira magnitud |OA| bagi (a)",
+                  "math": "OA = a = 4i + 3j  =>  |a| = √(4² + 3²) = √25 = 5 unit",
+                  "note": "Guna tigaan Pythagoras 3-4-5."
+                },
+                {
+                  "label": "Langkah 2 — Bahagi vektor dengan magnitudnya",
+                  "math": "a^ = (4i + 3j) / 5  atau  (4/5)i + (3/5)j",
+                  "note": "Boleh juga ditulis sebagai vektor lajur (0.8 ; 0.6)."
+                },
+                {
+                  "label": "Langkah 3 — Guna syarat panjang vektor unit = 1 bagi (b)",
+                  "math": "(-1/3)² + k² = 1  =>  1/9 + k² = 1  =>  k² = 8/9  =>  k = ±0.9428",
+                  "note": "Punca kuasa dua memberi dua nilai positif dan negatif."
+                }
+              ],
+              "answer": "(a) (4i + 3j)/5; (b) k = ±0.9428",
+              "spokenText": "Kad empat menghimpunkan Contoh Lima Belas dan Enam Belas buku teks. Bagi bahagian ei, vektor kedudukan empat ai tambah tiga jei mempunyai magnitud lima unit, maka vektor unitnya ialah empat ai tambah tiga jei dibahagi lima. Bagi bahagian bi pula, kerana vektor itu ialah vektor unit, jumlah kuasa dua komponennya sama dengan satu lalu memberi nilai kei bersamaan positif atau negatif sifar perpuluhan sembilan empat dua lapan."
+            },
+            {
+              "title": "Contoh 21 (Buku Teks): Kedudukan Zarah Selepas t Saat",
+              "problem": "Satu zarah bergerak dari A(5, 10) dengan halaju v = (3i - j) m/s. Cari laju, kedudukan selepas 4 saat dan masa zarah berada di kanan asalan O.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung laju zarah (magnitud halaju)",
+                  "math": "Laju = |v| = √(3² + (-1)²) = √10 m/s",
+                  "note": "Laju ialah magnitud bagi vektor halaju."
+                },
+                {
+                  "label": "Langkah 2 — Kira kedudukan s = a + tv pada t = 4",
+                  "math": "s = (5; 10) + 4(3; -1) = (5 + 12; 10 - 4) = (17; 6) => titik (17, 6)",
+                  "note": "Secara am selepas t saat: s = (5 + 3t; 10 - t)."
+                },
+                {
+                  "label": "Langkah 3 — Masa zarah berada tepat di kanan asalan O",
+                  "math": "Di kanan O bermaksud komponen-y = 0  =>  10 - t = 0  =>  t = 10 saat",
+                  "note": "Pada t = 10, kedudukan ialah (35, 0) di atas paksi-x positif."
+                }
+              ],
+              "answer": "Laju = √10 m/s; kedudukan = (17, 6); t = 10 saat",
+              "spokenText": "Pada kad lima, kita selesaikan Contoh Dua Puluh Satu mengenai gerakan zarah. Laju zarah ialah magnitud vektor halaju iaitu punca kuasa dua sepuluh meter sesaat. Pada masa empat saat, kedudukan zarah menjadi tujuh belas koma enam. Apabila zarah berada tepat di sebelah kanan asalan, komponen wai bernilai sifar, maka sepuluh tolak ti sama dengan sifar memberi masa sepuluh saat."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua aplikasi vektor Cartes pada zon tiga. Sentiasa ingat bahawa perkataan laju merujuk kepada magnitud vektor halaju manakala di sebelah kanan atau selari paksi eks bermaksud komponen wai bernilai sifar."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 8.3 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Diberi vektor v = 3i + pj mempunyai magnitud 5 unit dengan p > 0. Cari nilai p.",
+              "options": [
+                "p = 2",
+                "p = 4",
+                "p = 16",
+                "p = √34"
+              ],
+              "answer": 1,
+              "explanation": "|v| = √(3² + p²) = 5 => 9 + p² = 25 => p² = 16. Kerana p > 0, maka p = 4.",
+              "spokenText": "Soalan pada kad enam menguji rumus magnitud vektor Cartes. Diberi tiga ai tambah pi jei mempunyai panjang lima unit dengan pi bernilai positif. Kuasaduakan kedua dua belah persamaan magnitud untuk mencari nilai pi."
+            },
+            {
+              "q": "Cari satu vektor yang searah dengan v = 3i + 4j dan mempunyai magnitud 20 unit.",
+              "options": [
+                "60i + 80j",
+                "12i + 16j",
+                "(3/5)i + (4/5)j",
+                "15i + 20j"
+              ],
+              "answer": 1,
+              "explanation": "|v| = √(3² + 4²) = 5. Vektor unit v^ = (3i + 4j)/5. Vektor bermagnitud 20 ialah 20 × (3i + 4j)/5 = 4(3i + 4j) = 12i + 16j.",
+              "spokenText": "Pada kad tujuh, elakkan kesilapan mendarab terus dua puluh dengan vektor vi. Kira dahulu magnitud asal bagi tiga ai tambah empat jei untuk membentuk vektor unit, kemudian barulah darabkan vektor unit tersebut dengan dua puluh."
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan pada zon empat untuk mengesahkan kefahaman kamu tentang magnitud dan vektor unit sebelum menamatkan Bab Lapan."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 8! Sedia Untuk Latihan Topikal Vektor",
+          "takeaways": [
+            "Vektor satah Cartes r = xi + yj mempunyai magnitud |r| = √(x² + y²) dan vektor unit r^ = r / |r|.",
+            "Untuk membina vektor bermagnitud M searah r, darabkan M dengan vektor unit r^.",
+            "Jika dua vektor lajur (x1; y1) dan (x2; y2) selari, nisbah komponen x1/x2 = y1/y2."
+          ],
+          "examReminder": "Dalam soalan vektor unit, biarkan jawapan dalam bentuk pecahan tepat atau surd seperti (5i + 12j)/13 kecuali jika soalan meminta perpuluhan.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Latihan Topikal Bab 8: Vektor",
+          "spokenText": "Tahniah! Kamu telah berjaya melengkapkan kesemua tiga kelas dalam Bab Lapan Vektor daripada konsep asas, hukum segi tiga hingga satah Cartes dan vektor unit. Klik butang latihan di bawah untuk menguji penguasaan kamu dengan soalan gaya peperiksaan sebenar."
+        }
+      }
+    }
+  ]
+}

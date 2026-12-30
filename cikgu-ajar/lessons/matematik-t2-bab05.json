@@ -1,0 +1,444 @@
+{
+  "chapterId": "matematik-t2-bab05",
+  "form": 2,
+  "subject": "Matematik",
+  "subjectCode": "1449",
+  "bab": 5,
+  "title": "Bulatan",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 2",
+  "pages": "Subtopik 5.1 – 5.3",
+  "spRange": "SP 5.1.1 – 5.3.4",
+  "summary": "Fahami bahagian bulatan, sifat simetri perentas berserta Teorem Pythagoras serta rumus lilitan, luas bulatan, panjang lengkok dan luas sektor.",
+  "practiceUrl": "../flashcard/",
+  "lessons": [
+    {
+      "id": "m2-5-1",
+      "code": "5.1",
+      "title": "Sifat Bulatan dan Bahagian Bulatan",
+      "shortTitle": "Bahagian & Sifat Bulatan",
+      "pages": "Subtopik 5.1",
+      "sp": "SP 5.1.1 – 5.1.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengapa Roda Kereta, Jam Dinding & Hirisan Piza Menggunakan Sifat Bulatan?",
+          "hook": "Dari putaran lancar roda basikal hingga potongan sekeping piza atau gasing tradisional Melayu, setiap bahagian bulatan mempunyai nama dan fungsi geometri tersendiri. Mari kenali kesemua tujuh istilah penting bulatan.",
+          "objectives": [
+            "Mengenal pasti pusat, jejari, diameter, lilitan, perentas, lengkok, sektor dan tembereng.",
+            "Membezakan bahagian minor dan major bagi lengkok, sektor dan tembereng.",
+            "Membina bulatan dan bahagian bulatan berdasarkan syarat panjang dan sudut yang diberi."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke Bab Lima Matematik Tingkatan Dua iaitu Bulatan. Dalam subtopik lima perpuluhan satu hari ini, kita akan mengenali bahagian utama bulatan seperti pusat, jejari, diameter, perentas, lengkok, sektor serta tembereng."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Bahagian Bulatan: Jejari, Diameter, Perentas, Sektor & Tembereng",
+          "diagramType": "m2-circle-parts",
+          "diagramCaption": "Rajah 5.1: Hubungan antara pusat O, jejari j, diameter d = 2j, perentas, sektor (hijau) dan tembereng (kuning).",
+          "formulaBox": "Diameter (d) = 2 × Jejari (j)   |   Perentas terpanjang = Diameter",
+          "diagramSpoken": "Teliti rajah bulatan berpusat ou pada kad dua. Garis biru yang melalui pusat ialah diameter iaitu perentas paling panjang. Garis hijau ialah jejari dari pusat ke lilitan. Rantau berwarna hijau muda antara dua jejari ialah sektor, manakala rantau kuning antara perentas dengan lengkok ialah tembereng.",
+          "conceptsSpoken": "Kad tiga menyusun empat pasangan konsep bulatan. Pertama, jarak jejari dari pusat ke lilitan sentiasa sama dan diameter bersamaan dua kali jejari. Kedua, perentas menyambung dua titik pada lilitan. Ketiga, lengkok minor lebih pendek daripada semibulatan. Keempat, bezakan sektor yang menggunakan dua jejari berbanding tembereng yang menggunakan perentas.",
+          "concepts": [
+            {
+              "term": "Pusat (O), Jejari (j) & Diameter (d)",
+              "desc": "Semua titik pada lilitan berjarak sama (j) dari pusat O; diameter melalui O dengan panjang d = 2j."
+            },
+            {
+              "term": "Lilitan & Perentas",
+              "desc": "Lilitan ialah sempadan luar bulatan, manakala perentas ialah tembereng garis lurus yang menyambung dua titik pada lilitan."
+            },
+            {
+              "term": "Lengkok Minor & Major",
+              "desc": "Sebahagian daripada lilitan; lengkok minor lebih kecil daripada separuh bulatan manakala lengkok major lebih besar."
+            },
+            {
+              "term": "Sektor vs Tembereng",
+              "desc": "Sektor dibatasi dua jejari dan satu lengkok; tembereng dibatasi satu perentas dan satu lengkok."
+            }
+          ],
+          "spokenText": "Pastikan kamu tidak terkeliru antara sektor dengan tembereng pada zon dua. Ingat kata kunci mudah ini: potongan kek dari pusat ialah sektor, manakala potongan tepi yang lurus mengikut perentas ialah tembereng."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Menentukan Jejari, Diameter, Sektor & Tembereng",
+          "examples": [
+            {
+              "title": "Contoh 1: Roda Basikal & Perbandingan Panjang Perentas",
+              "problem": "Sebuah roda basikal berdiameter 56 cm mempunyai jejari OB dan satu perentas PQ yang tidak melalui pusat O. Hitung panjang jejari OB dan jelaskan mengapa panjang PQ mestilah kurang daripada 56 cm.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung panjang jejari OB",
+                  "math": "j = d ÷ 2 = 56 cm ÷ 2 = 28 cm",
+                  "note": "Semua jejari dalam bulatan yang sama mempunyai panjang 28 cm."
+                },
+                {
+                  "label": "Langkah 2 — Bandingkan panjang perentas PQ dengan diameter",
+                  "math": "Diameter = perentas terpanjang = 56 cm  ->  PQ < 56 cm",
+                  "note": "Sebarang perentas yang tidak melalui pusat O sentiasa lebih pendek daripada diameter."
+                }
+              ],
+              "answer": "Jejari OB = 28 cm; PQ < 56 cm kerana diameter ialah perentas terpanjang.",
+              "spokenText": "Pada kad empat, kita kaji roda basikal berdiameter lima puluh enam sentimeter. Untuk mencari jejari ou bi, bahagikan lima puluh enam dengan dua lalu memperoleh dua puluh lapan sentimeter. Oleh sebab diameter ialah perentas paling panjang, perentas pi kiu yang tidak melalui pusat semestinya lebih pendek daripada lima puluh enam sentimeter."
+            },
+            {
+              "title": "Contoh 2: Sudut Sektor Major & Mengenal Rantau Tembereng",
+              "problem": "Pada sebuah bulatan berpusat O, titik A dan B berada pada lilitan. Jika sudut pada pusat bagi sektor minor AOB ialah 72°, hitung sudut pada pusat bagi sektor major AOB. Namakan juga rantau yang dibatasi oleh perentas AB dan lengkok minor AB.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Sudut sektor major pada pusat",
+                  "math": "Sudut sektor major = 360° - 72° = 288°",
+                  "note": "Jumlah sudut mengelilingi pusat O ialah 360°."
+                },
+                {
+                  "label": "Langkah 2 — Kenal pasti rantau antara perentas dan lengkok",
+                  "math": "Perentas AB + lengkok minor AB = Tembereng minor",
+                  "note": "Sektor menggunakan dua jejari, manakala tembereng menggunakan perentas."
+                }
+              ],
+              "answer": "Sudut sektor major = 288°; rantau tersebut ialah tembereng minor.",
+              "spokenText": "Kad lima membimbing cara mencari sudut sektor major. Apabila sudut sektor minor ialah tujuh puluh dua darjah, tolakkan daripada tiga ratus enam puluh darjah untuk mendapat dua ratus lapan puluh lapan darjah. Rantau yang dibatasi oleh perentas ei bi dan lengkok minornya pula dinamakan tembereng minor."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh dalam zon tiga ini. Menguasai perbezaan antara jejari, diameter, perentas, sektor dan tembereng amat penting sebelum kita masuk ke pengiraan simetri serta luas bulatan."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 5.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Antara pernyataan berikut, yang manakah BENAR mengenai sifat bahagian bulatan?",
+              "options": [
+                "Semua perentas mempunyai panjang yang sama dengan jejari",
+                "Diameter ialah perentas paling panjang yang melalui pusat bulatan",
+                "Tembereng dibatasi oleh dua jejari dan satu lengkok",
+                "Lengkok major sentiasa lebih pendek daripada lengkok minor"
+              ],
+              "answer": 1,
+              "explanation": "Diameter menyambungkan dua titik pada lilitan melalui pusat bulatan dan merupakan perentas yang paling panjang dalam bulatan tersebut.",
+              "spokenText": "Soalan pertama pada kad enam menguji kefahaman sifat asas bahagian bulatan. Semak setiap pilihan dengan teliti dan kenal pasti pernyataan manakah yang paling tepat tentang diameter, perentas, tembereng atau lengkok."
+            },
+            {
+              "q": "Sekeping piza dipotong dari pusat ke tepi kulit pada sudut 45°, manakala bahagian roti tepi lain dipotong lurus menyambung dua titik di lilitan. Apakah nama dua bentuk rantau tersebut masing-masing?",
+              "options": [
+                "Tembereng minor dan sektor minor",
+                "Sektor major dan perentas",
+                "Sektor minor dan tembereng minor",
+                "Lengkok minor dan diameter"
+              ],
+              "answer": 2,
+              "explanation": "Potongan daripada pusat (dua jejari) dengan sudut 45° membentuk sektor minor, manakala potongan garis lurus (perentas) dan lengkok membentuk tembereng minor.",
+              "spokenText": "Pada kad tujuh, bayangkan potongan piza yang bermula dari pusat dengan sudut empat puluh lima darjah, berbanding potongan lurus pada tepi kulitnya. Namakan kedua dua rantau ini mengikut urutan yang betul."
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan pada zon empat ini dengan teliti untuk mengukuhkan pemahaman kamu terhadap semua istilah penting bahagian bulatan sebelum kita masuk ke topik sifat simetri perentas."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 5.1 & Jambatan Ke Simetri Perentas",
+          "takeaways": [
+            "Diameter d = 2j ialah perentas terpanjang yang sentiasa melalui pusat O.",
+            "Sektor dibatasi dua jejari dan lengkok; tembereng dibatasi perentas dan lengkok.",
+            "Major merujuk bahagian lebih daripada separuh bulatan; minor kurang daripada separuh bulatan."
+          ],
+          "examReminder": "Sentiasa tulis huruf pusat bulatan dan bezakan label lengkok minor berbanding lengkok major apabila menjawab soalan struktur.",
+          "nextLessonId": "m2-5-2",
+          "nextLessonLabel": "Sambung 5.2: Sifat Simetri Perentas",
+          "spokenText": "Bagus! Kamu telah menguasai semua bahagian dan sifat asas bulatan dalam subtopik lima perpuluhan satu. Dalam pelajaran seterusnya, kita akan mengkaji sifat simetri perentas serta aplikasinya bersama Teorem Pythagoras."
+        }
+      }
+    },
+    {
+      "id": "m2-5-2",
+      "code": "5.2",
+      "title": "Sifat Simetri Perentas",
+      "shortTitle": "Sifat Simetri Perentas",
+      "pages": "Subtopik 5.2",
+      "sp": "SP 5.2.1 – 5.2.3",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Jurutera Mengira Ketinggian Terowong Bulatan Tanpa Memanjat Bumbung?",
+          "hook": "Apabila sebatang jejari bersilang tepat 90° dengan satu perentas, ia membahagikan perentas itu tepat kepada dua bahagian sama panjang dan membentuk segi tiga bersudut tegak. Sifat ini membolehkan jurutera mengukur terowong dan paip bawah tanah!",
+          "objectives": [
+            "Menerangkan peranan diameter sebagai paksi simetri dan sifat jejari berserenjang dengan perentas.",
+            "Menghubungkan panjang perentas yang sama dengan jarak yang sama dari pusat bulatan.",
+            "Menyelesaikan masalah panjang perentas dan jejari menggunakan Teorem Pythagoras."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke subtopik lima perpuluhan dua iaitu sifat simetri perentas. Hari ini kita meneroka mengapa jejari yang berserenjang dengan perentas membahagi dua sama perentas itu serta cara menggunakan Teorem Pythagoras dalam bulatan."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Jejari Serenjang Perentas & Segi Tiga Bersudut Tegak",
+          "diagramType": "m2-chord-symmetry",
+          "diagramCaption": "Rajah 5.2: Jejari dari pusat O yang berserenjang (90°) dengan perentas PQ membahaginya kepada dua bahagian sama, membentuk segi tiga bersudut tegak.",
+          "formulaBox": "j² = d² + (PQ ÷ 2)²   |   Perentas sama panjang = Sama jarak dari pusat O",
+          "diagramSpoken": "Perhatikan rajah pada kad dua. Garis putus putus merah dari pusat ou berserenjang sembilan puluh darjah dengan perentas pi kiu, lalu membahagikan perentas itu kepada dua bahagian sama panjang. Dengan menyambung jejari hijau je, terbentuk segi tiga bersudut tegak untuk menggunakan Teorem Pythagoras.",
+          "conceptsSpoken": "Kad tiga menyusun empat hukum simetri perentas. Pertama, setiap diameter ialah paksi simetri bulatan. Kedua, jejari yang berserenjang dengan perentas membahagi dua sama perentas dan lengkoknya. Ketiga, perentas yang sama panjang adalah sama jarak dari pusat. Keempat, gunakan rumus Pythagoras dengan hipotenus ialah jejari.",
+          "concepts": [
+            {
+              "term": "Diameter Paksi Simetri",
+              "desc": "Mana-mana diameter membahagikan bulatan kepada dua bahagian yang kongruen; bilangan paksi simetri bulatan adalah tak terhingga."
+            },
+            {
+              "term": "Jejari Serenjang Membahagi Dua Sama",
+              "desc": "Jejari yang bersudut 90° dengan perentas PQ membahagi dua sama perentas itu (PM = MQ) dan lengkoknya; dan sebaliknya."
+            },
+            {
+              "term": "Perentas Sama Panjang & Jarak",
+              "desc": "Dua perentas yang sama panjang berada pada jarak yang sama dari pusat O serta menghasilkan lengkok yang sama panjang."
+            },
+            {
+              "term": "Teorem Pythagoras dalam Bulatan",
+              "desc": "Dalam segi tiga bersudut tegak di pusat O, hipotenus ialah jejari j, maka j² = d² + (separuh perentas)²."
+            }
+          ],
+          "spokenText": "Ingat langkah emas pada zon dua ini: setiap kali melihat perentas dan garis dari pusat yang bersudut sembilan puluh darjah, bahagikan panjang perentas dengan dua dahulu sebelum memulakan pengiraan Teorem Pythagoras."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Pengiraan Jejari Bulatan & Ketinggian Terowong",
+          "examples": [
+            {
+              "title": "Contoh 1: Mencari Jejari Bulatan Daripada Perentas dan Jarak Pusat",
+              "problem": "Satu perentas PQ berpanjang 24 cm berada pada jarak 5 cm dari pusat bulatan O. Hitung panjang jejari bulatan tersebut.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bahagi dua sama panjang perentas",
+                  "math": "Separuh perentas, MQ = 24 cm ÷ 2 = 12 cm",
+                  "note": "Garis jarak dari pusat O berserenjang (90°) dengan PQ."
+                },
+                {
+                  "label": "Langkah 2 — Aplikasikan Teorem Pythagoras",
+                  "math": "j² = 12² + 5² = 144 + 25 = 169   ->   j = √169 = 13 cm",
+                  "note": "Jejari bulatan sentiasa bertindak sebagai hipotenus."
+                }
+              ],
+              "answer": "Panjang jejari bulatan ialah 13 cm.",
+              "spokenText": "Pada kad empat, perentas pi kiu sepanjang dua puluh empat sentimeter berjarak lima sentimeter dari pusat ou. Bahagikan dua puluh empat dengan dua untuk mendapat dua belas sentimeter. Kemudian guna Teorem Pythagoras, dua belas kuasa dua tambah lima kuasa dua memberi seratus enam puluh sembilan, dan punca kuasanya ialah tiga belas sentimeter."
+            },
+            {
+              "title": "Contoh 2: Aplikasi Terowong Jalan Raya Berkeratan Rentas Bulatan",
+              "problem": "Keratan rentas sebuah terowong berbentuk lengkok bulatan berjejari 10 m dengan pusat O berada di atas permukaan lantai jalan mendatar. Jika lebar lantai jalan ialah 16 m, hitung tinggi maksimum terowong dari lantai jalan ke puncak bumbung.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari jarak pusat O ke lantai jalan (perentas)",
+                  "math": "Separuh lebar jalan = 16 m ÷ 2 = 8 m   |   d = √(10² - 8²) = √(100 - 64) = √36 = 6 m",
+                  "note": "Pusat O berada 6 m di atas lantai jalan."
+                },
+                {
+                  "label": "Langkah 2 — Hitung tinggi maksimum terowong",
+                  "math": "Tinggi maksimum = j + d = 10 m + 6 m = 16 m",
+                  "note": "Jarak dari pusat ke bumbung ialah jejari 10 m ditambah jarak pusat ke lantai 6 m."
+                }
+              ],
+              "answer": "Tinggi maksimum terowong ialah 16 m.",
+              "spokenText": "Kad lima menyelesaikan masalah terowong jalan raya berjejari sepuluh meter dan lebar lantai enam belas meter. Separuh lebar jalan ialah lapan meter. Menggunakan Pythagoras, jarak pusat ke lantai ialah punca kuasa sepuluh kuasa dua tolak lapan kuasa dua iaitu enam meter. Maka tinggi maksimum terowong ialah sepuluh tambah enam sama dengan enam belas meter."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh pengiraan dalam zon tiga dengan cermat. Biasakan melukis lakaran segi tiga bersudut tegak secara ringkas supaya kamu tidak tersilap meletakkan jejari sebagai sisi hipotenus."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 5.2 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Dalam sebuah bulatan berpusat O, perentas AB dan perentas CD masing-masing berpanjang 14 cm. Jika jarak AB dari pusat O ialah 4.5 cm, berapakah jarak CD dari pusat O?",
+              "options": [
+                "4.5 cm",
+                "7.0 cm",
+                "9.0 cm",
+                "14.0 cm"
+              ],
+              "answer": 0,
+              "explanation": "Mengikut sifat simetri perentas, perentas-perentas yang sama panjang adalah sama jarak dari pusat bulatan. Jadi jarak CD dari pusat O juga 4.5 cm.",
+              "spokenText": "Soalan pertama pada kad enam menguji hukum perentas sama panjang. Apabila perentas ei bi dan si di dalam bulatan yang sama memiliki panjang yang serupa iaitu empat belas sentimeter, bandingkan jarak kedua duanya dari pusat bulatan."
+            },
+            {
+              "q": "Sebuah bulatan mempunyai jejari 15 cm. Suatu perentas RS berjarak 9 cm dari pusat bulatan O. Hitung panjang penuh perentas RS.",
+              "options": [
+                "6 cm",
+                "12 cm",
+                "18 cm",
+                "24 cm"
+              ],
+              "answer": 3,
+              "explanation": "Separuh RS = √(15² - 9²) = √(225 - 81) = √144 = 12 cm. Maka panjang penuh perentas RS = 2 × 12 cm = 24 cm.",
+              "spokenText": "Pada kad tujuh, jejari bulatan ialah lima belas sentimeter dan jarak perentas dari pusat ialah sembilan sentimeter. Kira separuh panjang perentas menggunakan Teorem Pythagoras, dan jangan lupa darab dua bagi memperoleh panjang penuhnya."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan pemahaman ini di zon empat dengan cermat serta semak langkah kerja kamu sebelum kita beralih ke subtopik terakhir mengenai pengiraan lilitan, luas bulatan dan luas sektor."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 5.2 & Jambatan Ke Lilitan dan Luas",
+          "takeaways": [
+            "Diameter ialah paksi simetri bulatan dan pembahagi dua sama serenjang dua perentas bertemu di pusat.",
+            "Jejari yang berserenjang (90°) dengan perentas membahagi dua sama perentas itu.",
+            "Gunakan Teorem Pythagoras j² = d² + (perentas ÷ 2)² dan sentiasa darab 2 jika mencari panjang penuh perentas."
+          ],
+          "examReminder": "Ramai murid mendapat markah separuh sahaja kerana terlupa mendarab dua nilai separuh perentas di langkah terakhir.",
+          "nextLessonId": "m2-5-3",
+          "nextLessonLabel": "Sambung 5.3: Lilitan, Luas Bulatan, Panjang Lengkok & Luas Sektor",
+          "spokenText": "Tahniah! Kamu sudah mahir menggunakan sifat simetri perentas dan Teorem Pythagoras dalam subtopik lima perpuluhan dua. Selepas ini, kita akan belajar menghitung lilitan, luas bulatan, panjang lengkok serta luas sektor."
+        }
+      }
+    },
+    {
+      "id": "m2-5-3",
+      "code": "5.3",
+      "title": "Lilitan, Luas Bulatan, Panjang Lengkok & Luas Sektor",
+      "shortTitle": "Lilitan, Luas, Lengkok & Sektor",
+      "pages": "Subtopik 5.3",
+      "sp": "SP 5.3.1 – 5.3.4",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Berapakah Panjang Pagar Taman Bulat & Luas Sekeping Kuih Bulan?",
+          "hook": "Pemalar matematik π ≈ 22/7 atau 3.142 ialah nisbah ajaib antara lilitan dan diameter bagi setiap bulatan di alam semesta. Dengan π dan pecahan sudut bulatan penuh 360°, kita boleh mengukur pagar taman bulat, panjang lengkok dan luas sektor!",
+          "objectives": [
+            "Mengira lilitan bulatan menggunakan rumus 2πj atau πd serta mencari jejari daripada lilitan.",
+            "Menentukan luas bulatan menggunakan rumus πj².",
+            "Menghitung panjang lengkok dan luas sektor berdasarkan nisbah sudut pada pusat θ per 360°."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke subtopik terakhir Bab Lima iaitu lima perpuluhan tiga tentang lilitan, luas bulatan, panjang lengkok dan luas sektor. Hari ini kita belajar mengaplikasikan pemalar pai bersama pecahan sudut pusat untuk menyelesaikan masalah harian."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "4 Rumus Teras: Lilitan, Luas, Lengkok & Sektor",
+          "diagramType": "m2-circle-area-arc",
+          "diagramCaption": "Rajah 5.3: Panjang lengkok (merah) ialah pecahan (θ/360°) daripada lilitan penuh, manakala luas sektor (kuning) ialah pecahan (θ/360°) daripada luas bulatan penuh.",
+          "formulaBox": "Lilitan = 2πj   |   Luas = πj²   |   Lengkok = (θ/360°) × 2πj   |   Sektor = (θ/360°) × πj²",
+          "diagramSpoken": "Teliti rajah pada kad dua. Garis merah ialah lengkok yang sepadan dengan sudut teta di pusat bulatan, manakala kawasan kuning ialah luas sektornya. Kedua duanya hanya mengambil pecahan sudut teta daripada tiga ratus enam puluh darjah darab rumus bulatan penuh.",
+          "conceptsSpoken": "Kad tiga merangkumkan empat rumus teras bulatan. Pertama, lilitan bersamaan dua darab pai darab jejari atau pai darab diameter. Kedua, luas bulatan ialah pai darab jejari kuasa dua. Ketiga, panjang lengkok ialah sudut pusat per tiga ratus enam puluh darab lilitan. Keempat, luas sektor ialah sudut pusat per tiga ratus enam puluh darab luas bulatan.",
+          "concepts": [
+            {
+              "term": "Lilitan Bulatan (2πj atau πd)",
+              "desc": "Nisbah lilitan kepada diameter ialah π (≈ 22/7 atau 3.142); guna 2πj jika diberi jejari atau πd jika diberi diameter."
+            },
+            {
+              "term": "Luas Bulatan (πj²)",
+              "desc": "Sentiasa tukar diameter kepada jejari (j = d ÷ 2) dahulu sebelum mengkuasadua dalam rumus luas πj²."
+            },
+            {
+              "term": "Panjang Lengkok",
+              "desc": "Panjang lengkok = (θ ÷ 360°) × 2πj, berkadaran langsung dengan sudut θ yang dicangkum pada pusat bulatan."
+            },
+            {
+              "term": "Luas Sektor",
+              "desc": "Luas sektor = (θ ÷ 360°) × πj²; untuk kawasan berlorek gabungan, tolakkan luas bentuk kecil daripada luas sektor atau bulatan."
+            }
+          ],
+          "spokenText": "Awas perangkap lazim pada zon dua! Apabila soalan memberi ukuran diameter seperti dua puluh lapan sentimeter, pastikan kamu membahagi dua untuk mendapatkan jejari sebelum mengira luas bulatan atau luas sektor."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Pengiraan Lilitan Taman, Luas & Sektor Bulatan",
+          "examples": [
+            {
+              "title": "Contoh 1: Lilitan Pagar & Luas Taman Bunga Bulat (Guna π = 22/7)",
+              "problem": "Sebuah taman bunga berbentuk bulatan mempunyai diameter 28 m. Hitung (a) panjang pagar di sekeliling lilitan taman, dan (b) luas kawasan berumput taman tersebut. (Guna π = 22/7)",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung lilitan menggunakan diameter d = 28 m",
+                  "math": "Lilitan = πd = (22/7) × 28 = 22 × 4 = 88 m",
+                  "note": "Diameter 28 m boleh dibahagi tepat dengan 7."
+                },
+                {
+                  "label": "Langkah 2 — Cari jejari j dan hitung luas bulatan",
+                  "math": "j = 28 ÷ 2 = 14 m   |   Luas = πj² = (22/7) × 14 × 14 = 22 × 2 × 14 = 616 m²",
+                  "note": "Jangan lupa unit luas ialah meter persegi (m²)."
+                }
+              ],
+              "answer": "(a) Lilitan = 88 m; (b) Luas = 616 m².",
+              "spokenText": "Pada kad empat, taman bunga berdiameter dua puluh lapan meter ingin dipagar. Untuk lilitan, darab dua puluh dua per tujuh dengan dua puluh lapan lalu mendapat lapan puluh lapan meter. Untuk luas, cari jejari dahulu iaitu empat belas meter, kemudian darab dua puluh dua per tujuh dengan empat belas dan empat belas untuk memperoleh enam ratus enam belas meter persegi."
+            },
+            {
+              "title": "Contoh 2: Panjang Lengkok & Luas Sektor Bulatan 60°",
+              "problem": "Sektor OAB berpusat O mempunyai jejari 21 cm dan sudut pada pusat ∠AOB = 60°. Menggunakan π = 22/7, hitung (a) panjang lengkok AB, dan (b) luas sektor OAB.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung panjang lengkok AB",
+                  "math": "Panjang lengkok = (60° ÷ 360°) × 2 × (22/7) × 21 = (1/6) × 132 = 22 cm",
+                  "note": "Permudahkan pecahan 60°/360° kepada 1/6 terlebih dahulu."
+                },
+                {
+                  "label": "Langkah 2 — Hitung luas sektor OAB",
+                  "math": "Luas sektor = (60° ÷ 360°) × (22/7) × 21 × 21 = (1/6) × 1 386 = 231 cm²",
+                  "note": "Semak: 21 ÷ 7 = 3, dan 3 ÷ 6 = 1/2; 22 × 21 ÷ 2 = 11 × 21 = 231 cm²."
+                }
+              ],
+              "answer": "(a) Panjang lengkok = 22 cm; (b) Luas sektor = 231 cm².",
+              "spokenText": "Kad lima mengira sektor berjejari dua puluh satu sentimeter dengan sudut enam puluh darjah. Permudahkan enam puluh per tiga ratus enam puluh menjadi satu per enam. Untuk panjang lengkok, satu per enam darab seratus tiga puluh dua memberi dua puluh dua sentimeter. Untuk luas sektor, satu per enam darab seribu tiga ratus lapan puluh enam memberi dua ratus tiga puluh satu sentimeter persegi."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh pada zon tiga. Mempermudahkan pecahan sudut serta memansuhkan gandaan tujuh dengan penyebut dua puluh dua per tujuh menjadikan pengiraan sangat cepat dan tepat."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 5.3 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Lilitan sebuah pinggan hidangan bulat ialah 66 cm. Menggunakan π = 22/7, hitung panjang jejari pinggan tersebut.",
+              "options": [
+                "7.5 cm",
+                "10.5 cm",
+                "21.0 cm",
+                "42.0 cm"
+              ],
+              "answer": 1,
+              "explanation": "2πj = 66  ->  2 × (22/7) × j = 66  ->  (44/7)j = 66  ->  j = (66 × 7) ÷ 44 = 462 ÷ 44 = 10.5 cm.",
+              "spokenText": "Soalan pertama pada kad enam memberi lilitan pinggan iaitu enam puluh enam sentimeter dan meminta panjang jejarinya. Songsangkan rumus lilitan dua darab dua puluh dua per tujuh darab jejari untuk mencari nilai jejari."
+            },
+            {
+              "q": "Sekeping kipas tangan berbentuk sektor bulatan berjejari 14 cm dibuka pada sudut 90°. Hitung luas permukaan kipas tersebut. (Guna π = 22/7)",
+              "options": [
+                "22 cm²",
+                "44 cm²",
+                "154 cm²",
+                "616 cm²"
+              ],
+              "answer": 2,
+              "explanation": "Luas sektor = (90° ÷ 360°) × (22/7) × 14 × 14 = (1/4) × 616 = 154 cm².",
+              "spokenText": "Pada kad tujuh, kipas tangan berjejari empat belas sentimeter dibuka tepat sembilan puluh darjah iaitu suku bulatan. Darabkan satu per empat dengan luas penuh bulatan untuk mendapatkan luas sektor."
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan pengiraan pada zon empat ini dengan teliti bagi menguji kecekapan kamu sebelum menamatkan keseluruhan Bab Lima Bulatan dengan keyakinan serta kefahaman yang mantap."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 5! Sedia Untuk Latih Tubi Bulatan",
+          "takeaways": [
+            "Lilitan = 2πj = πd dan Luas Bulatan = πj²; pastikan nilai π ikut arahan soalan (22/7 atau 3.142).",
+            "Panjang Lengkok = (θ/360°) × 2πj dan Luas Sektor = (θ/360°) × πj².",
+            "Jika diberi lilitan atau luas, susun semula rumus secara songsang untuk mencari jejari j atau sudut θ."
+          ],
+          "examReminder": "Jika soalan meminta perimeter kawasan berlorek yang melibatkan sektor, jangan lupa tambahkan panjang dua jejari di sisi selain panjang lengkoknya!",
+          "nextLessonId": null,
+          "nextLessonLabel": "Teruskan Ke Latihan Kad Imbas Bab 5",
+          "spokenText": "Tahniah! Kamu telah melengkapkan keseluruhan Bab Lima Bulatan daripada sifat asas, simetri perentas hingga pengiraan panjang lengkok dan luas sektor. Teruskan berlatih di halaman kad imbas untuk menajamkan kemahiran kamu."
+        }
+      }
+    }
+  ]
+}

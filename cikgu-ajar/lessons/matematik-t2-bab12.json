@@ -1,0 +1,316 @@
+{
+  "chapterId": "matematik-t2-bab12",
+  "form": 2,
+  "subject": "Matematik",
+  "subjectCode": "1449",
+  "bab": 12,
+  "title": "Sukatan Kecenderungan Memusat",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 2",
+  "pages": "Subtopik 12.1",
+  "spRange": "SP 12.1.1 – 12.1.5",
+  "summary": "Menentukan mod, median dan min bagi data tak terkumpul serta jadual kekerapan, di samping memilih sukatan terbaik apabila wujud nilai ekstrem.",
+  "practiceUrl": "../flashcard/",
+  "lessons": [
+    {
+      "id": "m2-12-1",
+      "code": "12.1A",
+      "title": "Mod, Median & Min Bagi Data Tak Terkumpul",
+      "shortTitle": "Mod, Median & Min Data",
+      "pages": "Subtopik 12.1",
+      "sp": "SP 12.1.1 – 12.1.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Satu Nombor Mewakili Keseluruhan Markah Kelas?",
+          "hook": "Selepas ujian Matematik, guru menyebut purata markah kelas ialah 72, markah paling ramai dapat ialah 75, dan murid di kedudukan tepat tengah mendapat 74. Ketiga-tiga nombor ini ialah sukatan kecenderungan memusat: min, mod dan median.",
+          "objectives": [
+            "Mentafsir dan menentukan mod bagi satu set data tak terkumpul.",
+            "Menentukan median bagi bilangan data ganjil dan genap selepas disusun tertib.",
+            "Menghitung min sebagai purata aritmetik serta mencari nilai data yang tidak diketahui."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke Bab Dua Belas Matematik Tingkatan Dua iaitu Sukatan Kecenderungan Memusat. Dalam pelajaran dua belas perpuluhan satu ei ini, kita belajar menentukan mod, median dan min bagi data tak terkumpul untuk bilangan data ganjil mahupun genap."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Perbandingan Mod, Median & Min Data Tak Terkumpul",
+          "diagramType": "m2-central-tendency",
+          "diagramCaption": "Rajah 12.1A: Mod ialah nilai paling kerap, median ialah nilai tengah selepas susunan tertib, dan min ialah jumlah semua nilai dibahagi bilangan data.",
+          "formulaBox": "Min = Jumlah nilai / Bilangan data (n)   |   Median genap = Purata 2 nilai tengah",
+          "diagramSpoken": "Perhatikan tiga kotak berwarna pada kad dua yang membandingkan mod, median dan min. Kotak biru menunjukkan mod sebagai nilai paling kerap muncul. Kotak hijau menegaskan median memerlukan susunan menaik terlebih dahulu. Kotak kuning pula menerangkan min sebagai purata keseluruhan nilai.",
+          "conceptsSpoken": "Kad tiga menyusun empat peraturan asas data tak terkumpul. Pertama, satu set data boleh tiada mod atau mempunyai lebih daripada satu mod. Kedua, data wajib disusun menaik sebelum mencari median. Ketiga, jika bilangan data genap, ambil purata dua nilai tengah. Keempat, min diperoleh dengan membahagi jumlah nilai dengan bilangan data.",
+          "concepts": [
+            {
+              "term": "Mod (Nilai Paling Kerap)",
+              "desc": "Nilai data yang mempunyai kekerapan tertinggi; suatu set data boleh mempunyai tiada mod, satu mod atau berbilang mod."
+            },
+            {
+              "term": "Median (Bilangan Data Ganjil)",
+              "desc": "Susun data mengikut tertib menaik atau menurun; jika n ganjil, median ialah nilai tepat pada kedudukan (n + 1) / 2."
+            },
+            {
+              "term": "Median (Bilangan Data Genap)",
+              "desc": "Jika n genap, median ialah purata (hasil tambah bahagi dua) bagi dua nilai di kedudukan tengah n/2 dan (n/2) + 1."
+            },
+            {
+              "term": "Min (Purata Aritmetik)",
+              "desc": "Min = (Jumlah semua nilai data) ÷ (Bilangan data). Jika min dan n diberi, Jumlah = Min × n."
+            }
+          ],
+          "spokenText": "Teliti perbezaan antara ketiga tiga sukatan pada zon dua. Kesilapan paling lazim dalam peperiksaan ialah mencari median tanpa menyusun senarai nombor mengikut tertib menaik terlebih dahulu."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Pengiraan Mod, Median & Min (Ganjil vs Genap)",
+          "examples": [
+            {
+              "title": "Contoh 1: Bilangan Data Ganjil (Masa Kuiz 7 Murid)",
+              "problem": "Masa (minit) yang diambil oleh 7 orang murid untuk menyiapkan kuiz ialah 12, 15, 10, 15, 18, 14, 21. Cari mod, median dan min.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Susun data mengikut tertib menaik",
+                  "math": "10, 12, 14, 15, 15, 18, 21",
+                  "note": "Nilai 15 muncul 2 kali (paling kerap), maka Mod = 15 minit."
+                },
+                {
+                  "label": "Langkah 2 — Tentukan median pada kedudukan ke-(7+1)/2 = ke-4",
+                  "math": "Nilai ke-4 = 15  ->  Median = 15 minit",
+                  "note": "Terdapat 3 data di sebelah kiri dan 3 data di sebelah kanan."
+                },
+                {
+                  "label": "Langkah 3 — Hitung min",
+                  "math": "Min = (10 + 12 + 14 + 15 + 15 + 18 + 21) / 7 = 105 / 7 = 15 minit",
+                  "note": "Dalam contoh ini, mod, median dan min kebetulan bernilai sama."
+                }
+              ],
+              "answer": "Mod = 15 minit, Median = 15 minit, Min = 15 minit.",
+              "spokenText": "Pada kad empat, kita mengira mod, median dan min bagi tujuh masa kuiz murid. Susun dahulu daripada sepuluh hingga dua puluh satu. Nilai lima belas muncul dua kali, maka mod ialah lima belas. Nilai keempat di tengah juga lima belas sebagai median. Jumlah semua masa seratus lima dibahagi tujuh memberi min lima belas minit."
+            },
+            {
+              "title": "Contoh 2: Bilangan Data Genap (Markah 6 Murid)",
+              "problem": "Markah ujian ringkas 6 orang murid ialah 8, 12, 7, 10, 15, 8. Cari mod, median dan min.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Susun tertib menaik dan cari mod",
+                  "math": "7, 8, 8, 10, 12, 15  ->  Mod = 8",
+                  "note": "8 muncul paling kerap (2 kali)."
+                },
+                {
+                  "label": "Langkah 2 — Cari purata dua nilai tengah (ke-3 dan ke-4)",
+                  "math": "Median = (8 + 10) / 2 = 18 / 2 = 9",
+                  "note": "Bagi n = 6, kedudukan tengah ialah data ke-3 dan ke-4."
+                },
+                {
+                  "label": "Langkah 3 — Hitung min bagi 6 data",
+                  "math": "Min = (7 + 8 + 8 + 10 + 12 + 15) / 6 = 60 / 6 = 10",
+                  "note": "Pastikan pembahagi ialah 6, bukan 5."
+                }
+              ],
+              "answer": "Mod = 8, Median = 9, Min = 10.",
+              "spokenText": "Kad lima menunjukkan kes bilangan data genap bagi enam markah murid. Susun menaik menjadi tujuh, lapan, lapan, sepuluh, dua belas, lima belas. Mod ialah lapan. Untuk median, ambil purata dua nilai tengah iaitu lapan tambah sepuluh bahagi dua menjadi sembilan. Jumlah enam puluh dibahagi enam memberi min sepuluh."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh pada zon tiga. Apabila mengira jumlah untuk min, semak bilangan nombor yang ditambah supaya tepat sama dengan pembahagi."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 12.1A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Suhu harian (°C) selama 6 hari ialah 31, 29, 34, 30, 31, 33. Apakah median bagi set data tersebut?",
+              "options": [
+                "31.0 °C",
+                "31.5 °C",
+                "32.0 °C",
+                "30.5 °C"
+              ],
+              "answer": 0,
+              "explanation": "Susun menaik: 29, 30, 31, 31, 33, 34. Dua nilai tengah ialah 31 dan 31, maka median = (31 + 31) / 2 = 31.0 °C.",
+              "spokenText": "Soalan pertama pada kad enam memberi enam bacaan suhu harian. Susun dahulu keenam enam nombor dari paling rendah hingga paling tinggi, kemudian cari purata bagi dua nombor di kedudukan tengah iaitu ketiga dan keempat."
+            },
+            {
+              "q": "Min bagi lima nombor 14, 18, x, 22, 16 ialah 18. Hitung nilai x.",
+              "options": [
+                "18",
+                "20",
+                "22",
+                "24"
+              ],
+              "answer": 1,
+              "explanation": "Jumlah lima nombor = 5 × 18 = 90. Hasil tambah empat nombor diberi ialah 14 + 18 + 22 + 16 = 70. Maka x = 90 - 70 = 20.",
+              "spokenText": "Pada kad tujuh, kita tahu min bagi lima nombor ialah lapan belas. Darabkan lapan belas dengan lima untuk mendapatkan jumlah keseluruhan lima nombor itu, kemudian tolak hasil tambah empat nombor yang telah diberi bagi mencari nilai eks."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan dalam zon empat untuk menguji kefahaman asas mod, median dan min."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 12.1A & Jambatan Ke Jadual Kekerapan",
+          "takeaways": [
+            "Sentiasa susun data secara menaik sebelum menentukan median.",
+            "Mod boleh tiada atau lebih daripada satu jika dua nilai berkongsi kekerapan tertinggi.",
+            "Jumlah data = Min × Bilangan data (berguna untuk mencari nilai yang hilang)."
+          ],
+          "examReminder": "Jika soalan meminta median bagi data genap, tunjukkan pengiraan (nilai tengah 1 + nilai tengah 2) ÷ 2 dalam jalan kerja.",
+          "nextLessonId": "m2-12-2",
+          "nextLessonLabel": "Sambung Kelas 12.1B: Jadual Kekerapan & Kesan Nilai Ekstrem",
+          "spokenText": "Bagus! Kamu telah menguasai cara menentukan mod, median dan min daripada senarai data tak terkumpul dalam dua belas perpuluhan satu ei. Seterusnya, kita akan mengira sukatan daripada jadual kekerapan serta menganalisis kesan nilai ekstrem."
+        }
+      }
+    },
+    {
+      "id": "m2-12-2",
+      "code": "12.1B",
+      "title": "Jadual Kekerapan, Kelas Mod & Kesan Nilai Ekstrem",
+      "shortTitle": "Jadual Kekerapan & Nilai Ekstrem",
+      "pages": "Subtopik 12.1",
+      "sp": "SP 12.1.2 – 12.1.5",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Jika Satu Gaji Pengarah Terlalu Tinggi, Adakah Purata Gaji Masih Adil?",
+          "hook": "Bayangkan 4 pekerja bergaji sekitar RM2 000 dan seorang pengurus bergaji RM7 200. Purata gaji meningkat menjadi RM3 000 walaupun hampir semua pekerja tidak menerimanya! Mari belajar mengira daripada jadual kekerapan dan memilih sukatan paling tepat.",
+          "objectives": [
+            "Menentukan mod, median dan min daripada jadual kekerapan data tak terkumpul.",
+            "Mengenal pasti kesan nilai ekstrem terhadap min, median dan mod.",
+            "Memilih sukatan kecenderungan memusat yang paling sesuai mengikut jenis data."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke kelas dua belas perpuluhan satu bi iaitu Jadual Kekerapan dan Kesan Nilai Ekstrem. Hari ini kita belajar mengira mod, median dan min terus daripada jadual kekerapan serta membuat keputusan memilih sukatan paling sesuai apabila wujud nilai ekstrem."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Rumus Jadual Kekerapan & Panduan Memilih Sukatan Terbaik",
+          "diagramType": "m2-outlier-frequency",
+          "diagramCaption": "Rajah 12.1B: Min jadual kekerapan ialah Jumlah(fx) ÷ Jumlah(f), manakala median digunakan apabila wujud nilai ekstrem dan mod digunakan untuk data kategori.",
+          "formulaBox": "Min jadual = Jumlah(f × x) / Jumlah(f)   |   Ada nilai ekstrem -> Guna MEDIAN",
+          "diagramSpoken": "Lihat rajah pada kad dua. Kotak ungu di kiri menunjukkan rumus min jadual kekerapan iaitu jumlah hasil darab ef dan eks dibahagikan dengan jumlah kekerapan ef. Kotak merah jambu di kanan pula merumuskan cara memilih min, median atau mod sebagai wakil terbaik data.",
+          "conceptsSpoken": "Kad tiga menghuraikan empat konsep utama pelajaran ini. Pertama, dalam jadual kekerapan, jangan sekali kali membahagi jumlah ef eks dengan bilangan baris jadual tetapi bahagi dengan jumlah kekerapan. Kedua, median dicari menggunakan kekerapan longgokan. Ketiga, nilai ekstrem menarik min secara ketara. Keempat, mod sesuai untuk data bukan nombor atau saiz barang laris.",
+          "concepts": [
+            {
+              "term": "Min & Mod Daripada Jadual Kekerapan",
+              "desc": "Mod ialah nilai x dengan kekerapan f paling tinggi. Min = Jumlah(f × x) ÷ Jumlah(f)."
+            },
+            {
+              "term": "Median Daripada Jadual Kekerapan",
+              "desc": "Hitung jumlah kekerapan N = Jumlah(f), kemudian cari kedudukan tengah (N+1)/2 dalam lajur kekerapan longgokan."
+            },
+            {
+              "term": "Kesan Nilai Ekstrem (Terpencil)",
+              "desc": "Nilai yang jauh lebih besar atau kecil daripada data lain akan menarik min ke arahnya, tetapi median dan mod hampir tidak berubah."
+            },
+            {
+              "term": "Memilih Sukatan Yang Paling Sesuai",
+              "desc": "Guna Min jika data sekata tanpa nilai ekstrem; guna Median jika ada nilai ekstrem; guna Mod untuk data kategori atau item paling popular."
+            }
+          ],
+          "spokenText": "Fahami sebab di sebalik pemilihan sukatan pada zon dua. Jika data mengandungi satu nombor yang luar biasa tinggi atau rendah, median ialah wakil yang jauh lebih jujur daripada min."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Jadual Kekerapan & Analisis Gaji Nilai Ekstrem",
+          "examples": [
+            {
+              "title": "Contoh 1: Mod, Median & Min Daripada Jadual Kekerapan (20 Murid)",
+              "problem": "Bilangan buku dibaca 20 murid dalam sebulan: 0 buku (f=2), 1 buku (f=5), 2 buku (f=8), 3 buku (f=4), 4 buku (f=1). Tentukan mod, median dan min.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari mod dan jumlah kekerapan N",
+                  "math": "Kekerapan tertinggi f = 8 pada 2 buku -> Mod = 2;   N = 2 + 5 + 8 + 4 + 1 = 20",
+                  "note": "Mod ialah nilai data (2 buku), bukan kekerapannya (8)!"
+                },
+                {
+                  "label": "Langkah 2 — Gunakan kekerapan longgokan untuk median (ke-10 & ke-11)",
+                  "math": "Longgokan: 0->2, 1->7, 2->15. Data ke-10 & ke-11 berada dalam kelompok 2 -> Median = 2",
+                  "note": "Semak: 7 data pertama ialah 0 atau 1, data ke-8 hingga ke-15 ialah 2."
+                },
+                {
+                  "label": "Langkah 3 — Kira min dengan Jumlah(f × x) / N",
+                  "math": "Jumlah(fx) = 0(2) + 1(5) + 2(8) + 3(4) + 4(1) = 0 + 5 + 16 + 12 + 4 = 37  ->  Min = 37 / 20 = 1.85",
+                  "note": "Min bilangan buku ialah 1.85 buah buku."
+                }
+              ],
+              "answer": "Mod = 2 buku, Median = 2 buku, Min = 1.85 buku.",
+              "spokenText": "Pada kad empat, kita mengira mod, median dan min bagi jadual buku dibaca dua puluh murid. Kekerapan tertinggi lapan berlaku pada dua buku, maka mod ialah dua. Kekerapan longgokan mencapai lima belas pada dua buku, menempatkan data kesepuluh dan kesebelas pada dua sebagai median. Jumlah hasil darab tiga puluh tujuh dibahagi dua puluh memberi min satu perpuluhan lapan lima."
+            },
+            {
+              "title": "Contoh 2: Kesan Nilai Ekstrem Pada Gaji Pekerja",
+              "problem": "Gaji bulanan 5 orang pekerja ialah RM1 800, RM1 900, RM2 000, RM2 100 dan RM7 200. Bandingkan min dan median, serta nyatakan sukatan paling sesuai.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tentukan median dan min asal",
+                  "math": "Median = RM2 000 (nilai ke-3);   Min = (1800 + 1900 + 2000 + 2100 + 7200) / 5 = 15 000 / 5 = RM3 000",
+                  "note": "RM7 200 ialah nilai ekstrem yang jauh lebih tinggi daripada empat gaji lain."
+                },
+                {
+                  "label": "Langkah 2 — Nilai kesesuaian sukatan",
+                  "math": "Min (RM3 000) > gaji 4 daripada 5 pekerja; Median (RM2 000) tepat di tengah",
+                  "note": "Median tidak terpengaruh oleh nilai ekstrem RM7 200."
+                }
+              ],
+              "answer": "Median = RM2 000 paling sesuai kerana min = RM3 000 dipengaruhi nilai ekstrem RM7 200.",
+              "spokenText": "Kad lima membandingkan min dan median apabila wujud gaji ekstrem tujuh ribu dua ratus ringgit. Susunan tertib memberi median dua ribu ringgit tepat di tengah. Namun apabila mengira min, jumlah lima belas ribu dibahagi lima melonjak kepada tiga ribu ringgit. Oleh itu median ialah sukatan paling sesuai."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh pada zon tiga. Awas kesilapan menyebut lapan sebagai mod dalam Contoh Satu; mod sentiasa merujuk nilai pemboleh ubah eks iaitu dua buku, bukannya nilai kekerapan ef."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 12.1B & Aplikasi",
+          "checks": [
+            {
+              "q": "Sebuah kedai kasut sukan merekod saiz kasut yang terjual sepanjang minggu untuk memesan stok saiz paling laris daripada pembekal. Sukatan manakah paling sesuai digunakan?",
+              "options": [
+                "Min",
+                "Median",
+                "Mod",
+                "Julat"
+              ],
+              "answer": 2,
+              "explanation": "Saiz kasut paling laris ialah nilai dengan kekerapan jualan paling tinggi, maka Mod ialah sukatan paling sesuai (min seperti saiz 7.4 tidak wujud di kedai).",
+              "spokenText": "Soalan pertama pada kad enam menguji pemilihan sukatan paling sesuai bagi pemilik kedai kasut sukan yang ingin menambah stok paling laris. Fikirkan sukatan manakah yang mengenal pasti item paling kerap dibeli oleh pelanggan."
+            },
+            {
+              "q": "Diberi set data 4, 5, 5, 6, 7, 8, 35 dengan nilai ekstrem 35. Jika nilai 35 dikeluarkan, apakah yang berlaku kepada min dan median?",
+              "options": [
+                "Min menurun ketara manakala median menurun sedikit daripada 6 kepada 5.5",
+                "Min meningkat ketara manakala median kekal 6",
+                "Kedua-dua min dan median meningkat",
+                "Min tidak berubah manakala median menjadi 35"
+              ],
+              "answer": 0,
+              "explanation": "Asal: min = 70/7 = 10, median = 6. Tanpa 35 (6 data: 4, 5, 5, 6, 7, 8): min = 35/6 ≈ 5.83 (turun ketara!), manakala median = (5 + 6)/2 = 5.5.",
+              "spokenText": "Pada kad tujuh, satu set tujuh nombor mengandungi nilai ekstrem tiga puluh lima. Jika nombor tiga puluh lima itu dibuang, kirakan min baharu daripada enam nombor yang tinggal dan bandingkan dengan median baharu untuk melihat mana satu yang berubah paling ketara."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan ini sebelum menamatkan Bab Dua Belas Sukatan Kecenderungan Memusat."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 12! Sedia Untuk Latihan Flashcard",
+          "takeaways": [
+            "Daripada jadual kekerapan: Min = Jumlah(f × x) ÷ Jumlah(f), dan gunakan kekerapan longgokan untuk mencari median.",
+            "Mod ialah nilai x dengan f tertinggi, BUKAN nilai f itu sendiri.",
+            "Pilih Median apabila ada nilai ekstrem, Min jika data seragam, dan Mod untuk item popular/kategori."
+          ],
+          "examReminder": "Dalam soalan justifikasi pemilihan sukatan, nyatakan sebab spesifik seperti 'terdapat nilai ekstrem yang menyebabkan min tidak mewakili data sebenar'.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Teruskan ke Latihan Flashcard Bab 12",
+          "spokenText": "Tahniah! Kamu telah melengkapkan keseluruhan Bab Dua Belas Sukatan Kecenderungan Memusat daripada data senarai hingga jadual kekerapan dan analisis nilai ekstrem. Teruskan mengasah kemahiran kamu dengan latihan kad imbas interaktif."
+        }
+      }
+    }
+  ]
+}

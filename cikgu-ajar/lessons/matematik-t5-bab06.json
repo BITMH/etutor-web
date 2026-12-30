@@ -1,0 +1,608 @@
+{
+  "chapterId": "matematik-t5-bab06",
+  "form": 5,
+  "subject": "Matematik",
+  "bab": 6,
+  "title": "Nisbah dan Graf Fungsi Trigonometri",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 5 (m.s. 174–195)",
+  "practiceUrl": "../kssm/tingkatan-5/matematik/bab-6/",
+  "lessons": [
+    {
+      "id": "t5-6-1a",
+      "code": "6.1A",
+      "title": "Bulatan Unit, 4 Sukuan, Sudut Rujukan & Petua ASTC",
+      "shortTitle": "Bulatan Unit & Sukuan ASTC",
+      "pages": "m.s. 174–179",
+      "sp": "SP 6.1.1 – 6.1.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Dari Segi Tiga Bersudut Tegak ke Putaran 360°",
+          "hook": "Di Tingkatan 3, nisbah trigonometri hanya terhad kepada sudut tirus kurang daripada 90°. Bagaimana roda Ferris dan kompas kapal mengira sinus, kosinus dan tangen bagi sudut 138°, 239° hingga 360°? Jawapannya ialah bulatan unit!",
+          "objectives": [
+            "Menghubungkan koordinat-x, koordinat-y dan nisbah y/x pada bulatan unit dengan kos θ, sin θ dan tan θ.",
+            "Menentukan sukuan dan sudut rujukan sepadan α bagi mana-mana sudut θ antara 0° hingga 360°.",
+            "Menggunakan petua tanda ASTC untuk menilai fungsi trigonometri bagi sudut dalam sukuan II, III dan IV."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Lima, Bab Enam. Hari ini kita belajar enam perpuluhan satu ei mengikut buku teks muka surat seratus tujuh puluh empat hingga seratus tujuh puluh sembilan. Bagaimana kita mencari nilai sinus, kosinus dan tangen bagi sudut yang melebihi sembilan puluh darjah? Jawapannya bermula dengan bulatan unit berjejari satu."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Bulatan Unit, Empat Sukuan ASTC & Sudut Rujukan α",
+          "diagramType": "t5-unit-circle-astc",
+          "diagramCaption": "Rajah 6.1A: Empat sukuan bulatan unit mengikut petua tanda ASTC (I: Semua +, II: Sin +, III: Tan +, IV: Kos +) serta rumus sudut rujukan sepadan α bagi setiap sukuan.",
+          "formulaBox": "Bulatan Unit (r = 1): kos θ = x,  sin θ = y,  tan θ = y/x   |   Sukuan II: 180°-θ   |   III: θ-180°   |   IV: 360°-θ",
+          "diagramSpoken": "Perhatikan rajah bulatan unit dan jadual sukuan pada kad dua. Putaran sudut bermula dari paksi eks positif mengikut arah lawan jam. Dalam sukuan satu, semua nisbah positif. Dalam sukuan dua, hanya sinus positif. Dalam sukuan tiga, hanya tangen positif, dan dalam sukuan empat, hanya kosinus positif. Di kotak kanan tertera rumus sudut rujukan sepadan alfa bagi keempat sukuan.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan asas trigonometri. Pertama, pada bulatan unit berjejari satu, koordinat eks ialah kosinus teta, koordinat wai ialah sinus teta dan tangen teta ialah nisbah wai per eks. Kedua, sudut rujukan sepadan alfa sentiasa sudut tirus antara paksi eks dengan jejari. Ketiga, hafal petua tanda ei es ti si untuk menentukan tanda positif atau negatif. Keempat, pada sembilan puluh darjah dan dua ratus tujuh puluh darjah, nilai tangen tidak tertakrif.",
+          "concepts": [
+            {
+              "term": "Koordinat Bulatan Unit (r = 1)",
+              "desc": "Bagi titik (x, y) di lilitan bulatan unit pada sudut θ (arah lawan jam dari paksi-x positif): kos θ = x, sin θ = y dan tan θ = y/x."
+            },
+            {
+              "term": "Sudut Rujukan Sepadan (α)",
+              "desc": "Sudut tirus terhadap paksi-x terdekat: Sukuan I: α = θ; Sukuan II: α = 180° - θ; Sukuan III: α = θ - 180°; Sukuan IV: α = 360° - θ."
+            },
+            {
+              "term": "Petua Tanda ASTC",
+              "desc": "Sukuan I (0°–90°): Semua +; Sukuan II (90°–180°): Sin +; Sukuan III (180°–270°): Tan +; Sukuan IV (270°–360°): Kos +."
+            },
+            {
+              "term": "Lima Sudut Paksi Utama",
+              "desc": "0°/360°: (1, 0); 90°: (0, 1); 180°: (-1, 0); 270°: (0, -1). Pada 90° dan 270°, x = 0 maka nilai tan tidak tertakrif (÷ 0)."
+            }
+          ],
+          "spokenText": "Fahami konsep di zon dua dengan cermat. Kesilapan paling kerap berlaku apabila pelajar mengira sudut rujukan menggunakan paksi wai seperti sembilan puluh darjah atau dua ratus tujuh puluh darjah. Ingat, sudut rujukan alfa sentiasa diukur daripada paksi eks mendatar iaitu seratus lapan puluh darjah atau tiga ratus enam puluh darjah!"
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 1–4: Bulatan Unit & Sudut Rujukan",
+          "examples": [
+            {
+              "title": "Contoh 1 & 2 (Buku Teks m.s. 176–177): Sudut Rujukan & Tanda",
+              "problem": "Nyatakan hubungan setiap fungsi trigonometri berikut dengan sudut rujukan sepadannya: (a) sin 167°  (b) kos 258°  (c) tan 349°.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Semak sukuan 167° (Sukuan II: hanya sin +)",
+                  "math": "α = 180° - 167° = 13°  ->  sin 167° = +sin 13°",
+                  "note": "Sinus bernilai positif dalam Sukuan II."
+                },
+                {
+                  "label": "Langkah 2 — Semak sukuan 258° (Sukuan III: hanya tan +)",
+                  "math": "α = 258° - 180° = 78°  ->  kos 258° = -kos 78°",
+                  "note": "Kosinus bernilai negatif dalam Sukuan III."
+                },
+                {
+                  "label": "Langkah 3 — Semak sukuan 349° (Sukuan IV: hanya kos +)",
+                  "math": "α = 360° - 349° = 11°  ->  tan 349° = -tan 11°",
+                  "note": "Tangen bernilai negatif dalam Sukuan IV."
+                }
+              ],
+              "answer": "(a) +sin 13°; (b) -kos 78°; (c) -tan 11°.",
+              "spokenText": "Pada kad empat, kita menukar sudut besar kepada sudut rujukan sepadan. Pertama, seratus enam puluh tujuh darjah di sukuan dua memberi positif sin tiga belas darjah. Kedua, dua ratus lima puluh lapan darjah di sukuan tiga memberi negatif kos tujuh puluh lapan darjah. Ketiga, tiga ratus empat puluh sembilan darjah di sukuan empat memberi negatif tan sebelas darjah."
+            },
+            {
+              "title": "Contoh 3 & 4 (Buku Teks m.s. 177–178): Titik Bulatan Unit & Darjah-Minit",
+              "problem": "(a) Titik B(-0.8387, -0.5446) berada pada bulatan unit bagi sudut θ. Hitung sin θ, kos θ dan tan θ. (b) Dengan sudut rujukan sepadan, cari nilai tan 318°17′.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Baca terus koordinat (x, y) bagi (a)",
+                  "math": "sin θ = y = -0.5446  |  kos θ = x = -0.8387",
+                  "note": "Titik di Sukuan III -> sin dan kos negatif."
+                },
+                {
+                  "label": "Langkah 2 — Bahagi y dengan x untuk tan θ",
+                  "math": "tan θ = (-0.5446) ÷ (-0.8387) = +0.6493",
+                  "note": "Negatif bahagi negatif menghasilkan nilai tan positif."
+                },
+                {
+                  "label": "Langkah 3 — Kira sudut rujukan 318°17′ di Sukuan IV (tan -)",
+                  "math": "α = 360° - 318°17′ = 41°43′  ->  tan 318°17′ = -tan 41°43′ = -0.8915",
+                  "note": "1° = 60′; pastikan kalkulator berada dalam mod 'Deg'."
+                }
+              ],
+              "answer": "(a) sin θ = -0.5446, kos θ = -0.8387, tan θ = 0.6493; (b) -0.8915.",
+              "spokenText": "Kad lima menunjukkan cara membaca titik bulatan unit dan sudut darjah minit. Bagi titik bi negatif sifar perpuluhan lapan tiga lapan tujuh dan negatif sifar perpuluhan lima empat empat enam, sinus ialah koordinat wai, kosinus ialah koordinat eks, dan tangen ialah bahagi keduanya iaitu positif sifar perpuluhan enam empat sembilan tiga. Bagi tangen tiga ratus lapan belas darjah tujuh belas minit di sukuan empat, tolak dari tiga ratus enam puluh darjah memberi negatif tangen empat puluh satu darjah empat puluh tiga minit bersamaan negatif sifar perpuluhan lapan sembilan satu lima."
+            }
+          ],
+          "spokenText": "Perhatikan papan putih di zon tiga. Ingat bahawa apabila mengira menggunakan kalkulator saintifik, sentiasa pastikan mod paparan adalah darjah bukan radian, dan ingat enam puluh minit bersamaan satu darjah."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 6.1A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Titik P(-0.6, -0.8) terletak pada lilitan suatu bulatan unit. Manakah himpunan nilai sin θ, kos θ dan tan θ yang TEPAT?",
+              "options": [
+                "sin θ = -0.8, kos θ = -0.6 dan tan θ = +1.3333",
+                "sin θ = -0.6, kos θ = -0.8 dan tan θ = +0.7500",
+                "sin θ = -0.8, kos θ = -0.6 dan tan θ = -1.3333",
+                "sin θ = +0.8, kos θ = -0.6 dan tan θ = -1.3333"
+              ],
+              "answer": 0,
+              "explanation": "sin θ = koordinat-y = -0.8 dan kos θ = koordinat-x = -0.6. Dalam Sukuan III, kedua-dua x dan y negatif, jadi tan θ = (-0.8)/(-0.6) = +4/3 ≈ +1.3333.",
+              "spokenText": "Soalan pertama pada kad enam menguji hubungan koordinat bulatan unit. Jangan tertukar mana satu koordinat yang mewakili sinus dan mana satu yang mewakili kosinus bagi titik pi negatif sifar perpuluhan enam dan negatif sifar perpuluhan lapan."
+            },
+            {
+              "q": "Manakah padanan ungkapan sudut rujukan sepadan yang TEPAT bagi kos 248° dan tan 318°?",
+              "options": [
+                "kos 248° = +kos 68° dan tan 318° = -tan 42°",
+                "kos 248° = -kos 68° dan tan 318° = -tan 42°",
+                "kos 248° = -kos 22° dan tan 318° = -tan 48°",
+                "kos 248° = -kos 68° dan tan 318° = +tan 42°"
+              ],
+              "answer": 1,
+              "explanation": "248° di Sukuan III (hanya tan +, jadi kos -) dengan α = 248° - 180° = 68°, memberi kos 248° = -kos 68°. 318° di Sukuan IV (hanya kos +, jadi tan -) dengan α = 360° - 318° = 42°, memberi tan 318° = -tan 42°.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, tentukan sukuan bagi dua ratus empat puluh lapan darjah dan tiga ratus lapan belas darjah terlebih dahulu. Gunakan petua tanda ei es ti si serta rumus sudut rujukan terhadap paksi eks."
+            }
+          ],
+          "spokenText": "Kini masa untuk semak faham di zon empat. Ingat pasangan koordinat eks kosinus dan wai sinus sebelum menentukan tanda setiap sukuan."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 6.1A & Menuju Sudut Khas serta Pencarian Sudut θ",
+          "takeaways": [
+            "Pada bulatan unit: kos θ = koordinat-x, sin θ = koordinat-y dan tan θ = y/x.",
+            "Petua ASTC menentukan tanda (+/-); sudut rujukan α sentiasa diukur dari paksi-x (180° atau 360°).",
+            "Nilai tan 90° dan tan 270° adalah tidak tertakrif kerana koordinat-x ialah 0."
+          ],
+          "examReminder": "Dalam SPM, jangan sekali-kali mengira sudut rujukan α dengan menolak daripada 90° atau 270°! Sentiasa guna 180° (Sukuan II & III) atau 360° (Sukuan IV).",
+          "nextLessonId": "t5-6-1b",
+          "nextLessonLabel": "Sambung Kelas 6.1B: Sudut Khas & Cari Sudut θ",
+          "spokenText": "Syabas, kamu sudah menguasai bulatan unit, sukuan ei es ti si dan sudut rujukan sepadan dalam enam perpuluhan satu ei. Ingat bahawa alfa sentiasa diukur dari paksi eks mendatar. Teruskan ke Kelas enam perpuluhan satu bi untuk menguasai sudut khas tanpa kalkulator dan cara mencari nilai sudut teta."
+        }
+      }
+    },
+    {
+      "id": "t5-6-1b",
+      "code": "6.1B",
+      "title": "Sudut Khas (30°, 45°, 60°) & Menentukan Sudut θ",
+      "shortTitle": "Sudut Khas & Cari Sudut teta",
+      "pages": "m.s. 180–183",
+      "sp": "SP 6.1.2 – 6.1.3",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Menyelesaikan Trigonometri Tanpa Kalkulator?",
+          "hook": "Dalam peperiksaan SPM, soalan sering menguji 'tanpa menggunakan kalkulator' bagi sudut 120°, 150°, 225° atau 300°, dan juga menyuruh kita mencari semua nilai sudut θ apabila nilai sin, kos atau tan diberi. Mari kuasai teknik pantas kedua-duanya!",
+          "objectives": [
+            "Menentukan nilai tepat sinus, kosinus dan tangen bagi sudut dalam sukuan II–IV yang sepadan dengan 30°, 45° dan 60° tanpa kalkulator.",
+            "Menentukan semua nilai sudut θ (0° ≤ θ ≤ 360°) apabila nilai sin θ, kos θ atau tan θ diberi.",
+            "Menyelesaikan masalah geometri dan aplikasi melibatkan sinus, kosinus dan tangen."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas enam perpuluhan satu bi, buku teks muka surat seratus lapan puluh hingga seratus lapan puluh tiga. Hari ini kita belajar menghafal nilai tepat sudut khas tiga puluh, empat puluh lima dan enam puluh darjah dalam bentuk surd serta teknik tiga langkah mencari semua nilai sudut teta apabila nilai nisbahnya diberi."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Jadual Sudut Khas & Kaedah 3 Langkah Mencari Sudut θ",
+          "diagramType": "t5-special-angles",
+          "diagramCaption": "Rajah 6.1B: Jadual nilai tepat sudut khas 30°, 45° dan 60° dalam bentuk pecahan serta punca kuasa dua, diikuti 3 langkah menentukan sudut θ dalam domain 0° ≤ θ ≤ 360°.",
+          "formulaBox": "sin 30° = 1/2,  sin 45° = √2/2,  sin 60° = √3/2   |   Cari θ: (1) Sukuan ASTC -> (2) α = f⁻¹(|nilai|) -> (3) Kira θ",
+          "diagramSpoken": "Perhatikan jadual sudut khas pada kad dua. Bagi sudut tiga puluh darjah, sinus ialah satu per dua, kosinus ialah punca kuasa dua tiga per dua dan tangen ialah satu per punca kuasa dua tiga. Bagi empat puluh lima darjah, sinus dan kosinus keduanya punca kuasa dua dua per dua manakala tangen ialah satu. Bagi enam puluh darjah, nilai sinus dan kosinus bertukar tempat dengan sudut tiga puluh darjah dan tangen ialah punca kuasa dua tiga.",
+          "conceptsSpoken": "Kad tiga merumuskan empat kemahiran penting. Pertama, guna sudut rujukan tiga puluh, empat puluh lima atau enam puluh darjah bersama tanda sukuan untuk menilai sudut tanpa kalkulator. Kedua, apabila mencari sudut teta daripada nilai nisbah, tanda positif atau negatif sentiasa menunjukkan dua sukuan yang mungkin. Ketiga, sentiasa abaikan tanda negatif semasa mengira sudut rujukan alfa dengan songsangan kalkulator. Keempat, dalam masalah geometri garis lurus, sudut cakah atau refleks berkongsi segi tiga bersudut tegak bersebelahan.",
+          "concepts": [
+            {
+              "term": "Nilai Tepat Sudut Khas",
+              "desc": "sin(30°, 45°, 60°) = 1/2, √2/2, √3/2; kos(30°, 45°, 60°) = √3/2, √2/2, 1/2; tan(30°, 45°, 60°) = 1/√3, 1, √3."
+            },
+            {
+              "term": "Langkah 1 & 2 Mencari θ",
+              "desc": "Kenal pasti 2 sukuan daripada tanda (+/-) nilai yang diberi. Kemudian kira α = sin⁻¹/kos⁻¹/tan⁻¹ menggunakan nilai POSITIF sahaja (abaikan tanda negatif!)."
+            },
+            {
+              "term": "Langkah 3: Tukar α ke θ",
+              "desc": "Sukuan I: θ = α; Sukuan II: θ = 180° - α; Sukuan III: θ = 180° + α; Sukuan IV: θ = 360° - α."
+            },
+            {
+              "term": "Aplikasi Garis Lurus & Segi Tiga",
+              "desc": "Bagi sudut cakah/refleks di luar segi tiga bersudut tegak, tentukan sukuan berpandukan julat sudut dan baca panjang sisi segi tiga tegak sepadan untuk mendapat α."
+            }
+          ],
+          "spokenText": "Berhati hati dengan langkah kedua mencari sudut teta di zon dua. Jangan sesekali memasukkan tanda negatif ke dalam kalkulator apabila menekan butang songsang seperti kosinus songsang, kerana kalkulator mungkin memberi sudut cakah terus dan membuatkan kamu terlepas jawapan di sukuan ketiga. Sentiasa masukkan nilai positif untuk mencari alfa!"
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 5, 6 & 7: Sudut Khas, Cari θ & Geometri",
+          "examples": [
+            {
+              "title": "Contoh 5 (Buku Teks m.s. 180): Sudut Khas Tanpa Kalkulator",
+              "problem": "Tanpa menggunakan kalkulator saintifik, tentukan nilai tepat bagi (a) kos 150°, (b) tan 225° dan (c) sin 300°.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung kos 150° (Sukuan II: kos -)",
+                  "math": "α = 180° - 150° = 30°  ->  kos 150° = -kos 30° = -√3 / 2",
+                  "note": "Guna jadual sudut khas bagi kos 30° = √3/2."
+                },
+                {
+                  "label": "Langkah 2 — Hitung tan 225° (Sukuan III: tan +)",
+                  "math": "α = 225° - 180° = 45°  ->  tan 225° = +tan 45° = 1",
+                  "note": "Tangen positif di Sukuan III dan tan 45° = 1."
+                },
+                {
+                  "label": "Langkah 3 — Hitung sin 300° (Sukuan IV: sin -)",
+                  "math": "α = 360° - 300° = 60°  ->  sin 300° = -sin 60° = -√3 / 2",
+                  "note": "Sinus negatif di Sukuan IV dan sin 60° = √3/2."
+                }
+              ],
+              "answer": "(a) -√3/2; (b) 1; (c) -√3/2.",
+              "spokenText": "Pada kad empat, kita menyelesaikan contoh lima tanpa kalkulator. Pertama, kosinus seratus lima puluh darjah di sukuan dua bersamaan negatif kosinus tiga puluh darjah iaitu negatif punca kuasa dua tiga per dua. Kedua, tangen dua ratus dua puluh lima darjah di sukuan tiga bersamaan positif tangen empat puluh lima darjah iaitu satu. Ketiga, sinus tiga ratus darjah di sukuan empat bersamaan negatif sinus enam puluh darjah iaitu negatif punca kuasa dua tiga per dua."
+            },
+            {
+              "title": "Contoh 6(b) & 7 (Buku Teks m.s. 181–182): Mencari θ & Garis Lurus",
+              "problem": "(a) Diberi kos θ = -0.4226 dan 0° ≤ θ ≤ 360°, hitung sudut θ. (b) Dalam segi tiga bersudut tegak PQR (bersudut tegak di Q, PQ = 3 cm) dan garis lurus QRS dengan QS = 8 cm serta QR = RS, hitung tan y bagi sudut pelurus y = ∠PRS.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari sukuan & α bagi kos θ = -0.4226",
+                  "math": "kos negatif -> Sukuan II & III  |  α = kos⁻¹(0.4226) = 65°",
+                  "note": "Abaikan tanda negatif semasa mencari α = 65°."
+                },
+                {
+                  "label": "Langkah 2 — Kira kedua-dua nilai θ",
+                  "math": "θ = 180° - 65° = 115°  atau  θ = 180° + 65° = 245°",
+                  "note": "Dua penyelesaian sah dalam julat 0° hingga 360°."
+                },
+                {
+                  "label": "Langkah 3 — Selesaikan masalah geometri (b)",
+                  "math": "QR = 8 ÷ 2 = 4 cm; PR = √(3² + 4²) = 5 cm; tan y = -tan ∠PRQ = -3/4",
+                  "note": "Sudut pelurus y ialah sudut cakah (Sukuan II), maka tan y negatif."
+                }
+              ],
+              "answer": "(a) θ = 115° atau 245°; (b) tan y = -3/4.",
+              "spokenText": "Kad lima menunjukkan cara mencari sudut teta dalam contoh enam dan contoh tujuh. Apabila kosinus teta negatif sifar perpuluhan empat dua dua enam, tanda negatif bermakna teta berada di sukuan dua atau tiga. Dengan mengira songsang kosinus bagi nilai positif, sudut rujukan ialah enam puluh lima darjah, memberi jawapan seratus lima belas darjah dan dua ratus empat puluh lima darjah. Bagi contoh tujuh pula, sudut pelurus wai adalah cakah, maka tangen wai ialah negatif tiga per empat."
+            }
+          ],
+          "spokenText": "Teliti langkah di zon tiga. Untuk sebarang persamaan trigonometri dalam julat penuh sifar hingga tiga ratus enam puluh darjah, hampir semua nilai bukan paksi mempunyai tepat dua nilai sudut teta."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 6.1B Dalam Kelas",
+          "checks": [
+            {
+              "q": "Diberi kos θ = -0.5 dengan keadaan 0° ≤ θ ≤ 360°. Apakah kesemua nilai sudut θ yang tepat?",
+              "options": [
+                "120° dan 240°",
+                "60° dan 300°",
+                "150° dan 210°",
+                "120° dan 300°"
+              ],
+              "answer": 0,
+              "explanation": "kos θ bernilai negatif dalam Sukuan II dan Sukuan III. Sudut rujukan sepadan α = kos⁻¹(0.5) = 60°. Maka θ = 180° - 60° = 120° dan θ = 180° + 60° = 240°.",
+              "spokenText": "Soalan pertama pada kad enam menguji pencarian sudut teta bagi kosinus teta bersamaan negatif sifar perpuluhan lima. Kenal pasti dua sukuan di mana kosinus bernilai negatif, kemudian guna sudut khas yang nilai kosinusnya satu per dua."
+            },
+            {
+              "q": "Jarum minit sebuah jam diputar mengikut arah lawan jam dari nombor 2 ke nombor 7. Hitung sudut θ yang dicangkum dan nilai tepat kos θ tanpa menggunakan kalkulator.",
+              "options": [
+                "θ = 150° dan kos 150° = -√3 / 2",
+                "θ = 210° dan kos 210° = -√3 / 2",
+                "θ = 210° dan kos 210° = +√3 / 2",
+                "θ = 240° dan kos 240° = -1 / 2"
+              ],
+              "answer": 1,
+              "explanation": "Arah lawan jam dari nombor 2 ke nombor 7 (2 -> 1 -> 12 -> 11 -> 10 -> 9 -> 8 -> 7) merangkumi 7 selang jam = 7 × 30° = 210°. Sudut 210° di Sukuan III (α = 30°), jadi kos 210° = -kos 30° = -√3/2.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, bilang berapa selang jam yang dilalui jarum minit dari nombor dua ke nombor tujuh mengikut arah lawan jam. Setiap selang mewakili tiga puluh darjah. Setelah mendapat sudut teta, cari nilai tepat kosinusnya."
+            }
+          ],
+          "spokenText": "Selesaikan dua soalan di zon empat. Sentiasa semak arah putaran dan pastikan kamu mengambil sukuan yang betul."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 6.1B & Menuju Graf Fungsi Trigonometri",
+          "takeaways": [
+            "Hafal nilai tepat sudut khas 30°, 45° dan 60° dalam bentuk pecahan dan surd (tanpa kalkulator).",
+            "Untuk mencari θ dari nilai nisbah: (1) Tentukan 2 sukuan daripada tanda +/-, (2) Kira α daripada nilai positif, (3) Tukar α ke sukuan.",
+            "Dalam masalah jam dan geometri, setiap 1 selang nombor jam = 30° dan sudut pelurus pada garis lurus berada di Sukuan II."
+          ],
+          "examReminder": "Dalam SPM, jangan tulis satu sudut sahaja apabila julat diberi 0° ≤ θ ≤ 360° — semak kedua-dua sukuan yang sepadan dengan tanda positif/negatif soalan!",
+          "nextLessonId": "t5-6-2a",
+          "nextLessonLabel": "Sambung Kelas 6.2A: Graf Sinus, Kosinus & Tangen",
+          "spokenText": "Tahniah, kamu sudah menguasai sudut khas dan pencarian sudut teta dalam enam perpuluhan satu bi. Sekarang kita beralih daripada bulatan unit kepada gelombang fungsi. Klik ke Kelas enam perpuluhan dua ei untuk mempelajari graf sinus, kosinus dan tangen."
+        }
+      }
+    },
+    {
+      "id": "t5-6-2a",
+      "code": "6.2A",
+      "title": "Ciri-Ciri Graf Sinus, Kosinus & Tangen (0° ≤ x ≤ 360°)",
+      "shortTitle": "Graf Sinus, Kosinus & Tangen",
+      "pages": "m.s. 184–188",
+      "sp": "SP 6.2.1",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengapa Gelombang Jantung ECG & Pasang Surut Berbentuk Sinus?",
+          "hook": "Apabila doktor melihat bacaan elektrokardiogram (ECG) atau jurutera merakam bunyi di osiloskop, bentuk gelombang yang berulang setiap kitaran itu sebenarnya ialah graf fungsi trigonometri!",
+          "objectives": [
+            "Melukis dan mengenal pasti bentuk graf asas y = sin x, y = kos x dan y = tan x bagi 0° ≤ x ≤ 360°.",
+            "Menyatakan nilai maksimum, nilai minimum, pintasan-x dan pintasan-y bagi setiap graf fungsi asas.",
+            "Menentukan jenis graf dan nilai ekstrem apabila domain graf dihadkan kepada selang tertentu."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas enam perpuluhan dua ei, buku teks muka surat seratus lapan puluh empat hingga seratus lapan puluh lapan. Pernahkah kamu melihat graf denyutan jantung di hospital? Itulah aplikasi nyata graf fungsi trigonometri yang berulang secara berkala. Mari kita kenali tiga graf asas iaitu sinus, kosinus dan tangen."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Perbandingan Ciri Lengkap Graf y = sin x, kos x & tan x",
+          "diagramType": "t5-trig-graphs",
+          "diagramCaption": "Rajah 6.2A: Graf y = sin x (mula di 0, puncak di 90°) dan y = kos x (mula di 1, lembah di 180°), serta ciri graf y = tan x yang mempunyai asimptot di 90° dan 270° dengan tempoh 180°.",
+          "formulaBox": "Tempoh sin x & kos x = 360° (Julat [-1, 1])   |   Tempoh tan x = 180° (Tiada maks/min; asimptot x = 90°, 270°)",
+          "diagramSpoken": "Perhatikan rajah perbandingan graf trigonometri pada kad dua. Garis biru ialah lengkung sinus yang bermula pada sifar, mencapai puncak satu pada sembilan puluh darjah dan lembah negatif satu pada dua ratus tujuh puluh darjah. Garis hijau putus putus ialah lengkung kosinus yang bermula pada puncak satu, turun ke negatif satu pada seratus lapan puluh darjah dan kembali ke satu pada tiga ratus enam puluh darjah.",
+          "conceptsSpoken": "Kad tiga merumuskan empat ciri utama tiga graf asas. Pertama, graf sinus bermula di asalan dan memintas paksi eks pada sifar, seratus lapan puluh dan tiga ratus enam puluh darjah. Kedua, graf kosinus bermula di puncak satu dan memintas paksi eks pada sembilan puluh serta dua ratus tujuh puluh darjah. Ketiga, graf tangen tidak mempunyai nilai maksimum atau minimum dan mempunyai asimptot tegak pada sembilan puluh dan dua ratus tujuh puluh darjah. Keempat, tempoh satu kitaran lengkap bagi sinus dan kosinus ialah tiga ratus enam puluh darjah manakala tangen ialah seratus lapan puluh darjah.",
+          "concepts": [
+            {
+              "term": "Graf Sinus (y = sin x)",
+              "desc": "Pintasan-y = 0; Pintasan-x = 0°, 180°, 360°. Maksimum = 1 (di 90°), Minimum = -1 (di 270°). Tempoh = 360°."
+            },
+            {
+              "term": "Graf Kosinus (y = kos x)",
+              "desc": "Pintasan-y = 1; Pintasan-x = 90°, 270°. Maksimum = 1 (di 0° & 360°), Minimum = -1 (di 180°). Tempoh = 360°."
+            },
+            {
+              "term": "Graf Tangen (y = tan x)",
+              "desc": "Pintasan-y = 0; Pintasan-x = 0°, 180°, 360°. Nilai dari -∞ hingga +∞ (tiada maks/min). Asimptot tegak di x = 90° dan 270°; Tempoh = 180°."
+            },
+            {
+              "term": "Kunci Membeza Graf Sepintas Lalu",
+              "desc": "Lihat titik mula di x = 0° (sin & tan = 0; kos = 1) dan periksa kewujudan garis asimptot putus-putus (hanya ada pada tangen)."
+            }
+          ],
+          "spokenText": "Fokus kepada perbezaan antara pintasan dengan asimptot di zon dua. Graf sinus dan kosinus sentiasa bersambung licin antara negatif satu hingga satu. Sebaliknya, graf tangen terputus di sembilan puluh darjah dan dua ratus tujuh puluh darjah kerana nilai tangen tidak tertakrif di situ, lalu membentuk garis asimptot yang tidak pernah disentuh lengkung."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Kelas (Latih Kendiri 6.2a): Mengenal Pasti & Melakar Graf",
+          "examples": [
+            {
+              "title": "Contoh 1 (Latih Kendiri 6.2a Q1 & Q4): Kenal Pasti Ciri Graf",
+              "problem": "Nyatakan sama ada graf berikut ialah sinus, kosinus atau tangen serta nilai maksimumnya jika ada: (a) Graf A bermula pada (0°, 1), memintas paksi-x di 90° dan mencapai -1 di 180°. (b) Graf B mencanak ke +∞ mendekati x = 90° dari kiri dan muncul dari -∞ selepas x = 90°.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Analisis Graf A pada x = 0°, 90° dan 180°",
+                  "math": "(0°, 1), (90°, 0), (180°, -1)  ->  Graf Kosinus (y = kos x)",
+                  "note": "Nilai maksimum = 1 pada x = 0° dan x = 360°."
+                },
+                {
+                  "label": "Langkah 2 — Analisis asimptot tegak Graf B di x = 90°",
+                  "math": "Tidak tertakrif di 90° (asimptot)  ->  Graf Tangen (y = tan x)",
+                  "note": "Graf tangen tiada nilai maksimum (menuju ∞)."
+                }
+              ],
+              "answer": "(a) y = kos x (maksimum 1 pada 0° & 360°); (b) y = tan x (tiada nilai maksimum).",
+              "spokenText": "Pada kad empat, kita belajar mengecam jenis graf daripada ciri pentingnya. Graf ei bermula di puncak satu pada sifar darjah dan turun ke negatif satu pada seratus lapan puluh darjah, maka ia pasti graf kosinus dengan nilai maksimum satu. Graf bi pula mencanak tanpa had mendekati sembilan puluh darjah, ciri mutlak bagi graf tangen yang tiada nilai maksimum."
+            },
+            {
+              "title": "Contoh 2 (Latih Kendiri 6.2a Q2 & Q3): Graf pada Domain Terhad",
+              "problem": "(a) Pada domain 0° ≤ x ≤ 90°, lengkung I berada di atas lengkung II pada x = 45° apabila nilai I ialah 1 dan nilai II ialah 0.7071, manakala lengkung III bermula di (0°, 1). Kenal pasti persamaan I, II dan III. (b) Jika graf y = kos x dilakar untuk 45° ≤ x ≤ 225°, nyatakan nilai maksimum dan minimumnya dalam julat itu.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Padankan titik (0°, 1) dan titik (45°, 1)",
+                  "math": "tan 45° = 1 (Graf I)  |  sin 45° = 0.7071 & bermula (0°, 0) (Graf II)  |  kos 0° = 1 (Graf III)",
+                  "note": "Pada x = 45°, nilai sin 45° = kos 45° ≈ 0.7071 tetapi sin menaik manakala kos menurun."
+                },
+                {
+                  "label": "Langkah 2 — Semak titik sempadan & lembah untuk 45° ≤ x ≤ 225° bagi kos x",
+                  "math": "kos 45° = 0.7071;  kos 180° = -1 (minimum);  kos 225° = -0.7071",
+                  "note": "Maksimum dalam domain terhad ini ialah 0.7071 di x = 45°."
+                }
+              ],
+              "answer": "(a) I: y = tan x, II: y = sin x, III: y = kos x; (b) Maksimum = 0.7071 (di 45°), Minimum = -1 (di 180°).",
+              "spokenText": "Kad lima menguji graf pada julat sudut yang terhad. Pada empat puluh lima darjah, tangen empat puluh lima ialah satu, manakala sinus empat puluh lima dan kosinus empat puluh lima keduanya sifar perpuluhan tujuh sifar tujuh satu, tetapi graf kosinus bermula dari satu dan graf sinus bermula dari sifar. Apabila domain kosinus dihadkan antara empat puluh lima hingga dua ratus dua puluh lima darjah, nilai paling tinggi ialah sifar perpuluhan tujuh sifar tujuh satu pada empat puluh lima darjah dan paling rendah ialah negatif satu pada seratus lapan puluh darjah."
+            }
+          ],
+          "spokenText": "Perhatikan papan putih di zon tiga. Apabila melakar graf pada domain terhad seperti empat puluh lima hingga dua ratus dua puluh lima darjah, jangan mula dari sifar darjah — hitung titik hujung domain dan mana mana puncak atau lembah di antaranya."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 6.2A Dalam Kelas",
+          "checks": [
+            {
+              "q": "Manakah kenyataan yang TEPAT mengenai graf asas fungsi tangen y = tan x bagi 0° ≤ x ≤ 360°?",
+              "options": [
+                "Mempunyai nilai maksimum 1 di x = 90° dan tempoh 360°",
+                "Memintas paksi-x pada 90° dan 270° dengan amplitud 1",
+                "Memintas paksi-x pada 0°, 180° dan 360°, mempunyai asimptot tegak di 90° dan 270°, dan tempohnya 180°",
+                "Bermula pada titik (0°, 1) dan tidak mempunyai pintasan-x"
+              ],
+              "answer": 2,
+              "explanation": "Graf y = tan x bermula di (0°, 0), memintas paksi-x pada 0°, 180° dan 360°, mempunyai asimptot di 90° dan 270°, tiada nilai maksimum/minimum dan berulang setiap 180°.",
+              "spokenText": "Soalan pertama pada kad enam menguji ciri lengkap graf tangen. Semak di manakah pintasan eks, di manakah asimptot tegaknya dan berapakah tempoh satu kitaran lengkap bagi tangen."
+            },
+            {
+              "q": "Bagi graf y = kos x dalam julat 0° ≤ x ≤ 360°, pada nilai x yang manakah graf tersebut memintas paksi-x dan mencapai nilai minimum -1?",
+              "options": [
+                "Pintasan-x pada 0°, 180°, 360°; minimum -1 pada 270°",
+                "Pintasan-x pada 90° dan 270°; minimum -1 pada 180°",
+                "Pintasan-x pada 90° dan 270°; minimum -1 pada 270°",
+                "Pintasan-x pada 0° dan 360°; minimum -1 pada 180°"
+              ],
+              "answer": 1,
+              "explanation": "Graf y = kos x bermula di puncak (0°, 1), memintas paksi-x pada 90° dan 270°, dan mencapai lembah minimum -1 tepat di tengah pada x = 180°.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, bayangkan bentuk lengkung huruf yu bagi graf kosinus dari sifar hingga tiga ratus enam puluh darjah. Di manakah ia memintas paksi eks dan di manakah titik paling bawahnya?"
+            }
+          ],
+          "spokenText": "Uji kefahaman kamu di zon empat sebelum melangkah ke pelajaran terakhir Bab Enam. Pastikan kamu tidak tertukar titik pintasan graf sinus dengan kosinus."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 6.2A & Menuju Kesan Pemalar a, b, c",
+          "takeaways": [
+            "y = sin x: mula di (0°, 0), maks 1 (90°), min -1 (270°), tempoh 360°.",
+            "y = kos x: mula di (0°, 1), maks 1 (0°, 360°), min -1 (180°), tempoh 360°.",
+            "y = tan x: mula di (0°, 0), asimptot di 90° & 270°, tiada maks/min, tempoh 180°."
+          ],
+          "examReminder": "Dalam SPM, apabila melakar graf tan x, sentiasa lukis garis putus-putus menegak pada asimptot (cth. x = 90° dan 270°) supaya lengkung tidak menyilang garis tersebut.",
+          "nextLessonId": "t5-6-2b",
+          "nextLessonLabel": "Sambung Kelas 6.2B: Kesan a, b, c & Masalah KBAT",
+          "spokenText": "Syabas, kamu kini menguasai ciri graf sinus, kosinus dan tangen dalam enam perpuluhan dua ei. Sekarang tiba masanya untuk mengubah ketinggian, bilangan kitaran dan kedudukan graf. Teruskan ke Kelas terakhir iaitu enam perpuluhan dua bi."
+        }
+      }
+    },
+    {
+      "id": "t5-6-2b",
+      "code": "6.2B",
+      "title": "Kesan Pemalar a, b, c & Penyelesaian Masalah Graf Trigonometri",
+      "shortTitle": "Kesan a, b, c & Masalah KBAT",
+      "pages": "m.s. 189–195",
+      "sp": "SP 6.2.2",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Dari Ombak Pasang Surut Hingga Pernafasan Manusia",
+          "hook": "Pasang surut air laut tidak turun naik antara 1 m dan -1 m, sebaliknya berayun antara 2.0 m hingga 7.0 m setiap 12 jam! Dengan mengubah tiga pemalar a, b dan c dalam y = a sin(bx) + c, kita dapat memodelkan hampir semua fenomena berkala.",
+          "objectives": [
+            "Menghuraikan kesan perubahan pemalar a (amplitud & pantulan), b (bilangan kitaran & tempoh) dan c (anjakan menegak).",
+            "Menentukan amplitud, nilai maksimum, nilai minimum, tempoh serta asimptot fungsi trigonometri terubah.",
+            "Menyelesaikan masalah dunia sebenar (pernafasan, pasang surut, roda Ferris) yang dimodelkan oleh graf trigonometri."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas penutup Bab Enam, enam perpuluhan dua bi, mengikut buku teks muka surat seratus lapan puluh sembilan hingga seratus sembilan puluh lima. Hari ini kita melihat bagaimana tiga pemalar iaitu ei, bi dan si mengubah rupa graf trigonometri dan memodelkan situasi nyata seperti aliran udara pernafasan dan air pasang surut."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Peranan Pemalar a, b dan c pada y = a sin(bx) + c",
+          "diagramType": "t5-trig-abc",
+          "diagramCaption": "Rajah 6.2B: Perbandingan y = sin x (kelabu putus-putus) dengan graf terubah (merah) — a mengawal amplitud, b mengawal bilangan kitaran & tempoh (360°/b), manakala c menganjak graf secara menegak.",
+          "formulaBox": "Amplitud = |a| (sin/kos sahaja)   |   Tempoh sin/kos = 360°/b, tan = 180°/b   |   Maks = c + |a|, Min = c - |a|",
+          "diagramSpoken": "Perhatikan graf perbandingan pada kad dua. Lengkung kelabu putus putus ialah graf asas sinus eks, manakala lengkung merah telah berubah ketinggian, kekerapan dan kedudukannya. Di kotak sebelah kanan, ei ialah amplitud ketinggian dari garis tengah, bi ialah bilangan kitaran dengan tempoh tiga ratus enam puluh darjah bahagi bi, dan si ialah anjakan mencancang yang memberi julat antara si tolak nilai mutlak ei hingga si tambah nilai mutlak ei.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan pemalar ei, bi dan si. Pertama, amplitud sentiasa positif iaitu nilai mutlak ei, dan jika ei negatif graf akan terpantul songsang, manakala graf tangen tiada amplitud. Kedua, bagi sinus dan kosinus, tempoh ialah tiga ratus enam puluh darjah bahagi bi; bagi tangen pula tempoh ialah seratus lapan puluh darjah bahagi bi. Ketiga, pemalar si ialah garis keseimbangan yang menganjak graf ke atas atau ke bawah. Keempat, daripada data graf nyata, nilai si ialah purata maksimum dan minimum, manakala amplitud ialah separuh beza maksimum dan minimum.",
+          "concepts": [
+            {
+              "term": "Kesan a (Amplitud & Pantulan)",
+              "desc": "Amplitud = |a| (sentiasa positif). Jika a < 0, graf terpantul pada paksi keseimbangan y = c. Graf tangen tidak mempunyai amplitud."
+            },
+            {
+              "term": "Kesan b (Bilangan Kitaran & Tempoh)",
+              "desc": "b ialah bilangan kitaran dalam 360° (sin/kos) atau 180° (tan). Tempoh sin/kos = 360° ÷ b; Tempoh tan = 180° ÷ b."
+            },
+            {
+              "term": "Kesan c (Anjakan Menegak)",
+              "desc": "c > 0 anjak ke atas; c < 0 anjak ke bawah. Garis keseimbangan ialah y = c; Maksimum = c + |a| dan Minimum = c - |a|."
+            },
+            {
+              "term": "Membaca Model Daripada Graf",
+              "desc": "c = (Maks + Min) ÷ 2;  |a| = (Maks - Min) ÷ 2;  b = 360° ÷ Tempoh (atau b = 360° ÷ T jika tempoh diberi dalam masa/saat)."
+            }
+          ],
+          "spokenText": "Elakkan dua kesilapan klasik di zon dua. Pertama, walaupun persamaan tertulis negatif tiga sinus dua eks, amplitudnya tetap positif tiga kerana amplitud ialah jarak dari garis tengah. Kedua, untuk fungsi tangen seperti tangen dua eks, tempoh dikira daripada seratus lapan puluh darjah bahagi dua iaitu sembilan puluh darjah, bukannya tiga ratus enam puluh darjah!"
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 10 & Masalah Aplikasi Pasang Surut",
+          "examples": [
+            {
+              "title": "Contoh 10 (Buku Teks m.s. 191): Analisis y = 2 kos x + 1 & y = tan 0.5x - 1",
+              "problem": "Nyatakan amplitud, nilai maksimum, nilai minimum dan tempoh bagi (a) y = 2 kos x + 1 dan (b) y = tan 0.5x - 1 untuk 0° ≤ x ≤ 360°.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Ekstrak a, b, c bagi y = 2 kos x + 1",
+                  "math": "a = 2, b = 1, c = 1  ->  Amplitud = 2, Tempoh = 360°/1 = 360°",
+                  "note": "Maks = 1 + 2 = 3; Min = 1 - 2 = -1."
+                },
+                {
+                  "label": "Langkah 2 — Ekstrak a, b, c bagi y = tan 0.5x - 1",
+                  "math": "Tiada amplitud (graf tan); b = 0.5 -> Tempoh = 180° ÷ 0.5 = 360°",
+                  "note": "c = -1 menganjak graf 1 unit ke bawah; asimptot di 0.5x = 90° -> x = 180°."
+                }
+              ],
+              "answer": "(a) Amplitud 2, Maks 3, Min -1, Tempoh 360°; (b) Tiada amplitud, tiada maks/min, Tempoh 360°, asimptot x = 180°.",
+              "spokenText": "Pada kad empat, kita menganalisis contoh sepuluh. Untuk fungsi dua kosinus eks tambah satu, amplitudnya dua, tempoh tiga ratus enam puluh darjah, nilai maksimum tiga dan minimum negatif satu. Untuk tangen sifar perpuluhan lima eks tolak satu pula, graf tangen tiada amplitud, tempohnya seratus lapan puluh bahagi sifar perpuluhan lima bersamaan tiga ratus enam puluh darjah, dan graf dianjak satu unit ke bawah dengan asimptot tegak di seratus lapan puluh darjah."
+            },
+            {
+              "title": "Contoh KBAT Aplikasi: Pasang Surut Air Laut",
+              "problem": "Kedalaman air laut y (dalam meter) di sebuah jeti pada masa x jam selepas tengah malam dimodelkan oleh y = 2.5 kos(30x)° + 4.5. Hitung (a) tempoh satu kitaran pasang surut lengkap, (b) kedalaman air minimum dan (c) kedalaman air pada pukul 2:00 pagi (x = 2).",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung tempoh kitaran (b = 30°/jam)",
+                  "math": "Tempoh = 360° ÷ 30° = 12 jam",
+                  "note": "Kitaran berulang setiap 12 jam."
+                },
+                {
+                  "label": "Langkah 2 — Hitung kedalaman minimum (kos = -1)",
+                  "math": "y_min = 4.5 - 2.5 = 2.0 m",
+                  "note": "Nilai minimum bagi kos ialah -1, jadi 2.5(-1) + 4.5 = 2.0 m."
+                },
+                {
+                  "label": "Langkah 3 — Ganti x = 2 ke dalam persamaan",
+                  "math": "y = 2.5 kos(30 × 2)° + 4.5 = 2.5 kos 60° + 4.5 = 2.5(0.5) + 4.5 = 5.75 m",
+                  "note": "Sudut 60° ialah sudut khas (kos 60° = 0.5)."
+                }
+              ],
+              "answer": "(a) 12 jam; (b) 2.0 m; (c) 5.75 m.",
+              "spokenText": "Kad lima menunjukkan masalah ke bat air pasang surut. Dengan bi sama dengan tiga puluh, tempoh kitaran ialah tiga ratus enam puluh bahagi tiga puluh bersamaan dua belas jam. Kedalaman minimum ialah empat perpuluhan lima tolak dua perpuluhan lima bersamaan dua meter. Pada pukul dua pagi iaitu eks sama dengan dua, tiga puluh darab dua memberi enam puluh darjah, dan kosinus enam puluh darjah ialah sifar perpuluhan lima, memberi kedalaman lima perpuluhan tujuh lima meter."
+            }
+          ],
+          "spokenText": "Teliti langkah kerja di zon tiga. Untuk mencari kedudukan asimptot sebarang graf tangen terubah seperti tangen bi eks, samakan sudut bi eks dengan sembilan puluh darjah dan dua ratus tujuh puluh darjah."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 6.2B Dalam Kelas",
+          "checks": [
+            {
+              "q": "Nyatakan amplitud, nilai maksimum, nilai minimum dan tempoh bagi fungsi trigonometri y = -3 sin 2x + 4 bagi 0° ≤ x ≤ 360°.",
+              "options": [
+                "Amplitud = -3, Maks = 7, Min = 1, Tempoh = 180°",
+                "Amplitud = 3, Maks = 7, Min = 1, Tempoh = 180°",
+                "Amplitud = 3, Maks = 4, Min = -3, Tempoh = 360°",
+                "Amplitud = 3, Maks = 7, Min = -1, Tempoh = 90°"
+              ],
+              "answer": 1,
+              "explanation": "Amplitud sentiasa positif iaitu |-3| = 3. Garis tengah c = 4, maka Maks = 4 + 3 = 7 dan Min = 4 - 3 = 1. Kerana b = 2, Tempoh = 360° ÷ 2 = 180°.",
+              "spokenText": "Soalan pertama pada kad enam menguji perangkap tanda negatif pada pemalar ei dalam fungsi negatif tiga sinus dua eks tambah empat. Ingat bahawa amplitud sentiasa positif, manakala nilai maksimum dan minimum diukur dari garis tengah empat."
+            },
+            {
+              "q": "Bandingkan Fungsi P (y = 4 tan 0.5x - 1) dengan Fungsi Q (y = tan 2x) bagi 0° ≤ x ≤ 360°. Kenyataan manakah yang TEPAT?",
+              "options": [
+                "P mempunyai tempoh 360° dan amplitud 4; asimptot pertama Q di x = 90°",
+                "P mempunyai tempoh 360° dan tiada amplitud; asimptot pertama Q terletak di x = 45°",
+                "P mempunyai tempoh 720° dan tiada amplitud; asimptot pertama Q di x = 45°",
+                "P mempunyai tempoh 180° dan amplitud 4; asimptot pertama Q di x = 180°"
+              ],
+              "answer": 1,
+              "explanation": "Bagi graf tangen P, tiada amplitud wujud dan tempoh = 180° ÷ 0.5 = 360°. Bagi Q (y = tan 2x), asimptot pertama berlaku apabila 2x = 90°, iaitu x = 45°.",
+              "spokenText": "Dalam soalan kedua pada kad tujuh, ingat dua peraturan khas bagi graf tangen. Pertama, adakah tangen mempunyai amplitud? Kedua, bahagikan seratus lapan puluh dengan bi untuk tempoh fungsi pi, dan samakan dua eks dengan sembilan puluh darjah untuk mencari asimptot pertama fungsi kiu."
+            }
+          ],
+          "spokenText": "Jawab dua soalan terakhir Bab Enam di zon empat. Hati hati dengan definisi amplitud yang sentiasa positif dan tempoh khas seratus lapan puluh darjah bagi tangen."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 6.2B & Tamat Bab 6 Trigonometri",
+          "takeaways": [
+            "Amplitud = |a| (sentiasa positif; tiada untuk tangen); tanda negatif pada a memantulkan graf.",
+            "Tempoh sin/kos = 360°/b, manakala tempoh tan = 180°/b; anjakan menegak = c.",
+            "Nilai Maks = c + |a| dan nilai Min = c - |a| (bagi sinus dan kosinus)."
+          ],
+          "examReminder": "Dalam SPM, jangan sekali-kali tulis amplitud sebagai nombor negatif atau menyatakan nilai amplitud bagi graf tangen — graf tangen tiada amplitud dan tiada nilai maksimum/minimum.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Tahniah! Tamat Bab 6 — Cuba Latihan Topikal KSSM",
+          "spokenText": "Tahniah, kamu telah menamatkan keseluruhan Bab Enam Nisbah dan Graf Fungsi Trigonometri! Kamu kini mahir menggunakan bulatan unit, petua ei es ti si, sudut khas serta menganalisis graf terubah dengan pemalar ei, bi dan si. Teruskan mengukuhkan pemahaman melalui latihan topikal ke es pi em."
+        }
+      }
+    }
+  ]
+}

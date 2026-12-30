@@ -1,0 +1,855 @@
+{
+  "chapterId": "fizik-t4-bab04",
+  "form": 4,
+  "subject": "Fizik",
+  "subjectCode": "4531",
+  "bab": 4,
+  "title": "Haba",
+  "pages": "118-167",
+  "spRange": "SP 4.1.1 – 4.4.5",
+  "summary": "Kuasai konsep keseimbangan terma dan penentu ukuran termometer cecair dalam kaca, pengiraan muatan haba tentu (Q = mcΔθ) serta aplikasi bayu pantai dan kejuruteraan bahan, haba pendam tentu pelakuran dan pengewapan (Q = ml) beserta lengkung pemanasan-penyejukan, serta tiga hukum gas (Boyle, Charles, Gay-Lussac) dan skala suhu sifar mutlak (-273 °C / 0 K) KSSM Fizik Tingkatan 4.",
+  "practiceUrl": "../nota-interaktif/fizik-t4-bab04/",
+  "lessons": [
+    {
+      "id": "fz4-4-1",
+      "code": "4.1–4.2",
+      "title": "Keseimbangan Terma, Penentu Ukuran Termometer & Muatan Haba Tentu",
+      "shortTitle": "Keseimbangan Terma & Muatan Haba Tentu",
+      "pages": "m.s. 120–136",
+      "sp": "SP 4.1.1 – 4.2.5",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Sudu Panas dan Kopi Menuju Suhu yang Sama?",
+          "diagramType": "f4-b04-keseimbangan-terma",
+          "diagramCaption": "Rajah 4.2: Pengaliran haba antara jasad panas P dan jasad sejuk Q sehingga mencapai keseimbangan terma apabila pemindahan haba bersih sifar.",
+          "hook": "Apabila termometer klinik diletakkan di bawah lidah pesakit atau air laut kekal lebih sejuk daripada pasir pantai pada tengah hari, kedua-dua fenomena ini dikawal oleh keseimbangan terma dan muatan haba tentu.",
+          "objectives": [
+            "Menerangkan mekanisme keseimbangan terma dalam konteks kadar pemindahan haba dan pemindahan haba bersih sifar.",
+            "Menghitung suhu menggunakan penentu ukuran termometer berpandukan takat tetap 0 °C dan 100 °C.",
+            "Menyelesaikan masalah kalorimetri Q = mcΔθ serta menerangkan fenomena bayu laut, bayu darat dan kejuruteraan bahan."
+          ],
+          "spokenText": "Selamat datang ke kelas Fizik tingkatan empat bab empat tentang haba. Pernahkah kamu terfikir mengapa termometer klinik mengambil masa sebelum berhenti naik di bawah lidah, atau mengapa pasir pantai terasa panas membakar kaki pada waktu tengah hari sedangkan air laut masih sejuk nyaman? Hari ini kita akan menguasai konsep keseimbangan terma, penentu ukuran termometer, dan muatan haba tentu.",
+          "image": {
+            "src": "images/fizik/fz4-4-1-c1.webp",
+            "alt": "Mengapa Sudu Panas dan Kopi Menuju Suhu yang Sama?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/fizik/fz4-4-1.mp4",
+            "poster": "images/fizik/fz4-4-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Keseimbangan Terma",
+          "title": "Sentuhan Terma & Mekanisme Pemindahan Haba Bersih Sifar",
+          "facts": [
+            {
+              "lead": "Sentuhan Terma (Aktiviti 4.1):",
+              "text": "Apabila jasad panas P bersentuhan secara terma dengan jasad sejuk Q, haba dipindahkan dalam kedua-dua arah, tetapi kadar pemindahan haba dari P ke Q lebih tinggi daripada kadar dari Q ke P."
+            },
+            {
+              "lead": "Keadaan Keseimbangan Terma:",
+              "text": "Setelah cukup masa, suhu P menurun dan suhu Q meningkat sehingga kedua-dua jasad mempunyai suhu sama, kadar pemindahan haba P ke Q sama dengan Q ke P, dan pemindahan haba bersih ialah sifar."
+            },
+            {
+              "lead": "Aplikasi Harian (Rajah 4.3):",
+              "text": "Udara panas ketuhar memanaskan adunan kek, haba makanan berpindah ke udara sejuk peti sejuk, ketulan ais menyejukkan minuman dan termometer klinik menyamai suhu badan 37.0 °C."
+            }
+          ],
+          "mnemonic": "Kunci Kertas 2: Haba TIDAK berhenti berpindah; kadar pemindahan adalah SAMA dan pemindahan bersih ialah SIFAR.",
+          "spokenText": "Apabila dua jasad berlainan suhu berada dalam sentuhan terma, tenaga haba berpindah dalam kedua dua arah secara serentak. Pada awalnya, kadar pemindahan haba dari jasad panas pi ke jasad sejuk kyu adalah lebih tinggi, menghasilkan pemindahan haba bersih ke jasad sejuk. Apabila keseimbangan terma tercapai, kadar pemindahan haba ke kedua dua arah adalah sama, pemindahan haba bersih menjadi sifar, dan suhu kedua dua jasad adalah sama.",
+          "image": {
+            "src": "images/fizik/fz4-4-1-c2.webp",
+            "alt": "Sentuhan Terma & Mekanisme Pemindahan Haba Bersih Sifar",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Perangkap Konsep 4.1",
+          "title": "Mengapa Badan Manusia Kekal 37 °C di Bilik Berhawa Dingin?",
+          "chain": [
+            {
+              "step": "Kehilangan Haba ke Persekitaran",
+              "text": "Badan bersuhu 37 °C memindahkan haba secara berterusan ke udara bilik berhawa dingin bersuhu 24 °C."
+            },
+            {
+              "step": "Penjanaan Haba Metabolisme",
+              "text": "Sel badan sentiasa menjalankan respirasi sel yang menjana haba baharu dan sistem kawal atur suhu mengekalkan suhu teras."
+            },
+            {
+              "step": "Tiada Keseimbangan Terma pada 24 °C",
+              "text": "Oleh sebab haba dijana berterusan dari dalam, badan manusia yang sihat tidak turun mencapai suhu bilik 24 °C."
+            }
+          ],
+          "analogy": "Sama seperti cerek elektrik yang terus dipanaskan: selagi ada sumber haba dalaman, suhunya kekal melebihi suhu bilik.",
+          "spokenText": "Satu soalan menarik dalam buku teks ialah mengapa badan manusia yang sihat tidak mencapai keseimbangan terma pada suhu dua puluh empat darjah Celsius di dalam bilik berhawa dingin. Walaupun haba hilang ke udara bilik yang lebih sejuk, sel badan sentiasa menjana haba melalui proses respirasi metabolisme dan sistem kawal atur suhu badan mengekalkan suhu sekitar tiga puluh tujuh darjah Celsius."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Penentu Ukuran Termometer",
+          "title": "Takat Tetap Bawah (0 °C), Takat Tetap Atas (100 °C) & Rumus",
+          "diagramType": "f4-b04-penentu-ukuran",
+          "diagramCaption": "Rajah 4.5: Penentu ukuran termometer cecair dalam kaca menggunakan panjang turus merkuri atau alkohol pada 0 °C dan 100 °C.",
+          "clauses": [
+            {
+              "clause": "Sifat Termometrik (Aktiviti 4.3):",
+              "text": "Penentu ukuran ialah proses menskalakan termometer menggunakan sifat fizikal boleh ukur seperti panjang turus cecair (merkuri/alkohol) yang berubah secara linear dengan suhu."
+            },
+            {
+              "clause": "Dua Takat Tetap Piawai:",
+              "text": "Takat tetap bawah (0 °C) ditanda pada ais tulen yang sedang melebur (L0), manakala takat tetap atas (100 °C) ditanda pada air suling yang sedang mendidih (L100) lalu dibahagi kepada 100 senggatan sama."
+            },
+            {
+              "clause": "Rumus & Langkah Jaga Makmal:",
+              "text": "θ = [(Lθ - L0) / (L100 - L0)] × 100 °C. Bebuli termometer tidak boleh menyentuh dasar atau dinding bikar, dan bacaan ditanda hanya selepas paras turus berhenti berubah."
+            }
+          ],
+          "spokenText": "Penentu ukuran termometer menggunakan sifat termometrik iaitu panjang turus cecair yang berubah mengikut suhu. Kita menanda panjang turus pada takat tetap bawah iaitu kosong darjah Celsius semasa ais tulen melebur, dan takat tetap atas iaitu seratus darjah Celsius semasa air suling mendidih. Bagi mencari suhu cecair teta, tolak bacaan kosong darjah daripada bacaan semasa, bahagikan dengan beza panjang seratus dan kosong darjah, kemudian darab seratus.",
+          "image": {
+            "src": "images/fizik/fz4-4-1-c4.webp",
+            "alt": "Takat Tetap Bawah (0 °C), Takat Tetap Atas (100 °C) & Rumus",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mengira Suhu Termometer Belum Berskala",
+          "q": "Panjang turus merkuri sebuah termometer ialah 5.0 cm pada 0 °C, 25.0 cm pada 100 °C, dan 13.0 cm apabila direndam dalam larutan X. Berapakah suhu larutan X?",
+          "options": [
+            "32.0 °C",
+            "40.0 °C",
+            "52.0 °C",
+            "65.0 °C"
+          ],
+          "answer": 1,
+          "explanation": "Menggunakan θ = [(Lθ - L0) / (L100 - L0)] × 100 °C = [(13.0 - 5.0) / (25.0 - 5.0)] × 100 = (8.0 / 20.0) × 100 = 40.0 °C.",
+          "spokenText": "Mari cuba soalan pengiraan penentu ukuran termometer. Panjang turus merkuri ialah lima perpuluhan kosong sentimeter pada sifar darjah Celsius, dua puluh lima sentimeter pada seratus darjah Celsius, dan tiga belas sentimeter dalam larutan eks. Kira suhu larutan itu dengan menolak bacaan sifar darjah terlebih dahulu."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Muatan Haba & Kalorimetri",
+          "title": "Perbezaan C dengan c serta Eksperimen 4.1 & 4.2",
+          "clauses": [
+            {
+              "clause": "Muatan Haba (C) vs Muatan Haba Tentu (c):",
+              "text": "Muatan haba C = Q / Δθ bergantung pada jisim objek (cerek penuh mengambil masa lebih lama panas berbanding cerek separuh). Muatan haba tentu c = Q / (m Δθ) ialah haba untuk menaikkan suhu 1 kg bahan sebanyak 1 °C (unit: J kg⁻¹ °C⁻¹)."
+            },
+            {
+              "clause": "Nilai Piawai Jadual 4.2:",
+              "text": "Air (4 200 J kg⁻¹ °C⁻¹) dan air laut (3 900) mempunyai c tinggi; aluminium (900), pasir (800), besi (450), kuprum (390) dan plumbum (130) mempunyai c rendah."
+            },
+            {
+              "clause": "Eksperimen 4.1 & 4.2 (Pt = mcΔθ):",
+              "text": "Bikar dibalut tisu mengurangkan kehilangan haba; minyak dititis ke lubang blok aluminium untuk sentuhan terma baik; suhu tertinggi θ2 dicatat selepas suis dimatikan kerana haba baki pemanas masih mengalir."
+            }
+          ],
+          "mnemonic": "Formula teras: Q = m c Δθ = P t. Nilai c eksperimen sentiasa LEBIH TINGGI daripada teori kerana haba hilang ke persekitaran mengecilkan Δθ.",
+          "spokenText": "Seterusnya, bezakan muatan haba dengan muatan haba tentu. Muatan haba bergantung kepada jisim keseluruhan objek, manakala muatan haba tentu si ialah tenaga haba yang diperlukan untuk menaikkan suhu satu kilogram bahan sebanyak satu darjah Celsius. Dalam eksperimen makmal menggunakan pemanas rendam, tenaga elektrik kuasa darab masa disamakan dengan jisim darab muatan haba tentu darab perubahan suhu.",
+          "image": {
+            "src": "images/fizik/fz4-4-1-c6.webp",
+            "alt": "Perbezaan C dengan c serta Eksperimen 4.1 & 4.2",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Aplikasi Bayu & Bahan",
+          "title": "Perbandingan Bayu Laut (Siang) dengan Bayu Darat (Malam)",
+          "diagramType": "f4-b04-muatan-haba-bayu",
+          "diagramCaption": "Rajah 4.11 & 4.12: Peredaran udara akibat perbezaan muatan haba tentu antara daratan dengan laut pada waktu siang dan malam.",
+          "columns": [
+            "Bayu Laut (Waktu Siang)",
+            "Bayu Darat (Waktu Malam)"
+          ],
+          "rows": [
+            {
+              "aspect": "Kadar Perubahan Suhu",
+              "left": "Daratan (c rendah) cepat panas; laut (c tinggi, 3900 J kg⁻¹ °C⁻¹) kekal lebih sejuk.",
+              "right": "Daratan cepat sejuk; laut lambat membebaskan haba dan kekal lebih panas."
+            },
+            {
+              "aspect": "Pergerakan Udara Panas",
+              "left": "Udara panas di atas daratan menjadi kurang tumpat lalu naik ke atas.",
+              "right": "Udara panas di atas permukaan laut yang hangat naik ke atas."
+            },
+            {
+              "aspect": "Arah Tiupan Bayu",
+              "left": "Udara sejuk bertekanan lebih tinggi dari laut bertiup ke darat (bayu laut).",
+              "right": "Udara sejuk dari daratan bergerak menggantikan udara naik ke arah laut (bayu darat)."
+            }
+          ],
+          "analogy": "Ingat arah dari mana angin bertiup: Bayu LAUT datang dari laut ke darat (siang); Bayu DARAT datang dari darat ke laut (malam).",
+          "spokenText": "Jadual pada kad tujuh membandingkan bayu laut pada waktu siang dengan bayu darat pada waktu malam. Pada waktu siang, daratan bermuatan haba tentu rendah cepat panas berbanding laut, menyebabkan udara panas di darat naik lalu udara sejuk dari laut bergerak ke darat sebagai bayu laut. Pada waktu malam, keadaan terbalik apabila daratan cepat sejuk dan bayu darat bertiup dari darat ke laut."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Kejuruteraan & Kalorimetri",
+          "title": "Aplikasi Kejuruteraan Muatan Haba Tentu dalam Kehidupan",
+          "facts": [
+            {
+              "lead": "Sistem Penyejukan & Memasak:",
+              "text": "Air (c = 4 200 J kg⁻¹ °C⁻¹) digunakan dalam radiator kereta untuk menyerap banyak haba enjin tanpa kenaikan suhu melampau; kuali aluminium atau kuprum (c rendah) cepat panas manakala pemegang plastik dan periuk tanah liat (c tinggi) lambat panas."
+            },
+            {
+              "lead": "Bangunan Hijau & Kapsul Angkasa:",
+              "text": "Rumah kayu tradisional dan Bangunan Berlian berpenebat styrofoam (c tinggi) mengurangkan penyerapan haba matahari; lapisan luar kapsul angkasa mempunyai c tinggi dan takat lebur tinggi untuk menahan geseran atmosfera."
+            }
+          ],
+          "mnemonic": "Cepat panas = c rendah (kuprum, aluminium). Penebat / penyerap haba hebat = c tinggi (air, plastik, kayu, tanah liat).",
+          "spokenText": "Perbezaan muatan haba tentu amat penting dalam kejuruteraan bahan. Air dipilih sebagai agen penyejuk dalam radiator enjin kereta kerana muatan haba tentunya tinggi iaitu empat ribu dua ratus joule per kilogram per darjah Celsius, mampu menyerap haba yang banyak dengan kenaikan suhu yang kecil. Sebaliknya, tapak kuali diperbuat daripada kuprum atau aluminium bermuatan haba tentu rendah supaya cepat panas.",
+          "image": {
+            "src": "images/fizik/fz4-4-1-c8.webp",
+            "alt": "Aplikasi Kejuruteraan Muatan Haba Tentu dalam Kehidupan",
+            "credit": "Wikimedia Commons (GFDL 1.2)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menghitung Kenaikan Suhu dengan Kuasa Elektrik",
+          "q": "Sebuah pemanas rendam 500 W digunakan selama 2 minit untuk memanaskan 1.5 kg air (c = 4 200 J kg⁻¹ °C⁻¹). Anggap tiada haba hilang, berapakah kenaikan suhu air itu?",
+          "options": [
+            "4.8 °C",
+            "9.5 °C",
+            "14.3 °C",
+            "19.0 °C"
+          ],
+          "answer": 1,
+          "explanation": "Tukarkan masa kepada saat: t = 2 × 60 = 120 s. Daripada Pt = mcΔθ, Δθ = (500 × 120) / (1.5 × 4 200) = 60 000 / 6 300 = 9.52 °C (≈ 9.5 °C).",
+          "spokenText": "Sekarang uji kemahiran kalorimetri kamu. Pemanas rendam berkuasa lima ratus watt dihidupkan selama dua minit untuk memanaskan satu perpuluhan lima kilogram air. Jangan lupa menukarkan dua minit kepada seratus dua puluh saat sebelum menghitung kenaikan suhu."
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Soalan Eksperimen 4.1 & Modifikasi Rumah Mesra Haba (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Dalam Eksperimen 4.2, seorang murid mendapati nilai muatan haba tentu c blok aluminium yang diperoleh ialah 1 020 J kg⁻¹ °C⁻¹ berbanding nilai piawai 900 J kg⁻¹ °C⁻¹. (a) Terangkan mengapa nilai eksperimen lebih tinggi. (b) Cadangkan dua langkah meningkatkan kejituan eksperimen ini. [4 markah]",
+          "steps": [
+            {
+              "code": "S1",
+              "label": "Sebab Haba Hilang:",
+              "text": "Sebahagian tenaga haba daripada pemanas rendam hilang ke persekitaran sebelum sempat diserap oleh blok aluminium."
+            },
+            {
+              "code": "S2",
+              "label": "Kesan ke atas Δθ & c:",
+              "text": "Kenaikan suhu Δθ yang direkodkan menjadi lebih kecil daripada nilai teori; kerana c = Pt / (m Δθ) berkadar songsang dengan Δθ, nilai c yang dihitung menjadi lebih tinggi."
+            },
+            {
+              "code": "L1",
+              "label": "Langkah Penebatan:",
+              "text": "Balut blok aluminium dengan kain felt atau kertas tisu dan letakkannya di atas kepingan polistirena untuk mengurangkan kehilangan haba."
+            },
+            {
+              "code": "L2",
+              "label": "Sentuhan Terma & Bacaan:",
+              "text": "Titiskan sedikit minyak ke dalam lubang blok bagi sentuhan terma yang lebih baik dan catat bacaan suhu tertinggi selepas pemanas dimatikan."
+            }
+          ],
+          "tip": "Untuk soalan modifikasi rumah (Aktiviti 4.5), cadangkan bumbung berpenebat styrofoam (c tinggi) dan tingkap pengudaraan silang.",
+          "spokenText": "Dalam peperiksaan kertas dua, soalan perbincangan eksperimen muatan haba tentu hampir selalu menanyakan punca nilai si eksperimen lebih tinggi daripada nilai piawai. Jelaskan secara tersusun bahawa sebahagian haba hilang ke persekitaran menyebabkan perubahan suhu lebih kecil, lalu nilai si yang berkadar songsang menjadi lebih besar. Cadangkan juga pembalutan kain felt dan titisan minyak di dalam lubang blok."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Mengelakkan Ralat Suhu Baki & Pemilihan Bahan Radiator",
+          "q": "Mengapakah dalam Eksperimen 4.2, suhu akhir tertinggi blok aluminium dicatat beberapa saat SELEPAS suis pemanas dimatikan?",
+          "options": [
+            "Supaya blok aluminium sempat membeku semula sebelum suhu dibaca",
+            "Kerana pemanas rendam terus membebaskan haba baki yang terperangkap ke dalam blok aluminium sehingga suhu maksimum tercapai",
+            "Kerana minyak di dalam lubang blok menyejat serta-merta apabila suis dimatikan",
+            "Untuk membolehkan termometer mencapai suhu 100 °C terlebih dahulu"
+          ],
+          "answer": 1,
+          "explanation": "Apabila suis dimatikan, gegelung pemanas masih lebih panas daripada blok aluminium dan terus memindahkan haba baki ke blok sehingga keseimbangan terma dicapai pada suhu tertinggi θ2.",
+          "spokenText": "Soalan kei bat terakhir ini menguji ketelitian amali kamu. Mengapakah pembacaan suhu akhir tertinggi dalam eksperimen pemanas rendam perlu ditunggu beberapa ketika selepas suis dimatikan?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 1",
+          "title": "Rumusan: Keseimbangan Terma, Termometer & Muatan Haba Tentu",
+          "takeaways": [
+            "Keseimbangan terma tercapai apabila kadar pemindahan haba antara dua jasad adalah sama, pemindahan haba bersih ialah sifar dan suhu akhir sama.",
+            "Penentu ukuran termometer: θ = [(Lθ - L0) / (L100 - L0)] × 100 °C menggunakan takat lebur ais 0 °C dan takat didih air suling 100 °C.",
+            "Muatan haba tentu c = Q / (m Δθ) dan Q = Pt = mcΔθ; bahan c tinggi (air, kayu) lambat panas, manakala c rendah (kuprum, pasir) cepat panas hingga mencetuskan bayu laut dan bayu darat."
+          ],
+          "mnemonic": "Keseimbangan = Kadar Sama, Bersih Sifar | Q = mcΔθ = Pt | Bayu Laut (Siang), Bayu Darat (Malam).",
+          "examReminder": "Fokus SPM: Jangan tulis haba berhenti mengalir semasa keseimbangan terma, dan sentiasa tukar masa kepada saat sebelum mengira Pt = mcΔθ.",
+          "nextLessonId": "fz4-4-2",
+          "nextLessonLabel": "Teruskan ke 4.3 · Haba Pendam Tentu & Perubahan Fasa",
+          "spokenText": "Tahniah kerana berjaya menamatkan pelajaran pertama bab empat. Kamu kini menguasai mekanisme keseimbangan terma, penentu ukuran termometer menggunakan dua takat tetap, serta kalorimetri muatan haba tentu dan kejadian bayu pantai. Dalam pelajaran seterusnya, kita akan mengkaji haba pendam tentu semasa perubahan fasa.",
+          "image": {
+            "src": "images/fizik/fz4-4-1-c12.webp",
+            "alt": "Rumusan: Keseimbangan Terma, Termometer & Muatan Haba Tentu",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz4-4-2",
+      "code": "4.3",
+      "title": "Haba Pendam Tentu, Lengkung Perubahan Fasa & Aplikasi Penyejukan",
+      "shortTitle": "Haba Pendam Tentu & Fasa",
+      "pages": "m.s. 137–147",
+      "sp": "SP 4.3.1 – 4.3.4",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Suhu Air Mendidih Kekal 100 °C Walaupun Api Terus Menyala?",
+          "diagramType": "f4-b04-lengkung-pemanasan",
+          "diagramCaption": "Rajah 4.14: Lengkung pemanasan pepejal ke gas dengan dua bahagian mendatar QR (peleburan, lf) dan ST (pendidihan, lv) pada suhu tetap.",
+          "hook": "Apabila ais melebur pada 0 °C atau air mendidih pada 100 °C, termometer langsung tidak berganjak walaupun pemanas membekalkan tenaga haba tanpa henti. Ke manakah hilangnya haba itu dan mengapa melecur akibat stim jauh lebih parah?",
+          "objectives": [
+            "Mentakrifkan haba pendam tentu pelakuran (lf) dan pengewapan (lv) serta menerangkan mengapa suhu kekal malar semasa perubahan fasa.",
+            "Menghuraikan peranan set kawalan dalam Eksperimen 4.3A untuk menentukan lf ais secara jitu.",
+            "Menyelesaikan masalah Q = ml serta menerangkan aplikasi penyejukan peti sejuk dan pengukusan stim."
+          ],
+          "spokenText": "Selamat kembali ke pelajaran kedua bab empat tentang haba pendam tentu. Pernahkah kamu perhatikan bahawa suhu air yang sedang mendidih kekal pada seratus darjah Celsius walaupun api dapur terus menyala? Tenaga haba yang diserap itu tidak hilang, sebaliknya bertindak sebagai haba pendam untuk mengubah fasa jirim. Mari kita bongkar lengkung pemanasan, eksperimen set kawalan, serta kitaran peti sejuk.",
+          "image": {
+            "src": "images/fizik/fz4-4-2-c1.webp",
+            "alt": "Mengapa Suhu Air Mendidih Kekal 100 °C Walaupun Api Terus Menyala?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Takrif & Dua Jenis l",
+          "title": "Haba Pendam Tentu Pelakuran (lf) vs Pengewapan (lv)",
+          "facts": [
+            {
+              "lead": "Takrif Haba Pendam Tentu (l = Q / m):",
+              "text": "Kuantiti haba yang diserap atau dibebaskan semasa perubahan fasa bagi 1 kg bahan tanpa sebarang perubahan suhu, dengan unit S.I. joule per kilogram (J kg⁻¹)."
+            },
+            {
+              "lead": "Pelakuran (lf) vs Pengewapan (lv):",
+              "text": "Haba pendam tentu pelakuran lf melibatkan pepejal dan cecair (ais: 3.34 × 10⁵ J kg⁻¹), manakala pengewapan lv melibatkan cecair dan gas (air: 2.26 × 10⁶ J kg⁻¹)."
+            },
+            {
+              "lead": "Mengapa lv Jauh Lebih Besar daripada lf?",
+              "text": "Pengewapan mesti memutuskan semua daya tarikan antara molekul sepenuhnya, memisahkan molekul sangat jauh menjadi gas dan melakukan kerja menolak tekanan atmosfera."
+            }
+          ],
+          "mnemonic": "Q = m l | Ais melebur lf = 3.34 × 10⁵ J kg⁻¹ | Air mendidih lv = 2.26 × 10⁶ J kg⁻¹ (lv >> lf).",
+          "spokenText": "Haba pendam tentu el ialah kuantiti haba yang diserap atau dibebaskan semasa perubahan fasa bagi satu kilogram bahan tanpa perubahan suhu. Terdapat dua jenis iaitu haba pendam tentu pelakuran bagi perubahan pepejal kepada cecair dan haba pendam tentu pengewapan bagi perubahan cecair kepada gas. Nilai pengewapan jauh lebih besar daripada pelakuran kerana ikatan antara molekul mesti diputuskan sepenuhnya.",
+          "image": {
+            "src": "images/fizik/fz4-4-2-c2.webp",
+            "alt": "Haba Pendam Tentu Pelakuran (lf) vs Pengewapan (lv)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Teori Kinetik Fasa",
+          "title": "Mengapa Suhu Kekal Malar Semasa Segmen Mendatar QR dan ST?",
+          "chain": [
+            {
+              "step": "Penyerapan Haba (Pemanasan)",
+              "text": "Semasa peleburan (QR) atau pendidihan (ST), haba yang diserap digunakan untuk melemahkan atau memutuskan daya tarikan antara molekul."
+            },
+            {
+              "step": "Tenaga Kinetik Purata Malar",
+              "text": "Tenaga keupayaan molekul bertambah tetapi tenaga kinetik purata molekul tidak bertambah."
+            },
+            {
+              "step": "Suhu Kekal Tetap",
+              "text": "Oleh sebab suhu mengukur tenaga kinetik purata molekul, bacaan termometer kekal malar hingga semua bahan bertukar fasa."
+            }
+          ],
+          "analogy": "Haba pada segmen condong menaikkan kelajuan larian molekul (suhu naik), tetapi pada segmen mendatar haba menjadi tenaga pemecah rantai ikatan molekul.",
+          "spokenText": "Soalan klasik dalam peperiksaan ialah mengapa suhu kekal malar semasa bahan sedang melebur atau mendidih. Jawapan berdasarkan teori kinetik jirim amat jelas: haba pendam yang diserap digunakan sepenuhnya untuk melemahkan atau memutuskan daya tarikan antara molekul, bukannya untuk menambah tenaga kinetik purata molekul. Kerana tenaga kinetik purata tidak berubah, suhu juga kekal malar."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Eksperimen 4.3A & 4.3B",
+          "title": "Kepentingan Set Kawalan dalam Menentukan Haba Pendam Tentu",
+          "diagramType": "f4-b04-eksperimen-haba-pendam",
+          "diagramCaption": "Rajah 4.18: Susunan radas Eksperimen 4.3A dengan set kawalan (pemanas dimatikan) untuk menyingkirkan jisim ais cair akibat haba persekitaran.",
+          "clauses": [
+            {
+              "clause": "Eksperimen 4.3A (Pelakuran Ais 0 °C):",
+              "text": "Set eksperimen (pemanas ON) mengumpul jisim air m1 daripada pemanas dan haba persekitaran, manakala set kawalan (pemanas OFF) mengumpul jisim m2 akibat haba persekitaran sahaja."
+            },
+            {
+              "clause": "Pengiraan Tepat lf:",
+              "text": "Jisim ais yang dicairkan oleh pemanas sahaja ialah m = m1 - m2, maka lf = (P t) / (m1 - m2). Tanpa set kawalan, nilai lf akan terkurang anggar kerana m terlebih besar."
+            },
+            {
+              "clause": "Eksperimen 4.3B (Pengewapan Air 100 °C):",
+              "text": "Set kawalan TIDAK diperlukan kerana suhu persekitaran (≈ 28 °C) jauh lebih rendah daripada takat didih air 100 °C dan tidak mampu mendidihkan air."
+            }
+          ],
+          "spokenText": "Dalam eksperimen empat perpuluhan tiga ei untuk menentukan haba pendam tentu pelakuran ais, kita wajib menyediakan dua corong turas iaitu set eksperimen dan set kawalan. Set kawalan yang tiada bekalan kuasa mengukur jisim ais em dua yang cair akibat haba persekitaran. Dengan menolak em dua daripada em satu, kita memperoleh jisim sebenar ais yang dicairkan oleh pemanas rendam sahaja.",
+          "image": {
+            "src": "images/fizik/fz4-4-2-c4.webp",
+            "alt": "Kepentingan Set Kawalan dalam Menentukan Haba Pendam Tentu",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mengira Haba Gabungan Pemanasan & Perubahan Fasa",
+          "q": "Berapakah jumlah tenaga haba yang diperlukan untuk menukarkan 0.5 kg ais pada 0 °C kepada air pada suhu 40 °C? [lf ais = 3.34 × 10⁵ J kg⁻¹, c air = 4 200 J kg⁻¹ °C⁻¹]",
+          "options": [
+            "84.0 kJ",
+            "167.0 kJ",
+            "251.0 kJ",
+            "334.0 kJ"
+          ],
+          "answer": 2,
+          "explanation": "Dua peringkat haba: (1) Peleburan ais pada 0 °C: Q1 = m lf = 0.5 × 3.34 × 10⁵ = 167 000 J. (2) Pemanasan air 0 °C ke 40 °C: Q2 = m c Δθ = 0.5 × 4 200 × 40 = 84 000 J. Jumlah Q = 167 000 + 84 000 = 251 000 J = 251.0 kJ.",
+          "spokenText": "Mari selesaikan pengiraan dua peringkat. Kira jumlah haba untuk menukarkan setengah kilogram ais pada sifar darjah Celsius menjadi air bersuhu empat puluh darjah Celsius. Ingat untuk menambah haba peleburan dengan haba pemanasan air."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Penyejukan & Pengukusan",
+          "title": "Penyerapan dan Pembebasan Haba Pendam dalam Kehidupan Harian",
+          "clauses": [
+            {
+              "clause": "Kesan Penyejukan (Aktiviti 4.7 & Peluh):",
+              "text": "Apabila alkohol disapu pada tangan atau peluh tersejat di kulit, cecair menyerap haba pendam pengewapan daripada kulit lalu menghasilkan rasa sejuk (dipercepat oleh tiupan angin kipas)."
+            },
+            {
+              "clause": "Kitaran Peti Sejuk (Rajah 4.20):",
+              "text": "Agen penyejuk cecair melalui injap pengembang ke PENYEJAT untuk menyejat dan menyerap haba dari dalam peti sejuk, dimampat oleh PEMAMPAT lalu masuk ke KONDENSER untuk membebaskan haba keluar semasa kondensasi."
+            },
+            {
+              "clause": "Pengukusan & Mesin Kopi Espreso (Rajah 4.21):",
+              "text": "Stim pada 100 °C membebaskan haba pendam pengewapan yang sangat besar (2.26 × 10⁶ J kg⁻¹) apabila terkondensasi di atas ikan, pau atau susu sejuk, memanaskan makanan dengan sangat pantas."
+            }
+          ],
+          "mnemonic": "Peti Sejuk: Penyejat SERAP haba (Sejuk) -> Pemampat -> Kondenser BEBAS haba (Kondensasi ke luar).",
+          "spokenText": "Haba pendam dimanfaatkan dalam dua arah berlawanan. Penyejatan alkohol atau peluh pada kulit menyerap haba pendam daripada badan dan memberi kesan penyejukan, prinsip yang sama di dalam bahagian penyejat peti sejuk. Sebaliknya, stim yang terkondensasi membebaskan haba pendam pengewapan yang besar untuk mengukus makanan seperti pau dan ikan dengan cepat.",
+          "image": {
+            "src": "images/fizik/fz4-4-2-c6.webp",
+            "alt": "Penyerapan dan Pembebasan Haba Pendam dalam Kehidupan Harian",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Kesan Fasa",
+          "title": "Perbandingan Lengkung Pemanasan vs Lengkung Penyejukan & Stim vs Air",
+          "diagramType": "f4-b04-peti-sejuk-stim",
+          "diagramCaption": "Rajah 4.20 & 4.21: Penyerapan haba pendam di penyejat peti sejuk berbanding pembebasan haba pendam besar oleh stim 100 °C.",
+          "columns": [
+            "Penyerapan Haba Pendam (Penyejukan)",
+            "Pembebasan Haba Pendam (Pemanasan)"
+          ],
+          "rows": [
+            {
+              "aspect": "Arah Perubahan Fasa",
+              "left": "Pepejal -> Cecair (peleburan) atau Cecair -> Gas (pendidihan / penyejatan).",
+              "right": "Gas -> Cecair (kondensasi) atau Cecair -> Pepejal (pembekuan)."
+            },
+            {
+              "aspect": "Tindakan Tenaga Ikatan",
+              "left": "Haba diserap untuk melemahkan atau memutuskan ikatan antara molekul.",
+              "right": "Haba dibebaskan ke persekitaran apabila ikatan antara molekul terbentuk semula."
+            },
+            {
+              "aspect": "Contoh Kesan Nyata",
+              "left": "Ais dalam minuman, penyejatan peluh dan penyejat peti sejuk menyejukkan objek.",
+              "right": "Stim 100 °C melecur lebih teruk daripada air 100 °C; air dalam peti sejuk membeku."
+            }
+          ],
+          "analogy": "Membuka ikatan molekul perlukan bayaran haba (menyejukkan sekitar); mengikat molekul semula memulangkan bayaran haba itu (memanaskan sekitar).",
+          "spokenText": "Jadual perbandingan pada kad tujuh meringkaskan perbezaan penyerapan dengan pembebasan haba pendam. Apabila pepejal melebur atau cecair menyejat, haba diserap daripada persekitaran untuk memutuskan ikatan molekul lalu menyejukkan permukaan seperti kulit yang berpeluh. Apabila stim terkondensasi pada kulit, ia membebaskan haba pendam yang amat besar, sebab itulah melecur akibat stim lebih parah daripada air mendidih."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Eksperimen & Tip Penting",
+          "title": "Perangkap Eksperimen 4.3A dan Lengkung Penyejukan",
+          "facts": [
+            {
+              "lead": "Sebab Jisim m2 Ditolak dalam 4.3A:",
+              "text": "Jika ais dibiarkan terdedah pada suhu bilik 28 °C, sebahagian ais cair tanpa bantuan pemanas rendam; kedua-dua set mesti dijalankan serentak dengan jisim ais dan saiz corong sama selama tempoh masa t yang sama."
+            },
+            {
+              "lead": "Mengapa Penurunan Suhu Cecair Perlahan di Kawasan Mendatar Penyejukan?",
+              "text": "Dalam lengkung penyejukan naftalena atau air, haba pendam pembekuan yang dibebaskan semasa cecair membeku mengimbangi haba yang hilang ke persekitaran sehingga suhu kekal tetap."
+            }
+          ],
+          "mnemonic": "Penyejukan Mendatar: Haba hilang ke sekitar DIIMBANGI oleh haba pendam yang dibebaskan semasa ikatan terbentuk.",
+          "spokenText": "Dalam lengkung penyejukan, pelajar sering keliru mengapa suhu tidak turun semasa cecair sedang membeku walaupun bahan itu kehilangan haba ke bilik. Jawapannya ialah haba yang hilang ke persekitaran diimbangi sepenuhnya oleh pembebasan haba pendam pelakuran apabila molekul membentuk ikatan pepejal semula.",
+          "image": {
+            "src": "images/fizik/fz4-4-2-c8.webp",
+            "alt": "Perangkap Eksperimen 4.3A dan Lengkung Penyejukan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Pengiraan Eksperimen 4.3A dengan Set Kawalan",
+          "q": "Dalam Eksperimen 4.3A selama 5 minit menggunakan pemanas 100 W, jisim air di bikar eksperimen ialah 105 g dan di bikar kawalan ialah 15 g. Hitung haba pendam tentu pelakuran ais, lf.",
+          "options": [
+            "2.86 × 10⁵ J kg⁻¹",
+            "3.33 × 10⁵ J kg⁻¹",
+            "3.75 × 10⁵ J kg⁻¹",
+            "2.00 × 10⁶ J kg⁻¹"
+          ],
+          "answer": 1,
+          "explanation": "Jisim ais sebenar oleh pemanas: m = (105 - 15) g = 90 g = 0.090 kg. Masa t = 5 × 60 = 300 s. lf = (P t) / m = (100 × 300) / 0.090 = 30 000 / 0.090 = 3.33 × 10⁵ J kg⁻¹.",
+          "spokenText": "Sekarang kira nilai haba pendam tentu pelakuran ais daripada data eksperimen set kawalan. Pemanas seratus watt dihidupkan selama lima minit, bikar eksperimen mengumpul seratus lima gram air dan bikar kawalan lima belas gram. Tolak jisim set kawalan dan tukar unit gram kepada kilogram."
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Kecederaan Stim & Peti Sejuk (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Jelaskan mengapa kecederaan kulit yang terkena stim pada 100 °C lebih teruk daripada air mendidih pada suhu 100 °C, dan nyatakan fungsi bahagian penyejat serta kondenser dalam peti sejuk. [4 markah]",
+          "steps": [
+            {
+              "code": "S1",
+              "label": "Kondensasi Stim:",
+              "text": "Apabila stim pada 100 °C mengenai kulit, ia terkondensasi menjadi air pada 100 °C dan membebaskan haba pendam tentu pengewapan yang sangat besar (2.26 × 10⁶ J kg⁻¹)."
+            },
+            {
+              "code": "S2",
+              "label": "Jumlah Haba Tambahan:",
+              "text": "Air yang terbentuk kemudian terus membebaskan haba lagi semasa menyejuk ke suhu kulit, menyebabkan jumlah pemindahan haba jauh lebih besar daripada air mendidih 100 °C."
+            },
+            {
+              "code": "P1",
+              "label": "Fungsi Penyejat:",
+              "text": "Agen penyejuk menyejat di dalam penyejat lalu menyerap haba pendam daripada ruang dalam peti sejuk."
+            },
+            {
+              "code": "P2",
+              "label": "Fungsi Kondenser:",
+              "text": "Gas agen penyejuk bertekanan tinggi terkondensasi di kondenser dan membebaskan haba pendam ke udara di luar peti sejuk."
+            }
+          ],
+          "tip": "Wajib sebut perkataan 'terkondensasi' dan 'membebaskan haba pendam tentu pengewapan yang besar' bagi soalan perbandingan stim.",
+          "spokenText": "Bagi soalan kertas dua tentang bahaya stim berbanding air mendidih, pastikan kamu menulis dua fasa haba: stim pada seratus darjah Celsius mula mula terkondensasi menjadi air dan membebaskan haba pendam tentu pengewapan yang amat besar sebelum menyejuk ke suhu kulit. Untuk peti sejuk pula, nyatakan penyejat menyerap haba di dalam manakala kondenser membebaskan haba ke luar."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menilai Kesan Tanpa Set Kawalan dalam Eksperimen 4.3A",
+          "q": "Apakah yang akan berlaku kepada nilai haba pendam tentu pelakuran ais lf jika seorang murid terlupa menggunakan set kawalan dan terus menggunakan jisim m1 dalam pengiraannya?",
+          "options": [
+            "Nilai lf yang diperoleh lebih tinggi daripada nilai sebenar kerana pembilang P t bertambah",
+            "Nilai lf yang diperoleh lebih rendah daripada nilai sebenar kerana m1 termasuk ais yang cair akibat haba persekitaran",
+            "Nilai lf kekal tepat kerana suhu ais sentiasa 0 °C",
+            "Nilai lf menjadi sifar kerana tiada haba diserap"
+          ],
+          "answer": 1,
+          "explanation": "Tanpa menolak m2, penyebut m1 adalah lebih besar daripada jisim sebenar yang dicairkan oleh pemanas sahaja, menyebabkan nilai lf = Pt / m1 menjadi lebih kecil (terkurang anggar) daripada nilai sebenar.",
+          "spokenText": "Soalan kei bat ini menguji kesan ralat amali. Jika murid terlupa menyediakan set kawalan dan membahagi tenaga elektrik terus dengan jisim em satu, apakah kesan terhadap nilai haba pendam tentu pelakuran yang dihitung?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 2",
+          "title": "Rumusan: Haba Pendam Tentu, Lengkung Fasa & Aplikasi",
+          "takeaways": [
+            "Haba pendam tentu Q = m l mengubah fasa jirim pada suhu malar kerana haba digunakan untuk memecah atau membentuk ikatan molekul tanpa mengubah tenaga kinetik purata.",
+            "lv air (2.26 × 10⁶ J kg⁻¹) jauh lebih besar daripada lf ais (3.34 × 10⁵ J kg⁻¹) kerana pengewapan memisahkan molekul sepenuhnya menjadi gas.",
+            "Eksperimen 4.3A menggunakan set kawalan m2 supaya lf = Pt / (m1 - m2); prinsip penyerapan dan pembebasan haba pendam memacu peti sejuk serta pengukusan stim."
+          ],
+          "mnemonic": "Suhu malar = Tenaga kinetik purata malar | Q = ml | Set kawalan tolak m2.",
+          "examReminder": "Fokus SPM: Ingat kata kunci ikatan molekul dan tenaga kinetik purata apabila menerangkan segmen mendatar lengkung pemanasan atau penyejukan.",
+          "nextLessonId": "fz4-4-3",
+          "nextLessonLabel": "Teruskan ke 4.4 · Hukum Gas & Sifar Mutlak",
+          "spokenText": "Syabas kerana telah menyempurnakan pelajaran kedua mengenai haba pendam tentu. Kamu kini memahami mengapa suhu kekal malar semasa peleburan dan pendidihan, kepentingan set kawalan, serta cara peti sejuk dan stim berfungsi. Pada pelajaran terakhir bab empat, kita akan meneroka tiga hukum gas dan skala suhu sifar mutlak.",
+          "image": {
+            "src": "images/fizik/fz4-4-2-c12.webp",
+            "alt": "Rumusan: Haba Pendam Tentu, Lengkung Fasa & Aplikasi",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz4-4-3",
+      "code": "4.4",
+      "title": "Hukum Gas (Boyle, Charles, Gay-Lussac) & Skala Sifar Mutlak",
+      "shortTitle": "Hukum Gas & Sifar Mutlak",
+      "pages": "m.s. 148–164",
+      "sp": "SP 4.4.1 – 4.4.5",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Tekanan Tayar Kereta Naik Selepas Pemanduan Jauh?",
+          "diagramType": "f4-b04-hukum-boyle",
+          "diagramCaption": "Rajah 4.24: Graf Hukum Boyle P melawan V berbentuk hiperbola dan P melawan 1/V garis lurus melalui asalan pada suhu tetap.",
+          "hook": "Apabila gelembung udara naik dari dasar tasik ke permukaan, saiznya membesar; apabila tayar dipandu di lebuh raya, tekanannya meningkat; dan apabila belon dimasukkan ke dalam air panas, ia mengembang. Ketiga-tiga situasi ini diramal oleh Hukum Gas.",
+          "objectives": [
+            "Menerangkan tekanan gas, suhu dan isi padu berdasarkan Teori Kinetik Gas.",
+            "Menggunakan Hukum Boyle (P1V1 = P2V2), Hukum Charles (V1/T1 = V2/T2) dan Hukum Gay-Lussac (P1/T1 = P2/T2) dalam pengiraan serta eksperimen.",
+            "Mentafsir ekstrapolasi graf ke suhu sifar mutlak -273 °C (0 K) dan menukar suhu Celsius ke Kelvin (T = θ + 273)."
+          ],
+          "spokenText": "Selamat datang ke pelajaran terakhir bab empat mengenai hukum gas. Pernahkah kamu perhatikan bahawa gelembung udara di dasar akuarium membesar apabila semakin menghampiri permukaan air, atau tekanan tayar kereta menjadi lebih tinggi selepas pemanduan jauh di lebuh raya? Semua kelakuan gas ini diterangkan oleh tiga hukum gas dan teori kinetik gas.",
+          "image": {
+            "src": "images/fizik/fz4-4-3-c1.webp",
+            "alt": "Mengapa Tekanan Tayar Kereta Naik Selepas Pemanduan Jauh?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Teori Kinetik Gas",
+          "title": "Bagaimana Molekul Gas Menghasilkan Tekanan, Isi Padu dan Suhu?",
+          "facts": [
+            {
+              "lead": "Tekanan Gas (P, unit Pa):",
+              "text": "Molekul gas sentiasa bergerak secara rawak dan berlanggar secara elastik dengan dinding bekas; perubahan momentum menghasilkan daya per unit luas ke atas dinding iaitu tekanan."
+            },
+            {
+              "lead": "Isi Padu Gas (V, unit m³):",
+              "text": "Molekul gas bergerak bebas mengisi keseluruhan ruang bekas, maka isi padu gas adalah sama dengan isi padu bekasnya."
+            },
+            {
+              "lead": "Suhu Mutlak (T, unit Kelvin K):",
+              "text": "Tenaga kinetik purata molekul gas berkadar terus dengan suhu mutlaknya (T = θ + 273); suhu tinggi bermakna molekul bergerak lebih laju."
+            }
+          ],
+          "mnemonic": "Tekanan = Kadar perlanggaran molekul pada dinding | Suhu = Tenaga kinetik purata | Wajib Kelvin untuk Charles & Gay-Lussac.",
+          "spokenText": "Menurut teori kinetik gas, molekul gas sentiasa bergerak bebas secara rawak. Tekanan gas terhasil apabila molekul berlanggar dan melantun secara elastik pada dinding bekas lalu mengenakan daya per unit luas. Isi padu gas pula sama dengan isi padu bekas yang diisi, manakala suhu mutlak dalam unit Kelvin berkadar terus dengan tenaga kinetik purata molekul gas.",
+          "image": {
+            "src": "images/fizik/fz4-4-3-c2.webp",
+            "alt": "Bagaimana Molekul Gas Menghasilkan Tekanan, Isi Padu dan Suhu?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Hukum Boyle (Eksperimen 4.4)",
+          "title": "Mengapa Omboh Picagari Mesti Ditolak Secara Perlahan?",
+          "chain": [
+            {
+              "step": "Isi Padu V Dikurangkan",
+              "text": "Omboh picagari 100 ml ditolak ke dalam untuk memampatkan udara terperangkap pada jisim dan suhu malar."
+            },
+            {
+              "step": "Ketumpatan Bilangan & Perlanggaran Naik",
+              "text": "Bilangan molekul per unit isi padu bertambah, menyebabkan kekerapan perlanggaran molekul dengan dinding bekas meningkat."
+            },
+            {
+              "step": "Tekanan P Meningkat (P1V1 = P2V2)",
+              "text": "Menolak omboh secara PERLAHAN membolehkan haba mampatan sempat dibebaskan supaya suhu gas kekal malar."
+            }
+          ],
+          "analogy": "Bilangan pelajar sama dipindahkan ke bilik darjah yang separuh lebih kecil: kekerapan terlanggar dinding bilik meningkat dua kali ganda.",
+          "spokenText": "Hukum Boyle menyatakan bahawa bagi suatu gas berjisim tetap pada suhu malar, tekanan berkadar songsang dengan isi padu. Apabila isi padu dikurangkan, bilangan molekul per unit isi padu meningkat dan kekerapan perlanggaran dengan dinding bertambah, menaikkan tekanan. Dalam eksperimen, omboh picagari ditolak secara perlahan supaya haba mampatan sempat terbebas agar suhu kekal malar."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Eksperimen 4.5 & 4.6",
+          "title": "Radas Hukum Charles (V ∝ T) dan Hukum Gay-Lussac (P ∝ T)",
+          "diagramType": "f4-b04-charles-gay-lussac",
+          "diagramCaption": "Rajah 4.28 & 4.32: Perbandingan susunan radas Eksperimen 4.5 (Hukum Charles dengan tiub kapilari) dan Eksperimen 4.6 (Hukum Gay-Lussac dengan kelalang dasar bulat).",
+          "clauses": [
+            {
+              "clause": "Hukum Charles (Eksperimen 4.5 — P Malar):",
+              "text": "Panjang turus udara L dalam tiub kapilari seragam (V = A × L) terperangkap oleh asid sulfurik pekat yang turut menyerap wap air; air dikacau berterusan supaya suhu udara sama dengan suhu air."
+            },
+            {
+              "clause": "Mengapa V Bertambah Apabila Dipanas?",
+              "text": "Suhu meningkat menaikkan kelajuan molekul, maka udara mesti mengembang (V bertambah) supaya kadar perlanggaran pada dinding kekal sama pada tekanan atmosfera tetap."
+            },
+            {
+              "clause": "Hukum Gay-Lussac (Eksperimen 4.6 — V Malar):",
+              "text": "Kelalang dasar bulat berisipadu tetap direndam penuh dalam air dan disambung melalui tiub getah pendek ke tolok Bourdon; apabila suhu T naik, perlanggaran molekul lebih kerap dan lebih kuat menghasilkan tekanan P lebih tinggi."
+            }
+          ],
+          "spokenText": "Bagi Hukum Charles pada tekanan malar, panjang turus udara dalam tiub kapilari yang terperangkap oleh asid sulfurik pekat bertambah apabila air dipanaskan dan dikacau seragam. Bagi Hukum Gay Lussac pada isi padu malar pula, kelalang dasar bulat direndam penuh di dalam air supaya semua udara menerima suhu yang sama, lalu tolok Bourdon mengukur peningkatan tekanan.",
+          "image": {
+            "src": "images/fizik/fz4-4-3-c4.webp",
+            "alt": "Radas Hukum Charles (V ∝ T) dan Hukum Gay-Lussac (P ∝ T)",
+            "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mengira Tekanan Gelembung Udara (Hukum Boyle)",
+          "q": "Satu gelembung udara berisi padu 2.0 cm³ berada di dasar kolam pada jumlah tekanan 150 kPa. Jika suhu air adalah malar, berapakah isi padu gelembung itu apabila tiba di permukaan yang bertekanan 100 kPa?",
+          "options": [
+            "1.33 cm³",
+            "2.50 cm³",
+            "3.00 cm³",
+            "4.00 cm³"
+          ],
+          "answer": 2,
+          "explanation": "Menggunakan Hukum Boyle P1 V1 = P2 V2: 150 × 2.0 = 100 × V2, maka V2 = 300 / 100 = 3.00 cm³.",
+          "spokenText": "Uji kefahaman kamu dengan soalan Hukum Boyle. Gelembung udara dua sentimeter padu naik dari dasar kolam bertekanan seratus lima puluh kilopascal ke permukaan bertekanan seratus kilopascal pada suhu malar. Hitung isi padu baharu gelembung itu."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Sifar Mutlak & Skala Kelvin",
+          "title": "Ekstrapolasi ke -273 °C (0 K) dan Peraturan Penukaran Unit",
+          "clauses": [
+            {
+              "clause": "Maksud Sifar Mutlak (-273 °C = 0 K):",
+              "text": "Ekstrapolasi garis lurus graf V melawan θ (°C) dan P melawan θ (°C) ke belakang memintas paksi suhu pada -273 °C di mana secara teori tenaga kinetik molekul, tekanan dan isi padu gas menjadi sifar."
+            },
+            {
+              "clause": "Graf Melawan Suhu Mutlak T (K):",
+              "text": "Apabila suhu ditukar ke Kelvin (T = θ + 273), graf V melawan T dan P melawan T menjadi garis lurus yang melalui titik asalan (0, 0), membuktikan V ∝ T dan P ∝ T."
+            },
+            {
+              "clause": "Perangkap Pengiraan SPM:",
+              "text": "JANGAN sekali-kali memasukkan suhu dalam °C ke dalam rumus V1/T1 = V2/T2 atau P1/T1 = P2/T2! Sentiasa tambah 273 terlebih dahulu sebelum membahagi."
+            }
+          ],
+          "mnemonic": "T (K) = θ (°C) + 273 | Contoh: 27 °C = 300 K | 127 °C = 400 K | -273 °C = 0 K.",
+          "spokenText": "Apabila graf isi padu atau tekanan melawan suhu dalam darjah Celsius diekstrapolasi ke belakang, garis lurus itu memintas paksi suhu pada negatif dua ratus tujuh puluh tiga darjah Celsius iaitu sifar mutlak atau sifar Kelvin. Pada skala Kelvin, graf menjadi garis lurus melalui asalan. Ingat peraturan emas: sentiasa tambah dua ratus tujuh puluh tiga untuk menukar darjah Celsius kepada Kelvin sebelum mengira.",
+          "image": {
+            "src": "images/fizik/fz4-4-3-c6.webp",
+            "alt": "Ekstrapolasi ke -273 °C (0 K) dan Peraturan Penukaran Unit",
+            "credit": "Wikimedia Commons (CC0)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Tiga Hukum Gas",
+          "title": "Ringkasan Pemboleh Ubah Malar, Rumus & Bentuk Graf Ketiga-tiga Hukum Gas",
+          "diagramType": "f4-b04-sifar-mutlak",
+          "diagramCaption": "Rajah 4.29 & 4.33: Perbandingan ekstrapolasi graf V/P melawan θ (°C) ke -273 °C dengan graf V/P melawan T (K) melalui asalan (0, 0).",
+          "columns": [
+            "Hukum Boyle vs Hukum Charles",
+            "Hukum Gay-Lussac & Syarat Kelvin"
+          ],
+          "rows": [
+            {
+              "aspect": "Pemboleh Ubah Malar",
+              "left": "Boyle: Suhu T & jisim malar. Charles: Tekanan P & jisim malar.",
+              "right": "Gay-Lussac: Isi padu V & jisim malar."
+            },
+            {
+              "aspect": "Hubungan & Rumus",
+              "left": "Boyle: P ∝ 1/V (P1 V1 = P2 V2). Charles: V ∝ T (V1 / T1 = V2 / T2).",
+              "right": "Gay-Lussac: P ∝ T (P1 / T1 = P2 / T2), dengan T dalam Kelvin!"
+            },
+            {
+              "aspect": "Bentuk Graf Utama",
+              "left": "Boyle: P vs V hiperbola; P vs 1/V lurus ke (0,0). Charles: V vs T lurus ke (0,0).",
+              "right": "Gay-Lussac: P vs T lurus ke (0,0); P vs θ memintas paksi pada -273 °C."
+            }
+          ],
+          "analogy": "Boyle (B = Buih/Suhu Tetap: PV), Charles (C = Tekanan Tetap: V/T), Gay-Lussac (V Tetap: P/T) — hanya yang ada T wajib guna Kelvin!",
+          "spokenText": "Jadual pada kad tujuh membandingkan ketiga tiga hukum gas. Hukum Boyle menetapkan suhu dengan rumus tekanan darab isi padu. Hukum Charles menetapkan tekanan dengan nisbah isi padu per suhu mutlak. Hukum Gay Lussac menetapkan isi padu dengan nisbah tekanan per suhu mutlak. Hanya Hukum Charles dan Gay Lussac mewajibkan penukaran suhu kepada Kelvin."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Aplikasi & Radas Makmal",
+          "title": "Mengapa Asid Sulfurik Pekat Digunakan dalam Eksperimen 4.5?",
+          "facts": [
+            {
+              "lead": "Dua Fungsi Asid Sulfurik Pekat:",
+              "text": "Bertindak sebagai penunjuk untuk memerangkap turus udara di dalam tiub kapilari serta menyerap sebarang wap air supaya udara yang dikaji adalah gas kering dan jisim udara tetap."
+            },
+            {
+              "lead": "Mengapa Kelalang Direndam Penuh & Tiub Getah Pendek (Eksperimen 4.6)?",
+              "text": "Supaya seluruh udara di dalam kelalang menerima suhu air yang seragam dan isi padu udara yang terdedah di luar rendaman diminimumkan bagi mengekalkan V malar."
+            }
+          ],
+          "mnemonic": "Asid sulfurik pekat = Perangkap + Pengering udara | Tiub getah pendek = Kekalkan V malar.",
+          "spokenText": "Dalam peperiksaan amali dan kertas dua, dua fungsi langkah radas sering disoal. Pertama, asid sulfurik pekat di dalam tiub kapilari berfungsi memerangkap turus udara serta menyerap wap air supaya udara kering kekal berjisim tetap. Kedua, tiub getah penyambung ke tolok Bourdon dibuat sependek mungkin supaya isi padu udara di luar kukus air dapat diabaikan.",
+          "image": {
+            "src": "images/fizik/fz4-4-3-c8.webp",
+            "alt": "Mengapa Asid Sulfurik Pekat Digunakan dalam Eksperimen 4.5?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Pengiraan Hukum Gay-Lussac dengan Suhu Kelvin",
+          "q": "Tekanan udara di dalam sebuah tayar ialah 210 kPa pada suhu 27 °C. Selepas dipandu jauh, suhu udara di dalam tayar meningkat kepada 57 °C dengan isi padu tayar dianggap tetap. Berapakah tekanan baharu tayar itu?",
+          "options": [
+            "189 kPa",
+            "231 kPa",
+            "240 kPa",
+            "443 kPa"
+          ],
+          "answer": 1,
+          "explanation": "Tukar ke Kelvin: T1 = 27 + 273 = 300 K; T2 = 57 + 273 = 330 K. Guna P1 / T1 = P2 / T2: P2 = (210 × 330) / 300 = 231 kPa.",
+          "spokenText": "Cuba hitung tekanan tayar kereta selepas dipandu jauh menggunakan Hukum Gay Lussac. Tekanan awal ialah dua ratus sepuluh kilopascal pada suhu dua puluh tujuh darjah Celsius, dan suhu naik kepada lima puluh tujuh darjah Celsius. Tukar kedua dua suhu kepada unit Kelvin dahulu sebelum mengira."
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menerangkan Hukum Charles & Tekanan Tayar Menggunakan Teori Kinetik (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Sebiji belon berisi udara mengembang apabila diletakkan di bawah cahaya matahari terik walaupun tekanan atmosfera di luar kekal malar. Terangkan fenomena ini berdasarkan Teori Kinetik Gas dan hitung isi padu baharu jika isi padu awal ialah 1.2 liter pada 27 °C lalu dipanaskan ke 77 °C. [4 markah]",
+          "steps": [
+            {
+              "code": "K1",
+              "label": "Tenaga Kinetik Naik:",
+              "text": "Apabila suhu udara meningkat, tenaga kinetik purata dan kelajuan molekul udara di dalam belon bertambah."
+            },
+            {
+              "code": "K2",
+              "label": "Pengembangan Isi Padu:",
+              "text": "Untuk mengekalkan kadar perlanggaran molekul per unit luas dengan dinding supaya tekanan dalam menyamai tekanan atmosfera malar, isi padu belon mesti mengembang."
+            },
+            {
+              "code": "H1",
+              "label": "Tukar ke Kelvin:",
+              "text": "T1 = 27 + 273 = 300 K; T2 = 77 + 273 = 350 K."
+            },
+            {
+              "code": "H2",
+              "label": "Hukum Charles:",
+              "text": "V2 = (V1 × T2) / T1 = (1.2 × 350) / 300 = 1.4 liter."
+            }
+          ],
+          "tip": "Untuk jawapan esei teori kinetik, sentiasa kaitkan: Suhu -> Kelajuan molekul -> Kekerapan & daya perlanggaran dinding -> Tekanan atau Isi padu.",
+          "spokenText": "Dalam jawapan esei teori kinetik untuk Hukum Charles, terangkan langkah demi langkah: apabila suhu meningkat, tenaga kinetik purata dan kelajuan molekul udara bertambah, maka isi padu belon mesti mengembang supaya kadar perlanggaran pada dinding kekal menghasilkan tekanan yang malar. Kemudian tukar kedua dua suhu kepada Kelvin sebelum menggunakan rumus isi padu per suhu."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menghitung Kedalaman Kolam Menggunakan Hukum Boyle",
+          "q": "Isi padu satu gelembung udara menjadi dua kali ganda apabila naik dari dasar sebuah tasik ke permukaan air di mana tekanan atmosfera ialah 10 m air. Anggap suhu air seragam, berapakah kedalaman tasik itu?",
+          "options": [
+            "5 m",
+            "10 m",
+            "20 m",
+            "30 m"
+          ],
+          "answer": 1,
+          "explanation": "Biarkan isi padu di dasar = V dan di permukaan = 2V. Mengikut P1 V1 = P2 V2: (10 + h) × V = 10 × 2V, maka 10 + h = 20, memberikan kedalaman h = 10 m.",
+          "spokenText": "Soalan kei bat penutup bab empat ini menggabungkan Hukum Boyle dengan tekanan dalam air. Jika isi padu gelembung udara menjadi dua kali ganda apabila tiba di permukaan yang mempunyai tekanan bersamaan sepuluh meter air, berapakah kedalaman tasik itu?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Bab 4",
+          "title": "Rumusan Lengkap Bab 4: Haba",
+          "takeaways": [
+            "4.1–4.2: Keseimbangan terma (pemindahan haba bersih = 0); penentu ukuran θ = [(Lθ - L0)/(L100 - L0)] × 100 °C; kalorimetri Q = mcΔθ = Pt.",
+            "4.3: Haba pendam tentu Q = ml (lf ais = 3.34 × 10⁵ J kg⁻¹, lv air = 2.26 × 10⁶ J kg⁻¹) memutuskan/membentuk ikatan pada suhu tetap.",
+            "4.4: Hukum Boyle (P1V1 = P2V2 pada T malar), Charles (V1/T1 = V2/T2 pada P malar), Gay-Lussac (P1/T1 = P2/T2 pada V malar) dengan T = θ + 273 K."
+          ],
+          "mnemonic": "Q = mcΔθ | Q = ml | PV = malar | V/T = malar | P/T = malar | Sifar Mutlak = -273 °C = 0 K.",
+          "examReminder": "Fokus SPM Bab 4: Sentiasa tukar °C ke Kelvin untuk hukum gas, tolak m2 set kawalan dalam Eksperimen 4.3A, dan kuasai penerangan teori kinetik!",
+          "nextLessonId": null,
+          "nextLessonLabel": "Latih Tubi KSSM Fizik T4 Bab 4",
+          "spokenText": "Tahniah kerana telah menamatkan keseluruhan bab empat mengenai haba dengan cemerlang. Kamu kini bersedia menguasai soalan esei dan pengiraan keseimbangan terma, muatan haba tentu, haba pendam tentu, dan ketiga tiga hukum gas dalam peperiksaan es pi em. Teruskan ke latihan tubi untuk mengukuhkan pemahaman kamu.",
+          "image": {
+            "src": "images/fizik/fz4-4-3-c12.webp",
+            "alt": "Rumusan Lengkap Bab 4: Haba",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+{
+  "chapterId": "matematik-t2-bab13",
+  "form": 2,
+  "subject": "Matematik",
+  "subjectCode": "1449",
+  "bab": 13,
+  "title": "Kebarangkalian Mudah",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 2",
+  "pages": "Subtopik 13.1 – 13.4",
+  "spRange": "SP 13.1.1 – 13.4.1",
+  "summary": "Memahami kebarangkalian eksperimen dan teori, menentukan ruang sampel, kebarangkalian peristiwa pelengkap serta menyelesaikan masalah kebarangkalian mudah.",
+  "practiceUrl": "../flashcard/",
+  "lessons": [
+    {
+      "id": "m2-13-1",
+      "code": "13.1–13.2",
+      "title": "Kebarangkalian Eksperimen, Ruang Sampel & Teori",
+      "shortTitle": "Eksperimen & Teori",
+      "pages": "Subtopik 13.1 – 13.2",
+      "sp": "SP 13.1.1 – 13.2.3",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengapa Ramalan Cuaca & Permainan Dadu Menggunakan Pecahan Antara 0 Dan 1?",
+          "hook": "Apabila kamu melambung sekeping syiling 10 kali, gambar mungkin muncul 6 kali. Tetapi jika dilambung 1 000 kali, nisbahnya menghampiri 1/2! Mari pelajari hubungan antara kebarangkalian eksperimen, ruang sampel dan kebarangkalian teori.",
+          "objectives": [
+            "Menghitung kebarangkalian eksperimen daripada kekerapan kejadian dalam beberapa cubaan.",
+            "Menyenaraikan ruang sampel S dan menentukan bilangan kesudahan yang mungkin n(S).",
+            "Menghitung kebarangkalian teori P(A) = n(A) / n(S) bagi kesudahan sama boleh jadi."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke Bab Tiga Belas Matematik Tingkatan Dua iaitu Kebarangkalian Mudah. Dalam kelas pertama ini kita belajar subtopik tiga belas perpuluhan satu dan dua mengenai kebarangkalian eksperimen, penyenaraian ruang sampel serta rumus kebarangkalian teori."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Skala Kebarangkalian, Eksperimen vs Teori",
+          "diagramType": "m2-probability-sample",
+          "diagramCaption": "Rajah 13.1: Nilai kebarangkalian P(A) sentiasa terletak antara 0 (peristiwa mustahil) hingga 1 (peristiwa pasti), dengan 0.5 bermaksud sama boleh jadi.",
+          "formulaBox": "Eksperimen: P(A) = Kekerapan A / Bil. cubaan   |   Teori: P(A) = n(A) / n(S)",
+          "diagramSpoken": "Teliti garis skala pada kad dua dari sifar hingga satu. Sifar menandakan peristiwa mustahil berlaku, satu menandakan peristiwa pasti berlaku, dan sifar perpuluhan lima bermaksud peluang sama boleh jadi. Di bahagian bawah tercatat rumus kebarangkalian eksperimen dan kebarangkalian teori.",
+          "conceptsSpoken": "Kad tiga menyusun empat teras kebarangkalian. Pertama, lebih banyak cubaan dilakukan, kebarangkalian eksperimen semakin mendekati kebarangkalian teori. Kedua, ruang sampel es mengandungi semua kesudahan mungkin. Ketiga, rumus teori en ei dibahagi en es sah bagi kesudahan sama boleh jadi. Keempat, jawapan kebarangkalian tidak boleh negatif atau melebihi satu.",
+          "concepts": [
+            {
+              "term": "Kebarangkalian Eksperimen",
+              "desc": "P(A) = (Bilangan kali peristiwa A berlaku) ÷ (Jumlah bilangan cubaan); semakin banyak cubaan, nilainya semakin menghampiri nilai teori."
+            },
+            {
+              "term": "Ruang Sampel (S) & Peristiwa (A)",
+              "desc": "S ialah set semua kesudahan mungkin (cth. dadu: S = {1, 2, 3, 4, 5, 6}), manakala A ialah subset kesudahan yang dikehendaki."
+            },
+            {
+              "term": "Kebarangkalian Teori",
+              "desc": "Apabila setiap kesudahan sama boleh jadi, P(A) = n(A) / n(S) dengan 0 ≤ P(A) ≤ 1."
+            },
+            {
+              "term": "Peristiwa Mustahil & Pasti",
+              "desc": "Jika A tiada unsur (n(A) = 0), P(A) = 0 (mustahil); jika A meliputi seluruh S (n(A) = n(S)), P(A) = 1 (pasti)."
+            }
+          ],
+          "spokenText": "Fahami perbezaan rumus eksperimen dan teori pada zon dua. Sentiasa permudahkan pecahan kebarangkalian akhir kepada sebutan terendah atau tukar ke perpuluhan jika diminta soalan."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Kebarangkalian Eksperimen Dadu & Pemilihan Kad Huruf",
+          "examples": [
+            {
+              "title": "Contoh 1: Kebarangkalian Eksperimen vs Teori Lambungan Dadu",
+              "problem": "Sebuah dadu adil dilambung sebanyak 120 kali dan nombor genap muncul sebanyak 54 kali. Hitung kebarangkalian eksperimen dan bandingkan dengan kebarangkalian teori mendapat nombor genap.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung kebarangkalian eksperimen",
+                  "math": "P(eksperimen) = 54 / 120 = 9 / 20 = 0.45",
+                  "note": "Bahagi pengangka dan penyebut dengan 6 untuk mempermudah."
+                },
+                {
+                  "label": "Langkah 2 — Tentukan ruang sampel S dan peristiwa teori A",
+                  "math": "S = {1, 2, 3, 4, 5, 6} -> n(S) = 6;   A = {2, 4, 6} -> n(A) = 3",
+                  "note": "Nombor genap pada dadu ialah 2, 4 dan 6."
+                },
+                {
+                  "label": "Langkah 3 — Hitung kebarangkalian teori",
+                  "math": "P(teori) = 3 / 6 = 1 / 2 = 0.50",
+                  "note": "Nilai eksperimen 0.45 menghampiri nilai teori 0.50."
+                }
+              ],
+              "answer": "Eksperimen = 9/20 (0.45); Teori = 1/2 (0.50).",
+              "spokenText": "Pada kad empat, dadu adil dilambung seratus dua puluh kali dan nombor genap muncul lima puluh empat kali. Kebarangkalian eksperimen ialah lima puluh empat per seratus dua puluh yang dipermudah menjadi sembilan per dua puluh atau sifar perpuluhan empat lima. Secara teori pula, tiga daripada enam muka ialah genap, memberi satu per dua iaitu sifar perpuluhan lima."
+            },
+            {
+              "title": "Contoh 2: Memilih Huruf Secara Rawak Dari Perkataan MALAYSIA",
+              "problem": "Setiap huruf daripada perkataan MALAYSIA ditulis pada sekeping kad berasingan dan dimasukkan ke dalam kotak. Sekeping kad dipilih secara rawak. Cari kebarangkalian memilih huruf A.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tentukan bilangan semua kad dalam ruang sampel S",
+                  "math": "S = {M, A, L, A, Y, S, I, A}  ->  n(S) = 8",
+                  "note": "Huruf yang berulang tetap dikira sebagai kad berasingan dalam kotak."
+                },
+                {
+                  "label": "Langkah 2 — Kira bilangan huruf A dan hitung P(A)",
+                  "math": "n(A) = 3  ->  P(A) = n(A) / n(S) = 3 / 8",
+                  "note": "Terdapat 3 kad berhuruf A daripada 8 kad kesemuanya."
+                }
+              ],
+              "answer": "Kebarangkalian memilih huruf A ialah 3/8.",
+              "spokenText": "Kad lima mengira kebarangkalian memilih huruf ei secara rawak daripada lapan kad perkataan Malaysia. Ingat bahawa huruf yang sama pada kad berbeza mesti dikira satu persatu dalam ruang sampel, maka en es ialah lapan. Oleh sebab terdapat tiga kad huruf ei, kebarangkaliannya ialah tiga per lapan."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh dalam zon tiga. Awas perangkap huruf berulang dalam perkataan seperti Malaysia: ruang sampel mengira jumlah keping kad iaitu lapan, bukannya bilangan huruf unik."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 13.1–13.2 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Sebuah beg mengandungi 5 biji bola merah, 3 biji bola biru dan 4 biji bola hijau. Sebiji bola diambil secara rawak. Berapakah kebarangkalian mendapat bola biru?",
+              "options": [
+                "1/3",
+                "1/4",
+                "3/9",
+                "5/12"
+              ],
+              "answer": 1,
+              "explanation": "Jumlah bola n(S) = 5 + 3 + 4 = 12. Bilangan bola biru = 3, maka P(biru) = 3/12 = 1/4.",
+              "spokenText": "Soalan pertama pada kad enam meminta kebarangkalian memilih bola biru daripada sebuah beg berisi bola merah, biru dan hijau. Tambah semua bola terlebih dahulu untuk mendapat jumlah keseluruhan ruang sampel, lalu permudahkan pecahan kepada sebutan terendah."
+            },
+            {
+              "q": "Apakah yang berlaku kepada nilai kebarangkalian eksperimen apabila bilangan cubaan ditambah daripada 10 kali kepada 1 000 kali?",
+              "options": [
+                "Nilainya menjadi lebih besar daripada 1",
+                "Nilainya semakin jauh daripada kebarangkalian teori",
+                "Nilainya semakin menghampiri nilai kebarangkalian teori",
+                "Nilainya sentiasa menjadi tepat sifar"
+              ],
+              "answer": 2,
+              "explanation": "Mengikut hukum bilangan besar, semakin banyak cubaan dilakukan dalam eksperimen, kekerapan relatif semakin menghampiri nilai kebarangkalian teori.",
+              "spokenText": "Pada kad tujuh, fikirkan kesan menambah bilangan cubaan eksperimen daripada sepuluh kali kepada seribu kali. Adakah nilai kekerapan relatifnya semakin tidak menentu ataupun semakin hampir dengan nilai kebarangkalian teori?"
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan dalam zon empat sebelum meneruskan ke konsep peristiwa pelengkap."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 13.1–13.2 & Jambatan Ke Peristiwa Pelengkap",
+          "takeaways": [
+            "Kebarangkalian sentiasa berada dalam julat 0 ≤ P(A) ≤ 1.",
+            "Gunakan P(A) = n(A) / n(S) dengan mengira semua objek termasuk item berulang.",
+            "Kebarangkalian eksperimen menghampiri kebarangkalian teori apabila cubaan bertambah."
+          ],
+          "examReminder": "Sentiasa permudahkan jawapan pecahan kebarangkalian kepada sebutan termudah (contoh: 3/12 ditulis sebagai 1/4).",
+          "nextLessonId": "m2-13-2",
+          "nextLessonLabel": "Sambung Kelas 13.3: Kebarangkalian Peristiwa Pelengkap",
+          "spokenText": "Syabas! Kamu telah menguasai kebarangkalian eksperimen, penyenaraian ruang sampel serta rumus kebarangkalian teori dalam kelas ini. Seterusnya dalam subtopik tiga belas perpuluhan tiga, kita akan mempelajari konsep peristiwa pelengkap."
+        }
+      }
+    },
+    {
+      "id": "m2-13-2",
+      "code": "13.3",
+      "title": "Kebarangkalian Peristiwa Pelengkap",
+      "shortTitle": "Peristiwa Pelengkap",
+      "pages": "Subtopik 13.3",
+      "sp": "SP 13.3.1 – 13.3.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Jika Peluang Hujan Petang Ini 35%, Berapa Peluang Cuaca Cerah?",
+          "hook": "Ramalan kaji cuaca menyatakan peluang hujan ialah 0.35. Tanpa mengira kesudahan lain satu per satu, kita terus tahu peluang TIDAK hujan ialah 1 - 0.35 = 0.65! Inilah kuasa peristiwa pelengkap yang menjimatkan masa pengiraan.",
+          "objectives": [
+            "Memerihalkan peristiwa pelengkap A' bagi suatu peristiwa A dalam ruang sampel S.",
+            "Menggunakan hubungan P(A) + P(A') = 1 atau P(A') = 1 - P(A).",
+            "Menyelesaikan soalan berbentuk 'bukan A' atau 'tidak berlaku' menggunakan peristiwa pelengkap."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas tiga belas perpuluhan tiga iaitu Kebarangkalian Peristiwa Pelengkap. Hari ini kita belajar bagaimana mentakrifkan peristiwa pelengkap ei prima dalam gambar rajah ven serta menggunakan rumus satu tolak kebarangkalian ei untuk soalan berbentuk bukan sesuatu peristiwa."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Gambar Rajah Venn & Hubungan P(A) + P(A') = 1",
+          "diagramType": "m2-complement-event",
+          "diagramCaption": "Rajah 13.2: Peristiwa pelengkap A' merangkumi semua kesudahan di dalam ruang sampel S yang berada di luar bulatan peristiwa A, maka P(A) + P(A') = 1.",
+          "formulaBox": "P(A) + P(A') = 1   |   P(A') = 1 - P(A)",
+          "diagramSpoken": "Lihat gambar rajah ven pada kad dua. Kotak kelabu mewakili keseluruhan ruang sampel es. Bulatan biru ialah peristiwa ei, manakala semua kawasan di luar bulatan biru ialah peristiwa pelengkap ei prima. Apabila kedua duanya digabungkan, jumlah kebarangkaliannya sentiasa tepat satu.",
+          "conceptsSpoken": "Kad tiga menghuraikan empat fakta penting peristiwa pelengkap. Pertama, ei prima mengandungi semua kesudahan dalam es yang bukan ahli ei. Kedua, jumlah kebarangkalian ei dan pelengkapnya sentiasa bersamaan satu. Ketiga, strategi pelengkap amat pantas bagi soalan bertanyakan perkataan bukan atau gagal. Keempat, tiada pertindihan antara ei dan ei prima.",
+          "concepts": [
+            {
+              "term": "Maksud Peristiwa Pelengkap (A')",
+              "desc": "Set semua kesudahan dalam ruang sampel S yang BUKAN unsur peristiwa A (tidak berlaku serentak dengan A)."
+            },
+            {
+              "term": "Rumus Jumlah Kebarangkalian",
+              "desc": "P(A) + P(A') = 1, yang memberi P(A') = 1 - P(A) untuk pecahan, perpuluhan atau 100% - P(A) untuk peratus."
+            },
+            {
+              "term": "Kata Kunci Soalan Pelengkap",
+              "desc": "Perhatikan perkataan seperti 'bukan', 'tidak', 'gagal', 'selain daripada', atau 'tiada'."
+            },
+            {
+              "term": "Pengiraan Pantas Kes Banyak",
+              "desc": "Lebih mudah mencari P(bukan gandaan 4) melalui 1 - P(gandaan 4) berbanding menyenaraikan 15 nombor satu persatu."
+            }
+          ],
+          "spokenText": "Teliti hubungan saling melengkapi pada zon dua. Sentiasa pastikan penyebut disamakan dengan satu apabila menolak pecahan, contohnya satu ditukar kepada dua belas per dua belas."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Peristiwa Pelengkap Perpuluhan & Nombor Bukan Gandaan",
+          "examples": [
+            {
+              "title": "Contoh 1: Kebarangkalian Tidak Hujan (Bentuk Perpuluhan)",
+              "problem": "Kebarangkalian hujan turun pada waktu petang di Johor Bahru ialah 0.35. Hitung kebarangkalian bahawa hujan TIDAK turun pada petang tersebut.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Takrifkan peristiwa H dan pelengkapnya H'",
+                  "math": "P(H) = 0.35,   H' = peristiwa tidak hujan",
+                  "note": "H dan H' melengkapi seluruh ruang sampel."
+                },
+                {
+                  "label": "Langkah 2 — Tolak daripada 1",
+                  "math": "P(H') = 1 - P(H) = 1 - 0.35 = 0.65",
+                  "note": "Dalam pecahan, 0.65 = 65/100 = 13/20."
+                }
+              ],
+              "answer": "P(tidak hujan) = 0.65 (atau 13/20).",
+              "spokenText": "Pada kad empat, kebarangkalian hujan turun pada waktu petang ialah sifar perpuluhan tiga lima. Peristiwa tidak hujan merupakan pelengkapnya. Dengan menolak sifar perpuluhan tiga lima daripada satu, kita terus memperoleh sifar perpuluhan enam lima atau dalam pecahan termudah tiga belas per dua puluh."
+            },
+            {
+              "title": "Contoh 2: Memilih Nombor Yang BUKAN Gandaan 4 (1 Hingga 20)",
+              "problem": "Satu nombor bulat dipilih secara rawak daripada 1 hingga 20. Cari kebarangkalian memilih nombor yang BUKAN gandaan 4.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Senaraikan gandaan 4 dalam julat 1 hingga 20",
+                  "math": "n(S) = 20;   A = {4, 8, 12, 16, 20} -> n(A) = 5",
+                  "note": "Lebih cepat menyenaraikan 5 gandaan 4 berbanding 15 nombor bukan gandaan 4."
+                },
+                {
+                  "label": "Langkah 2 — Hitung P(A) dan guna rumus pelengkap P(A')",
+                  "math": "P(A) = 5 / 20 = 1 / 4  ->  P(A') = 1 - 1 / 4 = 3 / 4",
+                  "note": "Semakan: 15 daripada 20 nombor bukan gandaan 4, iaitu 15/20 = 3/4."
+                }
+              ],
+              "answer": "Kebarangkalian ialah 3/4.",
+              "spokenText": "Kad lima memilih satu nombor dari satu hingga dua puluh yang bukan gandaan empat. Daripada menyenaraikan lima belas nombor, lebih pantas kita senaraikan lima gandaan empat dahulu iaitu empat, lapan, dua belas, enam belas dan dua puluh. Kebarangkalian gandaan empat ialah lima per dua puluh iaitu satu per empat. Maka pelengkapnya ialah satu tolak satu per empat menjadi tiga per empat."
+            }
+          ],
+          "spokenText": "Lihat betapa ringkas dan tepat kaedah pelengkap pada zon tiga. Teknik ini mengurangkan risiko terlepas pandang nombor apabila senarai kesudahan panjang."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 13.3 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Kebarangkalian seorang murid Tingkatan 2 dipilih secara rawak datang ke sekolah menaiki bas ialah 5/12. Berapakah kebarangkalian murid yang dipilih TIDAK menaiki bas?",
+              "options": [
+                "5/12",
+                "6/12",
+                "7/12",
+                "12/5"
+              ],
+              "answer": 2,
+              "explanation": "P(tidak menaiki bas) = 1 - 5/12 = 12/12 - 5/12 = 7/12.",
+              "spokenText": "Soalan pertama pada kad enam memberi kebarangkalian murid menaiki bas ialah lima per dua belas. Gunakan rumus peristiwa pelengkap dengan menolak pecahan itu daripada satu untuk mencari peluang murid tidak menaiki bas."
+            },
+            {
+              "q": "Kebarangkalian seorang pemanah memanah tepat pada sasaran ialah 78%. Apakah kebarangkalian pemanah itu gagal mengenai sasaran dalam bentuk perpuluhan?",
+              "options": [
+                "0.22",
+                "0.78",
+                "0.32",
+                "0.12"
+              ],
+              "answer": 0,
+              "explanation": "78% = 0.78. Maka kebarangkalian gagal = 1 - 0.78 = 0.22 (atau 22%).",
+              "spokenText": "Pada kad tujuh, peluang pemanah terkena sasaran ialah tujuh puluh lapan peratus. Tukarkan peratusan itu kepada bentuk perpuluhan dahulu atau tolak daripada seratus peratus, kemudian nyatakan kebarangkalian gagal dalam bentuk perpuluhan."
+            }
+          ],
+          "spokenText": "Lengkapkan kedua dua soalan pada zon empat sebelum ke pelajaran terakhir Bab Tiga Belas."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 13.3 & Jambatan Ke Penyelesaian Masalah",
+          "takeaways": [
+            "Peristiwa pelengkap A' merangkumi semua kesudahan selain A dalam ruang sampel S.",
+            "Rumus teras: P(A') = 1 - P(A).",
+            "Gunakan kaedah pelengkap apabila lebih mudah mengira perkara yang dikehendaki 'bukan' berlaku."
+          ],
+          "examReminder": "Pastikan jawapan mengikut format yang diminta soalan (pecahan atau perpuluhan), dan semak bahawa P(A) + P(A') tepat 1.",
+          "nextLessonId": "m2-13-3",
+          "nextLessonLabel": "Sambung Kelas 13.4: Penyelesaian Masalah Kebarangkalian Mudah",
+          "spokenText": "Bagus! Kamu telah menguasai konsep dan rumus peristiwa pelengkap dalam subtopik tiga belas perpuluhan tiga. Dalam kelas penutup Bab Tiga Belas selepas ini, kita akan menggabungkan kesemua kemahiran untuk menyelesaikan masalah kebarangkalian berbilang langkah."
+        }
+      }
+    },
+    {
+      "id": "m2-13-3",
+      "code": "13.4",
+      "title": "Aplikasi & Penyelesaian Masalah Kebarangkalian Mudah",
+      "shortTitle": "Masalah Kebarangkalian",
+      "pages": "Subtopik 13.4",
+      "sp": "SP 13.4.1",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Kilang & Karnival Menganggar Bilangan Barang Rosak Atau Pemenang?",
+          "hook": "Jika kebarangkalian menghasilkan sebiji mentol rosak di kilang ialah 0.04, pengurus boleh terus menganggar berapa mentol yang perlu diuji atau diganti daripada 500 unit pengeluaran! Mari kuasai masalah songsang dan jangkaan kekerapan.",
+          "objectives": [
+            "Mencari bilangan unsur n(A) atau jumlah ruang sampel n(S) apabila kebarangkalian diberi.",
+            "Menganggar bilangan jangkaan kejadian daripada jumlah cubaan menggunakan P(A) × N.",
+            "Menyelesaikan masalah apabila objek ditambah atau dikeluarkan daripada ruang sampel asal."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas penutup Matematik Tingkatan Dua iaitu tiga belas perpuluhan empat tentang Aplikasi dan Penyelesaian Masalah Kebarangkalian Mudah. Hari ini kita belajar mencari bilangan objek tidak diketahui, mengira kekerapan jangkaan serta melaras ruang sampel yang berubah."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "3 Strategi Penyelesaian Masalah Kebarangkalian",
+          "diagramType": "m2-probability-apps",
+          "diagramCaption": "Rajah 13.3: Tiga rumus utama penyelesaian masalah kebarangkalian: mencari bilangan unsur, menganggar kekerapan jangkaan, dan melaras sampel yang berubah.",
+          "formulaBox": "n(A) = P(A) × n(S)   |   n(S) = n(A) ÷ P(A)   |   Jangkaan = P(A) × N",
+          "diagramSpoken": "Perhatikan tiga kad strategi pada rajah kad dua. Kotak biru menunjukkan rumus mencari bilangan unsur atau jumlah keseluruhan sampel. Kotak kuning menunjukkan pengiraan jangkaan kekerapan dengan mendarab kebarangkalian dan jumlah cubaan. Kotak merah jambu mengingatkan supaya mengubah kedua dua pengangka dan penyebut apabila item ditambah.",
+          "conceptsSpoken": "Kad tiga merumuskan empat langkah bijak menyelesaikan masalah kebarangkalian. Pertama, jika diberi bilangan objek ei dan kebarangkalian pelengkapnya, cari kebarangkalian ei dahulu dengan satu tolak pelengkap. Kedua, gunakan darab silang untuk mencari jumlah keseluruhan. Ketiga, jangkaan kekerapan ialah kebarangkalian darab jumlah cubaan. Keempat, kemas kini jumlah sampel bila ada penambahan atau pengeluaran.",
+          "concepts": [
+            {
+              "term": "Mencari Bilangan Unsur Atau Jumlah Sampel",
+              "desc": "Daripada P(A) = n(A) / n(S), susun semula menjadi n(A) = P(A) × n(S) atau n(S) = n(A) ÷ P(A)."
+            },
+            {
+              "term": "Menggunakan Pelengkap Untuk Jumlah",
+              "desc": "Jika diberi bilangan item X tetapi hanya diberi P(Y), cari P(X) = 1 - P(Y) dahulu untuk mengira jumlah keseluruhan."
+            },
+            {
+              "term": "Jangkaan Kekerapan (N Cubaan)",
+              "desc": "Anggaran bilangan kali peristiwa A berlaku dalam N cubaan ialah Jangkaan = P(A) × N."
+            },
+            {
+              "term": "Kemas Kini Ruang Sampel",
+              "desc": "Apabila k objek ditambah atau dikeluarkan, kedua-dua bilangan objek terlibat dan jumlah n(S) mesti ditambah atau ditolak k."
+            }
+          ],
+          "spokenText": "Kuasai keempat empat strategi pada zon dua. Kesalahan paling kerap apabila menambah objek baharu ialah murid terlupa menambahkan bilangan objek tersebut pada jumlah penyebut en es."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Bilangan Objek Tidak Diketahui & Jangkaan Karnival",
+          "examples": [
+            {
+              "title": "Contoh 1: Mencari Bilangan Pen Merah Dalam Kotak",
+              "problem": "Sebuah kotak mengandungi 24 batang pen biru dan beberapa batang pen merah. Jika kebarangkalian memilih sebatang pen merah secara rawak ialah 2/5, cari bilangan pen merah di dalam kotak itu.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari kebarangkalian pen biru menggunakan pelengkap",
+                  "math": "P(biru) = 1 - P(merah) = 1 - 2/5 = 3/5",
+                  "note": "Kotak hanya mengandungi pen biru dan pen merah."
+                },
+                {
+                  "label": "Langkah 2 — Cari jumlah semua pen n(S) daripada 24 pen biru",
+                  "math": "(3/5) × n(S) = 24  ->  n(S) = 24 × 5 / 3 = 40 batang",
+                  "note": "Tiga bahagian mewakili 24 pen, maka satu bahagian = 8 dan lima bahagian = 40."
+                },
+                {
+                  "label": "Langkah 3 — Tolak pen biru daripada jumlah atau guna P(merah)",
+                  "math": "Pen merah = 40 - 24 = 16 batang (Semak: 16/40 = 2/5)",
+                  "note": "Jawapan disahkan tepat."
+                }
+              ],
+              "answer": "Terdapat 16 batang pen merah di dalam kotak.",
+              "spokenText": "Pada kad empat, sebuah kotak ada dua puluh empat pen biru dan beberapa pen merah dengan peluang memilih pen merah dua per lima. Maka peluang pen biru ialah satu tolak dua per lima iaitu tiga per lima. Samakan tiga per lima darab jumlah pen dengan dua puluh empat untuk mendapat jumlah empat puluh. Tolak dua puluh empat memberi enam belas batang pen merah."
+            },
+            {
+              "title": "Contoh 2: Jangkaan Murid Tidak Mendapat Hadiah Utama",
+              "problem": "Dalam permainan roda bertuah di karnival sekolah, kebarangkalian mendapat hadiah utama ialah 3/20. Jika 180 orang murid memutar roda itu sekali seorang, anggarkan bilangan murid yang TIDAK mendapat hadiah utama.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari kebarangkalian tidak mendapat hadiah utama",
+                  "math": "P(tidak menang) = 1 - 3/20 = 17/20",
+                  "note": "Guna peristiwa pelengkap dahulu."
+                },
+                {
+                  "label": "Langkah 2 — Darab kebarangkalian dengan 180 orang murid",
+                  "math": "Jangkaan = (17/20) × 180 = 17 × 9 = 153 orang murid",
+                  "note": "Semak: 27 menang + 153 tidak menang = 180 murid."
+                }
+              ],
+              "answer": "Anggaran 153 orang murid tidak mendapat hadiah utama.",
+              "spokenText": "Kad lima menganggar bilangan murid yang tidak mendapat hadiah utama dalam permainan roda bertuah karnival sekolah. Peluang menang ialah tiga per dua puluh, jadi peluang tidak menang ialah satu tolak tiga per dua puluh iaitu tujuh belas per dua puluh. Darabkan pecahan ini dengan seratus lapan puluh murid untuk memperoleh seratus lima puluh tiga orang."
+            }
+          ],
+          "spokenText": "Teliti bagaimana kedua dua contoh pada zon tiga menggabungkan peristiwa pelengkap dengan pendaraban jumlah sampel atau cubaan. Cara semakan silang di akhir pengiraan menjamin markah penuh."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 13.4 & KBAT",
+          "checks": [
+            {
+              "q": "Sebuah balang mengandungi 30 biji guli terdiri daripada guli kuning dan guli putih. Kebarangkalian memilih guli kuning ialah 3/5. Jika 6 biji guli kuning lagi dimasukkan ke dalam balang, apakah kebarangkalian baharu memilih guli kuning?",
+              "options": [
+                "3/5",
+                "2/3",
+                "1/2",
+                "3/4"
+              ],
+              "answer": 1,
+              "explanation": "Bilangan guli kuning asal = (3/5) × 30 = 18. Selepas ditambah 6 biji kuning: guli kuning = 18 + 6 = 24, dan jumlah semua guli = 30 + 6 = 36. Kebarangkalian baharu = 24/36 = 2/3.",
+              "spokenText": "Soalan pertama pada kad enam melibatkan penambahan guli ke dalam balang asal. Mula mula kira bilangan guli kuning asal daripada tiga per lima darab tiga puluh. Kemudian tambah enam pada bilangan guli kuning dan juga tambah enam pada jumlah kesemua guli sebelum mempermudahkan pecahan baharu."
+            },
+            {
+              "q": "Sebuah kilang mendapati kebarangkalian menghasilkan mentol rosak ialah 0.04. Dalam pengeluaran 500 biji mentol, berapakah anggaran bilangan mentol yang ELOK?",
+              "options": [
+                "20",
+                "40",
+                "460",
+                "480"
+              ],
+              "answer": 3,
+              "explanation": "P(mentol elok) = 1 - 0.04 = 0.96. Anggaran mentol elok = 0.96 × 500 = 480 biji (atau 500 - 20 rosak = 480).",
+              "spokenText": "Pada kad tujuh, kilang mengeluarkan lima ratus biji mentol dan kebarangkalian mentol rosak ialah sifar perpuluhan sifar empat. Perhatikan soalan meminta bilangan mentol yang elok, bukan yang rosak. Gunakan rumus pelengkap terlebih dahulu sebelum mendarab dengan lima ratus."
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan ini sebagai penutup kepada keseluruhan silibus Matematik Tingkatan Dua."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 13! Sedia Untuk Latihan Flashcard",
+          "takeaways": [
+            "Gunakan n(A) = P(A) × n(S) untuk mencari bilangan item dan P(A) × N untuk jangkaan cubaan.",
+            "Apabila objek ditambah atau dikeluarkan, kemas kini kedua-dua n(A) dan n(S).",
+            "Tahniah, anda telah menamatkan Bab 10 hingga Bab 13 Matematik Tingkatan 2!"
+          ],
+          "examReminder": "Baca perkataan akhir soalan dengan teliti ('elok' vs 'rosak', 'bukan' vs 'adalah', 'selepas ditambah') sebelum menulis langkah kiraan.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Teruskan ke Latihan Flashcard Bab 13",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan Bab Tiga Belas Kebarangkalian Mudah dan melengkapkan topik akhir Matematik Tingkatan Dua. Teruskan berlatih menggunakan kad imbas untuk memantapkan lagi penguasaan kamu sebelum peperiksaan."
+        }
+      }
+    }
+  ]
+}

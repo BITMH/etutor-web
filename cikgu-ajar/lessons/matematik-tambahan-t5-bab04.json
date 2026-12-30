@@ -1,0 +1,317 @@
+{
+  "chapterId": "matematik-tambahan-t5-bab04",
+  "form": 5,
+  "subject": "Matematik Tambahan",
+  "bab": 4,
+  "title": "Pilih Atur dan Gabungan",
+  "textbookRef": "Buku Teks KSSM Matematik Tambahan Tingkatan 5 (m.s. 120–136)",
+  "practiceUrl": "../kssm/tingkatan-5/matematik-tambahan/bab-4/",
+  "lessons": [
+    {
+      "id": "amt5-4-1",
+      "code": "4.1",
+      "title": "Petua Pendaraban & Pilih Atur (nPr, Bulatan, Secaman)",
+      "shortTitle": "Pilih Atur nPr",
+      "pages": "m.s. 120–131",
+      "sp": "SP 4.1.1 – 4.1.3",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Berapa Banyak Kod PIN & Susunan Meja Bulat Boleh Dibina?",
+          "hook": "Setiap kata laluan telefon, nombor plat kenderaan dan kedudukan tempat duduk di meja jamuan dikira menggunakan prinsip pilih atur. Dalam pelajaran ini, kita meneroka petua pendaraban serta rumus pilih atur linear, membulat, objek secaman dan bersyarat.",
+          "objectives": [
+            "Menentukan bilangan cara suatu peristiwa berlaku menggunakan petua pendaraban.",
+            "Menghitung pilih atur linear (n!, nPr), susunan membulat dan objek secaman.",
+            "Menyelesaikan masalah pilih atur dengan syarat kedudukan, kelompok dan pecahan kes."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tambahan Tingkatan Lima, Bab Empat. Hari ini kita belajar subtopik empat perpuluhan satu mengikut buku teks muka surat seratus dua puluh hingga seratus tiga puluh satu. Pernahkah kamu terfikir bagaimana ribuan kod keselamatan telefon dibentuk daripada sepuluh digit sahaja? Mari kita kuasai petua pendaraban serta teknik pilih atur linear, membulat, objek secaman dan bersyarat."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Rumus Pilih Atur Asas, Bulatan & Objek Secaman",
+          "diagramType": "am-permutation",
+          "diagramCaption": "Rajah 4.1: Pilih atur mementingkan tertib susunan — garis lurus guna n! atau nPr, bulatan guna (n − 1)! atau nPr/r, manakala objek berulang dibahagi a! b! c!.",
+          "formulaBox": "nPr = n! / (n - r)!   |   Bulatan: (n - 1)! atau nPr / r   |   Gelang: ÷ 2   |   Secaman: n! / (a! b! c!)",
+          "diagramSpoken": "Perhatikan rajah pada kad dua bagi pilih atur yang sentiasa mementingkan tertib susunan. Di kotak kiri ialah pilih atur asas iaitu en pi ar bersamaan en faktorial dibahagi kurungan en tolak ar faktorial, manakala susunan semua en objek ialah en faktorial. Di kotak kanan pula ialah dua kes khas iaitu susunan bulatan dengan rumus kurungan en tolak satu faktorial serta objek secaman yang membahagikan en faktorial dengan faktorial bilangan unsur berulang.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan teras pilih atur. Pertama, petua pendaraban mendarabkan bilangan pilihan peristiwa berturutan. Kedua, susunan garis lurus memakai en faktorial atau en pi ar jika hanya sebahagian objek dipilih. Ketiga, susunan meja bulat membahagikan faktor putaran, dan bagi gelang atau rantai bahagi dua lagi kerana boleh diterbalikkan. Keempat, bagi syarat bertindih atau objek secaman, dahulukan kotak bersyarat dan pecahkan kes apabila perlu.",
+          "concepts": [
+            {
+              "term": "Petua Pendaraban (m × n)",
+              "desc": "Jika peristiwa pertama ada m cara dan peristiwa kedua ada n cara, kedua-duanya berlaku serentak dalam m × n cara (cth. kod PIN 4 digit berulang = 10⁴)."
+            },
+            {
+              "term": "Pilih Atur Linear (n! & nPr)",
+              "desc": "Menyusun semua n objek berbeza secara sebaris = n! cara. Menyusun r daripada n objek = nPr = n! / (n − r)!."
+            },
+            {
+              "term": "Bulatan (n − 1)! & Gelang",
+              "desc": "Meja bulat membahagi faktor putaran menjadi (n − 1)! atau nPr/r. Gelang atau kalungan boleh diterbalikkan, maka dibahagi 2 menjadi (n − 1)!/2 atau nPr/(2r)."
+            },
+            {
+              "term": "Objek Secaman & Syarat",
+              "desc": "Objek berulang dibahagi faktorial kekerapannya: n!/(a!b!c!). Untuk syarat: isi kotak had dahulu, ikat objek bersebelahan sebagai 1 blok, atau pecahkan kes."
+            }
+          ],
+          "spokenText": "Lihat rajah dan empat konsep utama pada zon dua. Pilih atur sentiasa mengambil kira susunan atau kedudukan objek. Pastikan kamu membezakan antara susunan meja bulat yang membezakan arah jam dengan gelang manik yang perlu dibahagi dua, serta sentiasa membahagikan dengan faktorial kekerapan apabila terdapat huruf atau objek yang sama."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 8, 9, 12 & 13: Gelang, Secaman & Bersyarat",
+          "examples": [
+            {
+              "title": "Contoh 8 & 9 (Buku Teks m.s. 125–126): Gelang Manik & SIMBIOSIS",
+              "problem": "(a) Nadia menyusun 8 daripada 12 butir manik pelbagai warna untuk membuat seutas gelang. Cari bilangan pilih aturnya. (b) Hitung bilangan cara menyusun semua huruf perkataan SIMBIOSIS.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Gelang guna nPr / (2r)",
+                  "math": "n = 12, r = 8 -> P = 12P8 / (2 × 8) = 12P8 / 16",
+                  "note": "Gelang boleh diterbalikkan, jadi bahagi 2r = 16."
+                },
+                {
+                  "label": "Langkah 2 — Hitung nilai gelang",
+                  "math": "19 958 400 / 16 = 1 247 400 cara",
+                  "note": "Semak dengan kalkulator menggunakan kekunci nPr."
+                },
+                {
+                  "label": "Langkah 3 — Objek secaman SIMBIOSIS",
+                  "math": "Jumlah huruf n = 9 (S ada 3, I ada 3) -> 9! / (3! × 3!) = 10 080 cara",
+                  "note": "Bahagi dengan 3! untuk S dan 3! untuk I yang secaman."
+                }
+              ],
+              "answer": "(a) 1 247 400 cara;   (b) 10 080 cara.",
+              "spokenText": "Pada kad empat, kita teliti Contoh Lapan dan Sembilan daripada buku teks. Untuk menyusun lapan daripada dua belas manik menjadi gelang, kita gunakan dua belas pi lapan dibahagi dua darab lapan iaitu enam belas, menghasilkan satu juta dua ratus empat puluh tujuh ribu empat ratus cara. Bagi perkataan simbiosis yang mempunyai sembilan huruf dengan tiga huruf es dan tiga huruf ai yang sama, bahagikan sembilan faktorial dengan tiga faktorial darab tiga faktorial untuk mendapat sepuluh ribu lapan puluh cara."
+            },
+            {
+              "title": "Contoh 12 & 13 (Buku Teks m.s. 128–129): Vokal SUASANA & Pecah Kes",
+              "problem": "(a) Cari bilangan susunan perkataan SUASANA jika semua vokal sentiasa bersama. (b) Cari bilangan nombor 4 digit ganjil yang kurang daripada 5 000 daripada digit {2, 3, 5, 7} tanpa ulangan.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Ikat blok vokal SUASANA",
+                  "math": "Blok luar {AAAU, S, S, N} = 4! / 2! = 12  |  Dalam blok {AAAU} = 4! / 3! = 4",
+                  "note": "Jumlah susunan = 12 × 4 = 48 cara."
+                },
+                {
+                  "label": "Langkah 2 — Pecah kes untuk digit {2, 3, 5, 7}",
+                  "math": "Kes 1 (digit 2 di depan): 1 × 2 × 1 × 3 = 6  (hujung boleh 3, 5, 7)",
+                  "note": "Digit 3 bertindih syarat depan (< 5) dan hujung (ganjil)."
+                },
+                {
+                  "label": "Langkah 3 — Kes 2 & jumlahkan",
+                  "math": "Kes 2 (digit 3 di depan): 1 × 2 × 1 × 2 = 4  (hujung tinggal 5, 7) -> 6 + 4 = 10",
+                  "note": "Jumlah kes berbeza sentiasa ditambah: 6 + 4 = 10 nombor."
+                }
+              ],
+              "answer": "(a) 48 cara;   (b) 10 nombor.",
+              "spokenText": "Kad lima menunjukkan teknik blok dan pecahan kes. Untuk perkataan suasana, ikat empat huruf vokal sebagai satu blok dahulu, darabkan susunan luar empat faktorial per dua faktorial dengan susunan dalam blok empat faktorial per tiga faktorial untuk mendapat empat puluh lapan cara. Bagi membentuk nombor empat digit ganjil kurang daripada lima ribu daripada digit dua, tiga, lima dan tujuh, pecahkan kepada dua kes kerana digit tiga memenuhi kedua dua syarat depan dan hujung, lalu jumlahkan enam tambah empat menjadi sepuluh."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh kerja di papan putih zon tiga. Sentiasa pastikan sama ada susunan bulatan boleh diterbalikkan seperti gelang atau tetap seperti meja bulat, dan jangan lupa memecahkan kes apabila satu digit berkongsi dua syarat yang bertindih."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 4.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Seorang pekerja restoran menyusun 6 daripada 10 biji pinggan berbeza di atas sebuah meja bulat. Hitung bilangan pilih atur susunan tersebut. (Latihan Kendiri 4.3 Q5)",
+              "options": [
+                "151 200",
+                "25 200",
+                "12 600",
+                "720"
+              ],
+              "answer": 1,
+              "explanation": "Meja bulat memilih r = 6 daripada n = 10 objek tanpa boleh diterbalikkan: P = 10P6 / 6 = 151 200 / 6 = 25 200.",
+              "spokenText": "Soalan pertama pada kad enam menguji pilih atur membulat separa. Sepuluh biji pinggan berbeza hendak disusun hanya enam biji sahaja di atas sebuah meja bulat. Gunakan rumus pilih atur membulat iaitu sepuluh pi enam dibahagi enam untuk mendapatkan jawapan tepat."
+            },
+            {
+              "q": "Cari bilangan nombor 4 digit lebih daripada 2 000 yang dapat dibentuk daripada digit 0, 2, 4, 5, 6 dan 7 tanpa ulangan. (Latihan Kendiri 4.5 Q2)",
+              "options": [
+                "300",
+                "360",
+                "240",
+                "120"
+              ],
+              "answer": 0,
+              "explanation": "Kotak pertama mesti >= 2 (tidak boleh 0), maka ada 5 pilihan {2, 4, 5, 6, 7}. Baki 5 digit (termasuk 0) mengisi 3 kotak seterusnya: 5 × 5P3 = 5 × 60 = 300.",
+              "spokenText": "Pada kad tujuh, berhati hati dengan kehadiran angka sifar. Daripada digit sifar, dua, empat, lima, enam dan tujuh tanpa ulangan, digit pertama mestilah sekurang kurangnya dua supaya nilainya melebihi dua ribu, manakala baki lima digit termasuk sifar boleh mengisi tiga kotak berikutnya."
+            }
+          ],
+          "spokenText": "Kini masa menguji kefahaman subtopik empat perpuluhan satu di zon empat. Teliti sama ada susunan berbentuk meja bulat atau linear dan penuhi syarat kotak pertama sebelum mengisi tempat lain."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 4.1 & Sedia Ke Subtopik Gabungan",
+          "takeaways": [
+            "Pilih atur digunakan apabila tertib susunan atau jawatan adalah penting (n! atau nPr).",
+            "Susunan meja bulat membahagi faktor putaran r; gelang atau kalungan membahagi 2r lagi.",
+            "Objek secaman dibahagi faktorial ulangan a! b! c!, manakala syarat bertindih diselesaikan dengan pecahan kes."
+          ],
+          "examReminder": "Jangan tertukar meja bulat (tetamu menghadap ke dalam -> bahagi r sahaja) dengan gelang atau kalungan bunga (boleh diterbalikkan -> bahagi 2r).",
+          "nextLessonId": "amt5-4-2",
+          "nextLessonLabel": "Sambung Kelas 4.2: Gabungan (nCr) & Pilihan Bersyarat",
+          "spokenText": "Syabas, kamu telah menamatkan pelajaran empat perpuluhan satu berkaitan petua pendaraban dan pilih atur! Ingat kata kunci utama apabila susunan penting kita guna pilih atur. Bila sudah bersedia, sambung ke Kelas empat perpuluhan dua untuk mempelajari gabungan apabila tertib tidak lagi dipentingkan."
+        }
+      }
+    },
+    {
+      "id": "amt5-4-2",
+      "code": "4.2",
+      "title": "Gabungan (nCr) & Pilihan Bersyarat",
+      "shortTitle": "Gabungan nCr",
+      "pages": "m.s. 132–136",
+      "sp": "SP 4.2.1 – 4.2.3",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Pilih Ahli Jawatankuasa Atau Pilih Presiden? Apa Bezanya?",
+          "hook": "Jika kita memilih dua rakan untuk berkayak, memilih Aakif dan Wong sama sahaja dengan memilih Wong dan Aakif. Apabila tertib susunan tidak lagi penting, kita beralih daripada pilih atur kepada gabungan (nCr).",
+          "objectives": [
+            "Membanding beza antara situasi pilih atur (tertib penting) dengan gabungan (tertib tidak penting).",
+            "Menghitung bilangan gabungan r objek daripada n objek menggunakan rumus nCr.",
+            "Menyelesaikan masalah gabungan bersyarat melibatkan jawatankuasa, poligon dan pembahagian kumpulan."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas empat perpuluhan dua mengikut buku teks muka surat seratus tiga puluh dua hingga seratus tiga puluh enam. Apabila kita memilih ahli kumpulan tanpa jawatan khusus, tertib tidak lagi diambil kira dan pemilihan ini dipanggil gabungan. Mari kita pelajari rumus gabungan serta cara mengira pemilihan bersyarat dalam soalan kei es es em."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Rumus Gabungan nCr serta Kata Kunci 'DAN' dan 'ATAU'",
+          "diagramType": "am-combination",
+          "diagramCaption": "Rajah 4.2: Gabungan membahagi nPr dengan r! kerana tertib tidak diambil kira. Gabungkan pilihan dalam satu kes dengan DARAB (DAN) dan antara kes berbeza dengan TAMBAH (ATAU).",
+          "formulaBox": "nCr = nPr / r! = n! / [r! (n - r)!]   |   nCr = nC(n - r)   |   Pepenjuru Poligon = nC2 - n",
+          "diagramSpoken": "Perhatikan rajah gabungan pada kad dua. Oleh sebab tertib tidak penting dalam gabungan, rumus en si ar bersamaan en pi ar dibahagi ar faktorial untuk membuang susunan berulang. Di bahagian bawah rajah, ingat dua peraturan operasi gabungan bersyarat iaitu kata kunci dan menggunakan operasi darab manakala kata kunci atau menggunakan operasi tambah.",
+          "conceptsSpoken": "Kad tiga merumuskan empat konsep gabungan. Pertama, pilih atur mementingkan peranan atau kedudukan manakala gabungan sekadar membentuk kumpulan. Kedua, en si ar bersifat simetri iaitu sama dengan en si kurungan en tolak ar. Ketiga, garis lurus antara bucu poligon ialah en si dua, segi tiga ialah en si tiga dan pepenjuru ialah en si dua tolak en. Keempat, syarat sekurang kurangnya atau tidak lebih daripada dipecahkan mengikut kes lalu didarab dalam kes dan ditambah antara kes.",
+          "concepts": [
+            {
+              "term": "Pilih Atur vs Gabungan",
+              "desc": "Pilih atur (nPr) apabila kedudukan atau jawatan berbeza (cth. Johan, Naib Johan); Gabungan (nCr) apabila memilih ahli set atau pasukan yang sama taraf."
+            },
+            {
+              "term": "Rumus nCr & Simetri",
+              "desc": "nCr = n! / [r!(n − r)!] dan bersifat simetri: nCr = nC(n − r). Contohnya 8C6 = 8C2 = 28."
+            },
+            {
+              "term": "Aplikasi Poligon & Salaman",
+              "desc": "Daripada n bucu: bilangan garis lurus = nC2, segi tiga = nC3, dan pepenjuru = nC2 − n (tolak n sisi luar poligon)."
+            },
+            {
+              "term": "Syarat 'DAN' vs 'ATAU'",
+              "desc": "Bagi syarat 'sekurang-kurangnya' atau 'tidak lebih daripada', senaraikan semua kes sah: DARAB pilihan dalam satu kes, dan TAMBAH antara kes berlainan."
+            }
+          ],
+          "spokenText": "Teliti rajah dan empat konsep di zon dua. Perbezaan utama antara pilih atur dengan gabungan terletak pada sama ada pertukaran tempat menghasilkan pilihan baharu atau tidak. Apabila memilih jawatankuasa bersyarat, sentiasa senaraikan kes sah secara sistematik, darabkan dalam satu kes dan tambahkan antara kes."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 16 & 18: Poligon & Pilihan Bersyarat",
+          "examples": [
+            {
+              "title": "Contoh 16 & Latih Kendiri 4.7 Q4 (m.s. 133): Segi Tiga Heksagon & Pepenjuru Oktagon",
+              "problem": "(a) Cari bilangan segi tiga yang dapat dibentuk daripada bucu sebuah heksagon. (b) Cari bilangan pepenjuru bagi sebuah oktagon sekata.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Segi tiga daripada 6 bucu heksagon",
+                  "math": "3 bucu dipilih daripada 6 bucu -> 6C3 = 6! / (3! 3!) = 20 segi tiga",
+                  "note": "Tertib bucu segi tiga tidak penting."
+                },
+                {
+                  "label": "Langkah 2 — Semua garis penyambung 8 bucu oktagon",
+                  "math": "8C2 = (8 × 7) / 2 = 28 garis lurus",
+                  "note": "Termasuk 8 sisi luar oktagon."
+                },
+                {
+                  "label": "Langkah 3 — Tolak sisi luar untuk pepenjuru",
+                  "math": "Pepenjuru oktagon = 8C2 - 8 = 28 - 8 = 20 pepenjuru",
+                  "note": "Sisi poligon bukan pepenjuru, jadi wajib ditolak."
+                }
+              ],
+              "answer": "(a) 20 segi tiga;   (b) 20 pepenjuru.",
+              "spokenText": "Pada kad empat, kita lihat aplikasi gabungan dalam geometri poligon. Sebuah heksagon mempunyai enam bucu dan tiga bucu membentuk satu segi tiga, maka bilangan segi tiga ialah enam si tiga bersamaan dua puluh. Bagi mencari pepenjuru sebuah oktagon berbucu lapan, kira semua penyambung dua bucu iaitu lapan si dua bersamaan dua puluh lapan, kemudian tolak lapan sisi luar untuk mendapat dua puluh pepenjuru."
+            },
+            {
+              "title": "Contoh 18 (Buku Teks m.s. 135): Pilihan Motif Batik Bersyarat",
+              "problem": "Encik Samad memilih 3 jenis motif batik daripada 4 motif organik dan 5 motif geometri dengan syarat sekurang-kurangnya 1 motif organik dan 1 motif geometri dipilih.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kes 1: 2 organik DAN 1 geometri",
+                  "math": "4C2 × 5C1 = 6 × 5 = 30 cara",
+                  "note": "Pastikan jumlah dipilih = 2 + 1 = 3 motif."
+                },
+                {
+                  "label": "Langkah 2 — Kes 2: 1 organik DAN 2 geometri",
+                  "math": "4C1 × 5C2 = 4 × 10 = 40 cara",
+                  "note": "Jumlah dipilih = 1 + 2 = 3 motif."
+                },
+                {
+                  "label": "Langkah 3 — Jumlahkan kedua-dua kes (ATAU)",
+                  "math": "Jumlah cara = 30 + 40 = 70 cara",
+                  "note": "Guna tambah kerana Kes 1 ATAU Kes 2 berlaku."
+                }
+              ],
+              "answer": "70 cara pemilihan.",
+              "spokenText": "Kad lima membincangkan Contoh Lapan Belas daripada buku teks. Encik Samad mahu memilih tiga motif daripada empat organik dan lima geometri dengan syarat paling kurang satu daripada setiap jenis. Maka wujud dua kes sah iaitu dua organik dan satu geometri memberi empat si dua darab lima si satu bersamaan tiga puluh, atau satu organik dan dua geometri memberi empat si satu darab lima si dua bersamaan empat puluh. Jumlah keseluruhan ialah tujuh puluh cara."
+            }
+          ],
+          "spokenText": "Perhatikan langkah kerja pada papan putih zon tiga. Untuk pepenjuru poligon, jangan sesekali terlupa menolak bilangan sisi luar selepas mengira en si dua. Bagi soalan bersyarat pula, sentiasa semak jumlah item setiap kes agar mencukupi bilangan yang dikehendaki soalan."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 4.2 & Aplikasi SPM",
+          "checks": [
+            {
+              "q": "Satu jawatankuasa 5 ahli dipilih daripada 5 lelaki dan 3 wanita. Cari bilangan cara jika jawatankuasa mengandungi tidak lebih daripada seorang wanita. (Latihan Formatif 4.2 Q2c)",
+              "options": [
+                "15 cara",
+                "16 cara",
+                "30 cara",
+                "56 cara"
+              ],
+              "answer": 1,
+              "explanation": "Tidak lebih daripada 1 wanita bermakna 0 wanita (5L, 0W) ATAU 1 wanita (4L, 1W). Maka (5C5 × 3C0) + (5C4 × 3C1) = (1 × 1) + (5 × 3) = 1 + 15 = 16 cara.",
+              "spokenText": "Uji kefahaman gabungan bersyarat pada kad enam. Lima ahli jawatankuasa hendak dipilih daripada lima lelaki dan tiga wanita dengan syarat tidak lebih daripada seorang wanita. Ingat bahawa tidak lebih daripada seorang merangkumi dua kes iaitu sifar wanita atau seorang wanita sahaja."
+            },
+            {
+              "q": "15 orang murid saling bersalaman antara satu sama lain, kecuali 3 orang yang sudah saling mengenali tidak bersalaman sesama mereka. Berapakah bilangan salaman yang berlaku? (Latihan Sumatif Q13b)",
+              "options": [
+                "105",
+                "99",
+                "102",
+                "204"
+              ],
+              "answer": 2,
+              "explanation": "Jumlah salaman semua 15 murid ialah 15C2 = 105. Salaman sesama 3 murid yang tidak berlaku ialah 3C2 = 3. Maka baki salaman = 105 − 3 = 102.",
+              "spokenText": "Soalan kei bat pada kad tujuh menguji strategi pelengkap gabungan. Setiap satu salaman melibatkan gabungan dua orang daripada lima belas murid. Kira jumlah semua salaman dahulu kemudian tolakkan salaman sesama tiga murid yang tidak bersalaman antara mereka."
+            }
+          ],
+          "spokenText": "Cuba jawab kedua dua soalan semak faham di zon empat. Pastikan semua kes yang memenuhi syarat telah disenaraikan tanpa tertinggal kes sifar apabila dinyatakan frasa tidak lebih daripada."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 4! Sedia Untuk Ujian Topikal SPM",
+          "takeaways": [
+            "Gunakan nPr apabila tertib penting dan nCr = nPr / r! apabila tertib tidak penting.",
+            "Untuk soalan gabungan bersyarat, darab dalam satu kes ('DAN') dan tambah antara kes berbeza ('ATAU').",
+            "Anda telah melengkapkan keseluruhan Bab 4 Pilih Atur dan Gabungan (4.1 hingga 4.2) KSSM Tingkatan 5!"
+          ],
+          "examReminder": "Kesilapan paling kerap dalam SPM ialah menggunakan nPr untuk memilih ahli jawatankuasa tanpa jawatan khusus, atau tertinggal kes '0 ahli' bagi syarat 'tidak lebih daripada'.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Ujian Topikal Bab 4 (Latihan KSSM & KBAT SPM)",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kedua dua pelajaran dalam Bab Empat Pilih Atur dan Gabungan. Sentiasa kenal pasti terlebih dahulu sama ada tertib penting atau tidak sebelum menekan kalkulator. Seterusnya, buka halaman Ujian Topikal Bab Empat untuk berlatih soalan berformat es pi em."
+        }
+      }
+    }
+  ]
+}

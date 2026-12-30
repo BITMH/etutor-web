@@ -1,0 +1,623 @@
+{
+  "chapterId": "matematik-tambahan-t4-bab07",
+  "form": 4,
+  "subject": "Matematik Tambahan",
+  "bab": 7,
+  "title": "Geometri Koordinat",
+  "textbookRef": "Buku Teks KSSM Matematik Tambahan Tingkatan 4 (m.s. 176–205)",
+  "practiceUrl": "../kssm/tingkatan-4/matematik-tambahan/bab-7/",
+  "lessons": [
+    {
+      "id": "amt4-7-1",
+      "code": "7.1",
+      "title": "Pembahagi Tembereng Garis",
+      "shortTitle": "Pembahagi Tembereng",
+      "pages": "m.s. 176–183",
+      "sp": "SP 7.1.1 – 7.1.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Menentukan Titik Pembahagi di Atas Garis Lurus?",
+          "hook": "Aplikasi navigasi GPS menggunakan sistem koordinat WGS 84 untuk menentukan lokasi tepat di permukaan bumi. Dalam pelajaran ini, kita teroka cara menentukan koordinat titik pembahagi suatu tembereng garis mengikut nisbah m kepada n.",
+          "objectives": [
+            "Membuat perkaitan antara kedudukan titik yang membahagikan tembereng garis dengan nisbah m : n.",
+            "Menerbitkan dan menggunakan rumus pembahagi tembereng garis serta kes khas titik tengah pada satah Cartes.",
+            "Menentukan nisbah pembahagian atau menyelesaikan masalah aplikasi harian melibatkan pembahagi tembereng."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tambahan Tingkatan Empat, Bab Tujuh. Hari ini kita belajar tujuh perpuluhan satu iaitu Pembahagi Tembereng Garis mengikut buku teks muka surat seratus tujuh puluh enam hingga seratus lapan puluh tiga. Tahukah kamu bahawa sistem pandu arah satelit menggunakan koordinat untuk menjejaki kedudukan tepat? Mari kita kuasai rumus darab silang bagi nisbah em kepada en."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Rumus Darab Silang Pembahagi Tembereng (m : n)",
+          "diagramType": "am-line-divisor",
+          "diagramCaption": "Rajah 7.1: Titik P(x, y) membahagi tembereng AB dalam nisbah AP : PB = m : n menggunakan darab silang n dengan koordinat A dan m dengan koordinat B.",
+          "formulaBox": "P(x, y) = ( (nx1 + mx2)/(m + n) , (ny1 + my2)/(m + n) )   |   Titik Tengah (m = n): ( (x1 + x2)/2 , (y1 + y2)/2 )",
+          "diagramSpoken": "Perhatikan rajah pada kad dua bagi tembereng garis dari titik ei kepada titik bi dengan titik pi di antaranya mengikut nisbah em kepada en. Untuk mendapatkan koordinat titik pi, kita lakukan darab silang iaitu en didarab dengan koordinat titik ei dan ditambah em didarab dengan koordinat titik bi, kemudian kesemuanya dibahagi dengan jumlah em tambah en.",
+          "conceptsSpoken": "Kad tiga merumuskan empat konsep utama pembahagi tembereng. Pertama, titik pi membahagi tembereng menjadi em tambah en bahagian yang sama. Kedua, sentiasa lakukan darab silang antara nisbah dengan koordinat yang bertentangan. Ketiga, apabila em sama dengan en, rumus menjadi titik tengah. Keempat, tukar bentuk pecahan panjang kepada nisbah bersebelahan terlebih dahulu.",
+          "concepts": [
+            {
+              "term": "Nisbah Dalaman m : n",
+              "desc": "Titik P pada tembereng AB dengan AP : PB = m : n membahagikan AB kepada (m + n) bahagian yang sama panjang."
+            },
+            {
+              "term": "Peraturan Darab Silang",
+              "desc": "Nisbah kanan (n) didarab dengan titik kiri A(x1, y1), manakala nisbah kiri (m) didarab dengan titik kanan B(x2, y2), dibahagi (m + n)."
+            },
+            {
+              "term": "Kes Khas Titik Tengah",
+              "desc": "Apabila nisbah m : n = 1 : 1, rumus meringkas kepada M = ((x1 + x2)/2, (y1 + y2)/2)."
+            },
+            {
+              "term": "Perangkap Nisbah (cth. 3AP = 2AB)",
+              "desc": "Jika diberi 3AP = 2AB, maka AP/AB = 2/3; oleh itu PB = 3 - 2 = 1 bahagian, memberi nisbah AP : PB = 2 : 1."
+            }
+          ],
+          "spokenText": "Lihat pada rajah pembahagi tembereng di zon dua. Sentiasa ingat peraturan darab silang supaya nisbah em dan en tidak tertukar pasangan koordinatnya. Jika soalan memberi nisbah berbanding keseluruhan panjang garis, lukis garis lurus ringkas untuk mencari baki bahagian terlebih dahulu."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 2 & 3: Koordinat Titik Pembahagi & Nisbah",
+          "examples": [
+            {
+              "title": "Contoh 2(a) (Buku Teks): Mencari Koordinat Titik P(x, y)",
+              "problem": "Koordinat titik A dan B masing-masing ialah (-5, -2) dan (5, 8). Jika titik P membahagi tembereng garis AB dengan nisbah 3 : 2, cari koordinat titik P.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kenal pasti nilai dan nisbah",
+                  "math": "A(-5, -2), B(5, 8) dengan AP : PB = m : n = 3 : 2",
+                  "note": "Darab silang: n = 2 pasangan A, m = 3 pasangan B."
+                },
+                {
+                  "label": "Langkah 2 — Hitung koordinat-x bagi P",
+                  "math": "x = [2(-5) + 3(5)] / (3 + 2) = (-10 + 15) / 5 = 1",
+                  "note": "Jumlah nisbah di penyebut ialah 3 + 2 = 5."
+                },
+                {
+                  "label": "Langkah 3 — Hitung koordinat-y bagi P",
+                  "math": "y = [2(-2) + 3(8)] / (3 + 2) = (-4 + 24) / 5 = 4",
+                  "note": "Gabungkan koordinat x dan y menjadi P(1, 4)."
+                }
+              ],
+              "answer": "P(1, 4)",
+              "spokenText": "Pada kad empat, kita selesaikan Contoh Dua dalam buku teks. Diberi titik ei negatif lima koma negatif dua dan titik bi lima koma lapan dengan nisbah tiga kepada dua. Apabila didarab silang, koordinat eks memberi negatif sepuluh tambah lima belas bahagi lima bersamaan satu, manakala koordinat wai memberi negatif empat tambah dua puluh empat bahagi lima bersamaan empat. Maka titik pi ialah satu koma empat."
+            },
+            {
+              "title": "Contoh 3 (Buku Teks): Mencari Nisbah AP : PB",
+              "problem": "Cari nisbah AP : PB dengan keadaan titik P(-1, 2) membahagi tembereng garis yang menyambungkan titik A(-2, 1) dan titik B(2, 5).",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Guna komponen-x dalam rumus pembahagi",
+                  "math": "Katakan AP : PB = m : n, maka [n(-2) + m(2)] / (m + n) = -1",
+                  "note": "Gunakan satu komponen sahaja sudah memadai."
+                },
+                {
+                  "label": "Langkah 2 — Kembangkan persamaan linear",
+                  "math": "2m - 2n = -m - n  =>  3m = n",
+                  "note": "Kumpulkan sebutan m di kiri dan n di kanan."
+                },
+                {
+                  "label": "Langkah 3 — Ungkapkan sebagai nisbah m : n",
+                  "math": "m / n = 1 / 3  =>  AP : PB = 1 : 3",
+                  "note": "Semak dengan komponen-y: [3(1) + 1(5)] / 4 = 2 (Tepat!)."
+                }
+              ],
+              "answer": "AP : PB = 1 : 3",
+              "spokenText": "Kad lima menunjukkan Contoh Tiga untuk mencari nisbah em kepada en apabila koordinat titik pi sudah diketahui. Kita hanya perlu menyamakan rumus bagi koordinat eks dengan nilai negatif satu. Selepas mendarab silang penyebut em tambah en, kita peroleh tiga em sama dengan en yang memberikan nisbah satu kepada tiga."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh kerja di zon tiga. Untuk mencari koordinat titik pembahagi, pastikan pasangan darab silang adalah tepat. Untuk mencari nisbah pula, cukup menggunakan sama ada komponen eks atau komponen wai sahaja."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 7.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Diberi A(-2, 6) dan B(8, -4). Titik P terletak pada AB dengan nisbah AP : PB = 2 : 3. Apakah koordinat titik P?",
+              "options": [
+                "(2, 2)",
+                "(4, 0)",
+                "(3, 1)",
+                "(0, 4)"
+              ],
+              "answer": 0,
+              "explanation": "x = [3(-2) + 2(8)] / (2 + 3) = (-6 + 16)/5 = 2; y = [3(6) + 2(-4)] / 5 = (18 - 8)/5 = 2. Maka P(2, 2).",
+              "spokenText": "Soalan pertama pada kad enam menguji penggunaan rumus darab silang. Titik pi membahagi tembereng dari ei negatif dua koma enam ke bi lapan koma negatif empat dalam nisbah dua kepada tiga. Darabkan tiga dengan koordinat ei dan dua dengan koordinat bi lalu bahagi dengan lima."
+            },
+            {
+              "q": "Garis lurus yang menyambungkan A(-3, 2) dan B(6, 5) memotong paksi-y di titik P. Cari nisbah AP : PB.",
+              "options": [
+                "2 : 1",
+                "1 : 2",
+                "1 : 3",
+                "3 : 2"
+              ],
+              "answer": 1,
+              "explanation": "Setiap titik pada paksi-y mempunyai koordinat x = 0. Maka [n(-3) + m(6)] / (m + n) = 0 => 6m = 3n => m/n = 1/2, iaitu 1 : 2.",
+              "spokenText": "Pada kad tujuh, garis lurus yang menyambungkan titik ei negatif tiga koma dua dengan titik bi enam koma lima memotong paksi wai di titik pi. Ingat bahawa sebarang titik di atas paksi wai mempunyai nilai eks bersamaan sifar. Gunakan fakta ini untuk mencari nisbah em kepada en."
+            }
+          ],
+          "spokenText": "Masa untuk menguji kefahaman subtopik tujuh perpuluhan satu di zon empat. Lakukan darab silang dengan cermat sebelum memilih jawapan yang tepat."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 7.1 & Menuju Garis Selari serta Serenjang",
+          "takeaways": [
+            "Titik pembahagi P(x, y) pada AB dengan nisbah m : n dikira menggunakan x = (nx1 + mx2)/(m + n) dan y = (ny1 + my2)/(m + n).",
+            "Titik tengah ialah kes khas apabila m = n, memberikan purata koordinat x dan y.",
+            "Sentiasa tukarkan maklumat seperti 3AP = 2AB kepada nisbah bersebelahan AP : PB terlebih dahulu."
+          ],
+          "examReminder": "Perangkap SPM: Jika soalan menyebut 3AP = 2AB, jangan terus guna m = 2, n = 3; lukis segmen garis untuk melihat PB = 3 - 2 = 1 supaya nisbah AP : PB = 2 : 1.",
+          "nextLessonId": "amt4-7-2",
+          "nextLessonLabel": "Sambung Kelas 7.2: Garis Lurus Selari & Serenjang",
+          "spokenText": "Syabas, kamu sudah menguasai rumus pembahagi tembereng garis dalam subtopik tujuh perpuluhan satu. Sentiasa berwaspada dengan susunan darab silang dan perangkap nisbah berbanding panjang penuh garis. Klik untuk menyambung ke kelas tujuh perpuluhan dua bagi meneroka garis lurus selari dan berserenjang."
+        }
+      }
+    },
+    {
+      "id": "amt4-7-2",
+      "code": "7.2",
+      "title": "Garis Lurus Selari dan Garis Lurus Serenjang",
+      "shortTitle": "Selari & Serenjang",
+      "pages": "m.s. 184–191",
+      "sp": "SP 7.2.1 – 7.2.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Kecerunan Membentuk Garis Selari dan Sudut 90°?",
+          "hook": "Pelampung pemisah lorong di kolam renang sentiasa kekal selari, manakala struktur sokongan jambatan membina sudut tepat 90 darjah. Mari kita teroka bagaimana hubungan kecerunan m1 dan m2 menentukan kedua-dua sifat geometri ini.",
+          "objectives": [
+            "Mengesahkan syarat kecerunan dua garis lurus selari (m1 = m2) dan dua garis lurus berserenjang (m1 × m2 = -1).",
+            "Menukar persamaan garis lurus antara bentuk kecerunan, bentuk am dan bentuk pintasan untuk membaca nilai m.",
+            "Membentuk persamaan garis lurus termasuk pembahagi dua sama serenjang serta menyelesaikan masalah geometri."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke kelas tujuh perpuluhan dua iaitu Garis Lurus Selari dan Garis Lurus Serenjang mengikut buku teks muka surat seratus lapan puluh empat hingga seratus sembilan puluh satu. Dalam pelajaran ini, kita menghubungkan kecerunan dua garis lurus untuk menentukan sama ada ia selari atau berserenjang pada sudut tepat sembilan puluh darjah."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Syarat Kecerunan m1 = m2, m1 × m2 = -1 & Bentuk Persamaan",
+          "diagramType": "am-parallel-perp",
+          "diagramCaption": "Rajah 7.2: Dua garis lurus selari berkongsi kecerunan yang sama (m1 = m2), manakala dua garis berserenjang pada sudut 90° memenuhi m1 × m2 = -1.",
+          "formulaBox": "Selari: m1 = m2   |   Serenjang: m1 × m2 = -1 (m2 = -1/m1)   |   Bentuk Pintasan: x/a + y/b = 1 (m = -b/a)",
+          "diagramSpoken": "Rajah pada kad dua membandingkan garis selari di sebelah kiri dengan garis serenjang di sebelah kanan. Dua garis adalah selari apabila kecerunan em satu sama dengan em dua. Apabila dua garis bersilang pada sudut sembilan puluh darjah, hasil darab kecerunan em satu dan em dua sentiasa bernilai negatif satu.",
+          "conceptsSpoken": "Kad tiga merumuskan empat konsep teras subtopik ini. Pertama, garis selari memiliki kecerunan yang sama. Kedua, garis serenjang diperoleh dengan menyongsangkan pecahan kecerunan dan menukar tandanya. Ketiga, kenali bentuk kecerunan, bentuk am dan bentuk pintasan. Keempat, pembahagi dua sama serenjang melalui titik tengah dengan kecerunan berserenjang.",
+          "concepts": [
+            {
+              "term": "Garis Lurus Selari (m1 = m2)",
+              "desc": "Dua garis lurus L1 dan L2 adalah selari jika dan hanya jika kecerunannya sama, m1 = m2 (sudut condong θ sama)."
+            },
+            {
+              "term": "Garis Lurus Serenjang (m1 × m2 = -1)",
+              "desc": "Bersilang pada sudut 90° apabila m1 × m2 = -1. Petua pantas: songsangkan pecahan m1 dan tukar tandanya (+ kepada -)."
+            },
+            {
+              "term": "3 Bentuk Persamaan Garis",
+              "desc": "Kecerunan: y = mx + c; Bentuk Am: ax + by + c = 0; Bentuk Pintasan: x/a + y/b = 1 dengan kecerunan m = -b/a."
+            },
+            {
+              "term": "Pembahagi Dua Sama Serenjang",
+              "desc": "Garis yang melalui titik tengah M bagi AB dengan kecerunan m_serenjang = -1 / m_AB."
+            }
+          ],
+          "spokenText": "Perhatikan perbandingan selari dan serenjang pada zon dua. Sebelum menyemak hubungan dua garis, sentiasa susun persamaan ke dalam bentuk kecerunan wai sama dengan em eks tambah si supaya nilai kecerunan dapat dibaca tanpa kesilapan tanda."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 5, 6 & Pembahagi Dua Sama Serenjang",
+          "examples": [
+            {
+              "title": "Contoh 5(a) & 6(b) (Buku Teks): Ujian Selari & Sudut 90°",
+              "problem": "(a) Tunjukkan 6x + 9y = 7 selari dengan x/3 + y/2 = 1. (b) Bucu ΔABC ialah A(0, -5), B(2, 1), C(-7, k). Cari k jika ∠ABC = 90°.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Banding kecerunan bagi (a)",
+                  "math": "9y = -6x + 7 => y = (-2/3)x + 7/9 (m1 = -2/3); bentuk pintasan x/3 + y/2 = 1 => m2 = -2/3",
+                  "note": "Kerana m1 = m2, kedua-dua garis adalah selari."
+                },
+                {
+                  "label": "Langkah 2 — Kira kecerunan AB dan BC bagi (b)",
+                  "math": "m_AB = (1 - (-5)) / (2 - 0) = 6/2 = 3;  m_BC = (k - 1) / (-7 - 2) = (k - 1) / (-9)",
+                  "note": "Garis AB berserenjang dengan BC pada bucu B."
+                },
+                {
+                  "label": "Langkah 3 — Guna syarat m1 × m2 = -1",
+                  "math": "3 × [(k - 1)/(-9)] = -1  =>  (k - 1)/(-3) = -1  =>  k - 1 = 3  =>  k = 4",
+                  "note": "Sahkan dengan teorem Pythagoras jika perlu."
+                }
+              ],
+              "answer": "(a) Selari (m1 = m2 = -2/3); (b) k = 4",
+              "spokenText": "Pada kad empat, kita selesaikan Contoh Lima dan Enam buku teks. Untuk menyemak sama ada enam eks tambah sembilan wai sama dengan tujuh selari dengan bentuk pintasan, tukar kedua duanya kepada kecerunan dan kita peroleh negatif dua per tiga bagi kedua duanya. Bagi bahagian bi, kerana sudut di bi ialah sembilan puluh darjah, darabkan kecerunan ei bi dengan bi si sama dengan negatif satu untuk memperoleh nilai kei bersamaan empat."
+            },
+            {
+              "title": "Contoh Aplikasi: Pembahagi Dua Sama Serenjang AB",
+              "problem": "Cari persamaan pembahagi dua sama serenjang bagi tembereng garis AB yang menyambungkan A(1, 2) dan B(5, 10).",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari titik tengah M bagi AB",
+                  "math": "M = ((1 + 5)/2, (2 + 10)/2) = (3, 6)",
+                  "note": "Pembahagi dua sama wajib melalui titik tengah M."
+                },
+                {
+                  "label": "Langkah 2 — Tentukan kecerunan serenjang",
+                  "math": "m_AB = (10 - 2)/(5 - 1) = 8/4 = 2  =>  m_serenjang = -1/2",
+                  "note": "Songsangkan 2 menjadi 1/2 dan tukar tanda kepada negatif."
+                },
+                {
+                  "label": "Langkah 3 — Bina persamaan garis melalui M(3, 6)",
+                  "math": "y - 6 = (-1/2)(x - 3)  =>  2y - 12 = -x + 3  =>  2y + x = 15",
+                  "note": "Atau tulis dalam bentuk kecerunan y = (-1/2)x + 15/2."
+                }
+              ],
+              "answer": "2y + x = 15",
+              "spokenText": "Kad lima membimbing cara membina persamaan pembahagi dua sama serenjang bagi tembereng ei bi. Pertama, cari titik tengahnya iaitu tiga koma enam. Kedua, hitung kecerunan asal ei bi bersamaan dua, maka kecerunan serenjang ialah negatif satu per dua. Akhirnya, gantikan titik tengah dan kecerunan serenjang ke dalam persamaan garis lurus untuk memperoleh dua wai tambah eks sama dengan lima belas."
+            }
+          ],
+          "spokenText": "Perhatikan langkah langkah pada zon tiga. Apabila membina pembahagi dua sama serenjang, jangan tersilap menggunakan titik hujung ei atau bi, sebaliknya wajib gunakan titik tengah em bersama kecerunan yang berserenjang."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 7.2 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Pasangan garis lurus 3x + 5y = 15 dan 5x - ky = 2 adalah berserenjang antara satu sama lain. Cari nilai k. (Latih Diri 7.4 Q3a)",
+              "options": [
+                "-3",
+                "3",
+                "5",
+                "-5"
+              ],
+              "answer": 1,
+              "explanation": "Daripada 3x + 5y = 15, m1 = -3/5. Daripada 5x - ky = 2, y = (5/k)x - 2/k => m2 = 5/k. Syarat serenjang: (-3/5)(5/k) = -1 => -3/k = -1 => k = 3.",
+              "spokenText": "Uji kemahiran garis serenjang pada kad enam. Tukarkan kedua dua persamaan garis kepada bentuk kecerunan untuk mengenal pasti em satu dan em dua. Gunakan syarat hasil darab kecerunan bersamaan negatif satu bagi mencari nilai kei."
+            },
+            {
+              "q": "Garis lurus y = 4 - (k/3)x adalah selari dengan garis lurus 2x + 3y = 9. Cari nilai pemalar k. (Contoh 5b)",
+              "options": [
+                "2",
+                "-2",
+                "3",
+                "6"
+              ],
+              "answer": 0,
+              "explanation": "m1 = -k/3 dan daripada 3y = -2x + 9, m2 = -2/3. Kerana selari, m1 = m2 => -k/3 = -2/3 => k = 2.",
+              "spokenText": "Pada kad tujuh, bandingkan kecerunan dua garis lurus yang selari. Baca pekali eks bagi kedua dua persamaan selepas diasingkan sebutan wai secara tunggal, kemudian samakan kedua dua kecerunan tersebut untuk mendapatkan nilai kei."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan dalam zon empat untuk mengesahkan kefahaman kamu tentang syarat selari dan serenjang sebelum meneroka luas poligon."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 7.2 & Menuju Luas Poligon",
+          "takeaways": [
+            "Dua garis lurus adalah selari jika dan hanya jika m1 = m2.",
+            "Dua garis lurus berserenjang jika dan hanya jika m1 × m2 = -1 (songsang dan bertukar tanda).",
+            "Pembahagi dua sama serenjang memerlukan dua maklumat: titik tengah dan kecerunan serenjang -1/m."
+          ],
+          "examReminder": "Dalam bentuk pintasan x/a + y/b = 1, pastikan simbol tengah ialah TAMBAH (+). Jika diberi x/3 - y/6 = 1, tulis sebagai x/3 + y/(-6) = 1 supaya b = -6 dan m = -(-6)/3 = +2.",
+          "nextLessonId": "amt4-7-3",
+          "nextLessonLabel": "Sambung Kelas 7.3: Luas Poligon (Kaedah Tali Kasut)",
+          "spokenText": "Bagus! Kamu telah menguasai syarat garis lurus selari dan serenjang serta cara membina pembahagi dua sama serenjang. Seterusnya, klik kelas tujuh perpuluhan tiga untuk mempelajari kaedah tali kasut bagi mencari luas poligon dan membuktikan titik segaris."
+        }
+      }
+    },
+    {
+      "id": "amt4-7-3",
+      "code": "7.3",
+      "title": "Luas Poligon (Kaedah Tali Kasut)",
+      "shortTitle": "Luas Poligon",
+      "pages": "m.s. 192–199",
+      "sp": "SP 7.3.1 – 7.3.4",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Mengira Luas Poligon Terus Daripada Koordinat Bucu?",
+          "hook": "Bayangkan kamu perlu mengira luas sebenar kawasan yang dicakupi oleh tiga stesen LRT atau sebidang tanah berbucu lima pada peta koordinat. Dengan kaedah tali kasut (shoelace formula), kita dapat mengira luas sebarang poligon tanpa mencari tinggi tegaknya!",
+          "objectives": [
+            "Menerbitkan dan menggunakan rumus luas segi tiga apabila koordinat bucu diketahui.",
+            "Mengira luas sisi empat dan poligon n-sisi dengan menyusun bucu mengikut tertib lawan arah jam.",
+            "Menyelesaikan masalah mencari pemalar bucu daripada luas diberi serta mengesahkan titik segaris (luas = 0)."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas tujuh perpuluhan tiga iaitu Luas Poligon menggunakan Kaedah Tali Kasut mengikut buku teks muka surat seratus sembilan puluh dua hingga seratus sembilan puluh sembilan. Dalam kelas ini, kita belajar menyusun koordinat bucu mengikut tertib untuk mengira luas segi tiga, sisi empat dan poligon serta menyemak titik segaris."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Rumus Tali Kasut (Shoelace) & Syarat Titik Segaris",
+          "diagramType": "am-shoelace-area",
+          "diagramCaption": "Rajah 7.3: Bucu disusun mengikut tertib lawan arah jam dan titik pertama wajib diulang di lajur akhir untuk menutup poligon.",
+          "formulaBox": "L = (1/2) | (x1y2 + x2y3 + ... + xny1) - (x2y1 + x3y2 + ... + x1yn) |   |   Segaris <=> Luas = 0",
+          "diagramSpoken": "Rajah pada kad dua memaparkan rumus tali kasut bagi poligon. Semua koordinat bucu disusun secara berurutan mengikut tertib lawan arah jam mengelilingi poligon, dan titik pertama wajib diulang pada lajur terakhir. Jika hasil kiraan luas bersamaan sifar, ini bermaksud titik titik tersebut terletak di atas satu garis lurus yang sama.",
+          "conceptsSpoken": "Kad tiga meringkaskan empat konsep penting kaedah tali kasut. Pertama, bucu bagi sisi empat dan poligon mesti ikut tertib perimeter dan tidak bersilang. Kedua, ulang titik pertama di hujung susunan sebelum mendarab silang ke bawah tolak darab silang ke atas. Ketiga, tanda nilai mutlak menghasilkan dua kes apabila mencari pemalar. Keempat, luas sifar membuktikan titik segaris.",
+          "concepts": [
+            {
+              "term": "Tertib Bucu Poligon",
+              "desc": "Lakar titik secara kasar untuk menyusun bucu mengikut perimeter (lawan arah jam) bagi sisi empat atau poligon agar tidak bersilang."
+            },
+            {
+              "term": "Tutup Balik Titik Pertama",
+              "desc": "Dalam jadual dua baris (x di atas, y di bawah), wajib ulang (x1, y1) di lajur terakhir sebelum melakukan darab silang."
+            },
+            {
+              "term": "Dua Kes Nilai Mutlak |...|",
+              "desc": "Jika diberi luas L tetapi tertib bucu tidak diketahui (seperti mencari pemalar k), |ungkapan| = 2L memberi dua kes: +2L dan -2L."
+            },
+            {
+              "term": "Titik Segaris (Luas = 0)",
+              "desc": "Tiga titik A, B, C adalah segaris jika dan hanya jika luas ΔABC = 0 (atau kecerunan AB = kecerunan BC)."
+            }
+          ],
+          "spokenText": "Perhatikan susunan koordinat dalam rajah tali kasut di zon dua. Kesilapan paling kerap berlaku pada sisi empat atau pentagon apabila bucu dimasukkan tanpa mengikut turutan perimeter. Lakar kedudukan titik secara ringkas dahulu supaya susunan mengikut arah lawan jam."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 8 & 9: Luas Segi Tiga & Nilai Pemalar k",
+          "examples": [
+            {
+              "title": "Contoh 8 (Buku Teks): Luas Segi Tiga Menggunakan Tali Kasut",
+              "problem": "Cari luas ΔABC dengan bucu-bucunya ialah A(-4, -6), B(5, 3) dan C(2, 8).",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Susun mengikut tertib lawan arah jam",
+                  "math": "(-4, -6) -> (5, 3) -> (2, 8) -> (-4, -6)",
+                  "note": "Titik A(-4, -6) diulang pada akhir susunan."
+                },
+                {
+                  "label": "Langkah 2 — Darab silang ke bawah dan ke atas",
+                  "math": "Bawah: (-4)(3)+(5)(8)+(2)(-6) = 16  |  Atas: (5)(-6)+(2)(3)+(-4)(8) = -56",
+                  "note": "Berhati-hati dengan tanda negatif semasa mendarab."
+                },
+                {
+                  "label": "Langkah 3 — Ambil beza dan darab 1/2",
+                  "math": "Luas = (1/2) |16 - (-56)| = (1/2) |72| = 36 unit²",
+                  "note": "Ukuran luas sentiasa bernilai positif."
+                }
+              ],
+              "answer": "36 unit²",
+              "spokenText": "Pada kad empat, kita laksanakan Contoh Lapan buku teks. Susun bucu ei, bi dan si mengikut tertib lawan arah jam dan ulang semula titik ei di hujung. Hasil darab pepenjuru ke bawah memberi enam belas manakala ke atas memberi negatif lima puluh enam. Apabila ditolak dan didarab setengah, kita peroleh luas tiga puluh enam unit persegi."
+            },
+            {
+              "title": "Contoh 9 (Buku Teks): Mencari Dua Nilai Pemalar k",
+              "problem": "Koordinat bucu ΔABC ialah A(8, 5), B(-2, -3) dan C(k, -1). Cari nilai-nilai yang mungkin bagi k jika luas ΔABC ialah 18 unit².",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bentuk persamaan tali kasut",
+                  "math": "18 = (1/2) |[(8)(-3) + (-2)(-1) + k(5)] - [(-2)(5) + k(-3) + (8)(-1)]|",
+                  "note": "Tertib bucu belum pasti kerana nilai k tidak diketahui."
+                },
+                {
+                  "label": "Langkah 2 — Permudahkan ungkapan dalam tanda mutlak",
+                  "math": "18 = (1/2) |(5k - 22) - (-3k - 18)|  =>  |8k - 4| = 36",
+                  "note": "Darab kedua-dua belah dengan 2 menjadi 36."
+                },
+                {
+                  "label": "Langkah 3 — Selesaikan dua kes positif dan negatif",
+                  "math": "8k - 4 = 36 => k = 5   ATAU   8k - 4 = -36 => k = -4",
+                  "note": "Kedua-dua nilai menghasilkan luas 18 unit²."
+                }
+              ],
+              "answer": "k = -4 atau k = 5",
+              "spokenText": "Kad lima membincangkan Contoh Sembilan di mana satu koordinat mengandungi pemalar kei. Selepas meringkaskan hasil darab silang, kita peroleh nilai mutlak lapan kei tolak empat sama dengan tiga puluh enam. Jangan buang tanda mutlak begitu sahaja kerana ia memberi dua jawapan sah iaitu kei sama dengan lima atau negatif empat."
+            }
+          ],
+          "spokenText": "Lihat kedua dua contoh kerja di zon tiga. Sentiasa berhati hati dengan pengiraan tolak nombor negatif antara hasil darab ke bawah dengan ke atas, dan kekalkan tanda nilai mutlak apabila melibatkan pemalar yang tidak diketahui."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 7.3 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Cari luas sisi empat PQRS dengan bucu-bucu mengikut tertib P(3, 5), Q(-1, 3), R(2, -3) dan S(4, 1). (Contoh 10)",
+              "options": [
+                "18 unit²",
+                "21 unit²",
+                "24 unit²",
+                "42 unit²"
+              ],
+              "answer": 1,
+              "explanation": "Darab ke bawah: 3(3)+(-1)(-3)+2(1)+4(5) = 9+3+2+20 = 34. Darab ke atas: (-1)(5)+2(3)+4(-3)+3(1) = -5+6-12+3 = -8. Luas = 0.5 × |34 - (-8)| = 21 unit².",
+              "spokenText": "Uji rumus tali kasut untuk sisi empat pada kad enam. Susun empat bucu pi, kiu, ar dan es secara berurutan dan ulang pi di hujung. Hitung beza jumlah darab ke bawah dan ke atas lalu bahagikan dengan dua."
+            },
+            {
+              "q": "Tiga titik A(0, 0), B(5, 1) dan C(2, y) terletak pada satu garis lurus yang sama (segaris). Apakah nilai y?",
+              "options": [
+                "0.2",
+                "0.4",
+                "1.0",
+                "2.5"
+              ],
+              "answer": 1,
+              "explanation": "Jika segaris, Luas ΔABC = 0. Menggunakan tali kasut (0,0)->(5,1)->(2,y)->(0,0): 0.5 |5y - 2| = 0 => 5y = 2 => y = 0.4.",
+              "spokenText": "Pada kad tujuh, tiga titik ei, bi dan si adalah segaris. Gunakan syarat luas segi tiga bersamaan sifar melalui kaedah tali kasut atau samakan kecerunan untuk menentukan nilai wai bagi titik si."
+            }
+          ],
+          "spokenText": "Cuba selesaikan dua soalan semak faham di zon empat untuk memantapkan kecekapan kaedah tali kasut sebelum beralih ke persamaan lokus."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 7.3 & Menuju Persamaan Lokus",
+          "takeaways": [
+            "Rumus tali kasut boleh digunakan untuk sebarang poligon n-sisi dengan menyusun bucu ikut tertib perimeter dan mengulang bucu pertama.",
+            "Tiga titik adalah segaris jika dan hanya jika luas segi tiganya ialah 0.",
+            "Apabila mencari koordinat yang mengandungi pemalar daripada luas diberi, wajib pecahkan kepada dua kes (+2L dan -2L)."
+          ],
+          "examReminder": "Dalam soalan sisi empat atau pentagon, kesilapan menyusun bucu secara melompat pepenjuru akan memberi luas yang salah — sentiasa lakar koordinat secara kasar di tepi kertas jawapan.",
+          "nextLessonId": "amt4-7-4",
+          "nextLessonLabel": "Sambung Kelas 7.4: Persamaan Lokus dalam Satah Cartes",
+          "spokenText": "Tahniah, kamu telah menguasai kaedah tali kasut untuk mengira luas poligon dan menguji titik segaris. Kini mari kita bergerak ke kelas terakhir Bab Tujuh iaitu subtopik tujuh perpuluhan empat tentang Persamaan Lokus dalam Satah Cartes."
+        }
+      }
+    },
+    {
+      "id": "amt4-7-4",
+      "code": "7.4",
+      "title": "Persamaan Lokus dalam Satah Cartes",
+      "shortTitle": "Persamaan Lokus",
+      "pages": "m.s. 200–205",
+      "sp": "SP 7.4.1 – 7.4.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Menterjemah Lintasan Titik Bergerak Kepada Persamaan?",
+          "hook": "Lintasan pesawat pada skrin radar kawalan lalu lintas udara atau laluan seekor kambing yang diikat pada tiang membentuk suatu lokus bulatan. Dalam pelajaran ini, kita terjemahkan syarat pergerakan titik P(x, y) kepada persamaan algebra pada satah Cartes.",
+          "objectives": [
+            "Membentuk persamaan lokus bagi titik bergerak yang jaraknya malar dari satu titik tetap (persamaan bulatan).",
+            "Membentuk persamaan lokus apabila jarak dari dua titik tetap adalah sama (garis lurus) atau mengikut nisbah m : n.",
+            "Menyelesaikan masalah berkaitan persamaan lokus termasuk persilangan lokus dan lokus sudut 90 darjah."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Bab Tujuh iaitu tujuh perpuluhan empat, Persamaan Lokus dalam Satah Cartes mengikut buku teks muka surat dua ratus hingga dua ratus lima. Lokus ialah lintasan yang dilalui oleh suatu titik bergerak mengikut syarat jarak tertentu. Mari kita tukarkan syarat geometri ini kepada persamaan algebra yang kemas."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Tiga Jenis Lokus Teras & Rumus Jarak",
+          "diagramType": "am-locus-coord",
+          "diagramCaption": "Rajah 7.4: Rumus jarak dua titik menghasilkan lokus bulatan apabila PA = r atau PA : PB = m : n, dan garis lurus pembahagi serenjang apabila PA = PB.",
+          "formulaBox": "1) PA = r => (x-x1)²+(y-y1)² = r²  |  2) PA = PB => Garis lurus  |  3) PA:PB = m:n => n²PA² = m²PB²",
+          "diagramSpoken": "Rajah pada kad dua memaparkan bulatan lokus bagi titik bergerak pi mengelilingi titik tetap ei. Terdapat tiga jenis lokus utama yang diringkaskan di sebelah kanan. Kes pertama ialah jarak tetap ar yang membentuk bulatan. Kes kedua ialah jarak sama dari dua titik yang membentuk pembahagi dua sama serenjang. Kes ketiga ialah nisbah jarak em kepada en yang memerlukan kedua dua belah dikuasaduakan.",
+          "conceptsSpoken": "Kad tiga mengukuhkan empat konsep utama persamaan lokus. Pertama, guna rumus jarak dan kuasadua kedua dua belah untuk menghapuskan tanda punca kuasa. Kedua, apabila pi ei sama dengan pi bi, sebutan eks kuasa dua dan wai kuasa dua saling terhapus meninggalkan garis lurus. Ketiga, kuasadua juga pekali nisbah seperti dua menjadi empat. Keempat, sudut sembilan puluh darjah menggunakan teorem Pythagoras atau hasil darab kecerunan.",
+          "concepts": [
+            {
+              "term": "Lokus Jarak Malar (PA = r)",
+              "desc": "Menghasilkan bulatan berpusat A(x1, y1) dan berjejari r: (x - x1)² + (y - y1)² = r², kemudian kembangkan ke bentuk am."
+            },
+            {
+              "term": "Lokus Jarak Sama (PA = PB)",
+              "desc": "Sebutan x² dan y² di kiri dan kanan akan terhapus, meninggalkan persamaan garis lurus (pembahagi dua sama serenjang AB)."
+            },
+            {
+              "term": "Lokus Nisbah (PA : PB = m : n)",
+              "desc": "Apabila PA/PB = m/n (m ≠ n), kuasadua kedua belah memberi n²PA² = m²PB², lalu menghasilkan persamaan bulatan."
+            },
+            {
+              "term": "Lokus Sudut Tepat (∠APB = 90°)",
+              "desc": "Guna m_AP × m_BP = -1 atau teorem Pythagoras AP² + BP² = AB² (bulatan berdiameter AB)."
+            }
+          ],
+          "spokenText": "Teliti tiga kes utama persamaan lokus di zon dua. Langkah terpenting ialah mengkuasadua kedua dua belah persamaan jarak supaya tanda punca kuasa dua dapat dihapuskan sebelum membuat kembangan."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 13, 14 & 15: Bulatan, Garis & Nisbah m : n",
+          "examples": [
+            {
+              "title": "Contoh 13 & 15 (Buku Teks): Lokus Jarak Malar & Jarak Sama",
+              "problem": "(a) Cari lokus P supaya jaraknya dari A(4, -3) ialah 6 unit. (b) Cari lokus Q supaya jaraknya dari A(2, 3) dan B(6, 9) adalah sama.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bentuk persamaan PA = 6 bagi (a)",
+                  "math": "(x - 4)² + (y + 3)² = 6²  =>  x² - 8x + 16 + y² + 6y + 9 = 36",
+                  "note": "Kembangkan kedua-dua kuasa dua dengan teliti."
+                },
+                {
+                  "label": "Langkah 2 — Ringkaskan jawapan (a)",
+                  "math": "x² + y² - 8x + 6y - 11 = 0",
+                  "note": "Susun mengikut x² + y² + Dx + Ey + F = 0."
+                },
+                {
+                  "label": "Langkah 3 — Selesaikan QA = QB bagi (b)",
+                  "math": "(x - 2)² + (y - 3)² = (x - 6)² + (y - 9)²  =>  8x + 12y - 104 = 0  =>  2x + 3y - 26 = 0",
+                  "note": "Sebutan x² dan y² saling terhapus; bahagi 4 untuk bentuk teringkas."
+                }
+              ],
+              "answer": "(a) x² + y² - 8x + 6y - 11 = 0; (b) 2x + 3y - 26 = 0",
+              "spokenText": "Kad empat menghimpunkan Contoh Tiga Belas dan Lima Belas daripada buku teks. Bagi bahagian ei, jarak tetap enam unit dari titik empat koma negatif tiga dikembangkan menjadi persamaan bulatan eks kuasa dua tambah wai kuasa dua tolak lapan eks tambah enam wai tolak sebelas sama dengan sifar. Bagi bahagian bi pula, jarak sama dari dua titik menghapuskan sebutan kuasa dua lalu memberi garis lurus dua eks tambah tiga wai tolak dua puluh enam sama dengan sifar."
+            },
+            {
+              "title": "Contoh 14 (Buku Teks): Lokus Nisbah PS : PT = 2 : 1",
+              "problem": "Titik P bergerak dengan jaraknya dari titik S(1, 2) dan T(4, -1) dalam nisbah 2 : 1. Cari persamaan lokus bagi titik P.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tukar nisbah kepada persamaan berkuasa dua",
+                  "math": "PS / PT = 2 / 1  =>  PS² = 4 PT²",
+                  "note": "Jangan lupa mengkuasadua nisbah 2 menjadi 4!"
+                },
+                {
+                  "label": "Langkah 2 — Kembangkan kedua-dua belah",
+                  "math": "(x - 1)² + (y - 2)² = 4[(x - 4)² + (y + 1)²]",
+                  "note": "Kiri: x² + y² - 2x - 4y + 5; Kanan: 4x² + 4y² - 32x + 8y + 68."
+                },
+                {
+                  "label": "Langkah 3 — Kumpul dan permudahkan",
+                  "math": "3x² + 3y² - 30x + 12y + 63 = 0  =>  x² + y² - 10x + 4y + 21 = 0",
+                  "note": "Bahagikan setiap sebutan dengan 3."
+                }
+              ],
+              "answer": "x² + y² - 10x + 4y + 21 = 0",
+              "spokenText": "Pada kad lima, kita selesaikan Contoh Empat Belas bagi nisbah dua kepada satu. Apabila kedua dua belah dikuasaduakan, dua di hadapan pi ti menjadi empat. Selepas mengembangkan dan mengumpulkan sebutan serupa ke satu belah, bahagikan keseluruhan persamaan dengan tiga untuk mendapat bentuk paling ringkas."
+            }
+          ],
+          "spokenText": "Teliti langkah kembangan algebra pada zon tiga. Sentiasa semak semula tanda negatif dalam ungkapan seperti eks tolak negatif tiga menjadi eks tambah tiga sebelum mengkuasaduakannya."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 7.4 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Titik P bergerak dengan keadaan jaraknya sentiasa 5 unit dari Q(-2, 1). Cari persamaan lokus bagi P. (Latih Diri 7.10 Q2)",
+              "options": [
+                "x² + y² + 4x - 2y - 20 = 0",
+                "x² + y² - 4x + 2y - 20 = 0",
+                "x² + y² + 4x - 2y + 20 = 0",
+                "x² + y² + 4x - 2y - 5 = 0"
+              ],
+              "answer": 0,
+              "explanation": "(x + 2)² + (y - 1)² = 5² => x² + 4x + 4 + y² - 2y + 1 = 25 => x² + y² + 4x - 2y - 20 = 0.",
+              "spokenText": "Soalan pada kad enam menguji pembinaan persamaan lokus jarak malar. Titik pi sentiasa berjarak lima unit daripada kiu negatif dua koma satu. Kembangkan kurungan eks tambah dua kuasa dua tambah wai tolak satu kuasa dua bersamaan dua puluh lima."
+            },
+            {
+              "q": "Titik P bergerak supaya jaraknya dari A(2, 0) ialah 3 kali jaraknya dari B(-4, 0). Persamaan permulaan manakah yang tepat?",
+              "options": [
+                "PA² = 3PB²",
+                "3PA² = PB²",
+                "PA² = 9PB²",
+                "9PA² = PB²"
+              ],
+              "answer": 2,
+              "explanation": "Syarat 'jarak dari A ialah 3 kali jarak dari B' bermaksud PA = 3PB. Mengkuasadua kedua-dua belah memberi PA² = 9PB².",
+              "spokenText": "Kad tujuh menguji ketelitian kamu mengelak perangkap nisbah. Jika jarak pi ke ei ialah tiga kali ganda jarak pi ke bi, apakah persamaan yang terhasil selepas kedua dua belah dikuasaduakan?"
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan di zon empat untuk memastikan penguasaan penuh terhadap persamaan lokus sebelum menamatkan Bab Tujuh."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 7! Sedia Untuk Latihan Topikal Geometri Koordinat",
+          "takeaways": [
+            "Lokus jarak malar r dari A membentuk bulatan (x - x1)² + (y - y1)² = r².",
+            "Lokus berjarak sama dari A dan B menghasilkan garis lurus (sebutan x² dan y² terhapus).",
+            "Bagi nisbah PA : PB = m : n, wajib kuasadua nisbah menjadi n²PA² = m²PB² sebelum kembangan."
+          ],
+          "examReminder": "Kesilapan paling kerap dalam SPM adalah menulis 2PA² = PB² untuk PA = 2PB. Ingat: (2PB)² = 4PB²!",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Latihan Topikal Bab 7: Geometri Koordinat",
+          "spokenText": "Tahniah! Kamu telah menamatkan keempat empat kelas dalam Bab Tujuh Geometri Koordinat daripada pembahagi tembereng, garis selari dan serenjang, luas poligon tali kasut hingga persamaan lokus. Klik butang latihan di bawah untuk menguji keupayaan kamu bersama Cikgu ei ai."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "chapterId": "matematik-t4-bab07",
+  "form": 4,
+  "subject": "Matematik",
+  "bab": 7,
+  "title": "Graf Gerakan",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 4 (m.s. 182–209)",
+  "practiceUrl": "../kssm/tingkatan-4/matematik/bab-7/",
+  "lessons": [
+    {
+      "id": "7-1a",
+      "code": "7.1A",
+      "title": "Melukis & Mentafsir Asas Graf Jarak-Masa",
+      "shortTitle": "Graf Jarak-Masa & Kecerunan",
+      "pages": "m.s. 182–188",
+      "sp": "SP 7.1.1 – 7.1.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Graf Jarak-Masa Menceritakan Kelajuan & Masa Berhenti?",
+          "hook": "Daripada jadual waktu penerbangan KLIA 2 ke Miri hingga latihan berbasikal Azreen sejauh 40 km, graf jarak-masa menukar data pergerakan kepada garis lurus yang kecerunannya terus memberitahu laju!",
+          "objectives": [
+            "Melukis graf jarak-masa berdasarkan jadual nilai atau persamaan linear s = mt + c.",
+            "Mentafsir kecerunan graf jarak-masa sebagai kadar perubahan jarak terhadap masa (laju).",
+            "Mengenal pasti keadaan pegun (garis mendatar, laju sifar) serta membandingkan kecuraman graf."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tingkatan Empat, Bab Tujuh. Hari ini kita mulakan tujuh perpuluhan satu ei mengikut buku teks muka surat seratus lapan puluh dua hingga seratus lapan puluh lapan. Kamu akan belajar melukis graf jarak masa serta membaca kecerunan sebagai laju."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Paksi Graf Jarak-Masa, Kecerunan = Laju & Keadaan Pegun",
+          "diagramType": "dist-time-slope",
+          "diagramCaption": "Rajah 7.1A: Kecerunan garis lurus ialah laju = (s₂ - s₁) / (t₂ - t₁). Garis mendatar bermaksud objek berhenti (pegun, laju = 0), manakala garis lebih curam bermaksud lebih laju.",
+          "formulaBox": "s = mt + c   |   Kecerunan = (s₂ - s₁) / (t₂ - t₁) = Laju   |   Garis Mendatar ⇒ Pegun (Laju = 0)",
+          "diagramSpoken": "Perhatikan graf pada kad dua. Paksi mencancang ialah jarak dan paksi mengufuk ialah masa. Garis yang condong menaik menunjukkan objek bergerak dengan laju seragam, manakala garis mendatar di tengah menunjukkan objek berhenti atau pegun. Semakin curam garisan, semakin laju gerakan tersebut.",
+          "conceptsSpoken": "Kad tiga merumuskan empat asas graf jarak masa. Pertama, jarak berada di paksi wai dan masa di paksi eks. Kedua, hanya dua titik hujung diperlukan untuk melukis persamaan linear. Ketiga, kecerunan memberi nilai laju. Keempat, garis mendatar bermaksud berhenti tanpa perubahan jarak.",
+          "concepts": [
+            { "term": "Paksi Jarak-Masa", "desc": "Paksi mencancang (y) sentiasa mewakili jarak (s), manakala paksi mengufuk (x) mewakili masa (t). Semak unit sebelum mengira!" },
+            { "term": "Plot Dua Titik Hujung", "desc": "Bagi persamaan linear seperti s = 80t atau s = 8 - (1/5)t, gantikan nilai masa awal dan masa akhir, plot 2 titik dan sambung dengan pembaris." },
+            { "term": "Kecerunan = Laju", "desc": "Kecerunan (Δs / Δt) ialah kadar perubahan jarak terhadap masa. Semua titik pada satu segmen garis lurus berkongsi laju yang sama." },
+            { "term": "Garis Mendatar = Pegun", "desc": "Apabila garis lurus mendatar (kecerunan = 0), jarak kekal sama bermakna objek berhenti untuk tempoh (t₂ - t₁)." }
+          ]
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 2, 3 & 5: Plot Persamaan & Tafsiran Segmen",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 186–187, Contoh 2 & 3): Plot Persamaan s-t",
+              "problem": "(a) Encik Selva memandu selama 3 jam mengikut persamaan s = 80t km. (b) Larian Jaswinder dari garisan penamat ialah s = 8 - (1/5)t km untuk 0 ≤ t ≤ 40 minit. Tentukan dua titik hujung bagi setiap graf.",
+              "steps": [
+                { "label": "Langkah 1 — Plot perjalanan Encik Selva (s = 80t)", "math": "t = 0 -> s = 80(0) = 0;   t = 3 -> s = 80(3) = 240 km", "note": "Sambungkan titik (0, 0) hingga (3, 240) menggunakan pembaris." },
+                { "label": "Langkah 2 — Plot larian Jaswinder s = 8 - (1/5)t", "math": "t = 0 -> s = 8 km;   t = 40 -> s = 8 - (1/5)(40) = 0 km", "note": "Garis menurun dari (0, 8) ke (40, 0) menuju garisan penamat." }
+              ],
+              "answer": "(a) (0, 0) ke (3, 240);   (b) (0, 8) ke (40, 0).",
+              "spokenText": "Pada kad empat, dua titik hujung sudah memadai untuk melukis garis lurus. Bagi perjalanan Encik Selva, gantikan masa sifar dan tiga jam ke dalam lapan puluh ti. Bagi larian Jaswinder pula, gantikan sifar dan empat puluh minit untuk mendapat garis menurun dari lapan kilometer ke penamat."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 189, Contoh 5): Pegun & Laju Segmen",
+              "problem": "Sebuah kereta bergerak dari (0, 0) ke (2, 150), mendatar ke (3, 150), lalu naik ke (4.5, 270) [jarak km, masa jam]. Tentukan tempoh pegun, laju sejam pertama dan gerakan 90 minit terakhir.",
+              "steps": [
+                { "label": "Langkah 1 — Kira tempoh pegun", "math": "Tempoh pegun = 3 - 2 = 1 jam", "note": "Pada segmen mendatar antara t = 2 dan t = 3, jarak kekal 150 km." },
+                { "label": "Langkah 2 — Kira laju sejam pertama", "math": "Laju 1 jam pertama = Laju 2 jam pertama = (150 - 0)/(2 - 0) = 75 km j⁻¹", "note": "Kecerunan sepanjang satu garis lurus adalah sekata." },
+                { "label": "Langkah 3 — Huraikan 90 minit terakhir (1.5 jam)", "math": "Laju = (270 - 150)/(4.5 - 3) = 120 / 1.5 = 80 km j⁻¹", "note": "Kereta bergerak sejauh 120 km dengan kelajuan 80 km j⁻¹ dalam 90 minit terakhir." }
+              ],
+              "answer": "Pegun = 1 jam; laju sejam pertama = 75 km j⁻¹; bergerak 120 km pada 80 km j⁻¹.",
+              "spokenText": "Lihat kad lima untuk mentafsir graf perjalanan empat perpuluhan lima jam. Tempoh pegun ialah satu jam kerana jarak kekal seratus lima puluh kilometer. Laju sejam pertama sama dengan kecerunan dua jam pertama iaitu tujuh puluh lima kilometer sejam, manakala sembilan puluh minit terakhir memecut lapan puluh kilometer sejam."
+            }
+          ]
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 7.1A Sebelum Teruskan",
+          "checks": [
+            {
+              "q": "Jarak berbaki seorang pelari dari garisan penamat diberi oleh s = 8 - (1/5)t bagi 0 ≤ t ≤ 40 minit (Contoh 3 m.s. 186–187). Pasangan titik hujung manakah yang betul untuk melukis grafnya?",
+              "options": [
+                "(0, 8) dan (40, 0)",
+                "(0, 0) dan (40, 8)",
+                "(0, 40) dan (8, 0)",
+                "(0, 8) dan (5, 0)"
+              ],
+              "answer": 0,
+              "explanation": "Apabila t = 0, s = 8 - 0 = 8 km; apabila t = 40, s = 8 - (1/5)(40) = 0 km. Maka titik hujungnya ialah (0, 8) dan (40, 0).",
+              "spokenText": "Soalan pertama pada kad enam menguji cara memplot persamaan menurun menuju garisan penamat. Gantikan nilai masa awal sifar minit dan nilai masa akhir empat puluh minit ke dalam persamaan es untuk mendapatkan koordinat dua titik hujung yang betul."
+            },
+            {
+              "q": "Pada graf jarak-masa, segmen garis lurus mendatar dari t = 2 jam hingga t = 3 jam kekal pada jarak 150 km. Apakah maksud segmen tersebut?",
+              "options": [
+                "Kereta bergerak dengan laju seragam 150 km j⁻¹",
+                "Kereta berpatah balik ke titik permulaan",
+                "Kereta berada dalam keadaan pegun selama 1 jam dengan laju 0 km j⁻¹",
+                "Kereta mengalami pecutan sifar pada laju 50 km j⁻¹"
+              ],
+              "answer": 2,
+              "explanation": "Pada graf jarak-masa, garis mendatar bermaksud jarak tidak berubah (150 - 150 = 0), maka kecerunan = 0 dan kenderaan berhenti (pegun) selama 3 - 2 = 1 jam.",
+              "spokenText": "Dalam soalan ketujuh, awas perangkap kekeliruan antara graf jarak masa dengan graf laju masa! Apabila garis lurus mendatar pada graf jarak masa, jarak tidak bertambah. Pilih tafsiran yang tepat bagi segmen mendatar selama satu jam tersebut."
+            }
+          ]
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 7.1A & Langkah Seterusnya",
+          "takeaways": [
+            "Graf jarak-masa memplot jarak (s) pada paksi mencancang dan masa (t) pada paksi mengufuk.",
+            "Kecerunan garis lurus pada graf jarak-masa bersamaan laju gerakan objek.",
+            "Garis mendatar pada graf jarak-masa menunjukkan objek berada dalam keadaan pegun (berhenti)."
+          ],
+          "examReminder": "Jangan panjangkan garisan melebihi julat masa (seperti 0 ≤ t ≤ 40) yang ditetapkan dalam soalan.",
+          "nextLessonId": "7-1b",
+          "nextLessonLabel": "Sambung Kelas 7.1B: Pergi-Balik, Laju Purata & Masalah",
+          "spokenText": "Bagus! Kamu sudah kuasai asas melukis dan mentafsir kecerunan graf jarak masa dalam tujuh perpuluhan satu ei. Ingat bahawa garis mendatar di sini bermaksud objek pegun dan bukannya laju seragam. Teruskan ke Kelas tujuh perpuluhan satu bi untuk perjalanan pergi dan balik serta laju purata."
+        }
+      }
+    },
+    {
+      "id": "7-1b",
+      "code": "7.1B",
+      "title": "Pergi-Balik, Laju Purata & Masalah Graf Jarak-Masa",
+      "shortTitle": "Laju Purata & Masalah s-t",
+      "pages": "m.s. 189–195",
+      "sp": "SP 7.1.2 – 7.1.3",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Apa Makna Garis Condong Ke Bawah & Bagaimana Mengira Laju Purata?",
+          "hook": "Apabila Sahana berbasikal ke pejabat pos lalu pulang ke rumah, grafnya turun semula ke paksi masa. Kecerunan negatif itu bukan bermakna laju negatif, tetapi gerakan balik ke tempat asal!",
+          "objectives": [
+            "Mentafsir kecerunan negatif sebagai gerakan patah balik ke tempat asal atau arah bertentangan.",
+            "Menghitung jumlah jarak pergi-balik (2S) dan laju purata termasuk tempoh pegun.",
+            "Menyelesaikan masalah dua kenderaan dengan menyamakan kecerunan dan menukar unit minit kepada jam."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke Kelas tujuh perpuluhan satu bi mengikut buku teks muka surat seratus lapan puluh sembilan hingga seratus sembilan puluh lima. Kali ini kita tafsir kecerunan negatif untuk perjalanan patah balik, mengira laju purata termasuk waktu rehat, serta menyelesaikan masalah dua kenderaan."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Kecerunan Negatif, Perjalanan Pergi-Balik & Rumus Laju Purata",
+          "diagramType": "dist-time-avg",
+          "diagramCaption": "Rajah 7.1B: Graf naik (pergi s km), mendatar (rehat), lalu turun semula ke paksi masa (patah balik s km) memberi jumlah jarak 2s. Laju purata membahagi jumlah jarak dengan jumlah masa termasuk rehat.",
+          "formulaBox": "Laju = |(s₂ - s₁) / (t₂ - t₁)|   |   Jumlah Jarak Pergi-Balik = 2S   |   Laju Purata = Jumlah Jarak / Jumlah Masa (termasuk pegun)",
+          "diagramSpoken": "Teliti graf pergi dan balik pada kad dua. Bahagian menaik ialah perjalanan menuju destinasi, bahagian mendatar ialah waktu rehat, dan bahagian menurun ialah perjalanan patah balik. Jumlah jarak ialah dua kali es manakala rumus laju purata membahagi jumlah jarak dengan keseluruhan masa termasuk tempoh rehat.",
+          "conceptsSpoken": "Kad tiga merumuskan empat tip penting. Pertama, tanda negatif pada kecerunan menunjukkan arah bertentangan. Kedua, jarak pergi dan balik mesti dijumlahkan. Ketiga, masa berhenti wajib dimasukkan ke dalam jumlah masa laju purata. Keempat, bahagikan minit dengan enam puluh untuk mendapat unit jam.",
+          "concepts": [
+            { "term": "Kecerunan Negatif (-m)", "desc": "Menandakan objek berpatah balik ke titik permulaan atau bergerak pada arah bertentangan. Apabila menyatakan kelajuan, ambil magnitud positif." },
+            { "term": "Jumlah Jarak Pergi-Balik", "desc": "Jika pergi sejauh S km dan pulang ke titik asal, jumlah jarak yang dilalui ialah S + S = 2S km (bukan sifar!)." },
+            { "term": "Laju Purata Wajib Termasuk Pegun", "desc": "Laju Purata = Jumlah Jarak ÷ Jumlah Masa Keseluruhan. Jangan lupa masukkan tempoh berhenti/rehat dalam penyebut jumlah masa!" },
+            { "term": "Tukar Minit & Sistem 24 Jam", "desc": "Tempoh 0950 hingga 1010 ialah 20 minit = 20/60 = 1/3 jam. Sentiasa tukar minit kepada jam jika laju dalam km j⁻¹." }
+          ]
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 4, 6 & 9: Arah Bertentangan, Sahana & Cameron Highlands",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 189–190, Contoh 4 & 6): Beza Laju & Pergi-Balik",
+              "problem": "(a) Kereta bergerak 150 km dalam 2 jam dari Puchong ke Melaka; bas dari arah bertentangan mengambil 3 jam. Cari beza laju. (b) Sahana berbasikal ke pejabat pos (2 km) dan pulang dari 0950 hingga 1010. Cari jumlah jarak dan laju pulang.",
+              "steps": [
+                { "label": "Langkah 1 — Kira beza laju dua arah (a)", "math": "Laju kereta = 150/2 = 75 km j⁻¹ | Kecerunan bas = (0 - 150)/3 = -50 -> laju 50 km j⁻¹", "note": "Beza laju = 75 - 50 = 25 km j⁻¹ (abaikan tanda negatif arah pada kelajuan)." },
+                { "label": "Langkah 2 — Jumlah jarak & laju pulang Sahana (b)", "math": "Jumlah jarak = 2 + 2 = 4 km. Tempoh pulang 0950–1010 = 20 min = 1/3 jam.", "note": "Laju pulang = 2 km ÷ (1/3) jam = 6 km j⁻¹." }
+              ],
+              "answer": "(a) 25 km j⁻¹;   (b) Jumlah jarak = 4 km, laju pulang = 6 km j⁻¹.",
+              "spokenText": "Pada kad empat, kecerunan bas ialah negatif lima puluh kerana bergerak dari arah bertentangan, jadi lajunya lima puluh kilometer sejam dan beza dengan kereta ialah dua puluh lima. Untuk perjalanan pergi dan balik Sahana, jumlah jaraknya empat kilometer dan masa dua puluh minit ditukar kepada satu pertiga jam."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 193–194, Contoh 9): Kuala Lipis – Cameron Highlands",
+              "problem": "Keluarga Encik Raven (OABC) memandu 65 km dalam 52 minit, rehat hingga minit ke-77, lalu sambung ke 135 km pada minit ke-t dengan laju sama seperti OA. Encik Manaf pula memandu terus 135 km pada laju purata 72 km j⁻¹. Cari t dan beza masa.",
+              "steps": [
+                { "label": "Langkah 1 — Samakan kecerunan OA = BC", "math": "65 / 52 = (135 - 65) / (t - 77) -> 5/4 = 70 / (t - 77) -> t - 77 = 56 -> t = 133 minit", "note": "Kerana laju sama, nisbah jarak kepada masa boleh disamakan terus." },
+                { "label": "Langkah 2 — Kira masa Encik Manaf & beza masa", "math": "Masa Manaf = (135 / 72) jam = 1.875 × 60 = 112.5 minit. Beza = 133 - 112.5 = 20.5 minit.", "note": "Tukar jam perpuluhan kepada minit dengan mendarab 60." }
+              ],
+              "answer": "t = 133 minit;   Beza masa = 20.5 minit.",
+              "spokenText": "Kad lima menyelesaikan soalan Kertas Dua popular antara dua buah kereta. Kerana laju sebelum dan selepas rehat adalah sama, samakan sahaja kecerunan segmen pertama dengan segmen akhir untuk mendapat ti sama dengan seratus tiga puluh tiga minit. Kemudian tolak masa perjalanan Encik Manaf seratus dua belas perpuluhan lima minit."
+            }
+          ]
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 7.1B Dalam Kelas",
+          "checks": [
+            {
+              "q": "Seorang budak berbasikal ke kedai sejauh 3 km dalam 15 minit, berehat 10 minit di kedai, lalu pulang ke rumah dalam 20 minit. Berapakah jumlah jarak dan laju purata keseluruhannya dalam km j⁻¹?",
+              "options": [
+                "Jumlah jarak 3 km, laju purata 4 km j⁻¹",
+                "Jumlah jarak 6 km, laju purata 8 km j⁻¹",
+                "Jumlah jarak 6 km, laju purata 10.3 km j⁻¹",
+                "Jumlah jarak 0 km, laju purata 0 km j⁻¹"
+              ],
+              "answer": 1,
+              "explanation": "Jumlah jarak pergi + pulang = 3 + 3 = 6 km. Jumlah masa termasuk rehat = 15 + 10 + 20 = 45 minit = 0.75 jam. Laju purata = 6 / 0.75 = 8 km j⁻¹.",
+              "spokenText": "Uji kefahaman pergi dan balik pada kad enam. Jangan lupa tambahkan jarak pergi dan pulang menjadi enam kilometer, kemudian jumlahkan kesemua tempoh masa termasuk sepuluh minit waktu rehat sebelum ditukar kepada jam untuk mengira laju purata."
+            },
+            {
+              "q": "Graf jarak-masa (Contoh 4 m.s. 189) menunjukkan Kereta (arah P ke M) bergerak 150 km dalam 2 jam, manakala Bas (arah M ke P) mengambil 3 jam untuk 150 km. Berapakah beza laju kedua-dua kenderaan itu?",
+              "options": [
+                "25 km j⁻¹",
+                "50 km j⁻¹",
+                "75 km j⁻¹",
+                "125 km j⁻¹"
+              ],
+              "answer": 0,
+              "explanation": "Laju kereta = 150 / 2 = 75 km j⁻¹. Kecerunan bas = -50 km j⁻¹ bermaksud laju bas = 50 km j⁻¹ pada arah bertentangan. Beza laju = 75 - 50 = 25 km j⁻¹.",
+              "spokenText": "Soalan ketujuh meminta beza kelajuan antara kereta dengan bas yang datang dari arah bertentangan. Kira magnitud laju bagi setiap kenderaan tanpa meletakkan tanda negatif pada nilai laju bas, lalu cari selisih antara keduanya."
+            }
+          ]
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 7.1B & Langkah Seterusnya",
+          "takeaways": [
+            "Kecerunan negatif pada graf jarak-masa menunjukkan gerakan balik ke asalan atau arah bertentangan.",
+            "Laju purata membahagikan jumlah jarak (2S bagi pergi-balik) dengan jumlah masa termasuk tempoh pegun.",
+            "Apabila dua segmen mempunyai laju yang sama, samakan sahaja kecerunan kedua-dua segmen tersebut."
+          ],
+          "examReminder": "Kesilapan paling kerap dalam SPM ialah terlupa memasukkan tempoh rehat (pegun) apabila mengira jumlah masa bagi laju purata!",
+          "nextLessonId": "7-2a",
+          "nextLessonLabel": "Sambung Kelas 7.2A: Graf Laju-Masa & Luas Bawah Graf",
+          "spokenText": "Syabas! Kamu telah selesaikan keseluruhan subtopik graf jarak masa dalam tujuh perpuluhan satu bi. Sentiasa masukkan masa rehat dalam pengiraan laju purata dan tukar minit kepada jam. Sekarang mari beralih ke Kelas tujuh perpuluhan dua ei untuk mempelajari graf laju masa dan luas di bawah graf."
+        }
+      }
+    },
+    {
+      "id": "7-2a",
+      "code": "7.2A",
+      "title": "Graf Laju-Masa & Luas Di Bawah Graf",
+      "shortTitle": "Graf Laju-Masa & Luas = Jarak",
+      "pages": "m.s. 196–200",
+      "sp": "SP 7.2.1 – 7.2.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Mengira Jarak Perjalanan daripada Bacaan Speedometer?",
+          "hook": "Apabila pemandu menekan pedal minyak dan brek, jarum speedometer berubah antara laju sifar hingga pecutan tinggi. Jika kita plot laju melawan masa, luas di bawah graf itu ialah jarak sebenar yang dilalui!",
+          "objectives": [
+            "Melukis graf laju-masa daripada jadual nilai atau persamaan linear v = u + at.",
+            "Menghubungkan luas di bawah graf laju-masa dengan jumlah jarak yang dilalui.",
+            "Menghitung jarak dan laju purata menggunakan luas segi tiga, segi empat tepat dan trapezium dengan unit sepadan."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke subtopik baharu, tujuh perpuluhan dua ei mengikut buku teks muka surat seratus sembilan puluh enam hingga dua ratus. Dalam pelajaran ini, kamu akan belajar melukis graf laju masa serta mengira luas bentuk geometri di bawah graf untuk mencari jarak perjalanan."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Luas Di Bawah Graf Laju-Masa = Jarak & Penukaran Unit Masa",
+          "diagramType": "speed-time-area",
+          "diagramCaption": "Rajah 7.2A: Kawasan berlorek hijau di bawah graf laju-masa mewakili jarak yang dilalui. Garis mendatar pada v > 0 bermaksud laju seragam (pecutan = 0), bukan berhenti!",
+          "formulaBox": "Jarak = Luas Di Bawah Graf (v-t)   |   Segi Tiga = ½(t)(v)   |   Trapezium = ½(v₁ + v₂)(Δt)",
+          "diagramSpoken": "Teliti graf laju masa pada kad dua. Kawasan berlorek hijau berbentuk trapezium itu bersamaan terus dengan jarak yang dilalui. Gunakan rumus luas segi tiga, segi empat tepat atau setengah darab hasil tambah dua sisi selari darab lebar masa untuk mencari jaraknya.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan penting graf laju masa. Pertama, paksi mencancang ialah laju dan paksi mengufuk ialah masa. Kedua, plot dua titik hujung bagi persamaan linear. Ketiga, garis mendatar di atas sifar bermaksud laju seragam. Keempat, seragamkan unit minit kepada jam sebelum darab.",
+          "concepts": [
+            { "term": "Paksi Laju-Masa (v vs t)", "desc": "Paksi mencancang mewakili laju (v dalam m s⁻¹ atau km j⁻¹), manakala paksi mengufuk mewakili masa (t dalam saat, minit atau jam)." },
+            { "term": "Plot Persamaan v-t", "desc": "Contoh pendaratan kapal terbang v = 800 - 1600t (0 ≤ t ≤ 0.5 jam): plot (0, 800) ke (0.5, 0) dan sambung dengan pembaris." },
+            { "term": "3 Rumus Luas Bawah Graf", "desc": "Segi Tiga = ½ × tapak × tinggi; Segi Empat Tepat = tapak × tinggi; Trapezium = ½ × (v₁ + v₂) × Δt. Jumlahkan semua fasa untuk jumlah jarak." },
+            { "term": "Unit Masa Wajib Sepadan", "desc": "Jika laju diberi dalam km j⁻¹ tetapi paksi masa dalam minit, wajib tukar setiap selang masa Δt kepada jam (minit ÷ 60)!" }
+          ]
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 11, 12b & 13: Plot v-t, Trapezium & Unit Minit",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 197 & 199, Contoh 11 & 12b): Pesawat & Trapezium",
+              "problem": "(a) Laju pesawat mendarat ialah v = 800 - 1600t km j⁻¹ (0 ≤ t ≤ 0.5 jam). Nyatakan dua titik hujung. (b) Sebuah kereta memecut dari 40 km j⁻¹ ke 80 km j⁻¹ dalam 6 minit. Hitung jarak dalam km.",
+              "steps": [
+                { "label": "Langkah 1 — Titik hujung pesawat (a)", "math": "t = 0 -> v = 800;   t = 0.5 -> v = 800 - 1600(0.5) = 0", "note": "Garis condong menurun dari (0, 800) hingga berhenti di (0.5, 0)." },
+                { "label": "Langkah 2 — Tukar 6 minit kepada jam & kira luas (b)", "math": "Δt = 6/60 = 0.1 jam. Jarak = ½ × (40 + 80) × 0.1 = 60 × 0.1 = 6 km", "note": "Tanpa menukar 6 minit kepada 6/60 jam, jawapan akan salah 60 kali ganda!" }
+              ],
+              "answer": "(a) (0, 800) ke (0.5, 0);   (b) 6 km.",
+              "spokenText": "Pada kad empat, gantikan masa sifar dan kosong perpuluhan lima jam ke dalam persamaan pendaratan kapal terbang. Untuk kereta pula, tukarkan enam minit kepada enam per enam puluh jam dahulu sebelum mengira luas trapezium untuk memperoleh jarak enam kilometer."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 199–200, Contoh 13): Perjalanan 36 Minit Puan Liew",
+              "problem": "Laju kereta Puan Liew (km j⁻¹) mengikut masa (minit): naik 0 -> 72 (0–10 min), turun 72 -> 40 (10–20 min), naik 40 -> 72 (20–36 min). Hitung jumlah jarak dan laju purata.",
+              "steps": [
+                { "label": "Langkah 1 — Kira luas fasa 1, 2 dan 3 (minit ÷ 60)", "math": "L₁ = ½(10/60)(72) = 6 km | L₂ = ½(10/60)(40+72) = 28/3 km | L₃ = ½(16/60)(40+72) = 224/15 km", "note": "Pecahkan graf kepada 1 segi tiga dan 2 trapezium." },
+                { "label": "Langkah 2 — Jumlah jarak & laju purata", "math": "Jumlah jarak = 6 + 9.33 + 14.93 = 30.27 km. Laju purata = 30.27 ÷ (36/60) = 50.45 km j⁻¹", "note": "Jumlah masa 36 minit mesti juga ditukar kepada 0.6 jam." }
+              ],
+              "answer": "Jumlah jarak = 30.27 km;   Laju purata = 50.45 km j⁻¹.",
+              "spokenText": "Kad lima menunjukkan perjalanan tiga puluh enam minit Puan Liew dalam tiga fasa. Pecahkan rantau di bawah graf kepada satu segi tiga dan dua trapezium, dan bahagikan setiap selang minit dengan enam puluh. Akhir sekali, bahagikan jumlah jarak dengan kosong perpuluhan enam jam untuk laju purata."
+            }
+          ]
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 7.2A Sebelum Teruskan",
+          "checks": [
+            {
+              "q": "Sebuah kereta memecut secara seragam daripada 40 km j⁻¹ kepada 80 km j⁻¹ dalam tempoh 12 minit. Berapakah jarak, dalam km, yang dilalui dalam tempoh tersebut?",
+              "options": [
+                "12 km",
+                "24 km",
+                "120 km",
+                "720 km"
+              ],
+              "answer": 0,
+              "explanation": "Tukarkan 12 minit kepada 12/60 = 0.2 jam. Luas trapezium = ½ × (40 + 80) × 0.2 = 60 × 0.2 = 12 km.",
+              "spokenText": "Uji kecekapan menukar unit masa pada kad enam. Kerana kelajuan diberi dalam kilometer sejam, tukarkan dahulu dua belas minit menjadi pecahan jam. Selepas itu, gunakan rumus luas trapezium untuk mengira jarak yang dilalui."
+            },
+            {
+              "q": "Pada graf laju-masa, apakah tafsiran yang BETUL bagi satu garis lurus mendatar pada laju v = 60 km j⁻¹?",
+              "options": [
+                "Kereta berada dalam keadaan pegun (berhenti)",
+                "Kereta bergerak dengan laju seragam 60 km j⁻¹ dan pecutan sifar",
+                "Kereta bergerak sejauh 60 km setiap minit",
+                "Kereta mengalami nyahpecutan 60 km j⁻²"
+              ],
+              "answer": 1,
+              "explanation": "Pada graf laju-masa, nilai v = 60 km j⁻¹ yang kekal mendatar bermaksud kereta terus bergerak dengan laju seragam 60 km j⁻¹ (pecutan = 0), bukan pegun!",
+              "spokenText": "Soalan ketujuh menguji perbezaan kritikal graf laju masa. Apabila garis lurus mendatar pada kelajuan enam puluh kilometer sejam, adakah kereta itu berhenti ataupun bergerak tetap? Pilih huraian yang paling tepat."
+            }
+          ]
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 7.2A & Langkah Seterusnya",
+          "takeaways": [
+            "Luas di bawah graf laju-masa sentiasa bersamaan dengan jarak yang dilalui dalam tempoh masa tersebut.",
+            "Garis mendatar pada graf laju-masa (v > 0) bermaksud laju seragam (pecutan sifar), BUKAN pegun.",
+            "Sentiasa tukarkan masa daripada minit kepada jam (÷ 60) apabila laju diberi dalam km j⁻¹."
+          ],
+          "examReminder": "Indikator Buku Teks: Periksa kesepadanan unit masa antara paksi-y (laju) dengan paksi-x (masa) sebelum mula mendarab!",
+          "nextLessonId": "7-2b",
+          "nextLessonLabel": "Sambung Kelas 7.2B: Pecutan, Nyahpecutan & Masalah SPM",
+          "spokenText": "Cemerlang! Kamu sudah kuasai hubungan luas di bawah graf laju masa dengan jarak dalam tujuh perpuluhan dua ei. Ingat untuk sentiasa menyamakan unit minit kepada jam sebelum mengira luas. Klik terus ke Kelas tujuh perpuluhan dua bi untuk pecutan, nyahpecutan dan masalah algebra."
+        }
+      }
+    },
+    {
+      "id": "7-2b",
+      "code": "7.2B",
+      "title": "Pecutan, Nyahpecutan & Masalah Gabungan",
+      "shortTitle": "Pecutan & Masalah Graf v-t",
+      "pages": "m.s. 201–209",
+      "sp": "SP 7.2.3 – 7.2.4",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Mengira Pecutan, Nyahpecutan & Menyelesaikan Masalah Kertas 2?",
+          "hook": "Apabila laju berubah daripada 0 ke 25 m s⁻¹, kecerunan positif graf laju-masa memberi pecutan; apabila membrek hingga berhenti, kecerunan negatif pula memberi nyahpecutan pada arah gerakan yang sama!",
+          "objectives": [
+            "Mentafsir kecerunan graf laju-masa sebagai pecutan positif, pecutan sifar dan nyahpecutan.",
+            "Membezakan jarak dan laju (skalar) dengan sesaran dan halaju (vektor).",
+            "Menyelesaikan masalah algebra SPM melibatkan nisbah luas, beza jarak dua kenderaan dan magnitud pecutan."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Bab Tujuh, iaitu tujuh perpuluhan dua bi mengikut buku teks muka surat dua ratus satu hingga dua ratus sembilan. Hari ini kita belajar mengira pecutan dan nyahpecutan, membezakan skalar dengan vektor serta menyelesaikan soalan algebra kertas dua."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Kecerunan Graf v-t = Pecutan, Zon Informasi & 3 Pola SPM",
+          "diagramType": "speed-time-accel",
+          "diagramCaption": "Rajah 7.2B: Naik (biru) = pecutan positif (+); Mendatar (hijau) = pecutan sifar (laju tetap); Turun (merah) = nyahpecutan (kadar perubahan laju negatif, tetapi nilai nyahpecutan ditulis positif).",
+          "formulaBox": "Pecutan / Kadar Perubahan Laju = (v - u) / (t₂ - t₁)   [Unit: m s⁻²]   |   Arah gerakan kekal sama semasa nyahpecutan!",
+          "diagramSpoken": "Lihat tiga fasa warna pada kad dua. Garis biru menaik bermaksud pecutan positif. Garis hijau mendatar bermaksud pecutan sifar pada laju tetap. Garis merah menurun bermaksud kadar perubahan laju negatif, namun apabila menyebut perkataan nyahpecutan, tulis nilainya sebagai nombor positif.",
+          "conceptsSpoken": "Kad tiga merumuskan empat konsep peperiksaan. Pertama, rumus pecutan membahagikan perubahan laju dengan perubahan masa. Kedua, tulis tanda negatif hanya untuk kadar perubahan laju, bukan untuk nyahpecutan. Ketiga, sesaran dan halaju bergantung pada arah. Keempat, susun persamaan daripada luas atau kecerunan.",
+          "concepts": [
+            { "term": "Pecutan = (v - u) / Δt", "desc": "Kecerunan positif bermakna laju bertambah; kecerunan sifar bermakna laju seragam. Unitnya ialah m s⁻² atau km j⁻²." },
+            { "term": "Nyahpecutan vs Kadar Perubahan", "desc": "Jika kadar perubahan laju = -5/3 m s⁻², tulis 'nyahpecutan ialah 5/3 m s⁻²' (positif tanpa tanda negatif!). Arah gerakan kekal sama." },
+            { "term": "Zon Informasi: Skalar vs Vektor", "desc": "Jarak ialah ukuran jauh dan Laju = Jarak/Masa. Sesaran ialah jarak vektor pada arah tertentu dan Halaju = Sesaran/Masa." },
+            { "term": "3 Pola Algebra SPM", "desc": "(1) Nisbah luas: Luas₁ = ½ × Luas₂; (2) Beza jarak dua kenderaan: Luas_A - Luas_B = Δs; (3) Magnitud sama: |(v-u)/Δt| disamakan." }
+          ]
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 15, 17 & 18: Nyahpecutan, Beza Jarak & Magnitud",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 202–203, Contoh 15): Huraian Graf v-t Encik Wong",
+              "problem": "Kereta Encik Daniel Wong memecut 0 -> 25 m s⁻¹ (0–10 s), bergerak seragam 25 m s⁻¹ (10–20 s), lalu menyahpecut hingga 0 m s⁻¹ (20–35 s). Hitung pecutan awal, kadar perubahan laju 15 s terakhir dan jarak nyahpecutan.",
+              "steps": [
+                { "label": "Langkah 1 — Pecutan 10 s pertama", "math": "a = (25 - 0)/(10 - 0) = 2.5 m s⁻²", "note": "Kereta memecut dengan kadar 2.5 m s⁻² selama 10 saat." },
+                { "label": "Langkah 2 — Kadar perubahan laju & nyahpecutan", "math": "Kadar = (0 - 25)/(35 - 20) = -5/3 m s⁻²  ⇒  Nyahpecutan = 5/3 m s⁻²", "note": "Kadar untuk 5 saat terakhir adalah sama dengan keseluruhan 15 saat terakhir." },
+                { "label": "Langkah 3 — Jarak semasa nyahpecutan", "math": "Jarak = ½ × (35 - 20) × 25 = ½ × 15 × 25 = 187.5 m", "note": "Huraian: bergerak sejauh 187.5 m dalam 15 s dengan nyahpecutan 5/3 m s⁻²." }
+              ],
+              "answer": "Pecutan = 2.5 m s⁻²; kadar = -5/3 m s⁻²; jarak nyahpecutan = 187.5 m.",
+              "spokenText": "Pada kad empat, perhatikan cara menjawab soalan huraian Contoh lima belas. Sepuluh saat pertama memberi pecutan dua perpuluhan lima meter per saat kuasa dua. Untuk lima belas saat terakhir, kadar perubahan laju bernilai negatif lima per tiga tetapi jaraknya dikira dengan luas segi tiga iaitu seratus lapan puluh tujuh perpuluhan lima meter."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 205–206, Contoh 17 & 18): Beza Jarak & Magnitud",
+              "problem": "(a) Dalam 24 s, kereta Encik Zabadi (trapezium masa selari 24 & 16 s, tinggi v - 10) mendahului teksi Encik Low (segi tiga tapak 16 s, tinggi v) sebanyak 160 m. Cari v. (b) Sebuah van memecut 12 -> 30 m s⁻¹ dalam 3 s, seragam hingga 10 s, lalu berhenti pada t s dengan magnitud kadar sama. Cari t.",
+              "steps": [
+                { "label": "Langkah 1 — Persamaan beza jarak (Contoh 17)", "math": "½(v - 10)(24 + 16) - ½(16)(v) = 160 -> 20v - 200 - 8v = 160 -> 12v = 360 -> v = 30 m s⁻¹", "note": "Semak: 400 m - 240 m = 160 m." },
+                { "label": "Langkah 2 — Samakan magnitud pecutan (Contoh 18)", "math": "Pecutan 3 s awal = (30 - 12)/3 = 6 m s⁻². Samakan: 30 / (t - 10) = 6 -> t - 10 = 5 -> t = 15 s", "note": "Gunakan magnitud positif 30/(t - 10), bukan -30/(t - 10)!" }
+              ],
+              "answer": "(a) v = 30 m s⁻¹;   (b) t = 15 saat.",
+              "spokenText": "Kad lima memaparkan dua model soalan algebra kertas dua. Pertama, tolakkan luas teksi daripada luas kereta lalu samakan dengan beza seratus enam puluh meter untuk mendapat vi tiga puluh. Kedua, samakan magnitud nyahpecutan tiga puluh bahagi dalam kurungan ti tolak sepuluh dengan pecutan awal enam untuk mendapat lima belas saat."
+            }
+          ]
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 7.2B & Strategi KBAT",
+          "checks": [
+            {
+              "q": "Laju sebuah kereta berkurang secara seragam daripada 25 m s⁻¹ ke 0 m s⁻¹ dalam tempoh 15 saat terakhir (Contoh 15 m.s. 203). Huraian manakah yang paling tepat?",
+              "options": [
+                "Kereta berhenti serta-merta dan bergerak balik sejauh 187.5 m",
+                "Kereta bergerak sejauh 187.5 m dalam 15 s dengan nyahpecutan 5/3 m s⁻²",
+                "Kereta bergerak sejauh 375 m dengan pecutan 5/3 m s⁻²",
+                "Kereta bergerak sejauh 187.5 m dengan nyahpecutan -5/3 m s⁻²"
+              ],
+              "answer": 1,
+              "explanation": "Jarak = ½ × 15 × 25 = 187.5 m. Kadar perubahan laju = -5/3 m s⁻² bermaksud nyahpecutan bernilai positif 5/3 m s⁻² (dan arah gerakan kekal sama).",
+              "spokenText": "Soalan pada kad enam menguji cara menulis ayat huraian gerakan nyahpecutan yang tepat. Kira luas segi tiga untuk jaraknya dahulu, dan pastikan apabila perkataan nyahpecutan digunakan, nilainya ditulis tanpa tanda negatif serta kenderaan masih bergerak ke hadapan."
+            },
+            {
+              "q": "Sebuah van memecut dari 12 m s⁻¹ ke 30 m s⁻¹ dalam 3 s pertama, bergerak seragam hingga saat ke-10, lalu menyahpecut hingga berhenti pada saat ke-t dengan magnitud nyahpecutan sama seperti pecutan 3 s pertama (Contoh 18 m.s. 205–206). Apakah nilai t?",
+              "options": [
+                "13 s",
+                "15 s",
+                "16 s",
+                "18 s"
+              ],
+              "answer": 1,
+              "explanation": "Pecutan 3 s pertama = (30 - 12)/3 = 6 m s⁻². Samakan dengan magnitud nyahpecutan selepas saat ke-10: 30 / (t - 10) = 6 -> t - 10 = 5 -> t = 15 saat.",
+              "spokenText": "Soalan ketujuh ialah latihan terus daripada Contoh lapan belas buku teks. Kira dahulu pecutan pada tiga saat pertama iaitu lapan belas bahagi tiga, kemudian samakan dengan magnitud nyahpecutan selepas saat kesepuluh untuk mencari masa akhir ti."
+            }
+          ]
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 7! Sedia Untuk Ujian Topikal SPM",
+          "takeaways": [
+            "Pada graf laju-masa, kecerunan = pecutan/nyahpecutan dan luas di bawah graf = jarak dilalui.",
+            "Tulis nilai positif apabila soalan meminta 'nyahpecutan', dan kekalkan tanda negatif untuk 'kadar perubahan laju'.",
+            "Anda telah melengkapkan keseluruhan Bab 7 Tingkatan 4 (7.1A hingga 7.2B) mengikut buku teks!"
+          ],
+          "examReminder": "Jangan keliru antara graf jarak-masa (garis mendatar = pegun) dengan graf laju-masa (garis mendatar = laju seragam).",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Ujian Topikal Bab 7",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua empat kelas dalam Bab Tujuh Graf Gerakan. Ingat perbezaan utama graf jarak masa dengan graf laju masa serta teknik mengira luas dan pecutan. Klik butang di bawah untuk mencuba Ujian Topikal Bab Tujuh."
+        }
+      }
+    }
+  ]
+}

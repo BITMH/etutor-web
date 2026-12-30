@@ -1,0 +1,623 @@
+{
+  "chapterId": "matematik-tambahan-t4-bab09",
+  "form": 4,
+  "subject": "Matematik Tambahan",
+  "bab": 9,
+  "title": "Penyelesaian Segi Tiga",
+  "textbookRef": "Buku Teks KSSM Matematik Tambahan Tingkatan 4 (m.s. 242–265)",
+  "practiceUrl": "../kssm/tingkatan-4/matematik-tambahan/bab-9/",
+  "lessons": [
+    {
+      "id": "amt4-9-1",
+      "code": "9.1",
+      "title": "Petua Sinus & Kes Berambiguiti",
+      "shortTitle": "Petua Sinus & Ambiguiti",
+      "pages": "m.s. 242–250",
+      "sp": "SP 9.1.1 – 9.1.3",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengapa Satu Set Data Boleh Membentuk Dua Segi Tiga Berbeza?",
+          "hook": "Apabila menyelesaikan segi tiga bukan bersudut tegak dalam seni bina atau penentuan bearing, Teorem Pythagoras tidak lagi terpakai. Kita perlukan Petua Sinus — tetapi awas dengan fenomena kes berambiguiti yang menghasilkan dua segi tiga serentak!",
+          "objectives": [
+            "Mengesahkan dan menggunakan Petua Sinus (a/sin A = b/sin B = c/sin C) bagi kes AAS, ASA dan SSA.",
+            "Menentukan kewujudan kes berambiguiti apabila sudut bukan kandung tirus dan b sin A < a < b.",
+            "Menyelesaikan masalah segi tiga melibatkan sudut tirus dan sudut cakah (180° - θ) dalam kes berambiguiti."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tambahan Tingkatan Empat, Bab Sembilan. Hari ini kita belajar sembilan perpuluhan satu iaitu Petua Sinus dan Kes Berambiguiti mengikut buku teks muka surat dua ratus empat puluh dua hingga dua ratus lima puluh. Mari kita fahami bagaimana nisbah sisi kepada sinus sudut bertentangan menyelesaikan segi tiga bukan bersudut tegak serta cara mengesan kes berambiguiti."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Petua Sinus & Syarat Kes Berambiguiti",
+          "diagramType": "am-sine-rule",
+          "diagramCaption": "Rajah 9.1: Dalam kes berambiguiti (b sin A < a < b), sisi a boleh dihayunkan membentuk dua segi tiga dengan satu sudut tirus dan satu sudut cakah (180° - C_tirus).",
+          "formulaBox": "a / sin A = b / sin B = c / sin C   |   Ambiguiti (A tirus): b sin A < a < b  =>  Sudut C2 = 180° - C1",
+          "diagramSpoken": "Rajah pada kad dua menunjukkan segi tiga ei, bi, si dengan garis putus putus merah yang menunjukkan sisi bertentangan boleh dihayunkan ke dalam untuk membentuk segi tiga kedua. Rumus Petua Sinus menyatakan ei per sin ei sama dengan bi per sin bi sama dengan si per sin si, manakala sudut cakah diperoleh dengan menolak sudut tirus daripada seratus lapan puluh darjah.",
+          "conceptsSpoken": "Kad tiga merumuskan empat konsep teras Petua Sinus. Pertama, pasangkan setiap sisi dengan sinus sudut bertentangannya. Kedua, guna Petua Sinus apabila diberi dua sudut satu sisi atau dua sisi satu sudut bukan kandung. Ketiga, kes berambiguiti wujud apabila tinggi tegak kurang daripada sisi bertentangan dan sisi itu pula kurang daripada sisi bersebelahan. Keempat, semak jumlah sudut tidak melebihi seratus lapan puluh darjah.",
+          "concepts": [
+            {
+              "term": "Rumus Petua Sinus",
+              "desc": "a / sin A = b / sin B = c / sin C (guna versi sin A / a = sin B / b apabila mencari sudut)."
+            },
+            {
+              "term": "Syarat Penggunaan (AAS / SSA)",
+              "desc": "Sesuai apabila diketahui (1) dua sudut dan satu sisi, atau (2) dua sisi dan satu sudut bukan kandung (mesti tahu satu pasangan lengkap sisi-sudut)."
+            },
+            {
+              "term": "Ujian Kes Berambiguiti (A tirus)",
+              "desc": "Kira tinggi h = b sin A. Jika a < h: 0 segi tiga; a = h atau a >= b: 1 segi tiga; h < a < b: 2 segi tiga!"
+            },
+            {
+              "term": "Sudut Cakah Kes Kedua",
+              "desc": "Apabila sin B = nilai positif, kalkulator hanya memberi sudut tirus B1; sudut cakah kedua ialah B2 = 180° - B1."
+            }
+          ],
+          "spokenText": "Teliti rajah kes berambiguiti pada zon dua. Sentiasa bandingkan panjang sisi bertentangan sudut dengan tinggi tegak bi sin ei serta panjang sisi bersebelahan sebelum menyimpulkan sama ada wujud satu atau dua segi tiga."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 2 & 5: Petua Sinus & Kes Berambiguiti",
+          "examples": [
+            {
+              "title": "Contoh 2 (Buku Teks): Mencari Sisi & Sudut dengan Petua Sinus",
+              "problem": "Gunakan Petua Sinus untuk mencari x apabila: (a) x bertentangan 48° dan 14.3 cm bertentangan 80°; (b) sudut x bertentangan 7.05 cm dan 55.5° bertentangan 6.2 cm.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kira panjang sisi x bagi (a)",
+                  "math": "x / sin 48° = 14.3 / sin 80°  =>  x = (14.3 / sin 80°) × sin 48° = 10.791 cm",
+                  "note": "Letak pemboleh ubah x di pengangka supaya mudah didarab."
+                },
+                {
+                  "label": "Langkah 2 — Susun pecahan mencari sin x bagi (b)",
+                  "math": "sin x / 7.05 = sin 55.5° / 6.2  =>  sin x = (sin 55.5° / 6.2) × 7.05 = 0.9371",
+                  "note": "Simpan sekurang-kurangnya 4 tempat perpuluhan sebelum tekan sin⁻¹."
+                },
+                {
+                  "label": "Langkah 3 — Dapatkan sudut x menggunakan songsang sinus",
+                  "math": "x = sin⁻¹(0.9371) = 69.57°",
+                  "note": "Nilai x tirus dalam rajah buku teks."
+                }
+              ],
+              "answer": "(a) x = 10.791 cm; (b) x = 69.57°",
+              "spokenText": "Pada kad empat, kita laksanakan Contoh Dua daripada buku teks. Untuk mencari panjang sisi eks, letakkan eks di pengangka berpadanan dengan sin empat puluh lapan darjah lalu darab silang. Untuk mencari sudut eks pula, letakkan sin eks di atas supaya kita mudah menekan songsang sinus selepas mendapat nilai sifar perpuluhan sembilan tiga tujuh satu."
+            },
+            {
+              "title": "Contoh 5 (Buku Teks): Menyelesaikan Dua Segi Tiga Kes Berambiguiti",
+              "problem": "Dalam ΔABC, ∠BAC = 40°, AB = 20 cm dan BC = 14 cm. Hitung nilai-nilai yang mungkin bagi ∠C dan ∠B.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Sahkan syarat kes berambiguiti",
+                  "math": "h = 20 sin 40° = 12.856 cm. Oleh sebab 12.856 < 14 < 20, wujud 2 segi tiga.",
+                  "note": "Sisi bertentangan (14 cm) berada di antara h dan 20 cm."
+                },
+                {
+                  "label": "Langkah 2 — Cari dua nilai sudut C (tirus & cakah)",
+                  "math": "sin C = (20 sin 40°)/14 = 0.9183  =>  C1 = 66.68°,  C2 = 180° - 66.68° = 113.32°",
+                  "note": "Kedua-dua C1 dan C2 sah kerana 40° + 113.32° < 180°."
+                },
+                {
+                  "label": "Langkah 3 — Kira sudut B yang sepadan",
+                  "math": "B1 = 180° - 40° - 66.68° = 73.32°;   B2 = 180° - 40° - 113.32° = 26.68°",
+                  "note": "Dua pasangan lengkap diperoleh bagi kedua-dua segi tiga."
+                }
+              ],
+              "answer": "∠C = 66.68° atau 113.32°; ∠B = 73.32° atau 26.68°",
+              "spokenText": "Kad lima membentangkan Contoh Lima bagi kes berambiguiti. Pertama, hitung tinggi tegak dua puluh darab sin empat puluh darjah iaitu dua belas perpuluhan lapan lima enam sentimeter. Oleh sebab empat belas terletak di antara tinggi tegak dan dua puluh, wujud dua segi tiga. Sudut si memberi enam puluh enam perpuluhan enam lapan darjah dan sudut cakahnya seratus tiga belas perpuluhan tiga dua darjah."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh kerja pada zon tiga. Apabila mencari sudut menggunakan Petua Sinus, sentiasa semak sama ada sudut cakah seratus lapan puluh tolak teta boleh membentuk segi tiga kedua yang sah."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 9.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Diberi ΔABC dengan ∠A = 30°, b = 10 cm dan a = 4 cm. Berapakah bilangan segi tiga ABC yang boleh dibina?",
+              "options": [
+                "0 segi tiga (tiada segi tiga wujud)",
+                "1 segi tiga bersudut tegak",
+                "1 segi tiga bersudut cakah",
+                "2 segi tiga (kes berambiguiti)"
+              ],
+              "answer": 0,
+              "explanation": "Tinggi tegak h = b sin A = 10 sin 30° = 5 cm. Oleh sebab a = 4 cm < 5 cm, sisi a terlalu pendek untuk menyentuh garis tapak (0 segi tiga).",
+              "spokenText": "Uji syarat kewujudan segi tiga pada kad enam. Hitung dahulu tinggi tegak bi sin ei iaitu sepuluh darab sin tiga puluh darjah, kemudian bandingkan panjang sisi ei yang bernilai empat sentimeter dengan tinggi tegak tersebut."
+            },
+            {
+              "q": "Dalam ΔXYZ, ∠X = 42.2°, x = 10 cm dan z = 13.4 cm (dengan sin Z = 0.900). Cari nilai sudut cakah Z yang mungkin.",
+              "options": [
+                "64.2°",
+                "115.8°",
+                "137.8°",
+                "105.4°"
+              ],
+              "answer": 1,
+              "explanation": "sin Z = 0.900 memberi sudut tirus Z1 = 64.2°. Maka sudut cakah Z2 = 180° - 64.2° = 115.8° (42.2° + 115.8° = 158° < 180°, sah).",
+              "spokenText": "Pada kad tujuh, cari sudut tirus daripada nilai sin zed bersamaan sifar perpuluhan sembilan sifar sifar dahulu, kemudian tolakkan daripada seratus lapan puluh darjah untuk memperoleh sudut cakahnya."
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan dalam zon empat untuk menguji kefahaman Petua Sinus dan kes berambiguiti sebelum beralih ke Petua Kosinus."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 9.1 & Menuju Petua Kosinus",
+          "takeaways": [
+            "Petua Sinus a/sin A = b/sin B = c/sin C digunakan apabila sekurang-kurangnya satu pasangan sisi-sudut bertentangan diketahui.",
+            "Kes berambiguiti wujud apabila diberi SSA dengan A tirus dan b sin A < a < b.",
+            "Dua sudut yang mungkin ialah sudut tirus θ dan sudut cakah 180° - θ."
+          ],
+          "examReminder": "Dalam Kertas 2, apabila melakar dua segi tiga kes berambiguiti, lukis sisi b dahulu, lukis sudut tirus A, kemudian hayun lengkok berjejari a memotong garis tapak di dua titik.",
+          "nextLessonId": "amt4-9-2",
+          "nextLessonLabel": "Sambung Kelas 9.2: Petua Kosinus",
+          "spokenText": "Syabas! Kamu telah menguasai Petua Sinus dan cara mengenal pasti kes berambiguiti. Klik ke kelas sembilan perpuluhan dua untuk mempelajari Petua Kosinus bagi kes dua sisi sudut kandung serta kes tiga sisi."
+        }
+      }
+    },
+    {
+      "id": "amt4-9-2",
+      "code": "9.2",
+      "title": "Petua Kosinus",
+      "shortTitle": "Petua Kosinus",
+      "pages": "m.s. 251–255",
+      "sp": "SP 9.2.1 – 9.2.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bila Petua Sinus Gagal dan Petua Kosinus Mengambil Alih?",
+          "hook": "Jika kamu hanya tahu panjang dua sisi dan sudut di tengah-tengahnya (SAS), atau ketiga-tiga panjang sisi tanpa sebarang sudut (SSS), tiada satu pun pasangan lengkap untuk Petua Sinus! Di sinilah Petua Kosinus menjadi penyelamat utama.",
+          "objectives": [
+            "Menentusahkan dan menggunakan Petua Kosinus a² = b² + c² - 2bc kos A untuk mencari panjang sisi (kes SAS).",
+            "Menyusun semula rumus kos A = (b² + c² - a²)/(2bc) untuk mencari sudut tirus atau sudut cakah (kes SSS).",
+            "Menyelesaikan masalah geometri yang menggabungkan segi tiga bersebelahan menggunakan Petua Kosinus."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke kelas sembilan perpuluhan dua iaitu Petua Kosinus mengikut buku teks muka surat dua ratus lima puluh satu hingga dua ratus lima puluh lima. Mari kita pelajari cara mengira panjang sisi ketiga bagi kes sisi sudut sisi serta mencari sudut terus termasuk sudut cakah bagi kes tiga sisi."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Rumus Petua Kosinus & Pengiraan Sudut Cakah",
+          "diagramType": "am-cosine-rule",
+          "diagramCaption": "Rajah 9.2: Petua Kosinus digunakan apabila diberi dua sisi dan sudut kandung (SAS) atau ketiga-tiga sisi (SSS).",
+          "formulaBox": "Cari Sisi: a² = b² + c² - 2bc kos A   |   Cari Sudut: kos A = (b² + c² - a²) / (2bc)",
+          "diagramSpoken": "Rajah pada kad dua memaparkan segi tiga bersisi ei, bi dan si bersama kedua dua bentuk Petua Kosinus. Rumus pertama digunakan untuk mencari sisi ei apabila diberi sisi bi, sisi si dan sudut kandung ei. Rumus kedua digunakan untuk mencari sudut ei apabila ketiga tiga panjang sisi diketahui.",
+          "conceptsSpoken": "Kad tiga merumuskan empat panduan penting Petua Kosinus. Pertama, guna apabila diberi dua sisi dengan sudut kandung di antaranya. Kedua, guna apabila ketiga tiga panjang sisi diketahui. Ketiga, nilai kosinus negatif secara automatik menghasilkan sudut cakah melebihi sembilan puluh darjah. Keempat, sisi yang ditolak di pengangka mestilah sisi bertentangan sudut yang dicari.",
+          "concepts": [
+            {
+              "term": "Kes SAS (2 Sisi + Sudut Kandung)",
+              "desc": "Gunakan a² = b² + c² - 2bc kos A untuk mencari sisi a yang bertentangan dengan sudut kandung A."
+            },
+            {
+              "term": "Kes SSS (3 Sisi Diketahui)",
+              "desc": "Susun kepada kos A = (b² + c² - a²)/(2bc). Sisi yang ditolak (a²) wajib bertentangan dengan sudut A yang dicari."
+            },
+            {
+              "term": "Kelebihan Sudut Cakah",
+              "desc": "Jika kos A bernilai negatif, kalkulator terus memberi sudut cakah (> 90°) tanpa sebarang kes berambiguiti!"
+            },
+            {
+              "term": "Perangkap BODMAS Kalkulator",
+              "desc": "Dalam a² = b² + c² - 2bc kos A, JANGAN tolak 2bc daripada (b² + c²) sebelum mendarab dengan kos A."
+            }
+          ],
+          "spokenText": "Perhatikan rumus Petua Kosinus pada zon dua. Berbeza dengan Petua Sinus, Petua Kosinus tidak mempunyai kes berambiguiti kerana nilai kosinus antara sifar hingga seratus lapan puluh darjah adalah unik bagi setiap sudut."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 7 & 9: Mencari Sisi SAS & Sudut Cakah SSS",
+          "examples": [
+            {
+              "title": "Contoh 7 (Buku Teks): Mencari Sisi Bertentangan (Kes SAS)",
+              "problem": "Dalam segi tiga ABC, AC = 21 cm, BC = 15 cm dan ∠C = 35°. Cari panjang sisi AB.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Gantikan dua sisi dan sudut kandung 35°",
+                  "math": "AB² = 15² + 21² - 2(15)(21) kos 35°",
+                  "note": "Sudut 35° berada tepat di antara sisi 15 cm dan 21 cm."
+                },
+                {
+                  "label": "Langkah 2 — Hitung mengikut tertib operasi (BODMAS)",
+                  "math": "AB² = 225 + 441 - 630 kos 35° = 666 - 516.0658 = 149.9342",
+                  "note": "Darab 630 × kos 35° dahulu sebelum menolak daripada 666."
+                },
+                {
+                  "label": "Langkah 3 — Ambil punca kuasa dua",
+                  "math": "AB = √149.9342 = 12.245 cm",
+                  "note": "Bundarkan kepada 4 angka bererti."
+                }
+              ],
+              "answer": "AB = 12.245 cm",
+              "spokenText": "Pada kad empat, kita laksanakan Contoh Tujuh buku teks bagi kes sisi sudut sisi. Panjang sisi bertentangan sudut tiga puluh lima darjah dikira dengan lima belas kuasa dua tambah dua puluh satu kuasa dua tolak dua darab lima belas darab dua puluh satu kosinus tiga puluh lima darjah. Selepas mengambil punca kuasa dua, kita mendapat dua belas perpuluhan dua empat lima sentimeter."
+            },
+            {
+              "title": "Contoh 9 (Buku Teks): Mencari Sudut Cakah (Kes SSS)",
+              "problem": "Dalam sebuah segi tiga bersisi 6 cm, 6 cm dan 9 cm, cari sudut terbesar yang bertentangan dengan sisi 9 cm.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kenal pasti sisi yang ditolak",
+                  "math": "Sudut terbesar bertentangan sisi terpanjang (9 cm), maka 9² ditolak.",
+                  "note": "Guna rumus kos θ = (b² + c² - a²) / (2bc)."
+                },
+                {
+                  "label": "Langkah 2 — Hitung nilai kos θ",
+                  "math": "kos θ = (6² + 6² - 9²) / (2 × 6 × 6) = (36 + 36 - 81) / 72 = -9 / 72 = -0.125",
+                  "note": "Nilai negatif menunjukkan sudut θ ialah sudut cakah."
+                },
+                {
+                  "label": "Langkah 3 — Cari sudut menggunakan songsang kosinus",
+                  "math": "θ = kos⁻¹(-0.125) = 97.18°",
+                  "note": "Tekan SHIFT cos (-0.125) terus di kalkulator."
+                }
+              ],
+              "answer": "θ = 97.18°",
+              "spokenText": "Kad lima menunjukkan cara mencari sudut cakah daripada Contoh Sembilan buku teks. Oleh sebab sudut yang dicari bertentangan dengan sisi sembilan sentimeter, kita tolakkan sembilan kuasa dua di bahagian pengangka. Hasil negatif sifar perpuluhan satu dua lima terus memberikan sudut cakah sembilan puluh tujuh perpuluhan satu lapan darjah."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh pada zon tiga. Pastikan kurungan diletakkan dengan betul semasa mengira pecahan kosinus di kalkulator supaya penyebut dua bi si tidak tersilap didarab di atas."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 9.2 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Segi tiga ABC mempunyai b = 5 cm, c = 8 cm dan sudut kandung A = 60° (kos 60° = 0.5). Apakah panjang sisi a?",
+              "options": [
+                "7 cm",
+                "9 cm",
+                "11.36 cm",
+                "49 cm"
+              ],
+              "answer": 0,
+              "explanation": "a² = 5² + 8² - 2(5)(8)(0.5) = 25 + 64 - 40 = 49. Maka a = √49 = 7 cm.",
+              "spokenText": "Soalan pertama pada kad enam menguji Petua Kosinus bagi kes sisi sudut sisi. Gantikan bi sama dengan lima, si sama dengan lapan dan kosinus enam puluh darjah bersamaan setengah, kemudian jangan lupa mengambil punca kuasa dua pada langkah akhir."
+            },
+            {
+              "q": "Sebuah segi tiga mempunyai sisi a = 7 cm, b = 5 cm dan c = 3 cm. Hitung saiz sudut A.",
+              "options": [
+                "60°",
+                "90°",
+                "120°",
+                "150°"
+              ],
+              "answer": 2,
+              "explanation": "kos A = (5² + 3² - 7²) / (2 × 5 × 3) = (25 + 9 - 49)/30 = -15/30 = -0.5. Maka ∠A = kos⁻¹(-0.5) = 120°.",
+              "spokenText": "Pada kad tujuh, tentukan sudut ei bagi segi tiga bersisi tujuh, lima dan tiga sentimeter. Tolakkan tujuh kuasa dua di pengangka pecahan kosinus untuk menentukan sama ada sudut tersebut enam puluh darjah atau seratus dua puluh darjah."
+            }
+          ],
+          "spokenText": "Uji penguasaan Petua Kosinus kamu dalam zon empat sebelum mempelajari dua rumus luas segi tiga pada subtopik berikutnya."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 9.2 & Menuju Luas Segi Tiga",
+          "takeaways": [
+            "Guna Petua Kosinus apabila diberi 2 sisi + sudut kandung (SAS) atau 3 sisi (SSS).",
+            "Dalam kos A = (b² + c² - a²)/(2bc), sisi yang ditolak mesti bertentangan dengan sudut yang dicari.",
+            "Sudut terbesar sentiasa bertentangan dengan sisi terpanjang; nilai kosinus negatif memberi sudut cakah."
+          ],
+          "examReminder": "Jika kos θ negatif (cth. -0.5), JANGAN buang tanda negatif semasa menekan kos⁻¹ — tanda negatif itulah yang memberikan sudut cakah 120° (bukan 60°).",
+          "nextLessonId": "amt4-9-3",
+          "nextLessonLabel": "Sambung Kelas 9.3: Luas Segi Tiga & Rumus Heron",
+          "spokenText": "Hebat! Kamu kini tahu bila perlu memilih Petua Kosinus berbanding Petua Sinus dan cara mengira sudut cakah secara langsung. Klik ke kelas sembilan perpuluhan tiga untuk mengira luas segi tiga menggunakan sudut kandung dan Rumus Heron."
+        }
+      }
+    },
+    {
+      "id": "amt4-9-3",
+      "code": "9.3",
+      "title": "Luas Segi Tiga (1/2 ab sin C & Rumus Heron)",
+      "shortTitle": "Luas & Rumus Heron",
+      "pages": "m.s. 256–262",
+      "sp": "SP 9.3.1 – 9.3.2",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Mengira Luas Segi Tiga Tanpa Mengetahui Tinggi Tegaknya?",
+          "hook": "Untuk mengira luas tingkap segi tiga atau sebidang tanah pertanian yang tidak bersudut tegak, rumus asas setengah tapak darab tinggi sukar digunakan. Mari kita teroka dua rumus ampuh: setengah ab sin C apabila ada sudut kandung dan Rumus Heron apabila ketiga-tiga sisi diketahui!",
+          "objectives": [
+            "Menerbitkan dan menggunakan rumus Luas = (1/2) ab sin C apabila dua sisi dan satu sudut kandung diketahui.",
+            "Menggunakan Rumus Heron √[s(s - a)(s - b)(s - c)] dengan s = (a + b + c)/2 apabila ketiga-tiga sisi diberi.",
+            "Menentukan sudut yang mungkin daripada luas segi tiga diberi serta mengira luas poligon gabungan."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas sembilan perpuluhan tiga iaitu Luas Segi Tiga mengikut buku teks muka surat dua ratus lima puluh enam hingga dua ratus enam puluh dua. Dalam pelajaran ini, kita kuasai kedua dua rumus luas iaitu setengah ei bi sin si dan Rumus Heron untuk menyelesaikan masalah luas segi tiga dan sisi empat."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Dua Rumus Luas Segi Tiga: SAS vs Rumus Heron (SSS)",
+          "diagramType": "am-triangle-area",
+          "diagramCaption": "Rajah 9.3: Pilih rumus (1/2) ab sin C apabila diberi dua sisi dan sudut kandung, atau Rumus Heron apabila diberi panjang ketiga-tiga sisi.",
+          "formulaBox": "Luas (SAS) = (1/2) ab sin C   |   Heron (SSS): s = (a+b+c)/2,  L = √[s(s-a)(s-b)(s-c)]",
+          "diagramSpoken": "Rajah pada kad dua membandingkan dua rumus luas segi tiga secara bersebelahan. Di sebelah kiri ialah kes dua sisi dan satu sudut kandung menggunakan rumus luas bersamaan setengah ei bi sin si. Di sebelah kanan ialah Rumus Heron bagi kes tiga sisi, di mana kita kira semiperimeter es dahulu sebelum memasukkannya ke dalam punca kuasa dua.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan mengira luas segi tiga. Pertama, sudut dalam rumus setengah ei bi sin si wajib berada di tengah antara sisi ei dan bi. Kedua, semiperimeter es dalam Rumus Heron ialah separuh daripada perimeter penuh. Ketiga, apabila mencari sudut daripada luas diberi, kedua dua sudut tirus dan cakah adalah mungkin. Keempat, luas sisi empat dikira dengan membahagikannya kepada dua segi tiga.",
+          "concepts": [
+            {
+              "term": "Rumus SAS: (1/2) ab sin C",
+              "desc": "Sudut C WAJIB merupakan sudut kandung yang diapit di antara sisi a dan sisi b."
+            },
+            {
+              "term": "Rumus Heron (3 Sisi SSS)",
+              "desc": "Kira semiperimeter s = (a + b + c)/2 dahulu, kemudian Luas = √[s(s - a)(s - b)(s - c)]."
+            },
+            {
+              "term": "Dua Nilai Sudut Daripada Luas",
+              "desc": "Jika sin C = k daripada rumus luas, sudut C boleh jadi tirus (θ) ATAU cakah (180° - θ) kerana kedua-duanya memberi nilai sinus sama."
+            },
+            {
+              "term": "Luas Sisi Empat / Tanah",
+              "desc": "Bahagikan poligon kepada dua segi tiga melalui satu pepenjuru, hitung luas setiap segi tiga lalu jumlahkan."
+            }
+          ],
+          "spokenText": "Teliti kedua dua rumus luas pada zon dua. Sentiasa pastikan sudut yang dimasukkan ke dalam rumus setengah ei bi sin si ialah sudut yang terletak tepat di antara dua sisi tersebut, dan dalam Rumus Heron pula pastikan nilai es ialah separuh perimeter dan bukannya perimeter penuh."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 11, 12 & 13: Luas SAS & Rumus Heron",
+          "examples": [
+            {
+              "title": "Contoh 11 & 12 (Buku Teks): Luas & Mencari Sudut Kandung",
+              "problem": "(a) Cari luas ΔJKL dengan sisi 6 cm, 4.4 cm dan sudut kandung 69°. (b) Luas ΔDEF ialah 50 cm² dengan DE = 8.6 cm, DF = 14.2 cm; cari ∠EDF (θ).",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung luas bagi (a)",
+                  "math": "Luas = (1/2)(6)(4.4) sin 69° = 13.2 sin 69° = 12.323 cm²",
+                  "note": "69° diapit oleh sisi 6 cm dan 4.4 cm."
+                },
+                {
+                  "label": "Langkah 2 — Susun persamaan luas bagi (b)",
+                  "math": "(1/2)(8.6)(14.2) sin θ = 50  =>  61.06 sin θ = 50",
+                  "note": "Kira 0.5 × 8.6 × 14.2 = 61.06 dahulu."
+                },
+                {
+                  "label": "Langkah 3 — Dapatkan nilai θ",
+                  "math": "sin θ = 50 / 61.06 = 0.8189  =>  θ = 54.97°",
+                  "note": "Atau 125.03° jika rajah bersudut cakah."
+                }
+              ],
+              "answer": "(a) 12.323 cm²; (b) θ = 54.97°",
+              "spokenText": "Pada kad empat, kita laksanakan Contoh Sebelas dan Dua Belas daripada buku teks. Untuk bahagian ei, darabkan setengah bersama enam, empat perpuluhan empat dan sin enam puluh sembilan darjah bagi memperoleh dua belas perpuluhan tiga dua tiga sentimeter persegi. Untuk bahagian bi pula, samakan luas kepada lima puluh untuk mendapat sin teta bersamaan lima puluh bahagi enam puluh satu perpuluhan sifar enam, memberi sudut lima puluh empat perpuluhan sembilan tujuh darjah."
+            },
+            {
+              "title": "Contoh 13 (Buku Teks): Luas Menggunakan Rumus Heron",
+              "problem": "Cari luas sebuah segi tiga dengan panjang ketiga-tiga sisinya ialah 5.5 cm, 9.6 cm dan 12.3 cm.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung semiperimeter s",
+                  "math": "s = (5.5 + 9.6 + 12.3) / 2 = 27.4 / 2 = 13.7 cm",
+                  "note": "Jangan lupa membahagi jumlah perimeter dengan 2."
+                },
+                {
+                  "label": "Langkah 2 — Hitung setiap faktor (s - sisi)",
+                  "math": "s - a = 8.2,   s - b = 4.1,   s - c = 1.4",
+                  "note": "Semakan pantas: jumlah tiga perbezaan ini mesti sama dengan s (13.7)."
+                },
+                {
+                  "label": "Langkah 3 — Masukkan ke dalam Rumus Heron",
+                  "math": "Luas = √(13.7 × 8.2 × 4.1 × 1.4) = √644.8204 = 25.39 cm²",
+                  "note": "Sangat pantas tanpa perlu mencari sebarang sudut."
+                }
+              ],
+              "answer": "25.39 cm²",
+              "spokenText": "Kad lima membimbing Contoh Tiga Belas dengan Rumus Heron bagi sisi lima perpuluhan lima, sembilan perpuluhan enam dan dua belas perpuluhan tiga sentimeter. Langkah pertama wajib mengira semiperimeter es bersamaan tiga belas perpuluhan tujuh. Kemudian darabkan es dengan ketiga tiga bakinya di bawah punca kuasa dua untuk memperoleh luas tepat dua puluh lima perpuluhan tiga sembilan sentimeter persegi."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh di zon tiga. Satu semakan pantas yang bagus bagi Rumus Heron ialah memastikan hasil tambah tiga nilai tolak sisi sentiasa bersamaan nilai semiperimeter es."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 9.3 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Hitung luas sebuah segi tiga yang mempunyai panjang sisi 13 cm, 14 cm dan 15 cm menggunakan Rumus Heron.",
+              "options": [
+                "42 cm²",
+                "84 cm²",
+                "91 cm²",
+                "168 cm²"
+              ],
+              "answer": 1,
+              "explanation": "s = (13 + 14 + 15)/2 = 21 cm. Luas = √[21(21 - 13)(21 - 14)(21 - 15)] = √(21 × 8 × 7 × 6) = √7056 = 84 cm².",
+              "spokenText": "Uji kecekapan Rumus Heron pada kad enam bagi sisi tiga belas, empat belas dan lima belas sentimeter. Cari separuh daripada perimeter penuh dahulu untuk nilai es, kemudian darabkan bersama baki tiga belas, empat belas dan lima belas sebelum mengambil punca kuasa dua."
+            },
+            {
+              "q": "Diberi luas ΔABC ialah 24 cm² dengan panjang sisi a = 8 cm dan b = 12 cm. Apakah nilai-nilai sudut C yang mungkin?",
+              "options": [
+                "30° sahaja",
+                "30° atau 150°",
+                "60° atau 120°",
+                "45° atau 135°"
+              ],
+              "answer": 1,
+              "explanation": "24 = (1/2)(8)(12) sin C = 48 sin C => sin C = 0.5. Maka sudut C = 30° (tirus) atau 180° - 30° = 150° (cakah).",
+              "spokenText": "Pada kad tujuh, luas segi tiga ialah dua puluh empat sentimeter persegi dengan sisi lapan dan dua belas sentimeter. Selesaikan nilai sin si dan ingat bahawa sinus bernilai positif bagi sudut tirus dan juga sudut cakah."
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan pada zon empat untuk mengukuhkan kemahiran mengira luas sebelum melangkah ke aplikasi tiga dimensi."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 9.3 & Menuju Aplikasi 3D Segi Tiga",
+          "takeaways": [
+            "Gunakan Luas = (1/2) ab sin C apabila dua sisi dan sudut kandung di antaranya diketahui.",
+            "Gunakan Rumus Heron √[s(s - a)(s - b)(s - c)] dengan s = (a + b + c)/2 apabila tiga sisi diketahui.",
+            "Nilai sinus positif daripada luas memberi dua sudut yang mungkin: θ dan 180° - θ."
+          ],
+          "examReminder": "Dalam soalan poligon berbilang langkah, simpan ukuran pepenjuru kepada 4 tempat perpuluhan sebelum memasukkannya ke dalam Rumus Heron supaya jawapan akhir tidak lari.",
+          "nextLessonId": "amt4-9-4",
+          "nextLessonLabel": "Sambung Kelas 9.4: Aplikasi 3D & Masalah Segi Tiga",
+          "spokenText": "Syabas! Kamu telah menguasai kedua dua rumus luas segi tiga termasuk Rumus Heron. Sekarang klik ke kelas terakhir Bab Sembilan iaitu sembilan perpuluhan empat untuk menyelesaikan masalah segi tiga dalam ruang tiga dimensi."
+        }
+      }
+    },
+    {
+      "id": "amt4-9-4",
+      "code": "9.4",
+      "title": "Aplikasi 3D & Masalah Segi Tiga",
+      "shortTitle": "Aplikasi 3D Segi Tiga",
+      "pages": "m.s. 263–265",
+      "sp": "SP 9.4.1",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Memecahkan Rajah 3D Menjadi Segi Tiga Mudah?",
+          "hook": "Soalan Kertas 2 Bahagian B sering menampilkan prisma kaca, piramid atau tiang tegak di atas padang segi tiga bersama sudut dongak dan bearing. Rahsia menyelesaikannya ialah memisahkan rajah 3D kepada satah tapak 2D dan satah tegak 90 darjah!",
+          "objectives": [
+            "Mengenal pasti satah mengufuk dan satah mencancang bersudut tegak 90° dalam rajah tiga dimensi (3D).",
+            "Menggunakan sisi sepunya untuk menghubungkan Petua Sinus, Petua Kosinus dan trigonometri asas dalam 3D.",
+            "Menghitung jarak terdekat dari bucu ke garis lurus serta sudut antara satah condong dengan satah tapak."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas terakhir Bab Sembilan iaitu sembilan perpuluhan empat, Aplikasi Tiga Dimensi dan Masalah Segi Tiga mengikut buku teks muka surat dua ratus enam puluh tiga hingga dua ratus enam puluh lima. Mari kita kuasai strategi memisahkan satah dalam soalan gabungan untuk skor penuh Kertas Dua."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Strategi Pemisahan Satah 3D, Bearing & Jarak Terdekat",
+          "diagramType": "am-triangle-3d",
+          "diagramCaption": "Rajah 9.4: Selesaikan panjang di satah tapak biru dahulu, kemudian guna garis sepunya untuk memasuki segi tiga tegak kuning atau satah condong.",
+          "formulaBox": "Tiang Tegak: tan θ = Tinggi / Tapak   |   Jarak Terdekat h = (2 × Luas) / Tapak   |   Sudut Antara Satah: 2 garis serenjang garis persilangan",
+          "diagramSpoken": "Rajah pada kad dua memaparkan gabungan tapak mengufuk berwarna biru dan satah tegak berwarna kuning menuju ke puncak ti. Di sebelah kanan tersenarai tiga langkah strategi utama bagi masalah tiga dimensi. Pertama, cari panjang di satah tapak dahulu. Kedua, gunakan garis sepunya untuk berpindah ke segi tiga tegak. Ketiga, ingat bahawa sudut terbesar sentiasa bertentangan dengan sisi terpanjang.",
+          "conceptsSpoken": "Kad tiga merumuskan empat kemahiran aplikasi lanjutan. Pertama, sebarang tiang atau tepi tegak membentuk sudut sembilan puluh darjah dengan tapak mengufuk. Kedua, bearing sentiasa diukur mengikut arah jam dari arah utara. Ketiga, jarak terdekat dari titik ke garis diukur secara serenjang melalui rumus luas. Keempat, sudut antara dua satah memerlukan dua garis yang kedua duanya berserenjang dengan garis persilangan.",
+          "concepts": [
+            {
+              "term": "Pemisahan Satah 3D (Tapak vs Tegak)",
+              "desc": "Lakar tapak mengufuk secara 2D (Petua Sinus/Kosinus). Satah tegak seperti tiang menara membentuk sudut 90° (guna Pythagoras / tan θ)."
+            },
+            {
+              "term": "Bearing & Sudut Dongak",
+              "desc": "Bearing diukur mengikut arah jam dari Utara (000°–360°). Sudut dongak diukur ke atas daripada garis mengufuk."
+            },
+            {
+              "term": "Jarak Terdekat (Tinggi Tegak h)",
+              "desc": "Jarak terdekat dari bucu B ke sisi AC ialah garis serenjang h: kira melalui Luas(ABC) = (1/2) × AC × h => h = 2L / AC."
+            },
+            {
+              "term": "Sudut Antara Dua Satah",
+              "desc": "Pilih titik pada garis persilangan dua satah supaya kedua-dua garis pada setiap satah bertemu dan berserenjang dengannya."
+            }
+          ],
+          "spokenText": "Teliti strategi pemisahan satah pada zon dua. Melakar semula setiap segi tiga secara dua dimensi di ruang kerja membantu kamu melihat pasangan sisi dan sudut tanpa keliru dengan perspektif lukisan tiga dimensi."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 16 & 17: Bumbung Garaj & Prisma 3D",
+          "examples": [
+            {
+              "title": "Contoh 16 (Buku Teks): Gabungan Sinus & Kosinus (Bumbung Garaj)",
+              "problem": "Pandangan depan bumbung ΔABC mempunyai sisi AB = 5.2 m, ∠ABC = 50° dan ∠ACB = 30°. Hitung panjang sisi AC dan lebar tapak BC.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari AC menggunakan Petua Sinus",
+                  "math": "AC / sin 50° = 5.2 / sin 30°  =>  AC = (5.2 / 0.5) × sin 50° = 7.967 m",
+                  "note": "Pasangan lengkap ialah 5.2 m dengan sudut 30°."
+                },
+                {
+                  "label": "Langkah 2 — Tentukan sudut puncak ∠BAC",
+                  "math": "∠BAC = 180° - 30° - 50° = 100°",
+                  "note": "Jumlah sudut pedalaman segi tiga ialah 180°."
+                },
+                {
+                  "label": "Langkah 3 — Hitung lebar tapak BC dengan Petua Kosinus",
+                  "math": "BC² = 5.2² + 7.967² - 2(5.2)(7.967) kos 100° = 104.90  =>  BC = 10.24 m",
+                  "note": "kos 100° bernilai negatif, menjadikan BC lebih panjang."
+                }
+              ],
+              "answer": "AC = 7.967 m; BC = 10.24 m",
+              "spokenText": "Pada kad empat, kita selesaikan Contoh Enam Belas tentang bumbung garaj. Mula mula guna Petua Sinus untuk mencari sisi ei si iaitu tujuh perpuluhan sembilan enam tujuh meter. Seterusnya, cari sudut puncak seratus darjah dan gunakan Petua Kosinus untuk mendapat jarak antara kedua dua dinding bersamaan sepuluh perpuluhan dua empat meter."
+            },
+            {
+              "title": "Contoh 17 (Buku Teks): Sudut & Luas Satah Condong Prisma 3D",
+              "problem": "Prisma tegak tinggi 8 cm mempunyai keratan rentas segi tiga sama sisi 6 cm (tapak BC = 6 cm, bucu tegak di atas B dan C ialah E dan F, dan puncak D di belakang). Hitung ∠BDC dan luas ΔBCD.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari panjang sisi sendeng BD dan CD (satah tegak 90°)",
+                  "math": "CD = BD = √(6² + 8²) = √100 = 10 cm",
+                  "note": "Guna Teorem Pythagoras pada sisi tegak prisma."
+                },
+                {
+                  "label": "Langkah 2 — Kira ∠BDC dalam satah condong BCD (Petua Kosinus)",
+                  "math": "kos ∠BDC = (10² + 10² - 6²) / (2 × 10 × 10) = 164 / 200 = 0.82  =>  ∠BDC = 34.92°",
+                  "note": "Sisi bertentangan ∠BDC ialah BC = 6 cm."
+                },
+                {
+                  "label": "Langkah 3 — Hitung luas satah condong BCD",
+                  "math": "Luas ΔBCD = (1/2)(10)(10) sin 34.92° = 28.622 cm²",
+                  "note": "Atau guna Rumus Heron dengan sisi 10, 10, 6."
+                }
+              ],
+              "answer": "∠BDC = 34.92°; Luas ΔBCD = 28.622 cm²",
+              "spokenText": "Kad lima membentangkan Contoh Tujuh Belas melibatkan prisma tiga dimensi. Dengan tinggi lapan sentimeter dan sisi tapak enam sentimeter, panjang sisi sendeng si di dan bi di ialah sepuluh sentimeter melalui teorem Pythagoras. Kemudian dalam satah condong bi si di, Petua Kosinus memberi sudut tiga puluh empat perpuluhan sembilan dua darjah dan luas satah dua puluh lapan perpuluhan enam dua dua sentimeter persegi."
+            }
+          ],
+          "spokenText": "Lihat bagaimana kedua dua contoh di zon tiga menggabungkan teorem Pythagoras, Petua Sinus, Petua Kosinus dan rumus luas secara berturutan untuk menyelesaikan satu rajah penuh."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 9.4 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Sebatang menara VP berdiri tegak di atas padang mengufuk PQR. Jika jarak mengufuk PQ = 20 m dan sudut dongak puncak V dari Q ialah 35°, apakah ungkapan tinggi menara VP?",
+              "options": [
+                "VP = 20 sin 35°",
+                "VP = 20 kos 35°",
+                "VP = 20 tan 35°",
+                "VP = 20 / tan 35°"
+              ],
+              "answer": 2,
+              "explanation": "Kerana menara VP tegak pada tapak, ∠VPQ = 90°. Dalam segi tiga tegak VPQ, tan 35° = VP / PQ = VP / 20 => VP = 20 tan 35°.",
+              "spokenText": "Soalan pertama pada kad enam menguji satah tegak dalam rajah tiga dimensi. Menara vi pi berdiri tegak di atas tapak mengufuk. Kenal pasti nisbah trigonometri asas yang menghubungkan tinggi bertentangan dengan jarak tapak bersebelahan."
+            },
+            {
+              "q": "Dalam segi tiga PQR, panjang sisi PR = 12 cm dan luas ΔPQR ialah 30 cm². Hitung jarak terdekat dari bucu Q ke garis lurus PR.",
+              "options": [
+                "2.5 cm",
+                "5.0 cm",
+                "6.0 cm",
+                "10.0 cm"
+              ],
+              "answer": 1,
+              "explanation": "Jarak terdekat ialah tinggi tegak h dari Q ke PR. Daripada Luas = (1/2) × PR × h => 30 = (1/2)(12)h => 6h = 30 => h = 5.0 cm.",
+              "spokenText": "Pada kad tujuh, ingat bahawa jarak terdekat dari satu bucu ke garis lurus sentiasa diukur secara serenjang sebagai tinggi segi tiga. Gunakan maklumat luas tiga puluh sentimeter persegi dan panjang tapak dua belas sentimeter untuk mencari jarak terdekat tersebut."
+            }
+          ],
+          "spokenText": "Cuba jawab kedua dua soalan di zon empat untuk mengesahkan kesediaan kamu menghadapi soalan penyelesaian segi tiga Kertas Dua."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 9! Sedia Untuk Latihan Topikal Penyelesaian Segi Tiga",
+          "takeaways": [
+            "Asingkan masalah 3D kepada tapak mengufuk (Petua Sinus/Kosinus) dan satah tegak 90° (Pythagoras & trigonometri asas).",
+            "Jarak terdekat dari titik B ke garis AC ialah tinggi tegak h = (2 × Luas ΔABC) / AC.",
+            "Sentiasa semak syarat kes berambiguiti apabila menggunakan Petua Sinus untuk mencari sudut."
+          ],
+          "examReminder": "Dalam soalan Kertas 2 Bab 9, catat nilai jawapan pertengahan kepada sekurang-kurangnya 4 tempat perpuluhan sebelum menyambung ke bahagian seterusnya.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Latihan Topikal Bab 9: Penyelesaian Segi Tiga",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua empat kelas dalam Bab Sembilan Penyelesaian Segi Tiga daripada Petua Sinus, kes berambiguiti, Petua Kosinus, rumus luas hingga aplikasi tiga dimensi. Klik butang latihan di bawah untuk menguji keupayaan kamu bersama Cikgu ei ai."
+        }
+      }
+    }
+  ]
+}

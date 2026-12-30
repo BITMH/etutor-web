@@ -1,0 +1,587 @@
+{
+  "chapterId": "matematik-t2-bab06",
+  "form": 2,
+  "subject": "Matematik",
+  "subjectCode": "1449",
+  "bab": 6,
+  "title": "Bentuk Geometri Tiga Dimensi",
+  "textbookRef": "Buku Teks KSSM Matematik Tingkatan 2",
+  "pages": "Subtopik 6.1 – 6.4",
+  "spRange": "SP 6.1.1 – 6.4.3",
+  "summary": "Kenal pasti sifat geometri, bentangan dua dimensi, jumlah luas permukaan dan isi padu prisma, piramid, silinder, kon serta sfera.",
+  "practiceUrl": "../flashcard/",
+  "lessons": [
+    {
+      "id": "m2-6-1",
+      "code": "6.1",
+      "title": "Sifat Geometri Bentuk Tiga Dimensi",
+      "shortTitle": "Sifat Geometri 3D",
+      "pages": "Subtopik 6.1",
+      "sp": "SP 6.1.1",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Bagaimana Membezakan Prisma, Piramid, Silinder, Kon & Sfera?",
+          "hook": "Dari tin minuman berkarbonat di kedai runcit, kon ais krim dan Piramid Giza sehinggalah bola sepak di padang, kesemua objek di sekeliling kita dikelaskan mengikut bentuk muka rata, permukaan melengkung, tepi dan bucunya.",
+          "objectives": [
+            "Mengklasifikasikan prisma, piramid, silinder, kon dan sfera mengikut sifat geometri.",
+            "Membandingkan bilangan muka rata, permukaan melengkung, tepi dan bucu setiap bentuk 3D.",
+            "Menghuraikan perbezaan antara bentuk bertapak rata berpoligon dengan bentuk mempunyai permukaan melengkung."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke Bab Enam Matematik Tingkatan Dua iaitu Bentuk Geometri Tiga Dimensi. Dalam subtopik enam perpuluhan satu hari ini, kita membandingkan sifat geometri bagi prisma, piramid, silinder, kon serta sfera."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Perbandingan 5 Keluarga Bentuk Geometri 3D",
+          "diagramType": "m2-3d-properties",
+          "diagramCaption": "Rajah 6.1: Ringkasan sifat geometri bagi prisma, piramid, silinder, kon dan sfera mengikut muka tapak, muka sisi, permukaan melengkung dan bucu.",
+          "formulaBox": "Prisma: 2 tapak kongruen   |   Piramid: 1 tapak + puncak   |   Silinder/Kon/Sfera: Ada permukaan melengkung",
+          "diagramSpoken": "Teliti lima kad sifat bentuk tiga dimensi pada rajah di papan putih. Prisma dan piramid hanya mempunyai muka rata tanpa permukaan melengkung, manakala silinder, kon dan sfera masing masing mempunyai satu permukaan melengkung.",
+          "conceptsSpoken": "Kad tiga membandingkan empat teras bentuk tiga dimensi. Pertama, prisma memiliki dua tapak kongruen selari dengan sisi segi empat tepat. Kedua, piramid mempunyai satu tapak poligon dan sisi segi tiga ke puncak. Ketiga, silinder ada dua tapak bulatan tanpa bucu. Keempat, kon mempunyai satu puncak manakala sfera langsung tiada bucu atau tepi.",
+          "concepts": [
+            {
+              "term": "Prisma (Kubus, Kuboid, Prisma Segi Tiga)",
+              "desc": "Mempunyai 2 muka tapak rata yang kongruen dan selari, muka sisi berbentuk segi empat tepat serta keratan rentas seragam."
+            },
+            {
+              "term": "Piramid",
+              "desc": "Mempunyai 1 tapak poligon rata dan muka sisi berbentuk segi tiga yang bertemu pada satu titik puncak."
+            },
+            {
+              "term": "Silinder",
+              "desc": "Mempunyai 2 tapak rata berbentuk bulatan yang kongruen dan selari, 1 permukaan melengkung serta 0 bucu."
+            },
+            {
+              "term": "Kon & Sfera",
+              "desc": "Kon: 1 tapak bulatan, 1 permukaan melengkung dan 1 bucu (puncak). Sfera: 1 permukaan melengkung sahaja (0 muka rata, 0 tepi, 0 bucu)."
+            }
+          ],
+          "spokenText": "Fokus kepada ciri pembeza utama di zon dua. Perhatikan bahawa kedua dua prisma dan silinder mempunyai dua tapak kongruen selari, bezanya tapak prisma ialah poligon manakala tapak silinder ialah bulatan."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Perbandingan Kuboid vs Silinder & Piramid vs Kon",
+          "examples": [
+            {
+              "title": "Contoh 1: Membandingkan Kotak Tisu (Kuboid) dan Tin Minuman (Silinder)",
+              "problem": "Bandingkan sifat geometri sebuah kotak tisu berbentuk kuboid (prisma segi empat tepat) dengan sebuah tin minuman berbentuk silinder dari segi bilangan muka rata, permukaan melengkung, tepi dan bucu.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Sifat geometri kuboid",
+                  "math": "Muka rata = 6   |   Permukaan melengkung = 0   |   Tepi = 12   |   Bucu = 8",
+                  "note": "Semua muka kuboid berbentuk segi empat tepat dan bertemu pada sudut 90°."
+                },
+                {
+                  "label": "Langkah 2 — Sifat geometri silinder",
+                  "math": "Muka rata = 2 (bulatan)   |   Permukaan melengkung = 1   |   Tepi melengkung = 2   |   Bucu = 0",
+                  "note": "Silinder tiada bucu kerana tiada pertemuan tiga atau lebih tepi."
+                }
+              ],
+              "answer": "Kuboid: 6 muka rata, 0 melengkung, 12 tepi, 8 bucu; Silinder: 2 muka rata, 1 melengkung, 2 tepi, 0 bucu.",
+              "spokenText": "Pada kad empat, kita bandingkan kotak tisu kuboid dengan tin minuman silinder. Kuboid mempunyai enam muka rata, tiada permukaan melengkung, dua belas tepi dan lapan bucu. Sebaliknya, silinder ada dua muka rata bulat, satu permukaan melengkung, dua tepi melengkung dan tiada sebarang bucu."
+            },
+            {
+              "title": "Contoh 2: Membandingkan Piramid Tapak Segi Empat Sama dan Kon",
+              "problem": "Nyatakan bilangan muka rata, muka sisi segi tiga, tepi dan bucu bagi sebuah piramid bertapak segi empat sama berbanding sebuah kon.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Piramid tapak segi empat sama",
+                  "math": "Muka rata = 5 (1 tapak + 4 segi tiga)   |   Tepi = 8   |   Bucu = 5",
+                  "note": "Terdapat 4 tepi di tapak dan 4 tepi sendeng menuju ke puncak."
+                },
+                {
+                  "label": "Langkah 2 — Kon",
+                  "math": "Muka rata = 1 (bulatan)   |   Permukaan melengkung = 1   |   Tepi = 1   |   Bucu (puncak) = 1",
+                  "note": "Kon tidak mempunyai muka sisi segi tiga walaupun kelihatan runcing."
+                }
+              ],
+              "answer": "Piramid: 5 muka rata (4 segi tiga), 8 tepi, 5 bucu; Kon: 1 muka rata, 1 melengkung, 1 tepi, 1 puncak.",
+              "spokenText": "Kad lima membandingkan piramid bertapak segi empat sama dengan kon. Piramid mempunyai lima muka rata iaitu satu tapak serta empat segi tiga, lapan tepi dan lima bucu. Kon pula mempunyai satu tapak bulatan rata, satu permukaan melengkung, satu tepi dan satu puncak."
+            }
+          ],
+          "spokenText": "Teliti kedua dua perbandingan pada zon tiga. Membilang bahagian tapak terlebih dahulu kemudian bahagian sisi memudahkan kamu menentukan jumlah muka, tepi dan bucu tanpa tersalah kira."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 6.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Antara bentuk tiga dimensi berikut, yang manakah mempunyai tepat satu muka rata berbentuk bulatan, satu permukaan melengkung dan satu puncak?",
+              "options": [
+                "Silinder",
+                "Sfera",
+                "Kon",
+                "Piramid"
+              ],
+              "answer": 2,
+              "explanation": "Kon mempunyai tepat satu tapak rata berbentuk bulatan, satu permukaan melengkung yang menirus ke satu titik puncak.",
+              "spokenText": "Soalan pertama pada kad enam meminta kamu mengenal pasti bentuk tiga dimensi berdasarkan ciri geometrinya. Bentuk itu mempunyai tepat satu tapak bulatan rata, satu permukaan melengkung dan satu puncak."
+            },
+            {
+              "q": "Berapakah bilangan muka rata, tepi dan bucu bagi sebuah prisma segi tiga?",
+              "options": [
+                "4 muka rata, 6 tepi, 4 bucu",
+                "5 muka rata, 9 tepi, 6 bucu",
+                "6 muka rata, 12 tepi, 8 bucu",
+                "5 muka rata, 8 tepi, 5 bucu"
+              ],
+              "answer": 1,
+              "explanation": "Prisma segi tiga mempunyai 2 tapak segi tiga + 3 muka sisi segi empat tepat = 5 muka rata, 9 tepi (3 + 3 + 3) dan 6 bucu (3 + 3).",
+              "spokenText": "Pada kad tujuh, bayangkan sekeping coklat berbentuk prisma segi tiga. Kira dua tapak segi tiganya bersama tiga muka sisi segi empat tepat bagi mendapatkan jumlah muka rata, tepi dan bucunya."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan pemahaman pada zon empat ini dengan teliti untuk menguji keupayaan kamu mengenal pasti serta mengelaskan kesemua bentuk tiga dimensi mengikut sifat geometrinya."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 6.1 & Jambatan Ke Bentangan 3D",
+          "takeaways": [
+            "Prisma mempunyai 2 tapak poligon kongruen selari; piramid mempunyai 1 tapak poligon dan muka sisi segi tiga.",
+            "Silinder, kon dan sfera mempunyai permukaan melengkung.",
+            "Sfera ialah satu-satunya bentuk 3D tanpa muka rata, tanpa tepi dan tanpa bucu."
+          ],
+          "examReminder": "Nama suatu prisma atau piramid sentiasa ditentukan oleh bentuk tapaknya, contohnya prisma heksagon bertapak heksagon.",
+          "nextLessonId": "m2-6-2",
+          "nextLessonLabel": "Sambung 6.2: Bentangan Bentuk Tiga Dimensi",
+          "spokenText": "Bagus! Kamu telah menguasai sifat geometri lima bentuk tiga dimensi dalam subtopik enam perpuluhan satu. Dalam pelajaran seterusnya, kita akan membuka bentuk tiga dimensi ini menjadi bentangan dua dimensi."
+        }
+      }
+    },
+    {
+      "id": "m2-6-2",
+      "code": "6.2",
+      "title": "Bentangan Bentuk Tiga Dimensi",
+      "shortTitle": "Bentangan Bentuk 3D",
+      "pages": "Subtopik 6.2",
+      "sp": "SP 6.2.1",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Apakah Yang Terjadi Jika Kotak Kek & Tin Dibuka Menjadi Sekeping Kadbod Rata?",
+          "hook": "Sebelum kilang mencetak dan melipat kotak bungkusan makanan di Malaysia, mereka melukis bentangan dua dimensi yang tepat di atas kadbod rata. Mari pelajari cara menganalisis bentangan prisma, piramid, silinder dan kon.",
+          "objectives": [
+            "Mengenal pasti bentangan bagi prisma, piramid, silinder dan kon.",
+            "Menentukan dimensi bahagian melengkung seperti panjang segi empat tepat bentangan silinder.",
+            "Menghubungkan bentuk 2D pada bentangan dengan muka bentuk 3D yang dibina."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke subtopik enam perpuluhan dua iaitu bentangan bentuk tiga dimensi. Hari ini kita belajar menganalisis bentuk dua dimensi yang terhasil apabila objek seperti silinder, kon, prisma dan piramid dibuka secara rata."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Bentangan Silinder, Kon, Piramid & Prisma",
+          "diagramType": "m2-3d-nets",
+          "diagramCaption": "Rajah 6.2: Bentangan silinder (2 bulatan + 1 segi empat tepat), kon (1 sektor + 1 bulatan) dan piramid (1 segi empat + 4 segi tiga).",
+          "formulaBox": "Bentangan Silinder: Panjang sisi melengkung = 2πj   |   Kon: Jejari sektor = tinggi sendeng s",
+          "diagramSpoken": "Perhatikan tiga contoh bentangan pada kad dua. Bentangan silinder terdiri daripada dua bulatan kongruen dan satu segi empat tepat. Bentangan kon mengandungi satu sektor bulatan serta satu tapak bulatan. Bentangan piramid pula memaparkan tapak poligon dikelilingi oleh muka segi tiga.",
+          "conceptsSpoken": "Kad tiga merumuskan empat fakta bentangan bentuk tiga dimensi. Pertama, bentangan ialah bentuk dua dimensi apabila model dibuka rata. Kedua, panjang segi empat tepat silinder menyamai lilitan bulatan tapak. Ketiga, bentangan kon menggunakan sektor berjejari tinggi sendeng. Keempat, sfera tidak mempunyai bentangan rata yang tepat.",
+          "concepts": [
+            {
+              "term": "Bentangan Silinder",
+              "desc": "Terdiri daripada 2 bulatan kongruen dan 1 segi empat tepat dengan panjang = lilitan bulatan (2πj) dan lebar = tinggi silinder."
+            },
+            {
+              "term": "Bentangan Kon",
+              "desc": "Terdiri daripada 1 bulatan tapak (jejari j) dan 1 sektor bulatan dengan jejari sektor sama dengan tinggi sendeng kon (s)."
+            },
+            {
+              "term": "Bentangan Prisma & Piramid",
+              "desc": "Prisma bertapak poligon n sisi ada 2 tapak poligon + n segi empat tepat; piramid ada 1 tapak poligon + n segi tiga."
+            },
+            {
+              "term": "Mengapa Sfera Tiada Bentangan?",
+              "desc": "Permukaan melengkung sfera tidak dapat diratakan sepenuhnya tanpa meregang atau mengoyak seperti kulit buah oren."
+            }
+          ],
+          "spokenText": "Ingat hubungan penting pada zon dua ini: setiap tepi yang bertemu ketika bentangan dilipat mestilah mempunyai panjang yang tepat sama supaya tiada celah atau bahagian yang terlebih keluar."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Dimensi Bentangan Silinder & Bentangan Prisma",
+          "examples": [
+            {
+              "title": "Contoh 1: Mencari Dimensi Segi Empat Tepat pada Bentangan Tin Silinder",
+              "problem": "Sebuah tin susu berbentuk silinder bertutup berjejari 7 cm dan tinggi 10 cm dibuka menjadi satu bentangan. Menggunakan π = 22/7, nyatakan semua bentuk 2D dalam bentangan itu dan hitung ukuran segi empat tepatnya.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kenal pasti bahagian bentangan silinder",
+                  "math": "2 buah bulatan berjejari 7 cm  +  1 buah segi empat tepat",
+                  "note": "Dua bulatan mewakili penutup atas dan tapak bawah tin."
+                },
+                {
+                  "label": "Langkah 2 — Hitung panjang dan lebar segi empat tepat",
+                  "math": "Panjang = Lilitan = 2 × (22/7) × 7 = 44 cm   |   Lebar = Tinggi = 10 cm",
+                  "note": "Panjang sisi melengkung membalut tepat lilitan bulatan 44 cm."
+                }
+              ],
+              "answer": "2 bulatan (j = 7 cm) dan 1 segi empat tepat berukuran 44 cm × 10 cm.",
+              "spokenText": "Pada kad empat, tin susu silinder berjejari tujuh sentimeter dan tinggi sepuluh sentimeter dibuka menjadi bentangan. Bentangan itu mempunyai dua bulatan dan satu segi empat tepat. Panjang segi empat tepat ialah lilitan bulatan iaitu dua darab dua puluh dua per tujuh darab tujuh sama dengan empat puluh empat sentimeter, manakala lebarnya ialah sepuluh sentimeter."
+            },
+            {
+              "title": "Contoh 2: Menganalisis Bentangan Prisma Segi Tiga Sama Sisi",
+              "problem": "Sebuah prisma segi tiga sama sisi mempunyai tapak bersisi 6 cm dan tinggi (panjang) prisma 15 cm. Senaraikan semua poligon dan ukurannya yang membentuk bentangan lengkap prisma tersebut.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bilang dan ukur dua tapak kongruen",
+                  "math": "2 buah segi tiga sama sisi dengan setiap sisi 6 cm",
+                  "note": "Tapak hadapan dan belakang mempunyai saiz yang sama."
+                },
+                {
+                  "label": "Langkah 2 — Bilang dan ukur muka sisi segi empat tepat",
+                  "math": "3 buah segi empat tepat, masing-masing berukuran 15 cm × 6 cm",
+                  "note": "Setiap sisi tapak (3 sisi) bersambung dengan satu segi empat tepat."
+                }
+              ],
+              "answer": "2 segi tiga sama sisi (sisi 6 cm) dan 3 segi empat tepat (15 cm × 6 cm).",
+              "spokenText": "Kad lima menganalisis bentangan prisma segi tiga sama sisi berukuran sisi enam sentimeter dan tinggi lima belas sentimeter. Apabila dibuka rata, kita akan memperoleh dua buah segi tiga sama sisi enam sentimeter serta tiga keping segi empat tepat berukuran lima belas kali enam sentimeter."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh pengiraan dalam zon tiga dengan teliti. Kefahaman tentang ukuran bentangan ini ialah kunci utama untuk mengira jumlah luas permukaan dalam subtopik enam perpuluhan tiga nanti."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 6.2 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Bentangan suatu bentuk tiga dimensi terdiri daripada satu segi empat sama dan empat segi tiga sama kaki yang kongruen. Apakah bentuk tiga dimensi tersebut?",
+              "options": [
+                "Piramid tapak segi empat sama",
+                "Prisma segi tiga",
+                "Kuboid",
+                "Kon"
+              ],
+              "answer": 0,
+              "explanation": "Satu tapak segi empat sama dengan empat muka sisi segi tiga yang mencantum ke satu puncak menghasilkan sebuah piramid tapak segi empat sama.",
+              "spokenText": "Soalan pertama pada kad enam menerangkan satu bentangan yang mengandungi satu segi empat sama dan empat segi tiga sama kaki. Bayangkan apabila keempat empat segi tiga itu dilipat ke atas membentuk puncak, apakah bentuk tiga dimensi yang terhasil?"
+            },
+            {
+              "q": "Hitung panjang permukaan sisi melengkung (segi empat tepat) pada bentangan sebuah silinder yang berdiameter 14 cm dan tinggi 12 cm. (Guna π = 22/7)",
+              "options": [
+                "14 cm",
+                "22 cm",
+                "24 cm",
+                "44 cm"
+              ],
+              "answer": 3,
+              "explanation": "Panjang segi empat tepat pada bentangan silinder = lilitan bulatan = πd = (22/7) × 14 = 44 cm.",
+              "spokenText": "Pada kad tujuh, kira panjang permukaan sisi melengkung pada bentangan silinder berdiameter empat belas sentimeter dan tinggi dua belas sentimeter. Ingat bahawa panjang itu bersamaan dengan lilitan tapak bulatannya."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan pemahaman ini di zon empat dengan cermat dan teliti serta semak pengiraan kamu sebelum kita meneroka rumus pengiraan jumlah luas permukaan bagi bentuk tiga dimensi."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 6.2 & Jambatan Ke Luas Permukaan 3D",
+          "takeaways": [
+            "Bentangan silinder: 2 bulatan + 1 segi empat tepat (panjang = 2πj, lebar = tinggi).",
+            "Bentangan kon: 1 bulatan + 1 sektor bulatan (jejari sektor = tinggi sendeng s).",
+            "Setiap sisi yang bertemu apabila dilipat wajib mempunyai panjang yang tepat sama."
+          ],
+          "examReminder": "Untuk melukis bentangan silinder yang sah, kedua-dua bulatan boleh diletakkan di sebelah berlainan bagi sisi panjang segi empat tepat (tidak semestinya selari tegak).",
+          "nextLessonId": "m2-6-3",
+          "nextLessonLabel": "Sambung 6.3: Luas Permukaan Bentuk Tiga Dimensi",
+          "spokenText": "Cemerlang! Kamu telah memahami cara membentangkan pelbagai bentuk tiga dimensi menjadi poligon dan bulatan dua dimensi. Seterusnya dalam enam perpuluhan tiga, kita akan menjumlahkan luas muka bentangan ini untuk mengira luas permukaan."
+        }
+      }
+    },
+    {
+      "id": "m2-6-3",
+      "code": "6.3",
+      "title": "Luas Permukaan Bentuk Tiga Dimensi",
+      "shortTitle": "Luas Permukaan 3D",
+      "pages": "Subtopik 6.3",
+      "sp": "SP 6.3.1 – 6.3.3",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Berapakah Kertas Pembalut Hadiah atau Cat Yang Diperlukan?",
+          "hook": "Apabila kita membalut sebuah kotak hadiah, mengecat tangki air silinder atau menyalut kon ais krim dengan kertas, kita sebenarnya mengira jumlah luas permukaan bentangan bentuk tiga dimensi tersebut!",
+          "objectives": [
+            "Menerbitkan dan menggunakan rumus luas permukaan prisma, piramid, silinder dan kon.",
+            "Menghitung luas permukaan sfera dan hemisfera padu menggunakan rumus.",
+            "Menyelesaikan masalah gabungan dan permukaan terbuka seperti bekas tanpa penutup."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke subtopik enam perpuluhan tiga iaitu luas permukaan bentuk tiga dimensi. Hari ini kita belajar menerbitkan rumus luas permukaan daripada bentangan serta menyelesaikan soalan silinder, kon, piramid dan sfera."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Rumus Luas Permukaan Silinder, Kon, Prisma, Piramid & Sfera",
+          "diagramType": "m2-3d-surface-area",
+          "diagramCaption": "Rajah 6.3: Jumlah luas permukaan diperoleh dengan menjumlahkan luas semua muka rata dan permukaan melengkung pada bentangan.",
+          "formulaBox": "Silinder: 2πj² + 2πjt   |   Kon: πj² + πjs   |   Sfera: 4πj²   |   Hemisfera padu: 3πj²",
+          "diagramSpoken": "Teliti empat kotak rumus luas permukaan pada kad dua. Untuk silinder tertutup, jumlahkan dua bulatan dan satu segi empat tepat. Untuk kon tertutup, jumlahkan tapak bulatan dan luas melengkung pai je es. Untuk sfera pula, gunakan empat pai je kuasa dua.",
+          "conceptsSpoken": "Kad tiga merangkumkan empat prinsip luas permukaan. Pertama, luas permukaan ialah jumlah luas semua muka bentangan. Kedua, silinder tertutup menggunakan dua pai je kuasa dua tambah dua pai je ti. Ketiga, kon menggunakan tinggi sendeng es yang dicari dengan Teorem Pythagoras. Keempat, semak sama ada bekas bertutup atau terbuka.",
+          "concepts": [
+            {
+              "term": "Silinder (Tertutup vs Terbuka)",
+              "desc": "Silinder tertutup = 2πj² + 2πjt; jika terbuka di bahagian atas (tanpa penutup), hanya 1 tapak bulatan digunakan: πj² + 2πjt."
+            },
+            {
+              "term": "Kon (s = Tinggi Sendeng)",
+              "desc": "Luas permukaan kon bertutup = πj² + πjs; jika diberi tinggi tegak t, cari s dahulu dengan s = √(j² + t²)."
+            },
+            {
+              "term": "Prisma & Piramid",
+              "desc": "Piramid = Luas tapak + Jumlah luas muka segi tiga; Prisma = (2 × Luas keratan rentas) + (Perimeter tapak × Tinggi)."
+            },
+            {
+              "term": "Sfera & Hemisfera Padu",
+              "desc": "Luas permukaan sfera = 4πj²; bagi hemisfera padu (tertutup), tambah permukaan rata bulatan: 2πj² + πj² = 3πj²."
+            }
+          ],
+          "spokenText": "Hati hati dengan perangkap tinggi tegak berbanding tinggi sendeng pada zon dua. Rumus kon dan piramid bagi luas permukaan sentiasa memerlukan tinggi sendeng di tepi luar, bukan tinggi tegak di bahagian dalam."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Pengiraan Luas Permukaan Silinder & Kon",
+          "examples": [
+            {
+              "title": "Contoh 1: Jumlah Luas Permukaan Silinder Bertutup",
+              "problem": "Hitung jumlah luas permukaan sebuah silinder bertutup yang mempunyai jejari 7 cm dan tinggi 10 cm. (Guna π = 22/7)",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung luas dua tapak bulatan (2πj²)",
+                  "math": "Luas 2 bulatan = 2 × (22/7) × 7 × 7 = 2 × 154 = 308 cm²",
+                  "note": "Silinder bertutup ada tapak atas dan bawah."
+                },
+                {
+                  "label": "Langkah 2 — Hitung luas permukaan melengkung (2πjt) dan jumlahkan",
+                  "math": "Luas melengkung = 2 × (22/7) × 7 × 10 = 440 cm²   |   Jumlah = 308 + 440 = 748 cm²",
+                  "note": "Jumlah luas permukaan = 748 cm²."
+                }
+              ],
+              "answer": "Jumlah luas permukaan silinder ialah 748 cm².",
+              "spokenText": "Pada kad empat, kita kira luas permukaan silinder bertutup berjejari tujuh sentimeter dan tinggi sepuluh sentimeter. Luas dua bulatan tapaknya ialah tiga ratus lapan sentimeter persegi. Luas permukaan melengkung pula empat ratus empat puluh sentimeter persegi. Apabila dijumlahkan, kita mendapat tujuh ratus empat puluh lapan sentimeter persegi."
+            },
+            {
+              "title": "Contoh 2: Mencari Tinggi Sendeng & Luas Permukaan Kon Bertutup",
+              "problem": "Sebuah kon bertutup mempunyai jejari tapak 7 cm dan tinggi tegak 24 cm. Menggunakan π = 22/7, hitung (a) tinggi sendeng s, dan (b) jumlah luas permukaan kon tersebut.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari tinggi sendeng s menggunakan Teorem Pythagoras",
+                  "math": "s = √(7² + 24²) = √(49 + 576) = √625 = 25 cm",
+                  "note": "Tinggi sendeng ialah sisi miring (hipotenus) bagi segi tiga jejari dan tinggi tegak."
+                },
+                {
+                  "label": "Langkah 2 — Hitung luas permukaan kon (πj² + πjs)",
+                  "math": "Tapak = (22/7) × 7² = 154 cm²   |   Melengkung = (22/7) × 7 × 25 = 550 cm²   |   Jumlah = 154 + 550 = 704 cm²",
+                  "note": "Jangan gantikan t = 24 ke dalam rumus πjs!"
+                }
+              ],
+              "answer": "(a) s = 25 cm; (b) Jumlah luas permukaan kon = 704 cm².",
+              "spokenText": "Kad lima membimbing contoh kon berjejari tujuh sentimeter dan tinggi tegak dua puluh empat sentimeter. Pertama, guna Teorem Pythagoras bagi memperoleh tinggi sendeng dua puluh lima sentimeter. Seterusnya, campurkan luas tapak seratus lima puluh empat dengan luas melengkung lima ratus lima puluh untuk mendapat tujuh ratus empat sentimeter persegi."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh pada zon tiga ini dengan penuh perhatian. Sentiasa baca soalan dengan cermat sama ada kon atau silinder itu bertutup penuh ataupun terbuka di bahagian tapaknya."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 6.3 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Hitung luas permukaan sebuah bola keranjang berbentuk sfera yang mempunyai jejari 7 cm. (Guna π = 22/7)",
+              "options": [
+                "154 cm²",
+                "616 cm²",
+                "308 cm²",
+                "1 437.3 cm²"
+              ],
+              "answer": 1,
+              "explanation": "Luas permukaan sfera = 4πj² = 4 × (22/7) × 7 × 7 = 4 × 154 = 616 cm².",
+              "spokenText": "Soalan pertama pada kad enam mengira luas permukaan bola sfera berjejari tujuh sentimeter. Masukkan nilai jejari tujuh ke dalam rumus empat pai je kuasa dua dengan pai sama dengan dua puluh dua per tujuh."
+            },
+            {
+              "q": "Sebuah piramid tapak segi empat sama mempunyai panjang sisi tapak 10 cm dan tinggi sendeng setiap muka segi tiga 12 cm. Berapakah jumlah luas permukaan piramid tersebut?",
+              "options": [
+                "220 cm²",
+                "240 cm²",
+                "340 cm²",
+                "580 cm²"
+              ],
+              "answer": 2,
+              "explanation": "Luas tapak = 10 × 10 = 100 cm². Luas 4 muka segi tiga = 4 × (1/2 × 10 × 12) = 4 × 60 = 240 cm². Jumlah luas permukaan = 100 + 240 = 340 cm².",
+              "spokenText": "Pada kad tujuh, kira jumlah luas permukaan piramid bertapak segi empat sama bersisi sepuluh sentimeter dan tinggi sendeng dua belas sentimeter. Tambah luas tapak segi empat sama dengan luas keempat empat muka segi tiganya."
+            }
+          ],
+          "spokenText": "Jawab kedua dua soalan pengiraan ini di zon empat dengan cermat dan teliti sebelum kita melangkah ke subtopik terakhir mengenai pengiraan isi padu bagi pelbagai bentuk tiga dimensi."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 6.3 & Jambatan Ke Isi Padu 3D",
+          "takeaways": [
+            "Silinder tertutup = 2πj² + 2πjt; Kon tertutup = πj² + πjs; Sfera = 4πj².",
+            "Luas permukaan piramid atau kon menggunakan tinggi sendeng s pada muka sisi, bukan tinggi tegak.",
+            "Untuk bentuk gabungan 3D, kira hanya permukaan luar yang terdedah (abaikan tapak yang bercantum di dalam)."
+          ],
+          "examReminder": "Dalam soalan bentuk gabungan seperti roket (silinder + kon di atas), muka bulatan tempat kon dan silinder melekat tidak termasuk dalam luas permukaan luar!",
+          "nextLessonId": "m2-6-4",
+          "nextLessonLabel": "Sambung 6.4: Isi Padu Bentuk Tiga Dimensi",
+          "spokenText": "Syabas! Kamu telah menguasai pengiraan luas permukaan dalam subtopik enam perpuluhan tiga. Dalam pelajaran terakhir Bab Enam selepas ini, kita akan belajar mencari isi padu bentuk tiga dimensi serta bentuk gabungan."
+        }
+      }
+    },
+    {
+      "id": "m2-6-4",
+      "code": "6.4",
+      "title": "Isi Padu Bentuk Tiga Dimensi",
+      "shortTitle": "Isi Padu 3D & Gabungan",
+      "pages": "Subtopik 6.4",
+      "sp": "SP 6.4.1 – 6.4.3",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Mengapa Isi Padu Kon Tepat 1/3 Daripada Silinder Sama Tapak & Tinggi?",
+          "hook": "Jika kamu mengisi penuh sebuah cawan kon dengan air dan menuangkannya ke dalam gelas silinder yang sama jejari dan tingginya, tepat tiga cawan kon diperlukan untuk memenuhi silinder itu! Mari kuasai rumus isi padu kesemua bentuk 3D.",
+          "objectives": [
+            "Menentukan isi padu prisma dan silinder menggunakan konsep luas keratan rentas darab tinggi.",
+            "Menghitung isi padu piramid, kon, sfera dan hemisfera dengan tepat.",
+            "Menyelesaikan masalah isi padu bentuk gabungan serta penukaran bentuk pepejal yang dicairkan."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke pelajaran terakhir Bab Enam iaitu enam perpuluhan empat tentang isi padu bentuk tiga dimensi. Hari ini kita meneroka rumus isi padu prisma, silinder, piramid, kon, sfera serta penyelesaian masalah bentuk gabungan."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Rumus Isi Padu Prisma, Silinder, Piramid, Kon & Sfera",
+          "diagramType": "m2-3d-volume",
+          "diagramCaption": "Rajah 6.4: Perbandingan tiga kumpulan rumus isi padu: keratan seragam (prisma & silinder), berpuncak 1/3 (piramid & kon) dan sfera (4/3).",
+          "formulaBox": "Silinder = πj²t   |   Kon = (1/3)πj²t   |   Piramid = (1/3) × Tapak × t   |   Sfera = (4/3)πj³",
+          "diagramSpoken": "Teliti tiga keluarga rumus isi padu pada kad dua. Kotak biru ialah bentuk seragam iaitu prisma dan silinder. Kotak kuning ialah bentuk berpuncak iaitu piramid dan kon yang mempunyai pecahan satu per tiga. Kotak merah jambu ialah sfera dengan pecahan empat per tiga serta kuasa tiga pada jejari.",
+          "conceptsSpoken": "Kad tiga merumuskan empat panduan isi padu. Pertama, prisma dan silinder menggunakan luas keratan rentas darab tinggi. Kedua, piramid dan kon ialah satu per tiga darab luas tapak darab tinggi tegak. Ketiga, isi padu sfera menggunakan jejari kuasa tiga. Keempat, bentuk gabungan hanya tambah atau tolak isi padu setiap komponen.",
+          "concepts": [
+            {
+              "term": "Prisma & Silinder (Tapak Seragam)",
+              "desc": "Isi padu prisma = Luas keratan rentas × Tinggi; Isi padu silinder = πj²t."
+            },
+            {
+              "term": "Piramid & Kon (Faktor 1/3)",
+              "desc": "Isi padu piramid = (1/3) × Luas tapak × Tinggi tegak; Isi padu kon = (1/3)πj²t."
+            },
+            {
+              "term": "Sfera & Hemisfera",
+              "desc": "Isi padu sfera = (4/3)πj³; Isi padu hemisfera = (2/3)πj³ (awas: kuasa tiga j³, bukan j²!)."
+            },
+            {
+              "term": "Bentuk Gabungan & Pencairan",
+              "desc": "Bentuk gabungan: jumlahkan isi padu komponen (atau tolak ruang berongga). Pencairan: jumlah isi padu asal = jumlah isi padu bentuk baharu."
+            }
+          ],
+          "spokenText": "Bandingkan dua kesilapan paling kerap pada zon dua: jangan keliru antara tinggi sendeng untuk luas permukaan dengan tinggi tegak untuk isi padu, dan pastikan jejari sfera dikuasatigakan dalam rumus isi padu sfera."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Tangki Air Gabungan & Bebola Sfera Dicairkan",
+          "examples": [
+            {
+              "title": "Contoh 1: Isi Padu Tangki Air Gabungan Silinder dan Kon",
+              "problem": "Sebuah tangki air terdiri daripada bahagian silinder di bawah dan bahagian kon di atas dengan jejari sepunya 7 m. Jika tinggi silinder ialah 6 m dan tinggi tegak kon ialah 3 m, hitung jumlah isi padu tangki tersebut. (Guna π = 22/7)",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung isi padu bahagian silinder (πj²t)",
+                  "math": "Isi padu silinder = (22/7) × 7 × 7 × 6 = 154 × 6 = 924 m³",
+                  "note": "Luas keratan rentas bulatan ialah 154 m²."
+                },
+                {
+                  "label": "Langkah 2 — Hitung isi padu bahagian kon (1/3 πj²t) dan jumlahkan",
+                  "math": "Isi padu kon = (1/3) × (22/7) × 7 × 7 × 3 = 154 m³   |   Jumlah = 924 + 154 = 1 078 m³",
+                  "note": "Unit isi padu ialah meter padu (m³)."
+                }
+              ],
+              "answer": "Jumlah isi padu tangki air ialah 1 078 m³.",
+              "spokenText": "Pada kad empat, kita mengira isi padu tangki air gabungan silinder dan kon berjejari tujuh meter. Isi padu silinder setinggi enam meter ialah sembilan ratus dua puluh empat meter padu. Isi padu kon setinggi tiga meter pula satu ratus lima puluh empat meter padu, menjadikan jumlahnya seribu tujuh puluh lapan meter padu."
+            },
+            {
+              "title": "Contoh 2: Sfera Logam Dicairkan Membentuk Kon Kecil",
+              "problem": "Sebiji bebola logam berbentuk sfera berjejari 3 cm dicairkan sepenuhnya lalu dibentuk semula menjadi beberapa buah kon kecil yang masing-masing berjejari 3 cm dan tinggi 4 cm. Hitung bilangan kon kecil yang terhasil.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Ungkapkan isi padu sfera dan satu kon dalam sebutan π",
+                  "math": "Isi padu sfera = (4/3) × π × 3³ = 36π cm³   |   Isi padu 1 kon = (1/3) × π × 3² × 4 = 12π cm³",
+                  "note": "Mengekalkan π memudahkan pemansuhan tanpa ralat pembundaran."
+                },
+                {
+                  "label": "Langkah 2 — Bahagi isi padu sfera dengan isi padu satu kon",
+                  "math": "Bilangan kon = 36π ÷ 12π = 3 buah kon",
+                  "note": "Isi padu dikekalkan apabila pepejal dicairkan semula."
+                }
+              ],
+              "answer": "Sebanyak 3 buah kon kecil dapat dihasilkan.",
+              "spokenText": "Kad lima menunjukkan teknik pantas bagi soalan pencairan pepejal. Kekalkan simbol pai supaya mudah dimansuhkan. Isi padu sfera berjejari tiga sentimeter ialah tiga puluh enam pai, manakala isi padu satu kon kecil ialah dua belas pai. Bahagikan kedua duanya untuk mendapat tepat tiga buah kon."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh pada zon tiga. Apabila membahagikan dua isi padu seperti soalan pencairan logam, mengekalkan sebutan pai menjadikan pengiraan sangat bersih tanpa perpuluhan yang panjang."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 6.4 & Aplikasi KBAT",
+          "checks": [
+            {
+              "q": "Sebuah piramid bertapak segi empat tepat berukuran 9 cm × 8 cm mempunyai isi padu 240 cm³. Hitung tinggi tegak piramid tersebut.",
+              "options": [
+                "10 cm",
+                "3.3 cm",
+                "15 cm",
+                "30 cm"
+              ],
+              "answer": 0,
+              "explanation": "Isi padu = (1/3) × Luas tapak × t  ->  240 = (1/3) × (9 × 8) × t  ->  240 = 24t  ->  t = 240 ÷ 24 = 10 cm.",
+              "spokenText": "Soalan pertama pada kad enam menguji cara mencari tinggi tegak piramid apabila isi padu diberi dua ratus empat puluh sentimeter padu. Cari luas tapak segi empat tepat dahulu, darab satu per tiga, kemudian selesaikan untuk tinggi piramid."
+            },
+            {
+              "q": "Sebiji buah tembikai berbentuk sfera berdiameter 21 cm dibelah dua menjadi dua hemisfera yang sama besar. Hitung isi padu separuh tembikai tersebut. (Guna π = 22/7)",
+              "options": [
+                "693.0 cm³",
+                "1 212.8 cm³",
+                "4 851.0 cm³",
+                "2 425.5 cm³"
+              ],
+              "answer": 3,
+              "explanation": "Jejari j = 21 ÷ 2 = 10.5 cm (atau 21/2 cm). Isi padu hemisfera = (2/3) × (22/7) × (21/2)³ = (44/21) × (9261/8) = 4 851 ÷ 2 = 2 425.5 cm³.",
+              "spokenText": "Soalan terakhir pada kad tujuh melibatkan sebiji tembikai berbentuk sfera berdiameter dua puluh satu sentimeter yang dibelah dua. Tukar diameter kepada jejari sepuluh perpuluhan lima sentimeter, lalu guna rumus isi padu hemisfera iaitu dua per tiga pai je kuasa tiga."
+            }
+          ],
+          "spokenText": "Selesaikan kedua dua soalan pengiraan ini di zon empat dengan teliti bagi menguji kefahaman kamu secara menyeluruh sebelum melengkapkan keseluruhan Bab Enam Bentuk Geometri Tiga Dimensi."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 6! Sedia Untuk Latihan Kad Imbas",
+          "takeaways": [
+            "Prisma & silinder: Luas tapak × t; Piramid & kon: (1/3) × Luas tapak × t.",
+            "Sfera = (4/3)πj³ dan Hemisfera = (2/3)πj³; sentiasa guna jejari kuasa tiga.",
+            "Tahniah, anda telah menguasai kesemua sifat, bentangan, luas permukaan dan isi padu bentuk 3D!"
+          ],
+          "examReminder": "Dalam soalan peperiksaan, semak unit jawapan yang dikehendaki (cm³ vs liter, dengan 1 liter = 1 000 cm³) sebelum menulis jawapan akhir.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Teruskan Ke Latihan Kad Imbas Bab 6",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua empat subtopik dalam Bab Enam Bentuk Geometri Tiga Dimensi. Teruskan membuat latihan di kad imbas bagi memastikan kamu menguasai semua rumus luas permukaan dan isi padu dengan cemerlang."
+        }
+      }
+    }
+  ]
+}

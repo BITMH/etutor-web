@@ -1,0 +1,863 @@
+{
+  "chapterId": "sains-t5-bab02",
+  "form": 5,
+  "subject": "Sains",
+  "subjectCode": "55",
+  "bab": 2,
+  "title": "Nutrisi dan Teknologi Makanan",
+  "textbookRef": "Buku Teks KSSM Sains Tingkatan 5",
+  "pages": "m.s. 46–95",
+  "spRange": "SP 2.1.1 – 2.6.2",
+  "summary": "Kuasai gizi seimbang dan nilai kalori makanan (Eksperimen 2.1 kalorimeter), keperluan nutrien tumbuhan serta Kultur Knop (Eksperimen 2.2), kitar nitrogen, teknologi pengeluaran makanan dan kawalan biologi, lapan kaedah pemprosesan dan lapan bahan kimia makanan serta Akta Makanan 1983, Peraturan 1985 dan status Halal Malaysia.",
+  "practiceUrl": "../kssm/tingkatan-5/sains/bab-2/",
+  "lessons": [
+    {
+      "id": "sn5-2-1",
+      "code": "2.1–2.2",
+      "title": "Gizi Seimbang, Nilai Kalori Makanan & Keperluan Nutrien Tumbuhan (Kultur Knop)",
+      "shortTitle": "Gizi Seimbang, Kalori & Kultur Knop",
+      "pages": "m.s. 48–63",
+      "sp": "SP 2.1.1 – 2.2.2",
+      "durationMin": 7,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Lemak Membekalkan Lebih Dua Kali Ganda Tenaga Berbanding Nasi?",
+          "diagramType": "s5-b02-pinggan-kalorimeter",
+          "diagramCaption": "Rajah 2.1: Konsep Pinggan Sihat Malaysia (#SukuSukuSeparuh) serta perbandingan nilai kalori kelas makanan dalam kalorimeter bom.",
+          "hook": "Setiap suapan makanan menyimpan tenaga kimia yang berbeza. Sama seperti manusia memerlukan gizi seimbang #SukuSukuSeparuh, tumbuhan juga bergantung kepada sembilan makronutrien dan enam mikronutrien untuk hidup subur!",
+          "objectives": [
+            "Menghuraikan gizi seimbang (#SukuSukuSeparuh), lima penyakit malnutrisi dan impak pengambilan kalori tidak seimbang.",
+            "Mengira nilai kalori makanan daripada Eksperimen 2.1 kalorimeter serta menerangkan punca ralat makmal.",
+            "Membezakan simptom kekurangan N, P dan K serta tiga kawalan wajib dalam Eksperimen 2.2 Kultur Knop."
+          ],
+          "spokenText": "Selamat datang ke kelas Sains tingkatan lima bab dua iaitu Nutrisi dan Teknologi Makanan. Pernahkah kamu terfikir mengapa penduduk kawasan iklim sejuk memerlukan makanan berlemak tinggi? Hari ini kita akan mempelajari gizi seimbang, mengira nilai kalori makanan menggunakan kalorimeter serta menyiasat keperluan nutrien tumbuhan melalui eksperimen kultur Knop.",
+          "image": {
+            "src": "images/sains/sn5-2-1-c1.webp",
+            "alt": "Mengapa Lemak Membekalkan Lebih Dua Kali Ganda Tenaga Berbanding Nasi?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn5-2-1.mp4",
+            "poster": "images/sains/sn5-2-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Gizi Seimbang & Malnutrisi",
+          "title": "Pinggan Sihat Malaysia & Lima Penyakit Malnutrisi",
+          "facts": [
+            {
+              "lead": "Konsep #SukuSukuSeparuh (KKM):",
+              "text": "Isi separuh pinggan dengan sayur dan buah-buahan, suku pinggan dengan nasi atau bijirin karbohidrat, dan suku lagi dengan ikan atau protein; makan 3 hidangan utama, lebihkan bijirin penuh serta kurangkan makanan bergoreng."
+            },
+            {
+              "lead": "Goiter, Skurvi & Riket:",
+              "text": "Goiter (bengkak tiroid akibat kurang iodin), Skurvi (gusi berdarah akibat kurang Vitamin C) dan Riket (tulang kaki membengkok akibat kurang Vitamin D dan kalsium)."
+            },
+            {
+              "lead": "Kwasyiorkor vs Marasmus:",
+              "text": "Kwasyiorkor berlaku akibat kekurangan protein yang teruk dengan tanda perut membuncit (edema), manakala Marasmus disebabkan kekurangan teruk karbohidrat dan protein secara menyeluruh sehingga badan sangat kurus."
+            }
+          ],
+          "mnemonic": "Goiter = Iodin | Skurvi = Vit C | Riket = Vit D & Kalsium | Kwasyiorkor = Protein (buncit) | Marasmus = Karbohidrat + Protein!",
+          "spokenText": "Gizi seimbang merangkumi semua kelas makanan dalam kadar yang betul berpandukan konsep Pinggan Sihat Malaysia iaitu suku suku separuh. Kekurangan nutrien menyebabkan malnutrisi seperti goiter akibat kurang iodin, skurvi akibat kurang vitamin si serta riket akibat kurang vitamin di dan kalsium. Ingat beza kwasyiorkor yang membuncitkan perut kerana kurang protein berbanding marasmus yang menguruskan badan."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Kalorimeter & Risiko Kesihatan",
+          "title": "Nilai Kalori Makanan, Faktor Keperluan & Corak Pemakanan",
+          "chain": [
+            {
+              "step": "Nilai Kalori (Unit S.I.: J kg⁻¹)",
+              "text": "1 kcal = 4 200 J (4.2 kJ). Kalorimeter bom merekodkan Lemak = 37.6 kJ/g, manakala Karbohidrat dan Protein = 16.7 kJ/g. Air, mineral dan vitamin tidak membekalkan tenaga kalori."
+            },
+            {
+              "step": "6 Faktor & Corak Pemakanan",
+              "text": "Keperluan kalori dipengaruhi umur (memuncak ~25 tahun lalu menurun 30–40 tahun), jantina, saiz badan, pekerjaan, iklim (iklim sejuk perlu lebih kalori) dan kesihatan. Makanan rapu dan restoran 24 jam menambah gula, garam, kafein serta pewarna tiruan."
+            },
+            {
+              "step": "5 Masalah Kalori Tidak Seimbang",
+              "text": "Lebihan kalori mengundang obesiti, aterosklerosis (kolesterol menyempitkan lumen arteri), diabetes melitus dan darah tinggi; keengganan makan melampau mencetuskan anoreksia nervosa."
+            }
+          ],
+          "analogy": "Aterosklerosis umpama paip air yang tersumbat mendapan minyak: salurannya sempit lalu memaksa pam (jantung) mengepam pada tekanan sangat tinggi.",
+          "spokenText": "Nilai kalori ialah jumlah tenaga yang dibebaskan apabila satu gram makanan dioksidakan sepenuhnya. Lemak membekalkan tiga puluh tujuh perpuluhan enam kilojoule per gram, jauh lebih tinggi daripada karbohidrat dan protein iaitu enam belas perpuluhan tujuh kilojoule per gram. Pengambilan kalori berlebihan mengundang obesiti, aterosklerosis dan diabetes, manakala keengganan makan mengakibatkan anoreksia nervosa."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Nutrien Tumbuhan",
+          "title": "9 Makronutrien, 6 Mikronutrien & Kawalan Kultur Knop (Eksperimen 2.2)",
+          "diagramType": "s5-b02-nutrien-knop",
+          "diagramCaption": "Rajah 2.2: Pengelasan makronutrien dan mikronutrien tumbuhan, simptom kekurangan N, P dan K serta kawalan Eksperimen 2.2.",
+          "clauses": [
+            {
+              "clause": "9 Makronutrien vs 6 Mikronutrien:",
+              "text": "Makronutrien (C, H, O, N, P, K, Ca, Mg, S — Mg teras klorofil; Ca gentian gelendong) diperlukan dalam kuantiti banyak; Mikronutrien (B, Fe, Cu, Mo, Mn, Zn) diperlukan dalam kuantiti sedikit."
+            },
+            {
+              "clause": "Kawalan 1 & 2 (Kertas Hitam & Pam Udara):",
+              "text": "Tabung didih dibalut kertas hitam untuk menghalang cahaya matahari supaya alga tidak membiak dan bersaing menyerap nutrien; udara dipam 5 minit sehari untuk membekalkan oksigen bagi respirasi akar."
+            },
+            {
+              "clause": "Kawalan 3 (Tukar Larutan Mingguan):",
+              "text": "Larutan kultur Knop digantikan sekali seminggu bagi mengekalkan kepekatan nutrien asal selepas nutrien diserap oleh anak benih jagung."
+            }
+          ],
+          "spokenText": "Tumbuhan memerlukan sembilan makronutrien dalam kuantiti banyak dan enam mikronutrien dalam kuantiti sedikit. Dalam eksperimen dua perpuluhan dua kultur Knop, tabung didih wajib dibalut kertas hitam untuk menghalang pertumbuhan alga yang bersaing merebut nutrien. Udara pula dipam lima minit setiap hari bagi respirasi akar, manakala larutan ditukar setiap minggu agar kepekatan nutrien kekal.",
+          "image": {
+            "src": "images/sains/sn5-2-1-c4.webp",
+            "alt": "9 Makronutrien, 6 Mikronutrien & Kawalan Kultur Knop (Eksperimen 2.2)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Eksperimen 2.1 Kalorimeter Ringkas",
+          "q": "Dalam Eksperimen 2.1, 1 g kacang tanah dibakar untuk memanaskan 10 g air. Mengapakah kenaikan suhu air paling tinggi tetapi nilai kalorinya masih lebih kecil daripada 37.6 kJ/g?",
+          "options": [
+            "Kacang tanah tergolong dalam kelas vitamin yang tidak terbakar lengkap",
+            "Kacang tanah kaya lemak; nilai makmal lebih kecil kerana haba hilang ke persekitaran dan diserap radas",
+            "Air suling menyerap tenaga haba melebihi nilai kalorimeter bom",
+            "Jarum pembakaran membekalkan haba tambahan ke dalam tabung didih"
+          ],
+          "answer": 1,
+          "explanation": "Kacang tanah kaya dengan lemak (37.6 kJ/g) yang membebaskan paling banyak haba, namun nilai kalorimeter ringkas lebih kecil akibat kehilangan haba ke udara, penyerapan haba oleh tabung didih dan pembakaran tidak lengkap.",
+          "spokenText": "Mari semak pemahaman kamu tentang eksperimen dua perpuluhan satu. Mengapakah pembakaran kacang tanah menghasilkan nilai kalori makmal yang lebih kecil daripada data rujukan kalorimeter bom?"
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Simptom Kekurangan NPK",
+          "title": "Diagnosis Kekurangan Nitrogen, Fosforus & Kalium (Jadual 2.5)",
+          "facts": [
+            {
+              "lead": "Kekurangan Nitrogen (-N):",
+              "text": "Pertumbuhan terbantut, batang lemah, daun atas kecil mudah gugur, daun bawah pucat atau kuning (klorosis), bunga dan buah terbantut tetapi pertumbuhan akar KEKAL NORMAL."
+            },
+            {
+              "lead": "Kekurangan Fosforus (-P):",
+              "text": "Tumbuhan lambat membesar dan matang, daun atas kecil berwarna UNGU, daun bawah hijau kebiruan bergulung bertepi perang, penghasilan bunga/buah terhenti dan pertumbuhan akar MEROSOT teruk."
+            },
+            {
+              "lead": "Kekurangan Kalium (-K):",
+              "text": "Pokok mati sebelum matang, daun atas bertompok perang/klorosis, daun bawah layu dengan tisu mati berwarna perang di tepi daun serta pertumbuhan akar berkurang."
+            }
+          ],
+          "mnemonic": "Kunci Jadual 2.5: Daun kuning + akar normal = -N | Daun atas ungu + akar merosot = -P | Tepi daun perang mati = -K!",
+          "spokenText": "Dalam peperiksaan, pelajar kerap diuji mengenal pasti gejala kekurangan nutrien mengikut jadual dua perpuluhan lima. Kekurangan nitrogen menyebabkan daun bawah menjadi kuning klorosis namun akarnya kekal normal. Kekurangan fosforus pula menjadikan daun atas kecil berwarna ungu serta merosotkan akar, manakala kekurangan kalium menyebabkan tepi daun bawah bertompok perang dan mati.",
+          "image": {
+            "src": "images/sains/sn5-2-1-c6.webp",
+            "alt": "Diagnosis Kekurangan Nitrogen, Fosforus & Kalium (Jadual 2.5)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza",
+          "title": "Perbandingan Kekurangan N, P dan K pada Pokok Jagung",
+          "columns": [
+            "Bahagian Tumbuhan",
+            "Perbezaan Utama (-N vs -P vs -K)"
+          ],
+          "rows": [
+            {
+              "aspect": "Daun Bahagian Atas",
+              "left": "-N: Kecil & mudah gugur | -K: Tompok perang & klorosis.",
+              "right": "-P: Kecil dan berwarna UNGU (ciri paling unik!)."
+            },
+            {
+              "aspect": "Daun Bahagian Bawah",
+              "left": "-N: Pucat kuning (klorosis) | -P: Hijau kebiruan bergulung.",
+              "right": "-K: Layu dengan tisu MATI di pinggir/tepi daun."
+            },
+            {
+              "aspect": "Pertumbuhan Akar",
+              "left": "-N: Pertumbuhan akar masih NORMAL.",
+              "right": "-P: Akar MEROSOT teruk | -K: Akar berkurang."
+            }
+          ],
+          "mnemonic": "N = Kuning & akar normal | P = Ungu & akar merosot | K = Pinggir perang mati!",
+          "spokenText": "Jadual pada kad tujuh membantu kamu membezakan tanda klinikal kekurangan nitrogen, fosforus dan kalium dengan pantas. Perhatikan perbezaan utama pada akar dan warna daun. Hanya kekurangan nitrogen membiarkan pertumbuhan akar kekal normal, hanya kekurangan fosforus menukar daun atas menjadi ungu, dan hanya kekurangan kalium mematikan pinggir daun."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 8 · Kesilapan Lazim Knop",
+          "title": "Kesan Jika Tabung Kultur Knop Tidak Dibalut Kertas Hitam",
+          "chain": [
+            {
+              "step": "Pendedahan Cahaya",
+              "text": "Apabila tabung didih berisi larutan kultur lengkap diletakkan berhampiran tingkap tanpa balutan kertas hitam, cahaya matahari menembusi larutan."
+            },
+            {
+              "step": "Pertumbuhan Alga",
+              "text": "Alga hijau membiak dengan cepat di dalam larutan kultur kerana boleh menjalankan fotosintesis menggunakan cahaya matahari."
+            },
+            {
+              "step": "Kesan kepada Benih",
+              "text": "Alga bersaing menyerap nutrien mineral daripada larutan menyebabkan kepekatan nutrien berkurang dan pertumbuhan anak benih jagung terencat."
+            }
+          ],
+          "analogy": "Membiarkan tabung Kultur Knop tanpa kertas hitam umpama mengundang pencuri masuk ke pantri makanan pokok jagung secara senyap.",
+          "spokenText": "Pelajar sering menulis jawapan ringkas seperti untuk menggelapkan tabung apabila ditanya fungsi kertas hitam dalam eksperimen kultur Knop. Jawapan sedemikian tidak memperoleh markah penuh. Kamu wajib menjelaskan bahawa kertas hitam menghalang cahaya matahari supaya alga tidak membiak dalam larutan dan bersaing menyerap nutrien daripada anak benih.",
+          "image": {
+            "src": "images/sains/sn5-2-1-c8.webp",
+            "alt": "Kesan Jika Tabung Kultur Knop Tidak Dibalut Kertas Hitam",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Diagnosis Tabung Didih Kultur Knop",
+          "q": "Selepas dua minggu dalam larutan kultur Knop ubah suai, anak benih jagung di tabung X mempunyai daun atas kecil berwarna ungu dan akar sangat pendek. Larutan apakah di dalam tabung X?",
+          "options": [
+            "Larutan kultur lengkap",
+            "Larutan kultur tanpa nitrogen (-N)",
+            "Larutan kultur tanpa fosforus (-P)",
+            "Larutan kultur tanpa kalium (-K)"
+          ],
+          "answer": 2,
+          "explanation": "Kekurangan fosforus (-P) menyebabkan pokok lambat membesar, daun atas kecil berwarna ungu dan pertumbuhan akar merosot dengan ketara.",
+          "spokenText": "Uji kemahiran diagnosis makmal kamu. Jika daun atas anak benih jagung menjadi kecil berwarna ungu dan akarnya merosot teruk, larutan kultur tanpa unsur apakah yang terdapat dalam tabung tersebut?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Pengiraan Nilai Kalori Kalorimeter (4 Markah)",
+          "marks": "Soalan Berstruktur Eksperimen 2.1 (4 Markah)",
+          "question": "1.0 g kacang tanah dibakar lengkap untuk memanaskan 20 g air suling dari 28°C ke 68°C (c = 4.2 J g⁻¹ °C⁻¹). Hitung nilai kalori kacang tanah dalam kJ g⁻¹ dan nyatakan mengapa ia lebih rendah daripada 37.6 kJ g⁻¹. [4 markah]",
+          "steps": [
+            {
+              "code": "K1",
+              "label": "Perubahan Suhu (ΔT):",
+              "text": "ΔT = 68°C - 28°C = 40°C."
+            },
+            {
+              "code": "K2",
+              "label": "Tenaga Haba Diserap Air:",
+              "text": "Q = 4.2 x 20 g x 40°C = 3 360 J."
+            },
+            {
+              "code": "K3",
+              "label": "Nilai Kalori (kJ g⁻¹):",
+              "text": "Nilai kalori = 3 360 / (1.0 g x 1 000) = 3.36 kJ g⁻¹."
+            },
+            {
+              "code": "S",
+              "label": "Sebab Lebih Rendah:",
+              "text": "Sebahagian haba pembakaran hilang ke persekitaran, diserap oleh tabung didih atau berlaku pembakaran tidak lengkap."
+            }
+          ],
+          "tip": "Sentiasa tukarkan unit joule kepada kilojoule dengan membahagi 1 000 dan jangan tersilap mengambil jisim air sebagai jisim sampel makanan!",
+          "spokenText": "Apabila mengira nilai kalori makanan dalam kertas dua, ikut tiga langkah pengiraan yang kemas. Pertama, cari perubahan suhu air iaitu enam puluh lapan tolak dua puluh lapan menjadi empat puluh darjah Celsius. Kedua, darabkan empat perpuluhan dua dengan dua puluh gram air dan empat puluh. Ketiga, bahagikan hasil dengan satu gram sampel dan seribu untuk mendapat tiga perpuluhan tiga enam kilojoule per gram."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Kawalan Kertas Hitam & Penukaran Larutan Kultur Knop",
+          "q": "Apakah kesan utama apabila tabung didih kultur lengkap dibiarkan terdedah kepada cahaya matahari tanpa kertas hitam dan tanpa penukaran larutan setiap minggu?",
+          "options": [
+            "Akar anak benih menjalankan fotosintesis lalu meningkatkan hasil buah",
+            "Alga tumbuh dalam larutan lalu menyerap nutrien; kepekatan nutrien merosot dan pertumbuhan jagung terencat",
+            "Gas nitrogen udara terus bertukar menjadi garam natrium di dalam air suling",
+            "Suhu air turun ke takat beku dan membunuh semua bakteria tanah"
+          ],
+          "answer": 1,
+          "explanation": "Tanpa kertas hitam, cahaya membolehkan alga tumbuh dan menyerap nutrien; tanpa penukaran mingguan, kepekatan nutrien semakin susut sehingga merencatkan pertumbuhan anak benih.",
+          "spokenText": "Soalan kei bat ini menguji kesan gabungan jika dua langkah kawalan kultur Knop diabaikan serentak. Apakah akibatnya jika tabung kultur lengkap dibiarkan tanpa kertas hitam dan larutannya tidak ditukar setiap minggu?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran",
+          "title": "Rumusan Gizi Seimbang, Kalori & Kultur Knop",
+          "takeaways": [
+            "Pinggan Sihat #SukuSukuSeparuh mengelakkan penyakit malnutrisi (Goiter, Skurvi, Riket, Kwasyiorkor, Marasmus) serta penyakit lebihan kalori (obesiti, aterosklerosis, diabetes).",
+            "Lemak membekalkan 37.6 kJ/g berbanding karbohidrat dan protein (16.7 kJ/g); nilai kalori makmal lebih rendah akibat kehilangan haba ke persekitaran dan radas.",
+            "Eksperimen 2.2 Kultur Knop memerlukan kertas hitam (halang alga), pam udara 5 minit/hari (respirasi akar) dan penukaran larutan mingguan; -N kuning, -P ungu/akar merosot, -K tepi daun mati."
+          ],
+          "mnemonic": "37.6 kJ/g Lemak | -N Kuning | -P Ungu | -K Tepi Mati | Kertas Hitam Halang Alga!",
+          "examReminder": "Fokus Peperiksaan: Mahirkan pengiraan rumus kalorimeter dan bezakan fungsi kertas hitam berbanding pam udara dalam Kultur Knop.",
+          "nextLessonId": "sn5-2-2",
+          "nextLessonLabel": "Teruskan ke 2.3–2.4 · Kitar Nitrogen & Pengeluaran Makanan",
+          "spokenText": "Syabas kerana menamatkan pelajaran pertama bab dua dengan baik. Kamu kini menguasai konsep pinggan sihat, pengiraan nilai kalori makanan serta diagnosis simptom kekurangan nutrien tumbuhan dalam kultur Knop. Dalam pelajaran seterusnya, kita akan mengkaji kitar nitrogen dan teknologi pengeluaran makanan serta kawalan biologi.",
+          "image": {
+            "src": "images/sains/sn5-2-1-c12.webp",
+            "alt": "Rumusan Gizi Seimbang, Kalori & Kultur Knop",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sn5-2-2",
+      "code": "2.3–2.4",
+      "title": "Kitar Nitrogen, Keseimbangan Alam & Teknologi Pengeluaran Makanan",
+      "shortTitle": "Kitar Nitrogen & Pengeluaran Makanan",
+      "pages": "m.s. 64–85",
+      "sp": "SP 2.3.1 – 2.4.2",
+      "durationMin": 7,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Udara Ada 78% Gas Nitrogen, Mengapa Petani Masih Perlukan Baja?",
+          "diagramType": "s5-b02-kitar-nitrogen",
+          "diagramCaption": "Rajah 2.3: Kitar nitrogen lengkap melibatkan tiga proses penambahan dan tiga proses penyingkiran ion nitrat tanah.",
+          "hook": "Tumbuhan tidak mampu menyerap gas nitrogen (N2) secara terus melalui daun! Hanya tindakan kilat serta bakteria tanah istimewa yang menukarkan gas N2 kepada ion nitrat untuk diserap oleh akar.",
+          "objectives": [
+            "Menghuraikan tiga proses yang menambah ion nitrat dan tiga proses yang menyingkirkan ion nitrat dalam Kitar Nitrogen.",
+            "Menilai empat kepentingan Kitar Nitrogen termasuk penghasilan kompos teknologi hijau dan kesan musim hujan.",
+            "Menjelaskan teknologi pengeluaran makanan Malaysia, peranan agensi serta kawalan biologi berbanding racun kimia."
+          ],
+          "spokenText": "Selamat kembali ke pelajaran kedua bab dua. Walaupun tujuh puluh lapan peratus udara terdiri daripada gas nitrogen, tumbuhan tidak dapat menyerapnya secara langsung melalui daun. Hari ini kita akan membongkar bagaimana kilat dan bakteria kitar nitrogen menyuburkan tanah, serta meneroka teknologi pengeluaran makanan dan kawalan biologi di Malaysia.",
+          "image": {
+            "src": "images/sains/sn5-2-2-c1.webp",
+            "alt": "Udara Ada 78% Gas Nitrogen, Mengapa Petani Masih Perlukan Baja?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn5-2-2.mp4",
+            "poster": "images/sains/sn5-2-2-c1.webp"
+          }
+        },
+        {
+          "type": "timeline",
+          "tag": "Kad 2 · Laluan Kitar Nitrogen",
+          "title": "Tiga Proses Penambahan & Tiga Proses Penyingkiran Ion Nitrat",
+          "events": [
+            {
+              "year": "Tambah 1 & 2",
+              "label": "Tindakan Kilat & Bakteria Pengikat Nitrogen",
+              "detail": "Kilat mengoksidakan N2 menjadi NO2 lalu larut dalam air hujan sebagai asid nitrik yang bertindak balas dengan mineral tanah membentuk ion nitrat. Bakteria Rhizobium sp. di nodul akar kekacang dan Azotobacter menukar N2 terus menjadi ion nitrat."
+            },
+            {
+              "year": "Tambah 3",
+              "label": "Amonifikasi & Penitritan (Nitrosomonas -> Nitrobacter)",
+              "detail": "Bakteria dan fungi pengurai menukar protein organisma mati kepada sebatian ammonium; Nitrosomonas mengoksidakan ammonium menjadi ion nitrit, kemudian Nitrobacter menukar ion nitrit kepada ion nitrat."
+            },
+            {
+              "year": "Singkir 1 & 2",
+              "label": "Penyerapan Akar & Bakteria Pendenitritan",
+              "detail": "Akar tumbuhan menyerap ion nitrat untuk membina protein tumbuhan (lalu menjadi protein haiwan), manakala bakteria pendenitritan menyingkirkan ion nitrat tanah kembali menjadi gas N2 ke atmosfera."
+            },
+            {
+              "year": "Singkir 3",
+              "label": "Proses Melarut Resap (Musim Hujan)",
+              "detail": "Air hujan lebat melarutkan ion nitrat tanah lalu mengalir ke sungai atau air bawah tanah, menyebabkan kandungan nitrat tanah menurun."
+            }
+          ],
+          "mnemonic": "Tambah = Kilat + Pengikat (Rhizobium) + Penitritan (Nitrosomonas/Nitrobacter) | DE-nitritan = Buang nitrat!",
+          "spokenText": "Kitar nitrogen mengekalkan keseimbangan ion nitrat tanah melalui tiga proses penambahan dan tiga proses penyingkiran. Ion nitrat ditambah oleh kilat, bakteria pengikat nitrogen dalam nodul kekacang serta penguraian protein mati diikuti penitritan oleh Nitrosomonas dan Nitrobacter. Ion nitrat pula disingkirkan melalui penyerapan akar, bakteria pendenitritan dan melarut resap semasa hujan."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Kepentingan Kitar & Musim Hujan",
+          "title": "Kepentingan Kitar Nitrogen & Pemulihan Tanah Selepas Tengkujuh",
+          "chain": [
+            {
+              "step": "4 Kepentingan Utama",
+              "text": "(1) Mengekalkan komposisi 78% gas N2 atmosfera; (2) Mengekalkan kesuburan tanah untuk hasil tanaman; (3) Membekalkan protein bagi membina sel baharu; (4) Menghasilkan baja kompos teknologi hijau daripada sisa organik."
+            },
+            {
+              "step": "Kesan Musim Hujan",
+              "text": "Hujan lebat menyebabkan proses melarut resap membawa keluar ion nitrat ke sungai, mengakibatkan daun tanaman baharu mula menguning kekurangan nitrogen."
+            },
+            {
+              "step": "Penyelesaian Giliran Kekacang",
+              "text": "Petani menanam pokok kekacang secara giliran kerana nodul akarnya mengandungi bakteria Rhizobium sp. yang mengikat gas N2 udara menjadi ion nitrat semula jadi."
+            }
+          ],
+          "analogy": "Menanam pokok kekacang selepas tuaian jagung umpama memasang kilang baja semula jadi percuma di dalam tanah untuk memulihkan simpanan nitrat.",
+          "spokenText": "Kitar nitrogen sangat penting untuk mengekalkan tujuh puluh lapan peratus nitrogen udara, menjamin kesuburan tanah, membekalkan protein serta menghasilkan baja kompos daripada sisa ladang. Selepas musim tengkujuh, kandungan nitrat tanah merosot akibat proses melarut resap. Petani memulihkan kesuburan ini secara semula jadi dengan menanam pokok kekacang yang berakar rizobium."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Pengeluaran Makanan",
+          "title": "Baka Bermutu, Teknologi Moden & Peranan Agensi Malaysia",
+          "diagramType": "s5-b02-pengeluaran-biologi",
+          "diagramCaption": "Rajah 2.4: Strategi peningkatan pengeluaran makanan negara serta aplikasi kawalan biologi yang mesra alam.",
+          "clauses": [
+            {
+              "clause": "5 Baka Bermutu Malaysia:",
+              "text": "Kelapa sawit Tenera (sabut tebal, tempurung nipis, minyak tinggi), Belimbing Bintang Mas (MSTAR 1), Lembu tenusu Mafriwal, Betik Eksotika dan Ayam Akar Putra — cepat matang, hasil tinggi serta tahan penyakit."
+            },
+            {
+              "clause": "Teknologi Moden & Tanah Cekap:",
+              "text": "Jentera jentuai, dron penyembur pestisid, hidroponik, aeroponik (akar disembur kabus nutrien tanpa tanah), akuakultur di lombong/paya, penggiliran tanaman serta penanaman teres di lereng bukit bagi mencegah hakisan."
+            },
+            {
+              "clause": "Peranan Agensi Negara:",
+              "text": "MARDI dan MPOB memberi penyelidikan serta bimbingan teknik, manakala FAMA memajukan pemasaran hasil pertanian negara."
+            }
+          ],
+          "spokenText": "Malaysia memperkasakan pengeluaran makanan melalui pembangunan baka bermutu seperti kelapa sawit Tenera, lembu Mafriwal, betik Eksotika, belimbing Bintang Mas dan ayam Akar Putra. Teknologi moden seperti dron, hidroponik dan aeroponik turut digabungkan bersama penanaman teres untuk mengelak hakisan. Mardi dan em pi ou bi pula menjalankan penyelidikan manakala Fama memajukan pemasaran hasil.",
+          "image": {
+            "src": "images/sains/sn5-2-2-c4.webp",
+            "alt": "Baka Bermutu, Teknologi Moden & Peranan Agensi Malaysia",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mengenal Pasti Bakteria dalam Kitar Nitrogen",
+          "q": "Pasangan bakteria dan peranannya dalam Kitar Nitrogen manakah yang BETUL?",
+          "options": [
+            "Bakteria pendenitritan — menukar gas nitrogen udara menjadi ion nitrat tanah",
+            "Bakteria Nitrosomonas — menukar ion nitrit kepada gas nitrogen ke udara",
+            "Bakteria Rhizobium — bersimbiosis di nodul akar kekacang menukar N2 kepada ion nitrat",
+            "Bakteria Nitrobacter — menguraikan protein haiwan mati terus kepada gas N2"
+          ],
+          "answer": 2,
+          "explanation": "Rhizobium sp. dalam nodul akar kekacang mengikat gas N2 kepada ion nitrat; Nitrosomonas menukar ammonium kepada nitrit, Nitrobacter menukar nitrit kepada nitrat, dan pendenitritan menukar nitrat kepada gas N2.",
+          "spokenText": "Mari uji ketepatan hafalan kamu tentang lima kumpulan mikroorganisma dalam kitar nitrogen. Pasangan bakteria dan tindak balas kimianya manakah yang paling tepat?"
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Kawalan Biologi",
+          "title": "Interaksi Mangsa-Pemangsa & Parasitisme dalam Kawalan Biologi",
+          "facts": [
+            {
+              "lead": "Contoh Interaksi Mangsa-Pemangsa:",
+              "text": "Burung hantu jelapang dan ular memburu tikus di ladang kelapa sawit dan sawah padi; kumbang kura-kura memakan afid; ikan gapi memakan larva jentik-jentik di dalam kolam."
+            },
+            {
+              "lead": "Contoh Interaksi Parasitisme:",
+              "text": "Penyengat bertelur di dalam telur rama-rama perosak; bakteria Bacillus thuringiensis menjangkiti dan membunuh larva serangga perosak."
+            },
+            {
+              "lead": "Mengapa Burung Hantu Gagal di Bandar:",
+              "text": "Burung hantu jelapang berjaya mengawal tikus di ladang sawit tetapi kurang berkesan di kawasan bandar akibat ketiadaan habitat bersarang serta gangguan cahaya dan bunyi bising."
+            }
+          ],
+          "mnemonic": "Burung Hantu & Ular vs Tikus | Kumbang Kura vs Afid | Ikan Gapi vs Jentik | Penyengat & Bt = Parasitisme!",
+          "spokenText": "Kawalan biologi menggunakan musuh semula jadi untuk mengawal populasi perosak tanpa merosakkan alam sekitar. Melalui interaksi mangsa pemangsa, burung hantu jelapang dan ular memburu tikus di ladang sawit, kumbang kura memakan afid dan ikan gapi memakan larva nyamuk. Melalui parasitisme pula, penyengat bertelur dalam telur perosak dan bakteria basilus membunuh larva serangga.",
+          "image": {
+            "src": "images/sains/sn5-2-2-c6.webp",
+            "alt": "Interaksi Mangsa-Pemangsa & Parasitisme dalam Kawalan Biologi",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza",
+          "title": "Kawalan Biologi vs Racun Perosak Kimia (Jadual 2.6)",
+          "columns": [
+            "Kawalan Biologi",
+            "Racun Perosak Kimia"
+          ],
+          "rows": [
+            {
+              "aspect": "Alam Sekitar & Organisma Baik",
+              "left": "Mesra alam; tidak mencemarkan hasil serta tidak membunuh cacing tanah dan mikrob berfaedah.",
+              "right": "Mencemarkan tanah, sungai dan hasil tanaman; turut membunuh cacing tanah serta mikrob baik."
+            },
+            {
+              "aspect": "Kerintangan & Kos",
+              "left": "Tidak membentuk daya tahan perosak; lebih murah dalam jangka masa panjang.",
+              "right": "Perosak mudah membina daya tahan genetik; memerlukan pembelian racun yang mahal secara berulang."
+            },
+            {
+              "aspect": "Kelajuan & Kawalan Risiko",
+              "left": "Mengambil masa lebih lama; gagal jika pemangsa tidak serasi waktu aktif (kes cerpelai di Hawaii).",
+              "right": "Bertindak serta-merta dengan hasil lebih pantas tetapi meninggalkan kesan toksik berbahaya."
+            }
+          ],
+          "mnemonic": "Kawalan Biologi: Mesra alam, selamatkan cacing tanah, tiada kerintangan — tetapi perlu serasi waktu aktif!",
+          "spokenText": "Jadual pada kad tujuh membandingkan kawalan biologi dengan racun perosak kimia. Kawalan biologi jauh lebih mesra alam, tidak membunuh cacing tanah yang menyuburkan tanah, tidak menyebabkan perosak menjadi kebal serta lebih murah jangka panjang. Namun kawalan biologi mengambil masa lebih lama dan memerlukan kajian ekologi seperti kes cerpelai di Hawaii."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 8 · Kesilapan Ekologi Hawaii",
+          "title": "Mengapa Pelepasan Cerpelai di Ladang Tebu Hawaii Gagal Teruk?",
+          "chain": [
+            {
+              "step": "Tindakan Tanpa Kajian",
+              "text": "Peladang tebu di kepulauan Hawaii melepaskan spesies cerpelai untuk memburu tikus perosak tanpa mengkaji corak masa aktif kedua-dua haiwan."
+            },
+            {
+              "step": "Percanggahan Waktu Aktif",
+              "text": "Cerpelai aktif memburu pada waktu siang (diurnal), sedangkan tikus perosak keluar mencari makan pada waktu malam (nokturnal)."
+            },
+            {
+              "step": "Kesan Kepada Ekosistem",
+              "text": "Populasi tikus gagal dikawal, sebaliknya cerpelai beralih memakan burung asli dan telur penyu sehingga mengancam kepupusan spesies tempatan."
+            }
+          ],
+          "analogy": "Melepaskan pemburu siang untuk menangkap pencuri malam umpama menghantar pengawal bertugas pukul 12 tengah hari bagi menangkap penceroboh pukul 2 pagi.",
+          "spokenText": "Kes kegagalan kawalan biologi di kepulauan Hawaii ialah contoh klasik kepentingan perancangan ekologi. Peladang melepaskan cerpelai yang aktif pada waktu siang untuk memburu tikus yang aktif pada waktu malam. Akibatnya, populasi tikus gagal dikurangkan manakala cerpelai memakan burung asli dan telur penyu sehingga menjejaskan keseimbangan ekosistem.",
+          "image": {
+            "src": "images/sains/sn5-2-2-c8.webp",
+            "alt": "Mengapa Pelepasan Cerpelai di Ladang Tebu Hawaii Gagal Teruk?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Teknologi Pengeluaran Makanan & Peranan Agensi",
+          "q": "Antara pernyataan berikut, yang manakah BENAR tentang usaha meningkatkan pengeluaran makanan negara?",
+          "options": [
+            "MPOB bertanggungjawab memasarkan semua hasil sayur-sayuran dan buah-buahan tempatan",
+            "FAMA memajukan pemasaran hasil pertanian negara manakala teknik aeroponik menyembur kabus larutan nutrien pada akar tergantung",
+            "Ikan gapi mengawal jentik-jentik secara parasitisme dengan bertelur di dalam larva",
+            "Penanaman teres di lereng bukit mempercepatkan hakisan tanah semasa hujan lebat"
+          ],
+          "answer": 1,
+          "explanation": "FAMA (Lembaga Pemasaran Pertanian Persekutuan) memajukan pemasaran hasil pertanian negara, manakala aeroponik menyembur kabus larutan nutrien terus kepada akar yang tergantung tanpa tanah.",
+          "spokenText": "Sekarang uji pemahaman kamu tentang peranan agensi pertanian dan teknologi moden Malaysia. Pernyataan manakah yang benar tentang usaha meningkatkan bekalan makanan negara?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menyelesaikan Masalah Ladang Sawit Bersepadu (4 Markah)",
+          "marks": "Soalan KBAT Kertas 2 (4 Markah)",
+          "question": "Sebuah ladang kelapa sawit Tenera di lereng bukit mengalami hakisan tanah, serangan tikus pada waktu malam dan kemerosotan ion nitrat selepas musim tengkujuh. Cadangkan langkah bersepadu mesra alam untuk mengatasi ketiga-tiga masalah tersebut. [4 markah]",
+          "steps": [
+            {
+              "code": "M1",
+              "label": "Atasi Hakisan Lereng:",
+              "text": "Membina penanaman teres di lereng bukit untuk memperlahankan larian air hujan dan mencegah hakisan tanah."
+            },
+            {
+              "code": "M2",
+              "label": "Kawal Tikus Malam:",
+              "text": "Menggunakan kawalan biologi dengan membela burung hantu jelapang yang aktif memburu tikus pada waktu malam."
+            },
+            {
+              "code": "M3",
+              "label": "Pulihkan Nitrat Tanah:",
+              "text": "Menanam pokok kekacang penutup bumi yang mempunyai bakteria Rhizobium sp. di nodul akar."
+            },
+            {
+              "code": "H",
+              "label": "Mekanisme Rhizobium:",
+              "text": "Rhizobium mengikat gas nitrogen udara dan menukarkannya kepada ion nitrat bagi menggantikan nitrat yang hilang akibat melarut resap."
+            }
+          ],
+          "tip": "Dalam soalan KBAT ladang bersepadu, pastikan setiap masalah dalam soalan (hakisan, tikus, nitrat) dipadankan tepat dengan satu penyelesaian lestari beserta penerangan sainsnya.",
+          "spokenText": "Untuk soalan berstruktur penyelesaian masalah ladang dalam kertas dua, pastikan kamu menjawab ketiga tiga isu secara berurutan. Cadangkan penanaman teres bagi mengatasi hakisan lereng bukit, burung hantu jelapang yang aktif malam untuk memburu tikus serta penanaman kekacang berakar rizobium untuk mengikat nitrogen udara bagi menggantikan nitrat yang terlarut resap."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menganalisis Kegagalan Kawalan Biologi Cerpelai di Hawaii",
+          "q": "Mengapakah pelepasan cerpelai untuk membasmi tikus di ladang tebu Hawaii gagal mengurangkan populasi tikus dan merosakkan ekosistem asal?",
+          "options": [
+            "Tikus membina daya tahan genetik terhadap gigitan cerpelai",
+            "Cerpelai aktif pada waktu siang sedangkan tikus aktif pada waktu malam, lalu cerpelai memakan burung dan telur penyu tempatan",
+            "Cerpelai ialah haiwan herbivor yang hanya memakan batang tebu",
+            "Bakteria Rhizobium di dalam tanah membunuh cerpelai sebelum memburu"
+          ],
+          "answer": 1,
+          "explanation": "Ketidakserasian waktu aktif (cerpelai diurnal vs tikus nokturnal) menyebabkan tikus tidak diburu, manakala cerpelai memangsa haiwan asli seperti burung dan telur penyu.",
+          "spokenText": "Soalan kei bat ini menguji keupayaan kamu menganalisis punca kegagalan kawalan biologi tanpa perancangan. Mengapakah strategi pelepasan cerpelai di kepulauan Hawaii tidak berjaya menghapuskan tikus perosak?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran",
+          "title": "Rumusan Kitar Nitrogen & Pengeluaran Makanan",
+          "takeaways": [
+            "Penambahan nitrat tanah berlaku melalui kilat, pengikatan nitrogen (Rhizobium) dan penitritan (Nitrosomonas & Nitrobacter); penyingkiran berlaku melalui penyerapan akar, pendenitritan dan melarut resap.",
+            "Baka bermutu Malaysia (Tenera, Mafriwal, Eksotika, MSTAR 1, Akar Putra), aeroponik/hidroponik, FAMA/MARDI/MPOB dan penanaman teres memacu sekuriti makanan.",
+            "Kawalan biologi mesra alam, tidak membunuh cacing tanah dan tidak membentuk daya tahan perosak, tetapi mesti serasi waktu aktif."
+          ],
+          "mnemonic": "Nitrosomonas (Ammonium -> Nitrit) -> Nitrobacter (Nitrit -> Nitrat) | Pendenitritan (Nitrat -> N2).",
+          "examReminder": "Fokus Peperiksaan: Bezakan tugas setiap bakteria kitar nitrogen, peranan FAMA dalam pemasaran dan punca kes cerpelai di Hawaii.",
+          "nextLessonId": "sn5-2-3",
+          "nextLessonLabel": "Teruskan ke 2.5–2.6 · Pemprosesan, Aditif & Akta Makanan",
+          "spokenText": "Tahniah kerana melengkapkan pelajaran kedua bab dua. Kamu kini menguasai mekanisme kitar nitrogen, kesemua lima baka bermutu negara serta kelebihan kawalan biologi berbanding racun kimia. Dalam pelajaran terakhir bab ini, kita akan meneroka lapan kaedah pemprosesan makanan, aditif makanan dan Akta Makanan.",
+          "image": {
+            "src": "images/sains/sn5-2-2-c12.webp",
+            "alt": "Rumusan Kitar Nitrogen & Pengeluaran Makanan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sn5-2-3",
+      "code": "2.5–2.6",
+      "title": "Teknologi Pemprosesan Makanan, Bahan Tambah Makanan & Akta Makanan 1983",
+      "shortTitle": "Pemprosesan, Aditif & Akta Makanan",
+      "pages": "m.s. 86–95",
+      "sp": "SP 2.5.1 – 2.6.2",
+      "durationMin": 7,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa Susu Pasteur Perlu Disimpan Dalam Peti Sejuk Tetapi Susu Tin Boleh Bertahan di Rak?",
+          "diagramType": "s5-b02-pemprosesan-makanan",
+          "diagramCaption": "Rajah 2.5: Lapan kaedah teknologi pemprosesan makanan termasuk suhu pempasteuran, pengetinan, penyejukbekuan, penyinaran dan pembungkusan vakum.",
+          "hook": "Setiap kaedah pemprosesan makanan mengawal suhu, air, oksigen atau sinaran mengion untuk membunuh atau merencat mikrob perosak. Di samping itu, pengguna bijaksana wajib memahami aditif makanan, Akta Makanan 1983 dan kod QR PBKD!",
+          "objectives": [
+            "Membandingkan lapan kaedah teknologi pemprosesan makanan termasuk perbezaan suhu pempasteuran dengan pengetinan.",
+            "Mengelaskan lapan kumpulan bahan kimia makanan berserta contoh tepat dan kesan pengambilan berlebihan.",
+            "Menghuraikan perbezaan makanan kesihatan dengan suplemen serta penguatkuasaan Akta Makanan 1983, Peraturan 1985, PBKD/NPRA dan Halal."
+          ],
+          "spokenText": "Selamat datang ke pelajaran penutup bab dua iaitu teknologi pemprosesan makanan, bahan tambah makanan dan perundangan makanan negara. Pernahkah kamu tertanya mengapa susu pasteur cepat basi di luar peti sejuk berbanding susu di dalam tin? Hari ini kita akan membandingkan lapan kaedah pemprosesan, lapan kelas aditif serta Akta Makanan seribu sembilan ratus lapan puluh tiga.",
+          "image": {
+            "src": "images/sains/sn5-2-3-c1.webp",
+            "alt": "Mengapa Susu Pasteur Perlu Disimpan Dalam Peti Sejuk Tetapi Susu Tin Boleh Bertahan di Rak?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn5-2-3.mp4",
+            "poster": "images/sains/sn5-2-3-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · 8 Kaedah Pemprosesan",
+          "title": "Lapan Kaedah Teknologi Pemprosesan Makanan (m.s. 86–89)",
+          "facts": [
+            {
+              "lead": "Pempasteuran vs Pengetinan:",
+              "text": "Pempasteuran memanaskan cecair (susu/jus) pada 63°C selama 30 minit atau 72°C selama 15 saat lalu disejukkan segera untuk membunuh patogen sambil mengekalkan rasa dan nutrien (spora tidak terbunuh). Pengetinan memanaskan melebihi 115°C bertekanan tinggi untuk membunuh mikrob DAN sporanya dalam tin kedap udara."
+            },
+            {
+              "lead": "Penyejukbekuan & Pembungkusan Vakum:",
+              "text": "Penyejukbekuan (< -18°C hingga -24°C) menghentikan tindakan enzim dan merencatkan pembiakan mikrob. Pembungkusan vakum menyingkirkan udara keluar dengan pam vakum untuk menghalang pengoksidaan dan mikrob aerob (cth. durian/cempedak eksport)."
+            },
+            {
+              "lead": "Memasak, Penapaian, Pendehidratan & Penyinaran:",
+              "text": "Penapaian yis menukar glukosa menjadi etanol dan CO2 (kicap, tempe, tapai); pendehidratan menyingkirkan air (ikan kering); penyinaran sinar gama membunuh Salmonella sp. serta kutu beras dan melambatkan pertunasan ubi."
+            }
+          ],
+          "mnemonic": "Pasteur = 63°C (30m) / 72°C (15s) (spora kekal) | Pengetinan > 115°C (spora mati) | Beku < -18°C (enzim henti)!",
+          "spokenText": "Terdapat lapan kaedah pemprosesan makanan. Pempasteuran memanaskan susu pada enam puluh tiga darjah Celsius selama tiga puluh minit atau tujuh puluh dua darjah Celsius selama lima belas saat agar nutrien kekal, tetapi tidak membunuh spora. Sebaliknya, pengetinan melebihi seratus lima belas darjah Celsius membunuh mikrob berserta sporanya. Penyejukbekuan di bawah negatif lapan belas darjah Celsius menghentikan enzim, manakala pembungkusan vakum menyingkirkan udara."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · 8 Kelas Aditif & Impaknya",
+          "title": "Lapan Bahan Kimia Makanan & Risiko Pengambilan Berlebihan",
+          "chain": [
+            {
+              "step": "Pengawet, Peluntur & Antioksidan",
+              "text": "Pengawet (garam, cuka, natrium nitrit, asid benzoik, sulfur dioksida) cegah mikrob; Peluntur (karbon diaktifkan untuk minyak sawit; benzoil peroksida untuk tepung putih); Antioksidan (asid askorbik/Vit C, tokoferol/Vit E) lambatkan pengoksidaan."
+            },
+            {
+              "step": "Pewarna, Perisa, Pemanis, Penstabil & Pengemulsi",
+              "text": "Pewarna (pandan, tartrazina); Perisa (vanila, MSG); Pemanis (aspartam, sorbitol untuk pesakit diabetes); Penstabil (kanji sos cili, gelatin, gam akasia); Pengemulsi (lesitin kuning telur, pektin dalam aiskrim/mayones)."
+            },
+            {
+              "step": "Impak Berlebihan (Jadual 2.8)",
+              "text": "Pengambilan aditif buatan secara berlebihan boleh menyebabkan kanser, alergi dan ruam, kerosakan hati dan ginjal, kecacatan fetus, kerencatan otak kanak-kanak (MSG), tekanan darah tinggi dan kemandulan."
+            }
+          ],
+          "analogy": "Pengemulsi seperti lesitin umpama pendamai antara minyak dan air yang enggan bercampur, menghasilkan tekstur coklat dan mayones yang licin sekata.",
+          "spokenText": "Lapan kumpulan bahan kimia makanan menambah ketahanan, warna, rasa dan tekstur makanan diproses. Antaranya ialah peluntur karbon diaktifkan untuk minyak sawit, penstabil kanji dalam sos cili, pengemulsi lesitin dan pemanis sorbitol untuk pesakit diabetes. Namun pengambilan aditif sintetik secara berlebihan berisiko mencetuskan kanser, alahan, kecacatan janin serta kerosakan hati dan ginjal."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Akta & Status Halal",
+          "title": "Suplemen, Akta Makanan 1983, Peraturan 1985 & Status Halal",
+          "diagramType": "s5-b02-aditif-akta",
+          "diagramCaption": "Rajah 2.6: Peranan bahan kimia makanan serta perlindungan pengguna di bawah Akta Makanan 1983, Peraturan 1985 dan PBKD/NPRA.",
+          "clauses": [
+            {
+              "clause": "Makanan Kesihatan vs Suplemen & PBKD:",
+              "text": "Makanan kesihatan ialah bahan semula jadi tanpa kimia, manakala suplemen ialah nutrien pekat dalam pil/kapsul mengikut dos (cth. ferum untuk kurang sel darah merah). Semua suplemen wajib berdaftar dengan PBKD/NPRA KKM berserta pelekat kod QR."
+            },
+            {
+              "clause": "Akta Makanan 1983 & Peraturan 1985 (9 Label Wajib):",
+              "text": "Akta Makanan 1983 melindungi rakyat daripada makanan beracun dan penipuan (denda/penjara). Peraturan 1985 mewajibkan 9 butiran label termasuk tarikh luput, alamat pengilang/ejen dan senarai ramuan disusun MENURUN mengikut berat."
+            },
+            {
+              "clause": "BKKM, Penguatkuasaan Farmasi & Halal:",
+              "text": "BKKM memantau keselamatan makanan, Bahagian Penguatkuasaan Farmasi menyenaraikan produk terlarang, manakala Logo Halal Malaysia (JAKIM) menjamin kesucian produk serta pasaran eksport."
+            }
+          ],
+          "spokenText": "Makanan kesihatan ialah bahan semula jadi, manakala suplemen membekalkan nutrien pekat seperti mineral ferum bagi pesakit kekurangan sel darah merah dan wajib berdaftar dengan pi bi kei di berserta pelekat kod kiu ar. Di bawah Akta Makanan seribu sembilan ratus lapan puluh tiga dan Peraturan seribu sembilan ratus lapan puluh lima, label wajib menyenaraikan tarikh luput, alamat pengilang dan ramuan disusun menurun mengikut berat.",
+          "image": {
+            "src": "images/sains/sn5-2-3-c4.webp",
+            "alt": "Suplemen, Akta Makanan 1983, Peraturan 1985 & Status Halal",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Membezakan Suhu Pemprosesan Makanan",
+          "q": "Pernyataan manakah yang BENAR tentang mekanisme kaedah pemprosesan makanan?",
+          "options": [
+            "Pempasteuran pada 72°C selama 15 saat membunuh semua mikroorganisma termasuk sporanya",
+            "Pengetinan menggunakan suhu melebihi 115°C yang membunuh mikroorganisma dan sporanya, manakala penyejukbekuan (< -18°C) menghentikan tindakan enzim",
+            "Pembungkusan vakum menambahkan gas oksigen untuk mengekalkan kesegaran durian",
+            "Penyinaran sinar gama hanya mengeringkan air daripada ikan bilis"
+          ],
+          "answer": 1,
+          "explanation": "Pengetinan (> 115°C) memusnahkan mikrob dan sporanya, suhu < -18°C menghentikan tindakan enzim dan merencatkan mikrob, sedangkan pempasteuran tidak memusnahkan spora dan vakum menyingkirkan udara.",
+          "spokenText": "Mari uji kefahaman kamu tentang perbezaan suhu dan mekanisme lapan kaedah pemprosesan makanan. Pernyataan manakah yang paling tepat mengenai kawalan mikrob dan enzim dalam makanan diproses?"
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Aplikasi Vakum & Penyinaran",
+          "title": "Eksport Buah Tempatan Melalui Pembungkusan Vakum & Sinar Gama",
+          "facts": [
+            {
+              "lead": "Pembungkusan Vakum Buah Cempedak & Durian:",
+              "text": "Pam vakum menyedut keluar udara daripada bungkusan sebelum ditutup rapat supaya tiada oksigen untuk pertumbuhan mikroorganisma aerob atau pengoksidaan lemak, di samping menghalang bau kuat tersebar semasa eksport."
+            },
+            {
+              "lead": "Penyinaran Sinaran Mengion (Sinar Gama / UV):",
+              "text": "Digunakan pada beras, bijirin, rempah dan ubi untuk membunuh Salmonella sp., Campylobacter sp. serta kutu beras, serta memperlahankan percambahan biji, pertunasan ubi kentang dan pematangan buah."
+            },
+            {
+              "lead": "Tindak Balas Penapaian Yis:",
+              "text": "Glukosa ditukarkan oleh yis kepada etanol dan gas karbon dioksida dalam penghasilan roti, tapai, kicap, tempe dan kimchi."
+            }
+          ],
+          "mnemonic": "Vakum = Pam keluar udara -> Tiada O2 -> Cegah mikrob aerob, pengoksidaan & bau kuat!",
+          "spokenText": "Dalam praktis sumatif dua, pembungkusan vakum sering diuji bagi pengeksportan buah durian dan cempedak. Pam vakum menyedut keluar udara daripada bungkusan kedap agar ketiadaan oksigen menghalang pengoksidaan serta pertumbuhan mikrob aerob, sekali gus mengawal bau buah yang kuat. Sementara itu, penyinaran sinar gama membasmi kutu beras dan melambatkan pertunasan ubi.",
+          "image": {
+            "src": "images/sains/sn5-2-3-c6.webp",
+            "alt": "Eksport Buah Tempatan Melalui Pembungkusan Vakum & Sinar Gama",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza",
+          "title": "Penstabil vs Pengemulsi & Makanan Kesihatan vs Suplemen",
+          "columns": [
+            "Pasangan Konsep",
+            "Perbezaan Fungsi & Contoh Tepat"
+          ],
+          "rows": [
+            {
+              "aspect": "Penstabil vs Pengemulsi",
+              "left": "Penstabil mencegah pemendapan butiran pepejal dalam cecair (contoh: kanji dalam sos cili, gelatin, agar-agar, gam akasia).",
+              "right": "Pengemulsi menyatukan dua bahan tidak bercampur seperti lemak dan air (contoh: lesitin kuning telur/soya, pektin dalam mayones dan aiskrim)."
+            },
+            {
+              "aspect": "Makanan Kesihatan vs Suplemen",
+              "left": "Makanan kesihatan: bahan makanan semula jadi dalam gizi harian tanpa bahan kimia.",
+              "right": "Suplemen: nutrien berkepekatan tinggi dalam pil/kapsul mengikut dos (cth. ferum); wajib kod QR PBKD/NPRA."
+            },
+            {
+              "aspect": "BKKM vs PBKD / NPRA",
+              "left": "BKKM KKM memantau keselamatan makanan umum & Peraturan 1985.",
+              "right": "PBKD / NPRA mendaftarkan suplemen kesihatan & ubat tradisional dengan pelekat kod QR."
+            }
+          ],
+          "mnemonic": "Penstabil = Cegah mendapan (sos cili) | Pengemulsi = Sebatikan lemak + air (lesitin)!",
+          "spokenText": "Jadual pada kad tujuh menjelaskan dua pasangan konsep yang kerap mengelirukan calon peperiksaan. Pertama, penstabil seperti kanji dalam sos cili mencegah mendapan butiran pepejal, manakala pengemulsi seperti lesitin menyatukan lemak dengan air. Kedua, bi kei kei em memantau keselamatan makanan umum manakala pi bi kei di meluluskan pendaftaran suplemen kesihatan."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 8 · Audit Keselamatan Produk",
+          "title": "Risiko Membeli Produk Makanan & Suplemen Tanpa Label Sah",
+          "chain": [
+            {
+              "step": "Pelanggaran Label",
+              "text": "Produk suplemen atau makanan dipasarkan tanpa pelekat kod QR PBKD/NPRA, tanpa alamat pengilang atau pengimport, tanpa tarikh luput serta menyenaraikan ramuan secara rawak."
+            },
+            {
+              "step": "Risiko Kesihatan",
+              "text": "Berisiko mengandungi bahan kimia terlarang, logam berat atau dos ubat terkawal yang merosakkan hati, ginjal dan kesihatan pengguna."
+            },
+            {
+              "step": "Tindakan Undang-Undang",
+              "text": "Melanggar Akta Makanan 1983 dan Peraturan-Peraturan Makanan 1985; pengilang atau penjual boleh dikenakan hukuman denda atau penjara."
+            }
+          ],
+          "analogy": "Membeli suplemen tanpa kod QR PBKD dan tarikh luput umpama menaiki pesawat tanpa pemeriksaan keselamatan dan tanpa nama syarikat penerbangan.",
+          "spokenText": "Sebagai pengguna bijaksana, kita wajib mengaudit label sebelum membeli produk makanan atau suplemen. Produk yang tiada alamat pengilang, tiada tarikh luput serta tiada pelekat kod kiu ar pi bi kei di melanggar Peraturan Makanan seribu sembilan ratus lapan puluh lima dan berisiko mengandungi bahan beracun. Penjual boleh didakwa di bawah Akta Makanan seribu sembilan ratus lapan puluh tiga.",
+          "image": {
+            "src": "images/sains/sn5-2-3-c8.webp",
+            "alt": "Risiko Membeli Produk Makanan & Suplemen Tanpa Label Sah",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Memilih Bahan Kimia Makanan yang Tepat",
+          "q": "Sebuah kilang ingin (1) melunturkan warna gelap minyak sawit secara semula jadi, (2) mengelakkan butiran sos cili mendap, dan (3) membuat jem bagi pesakit diabetes. Gabungan manakah tepat?",
+          "options": [
+            "(1) Peluntur: Benzoil peroksida | (2) Perisa: MSG | (3) Pemanis: Gula melaka",
+            "(1) Peluntur: Karbon diaktifkan | (2) Penstabil: Kanji | (3) Pemanis: Sorbitol",
+            "(1) Pengawet: Sulfur dioksida | (2) Pewarna: Tartrazina | (3) Pengemulsi: Lesitin",
+            "(1) Antioksidan: Asid askorbik | (2) Peluntur: Garam | (3) Penstabil: Natrium nitrit"
+          ],
+          "answer": 1,
+          "explanation": "Mengikut Jadual 2.7 KSSM, karbon diaktifkan digunakan sebagai peluntur semula jadi minyak sawit, kanji sebagai penstabil sos cili dan sorbitol (atau aspartam) sebagai pemanis untuk pesakit diabetes melitus.",
+          "spokenText": "Uji ketepatan kamu memadankan fungsi lapan kelas bahan kimia makanan dalam industri. Gabungan aditif manakah yang paling sesuai untuk melunturkan minyak sawit, menstabilkan sos cili dan menyediakan jem pesakit diabetes?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Label Peraturan Makanan 1985 & PBKD (4 Markah)",
+          "marks": "Soalan Berstruktur Pengguna Bijaksana (4 Markah)",
+          "question": "Puan Aini mendapati sebotol suplemen kapsul di media sosial tiada pelekat kod QR, tiada tarikh luput dan menyenaraikan gula di tempat pertama pada label ramuan. Jelaskan empat perkara yang perlu dinilai oleh Puan Aini sebelum membeli produk tersebut. [4 markah]",
+          "steps": [
+            {
+              "code": "P1",
+              "label": "Pelekat Kod QR PBKD/NPRA:",
+              "text": "Ketiadaan kod QR menandakan suplemen tidak berdaftar dengan PBKD/NPRA KKM dan berisiko mengandungi bahan terlarang."
+            },
+            {
+              "code": "P2",
+              "label": "Tarikh Luput:",
+              "text": "Penandaan tarikh luput wajib mengikut Peraturan Makanan 1985 untuk memastikan makanan belum rosak dan selamat dimakan."
+            },
+            {
+              "code": "P3",
+              "label": "Susunan Menurun Ramuan:",
+              "text": "Ramuan disusun mengikut berat dalam susunan menurun — kedudukan pertama bermakna gula ialah bahan paling banyak dalam produk itu."
+            },
+            {
+              "code": "P4",
+              "label": "Akta Makanan 1983 & Halal:",
+              "text": "Semak maklumat pengilang/pengimport yang sah di bawah Akta Makanan 1983 serta logo Halal Malaysia sebelum membeli."
+            }
+          ],
+          "tip": "Kata kunci emas Peraturan Makanan 1985: 'senarai ramuan disusun mengikut berat dalam susunan menurun' — bahan paling berat sentiasa ditulis paling awal!",
+          "spokenText": "Dalam soalan audit label makanan kertas dua, susun empat semakan penting mengikut perundangan Malaysia. Pertama, sahkan pelekat kod kiu ar pi bi kei di pada suplemen. Kedua, semak tarikh luput dan alamat pengilang. Ketiga, fahami bahawa ramuan yang ditulis paling awal ialah ramuan paling berat mengikut susunan menurun. Keempat, pastikan pematuhan Akta Makanan dan logo halal."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Pemilihan Suplemen Mineral Anemia & Pihak Meluluskan",
+          "q": "Seorang remaja menghidap kekurangan sel darah merah (anemia). Mineral apakah yang diperlukan dalam suplemennya dan badan manakah meluluskan pendaftaran suplemen sah di Malaysia?",
+          "options": [
+            "Mineral iodin; diluluskan oleh FAMA tanpa pendaftaran KKM",
+            "Mineral ferum (besi); didaftarkan oleh Pihak Berkuasa Kawalan Dadah (PBKD / NPRA) KKM dengan pelekat kod QR",
+            "Mineral kalium; dipantau oleh MPOB di bawah Akta Pendidikan",
+            "Mineral natrium; diluluskan oleh pengilang swasta sahaja"
+          ],
+          "answer": 1,
+          "explanation": "Cabaran Minda KSSM m.s. 93 menyatakan individu kurang sel darah merah memerlukan mineral ferum (besi) untuk pembentukan hemoglobin, dan semua suplemen kesihatan mesti berdaftar dengan PBKD / NPRA KKM.",
+          "spokenText": "Soalan kei bat terakhir bab dua menguji kaitan nutrisi suplemen dengan penguatkuasaan kesihatan. Mineral apakah diperlukan bagi penghidap kekurangan sel darah merah serta badan manakah meluluskan suplemen tersebut?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Bab 2",
+          "title": "Rumusan Lengkap Bab 2: Nutrisi dan Teknologi Makanan",
+          "takeaways": [
+            "Lapan kaedah pemprosesan mengawal mikrob dan enzim — ingat beza pempasteuran (63°C/72°C, spora kekal), pengetinan (>115°C, spora musnah), penyejukbekuan (< -18°C) dan vakum.",
+            "Lapan bahan kimia makanan (pengawet, peluntur, pewarna, perisa, penstabil, pemanis, antioksidan, pengemulsi) mempunyai fungsi khusus tetapi memudaratkan jika diambil berlebihan.",
+            "Akta Makanan 1983, Peraturan-Peraturan Makanan 1985 (9 label wajib termasuk ramuan susunan menurun), kod QR PBKD/NPRA, BKKM dan Logo Halal melindungi pengguna Malaysia."
+          ],
+          "mnemonic": "Pengetinan >115°C (Spora Mati) | Susunan Ramuan = Menurun Ikut Berat | Suplemen = Kod QR PBKD!",
+          "examReminder": "Fokus Peperiksaan: Kuasai jadual perbandingan pemprosesan makanan, beza penstabil dengan pengemulsi, susunan menurun ramuan dan peranan PBKD serta BKKM.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Latih Tubi KSSM Sains Bab 2",
+          "spokenText": "Tahniah kerana menamatkan keseluruhan bab dua Nutrisi dan Teknologi Makanan. Kamu kini menguasai gizi seimbang, kalorimeter, kultur Knop, kitar nitrogen, pengeluaran makanan, teknologi pemprosesan, aditif serta Akta Makanan seribu sembilan ratus lapan puluh tiga. Teruskan dengan latih tubi untuk memantapkan persediaan peperiksaan es pi em kamu.",
+          "image": {
+            "src": "images/sains/sn5-2-3-c12.webp",
+            "alt": "Rumusan Lengkap Bab 2: Nutrisi dan Teknologi Makanan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

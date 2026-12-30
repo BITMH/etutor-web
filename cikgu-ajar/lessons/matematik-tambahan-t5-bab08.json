@@ -1,0 +1,623 @@
+{
+  "chapterId": "matematik-tambahan-t5-bab08",
+  "form": 5,
+  "subject": "Matematik Tambahan",
+  "bab": 8,
+  "title": "Kinematik Gerakan Linear",
+  "textbookRef": "Buku Teks KSSM Matematik Tambahan Tingkatan 5 (m.s. 250–278)",
+  "practiceUrl": "../kssm/tingkatan-5/matematik-tambahan/bab-8/",
+  "lessons": [
+    {
+      "id": "amt5-8-1",
+      "code": "8.1",
+      "title": "Sesaran, Halaju dan Pecutan sebagai Fungsi Masa",
+      "shortTitle": "Konsep s, v & a",
+      "pages": "m.s. 252–259",
+      "sp": "SP 8.1.1 – 8.1.3",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Kenapa Tanda Positif dan Negatif Menentukan Arah Gerakan?",
+          "hook": "Sebuah dron penghantaran bergerak di sepanjang laluan lurus dari titik rujukan tetap O. Tanda + atau - pada sesaran s, halaju v dan pecutan a memberi petunjuk tepat kedudukan, arah gerakan dan perubahan kelajuan dron.",
+          "objectives": [
+            "Menentukan sesaran seketika s, halaju seketika v dan pecutan seketika a bagi sebarang nilai masa t.",
+            "Mentafsir tanda positif, sifar dan negatif bagi s, v dan a dengan gerakan ke kanan sebagai positif.",
+            "Menghitung jumlah jarak yang dilalui dalam tempoh tertentu apabila zarah berpatah balik pada v = 0."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tambahan Tingkatan Lima, Bab Lapan. Hari ini kita belajar lapan perpuluhan satu mengikut buku teks muka surat dua ratus lima puluh dua hingga dua ratus lima puluh sembilan. Dalam kinematik gerakan linear, tanda positif dan negatif bukan sekadar nombor, tetapi arah kompas daripada titik tetap ou."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Konvensyen Tanda s, v, a & Kuantiti Vektor vs Skalar",
+          "diagramType": "am-kin-sva",
+          "diagramCaption": "Rajah 8.1: Gerakan ke kanan titik tetap O ialah positif dan ke kiri ialah negatif. v = 0 bermaksud berhenti seketika, a = 0 ialah halaju maksimum/minimum, dan s = 0 ialah di titik O.",
+          "formulaBox": "t = 0 (awal)   |   s = 0 (di O)   |   v = 0 (berhenti seketika)   |   a = 0 (halaju maks / min)",
+          "diagramSpoken": "Perhatikan garis gerakan pada kad dua dengan titik tetap ou di tengah. Sebelah kanan menandakan sesaran es dan halaju vi positif, manakala sebelah kiri ialah negatif. Apabila vi sama dengan sifar, zarah berhenti seketika; apabila ei sama dengan sifar, halaju mencapai nilai maksimum atau minimum.",
+          "conceptsSpoken": "Kad tiga meringkaskan empat konsep teras kinematik. Pertama, sesaran menunjukkan kedudukan relatif dari ou. Kedua, tanda halaju menentukan arah gerakan ke kanan atau ke kiri. Ketiga, pecutan positif atau negatif menunjukkan kadar perubahan halaju. Keempat, jumlah jarak mengira panjang laluan sebenar termasuk laluan patah balik.",
+          "concepts": [
+            {
+              "term": "Sesaran s (Vektor)",
+              "desc": "s > 0 di kanan O, s < 0 di kiri O, s = 0 berada tepat di O. Berbeza daripada jarak yang merupakan kuantiti skalar (>= 0)."
+            },
+            {
+              "term": "Halaju v (Arah Gerakan)",
+              "desc": "v > 0 bergerak ke kanan, v < 0 bergerak ke kiri, dan v = 0 bermaksud zarah pegun seketika sebelum menukar arah."
+            },
+            {
+              "term": "Pecutan a (Perubahan Halaju)",
+              "desc": "a > 0 halaju menokok, a < 0 halaju menyusut (nyahpecutan), dan a = 0 berlaku ketika halaju malar, maksimum atau minimum."
+            },
+            {
+              "term": "Jumlah Jarak Dilalui",
+              "desc": "Jika zarah berpatah balik pada v = 0, jangan ambil |s(t) - s(0)| terus; pecahkan laluan dan jumlahkan setiap segmen!"
+            }
+          ],
+          "spokenText": "Teliti rajah garis gerakan dan empat peraturan tanda di zon dua. Bezakan sesaran dengan jarak: sesaran boleh bernilai negatif apabila berada di kiri titik tetap ou, tetapi jumlah jarak sentiasa positif kerana ia mengukur panjang laluan sebenar dari awal hingga akhir."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks: Kedudukan, Bergerak ke Kiri & Jumlah Jarak",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 253 & 257): Sesaran Seketika & Bergerak ke Kiri",
+              "problem": "(a) Diberi s = 4 + 8t - t², cari kedudukan zarah dari O pada t = 0 dan t = 10. (b) Jika v = t² - 8t + 7, cari julat t apabila zarah bergerak ke kiri.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Hitung s(0) dan s(10)",
+                  "math": "t=0: s = 4 m (4 m di kanan O)   |   t=10: s = 4 + 80 - 100 = -16 m (16 m di kiri O)",
+                  "note": "Tanda negatif pada s = -16 m bermaksud di sebelah kiri O."
+                },
+                {
+                  "label": "Langkah 2 — Cari masa berhenti seketika (v = 0)",
+                  "math": "t² - 8t + 7 = 0  ->  (t - 1)(t - 7) = 0  =>  t = 1 s atau t = 7 s",
+                  "note": "Titik punca membahagikan garis masa kepada selang arah."
+                },
+                {
+                  "label": "Langkah 3 — Selesaikan v < 0 untuk gerak ke kiri",
+                  "math": "(t - 1)(t - 7) < 0  =>  1 < t < 7",
+                  "note": "Bagi kuadratik senyum, nilai negatif berada di antara dua punca."
+                }
+              ],
+              "answer": "(a) 4 m di kanan O pada t = 0; 16 m di kiri O pada t = 10. (b) 1 < t < 7.",
+              "spokenText": "Pada kad empat, kita gantikan masa ti sama dengan sifar dan sepuluh ke dalam sesaran untuk menentukan kedudukan kanan atau kiri dari titik ou. Seterusnya bagi zarah dengan halaju ti kuasa dua tolak lapan ti tambah tujuh, faktorkan untuk mencari masa berhenti seketika iaitu satu dan tujuh saat, maka zarah bergerak ke kiri antara satu hingga tujuh saat."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 258 Contoh 5): Jumlah Jarak Dalam 7 Saat Pertama",
+              "problem": "Sesaran zarah dari O diberi oleh s = t² - 6t m. Cari jumlah jarak yang dilalui oleh zarah itu dalam 7 saat yang pertama.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kesan titik patah balik daripada jadual/graf",
+                  "math": "s(0) = 0; s(3) = 3² - 6(3) = -9 m (paling kiri, berpatah balik); s(6) = 0; s(7) = 7 m",
+                  "note": "Zarah bergerak ke kiri hingga -9 m pada t = 3 s sebelum ke kanan."
+                },
+                {
+                  "label": "Langkah 2 — Hitung jarak setiap segmen perjalanan",
+                  "math": "Segmen ke kiri [0, 3]: |-9 - 0| = 9 m  |  Segmen ke kanan [3, 7]: |7 - (-9)| = 16 m",
+                  "note": "Segmen dari -9 m ke +7 m melalui jarak 9 + 7 = 16 m."
+                },
+                {
+                  "label": "Langkah 3 — Jumlahkan kedua-dua segmen",
+                  "math": "Jumlah jarak = 9 + 16 = 25 m",
+                  "note": "Awas: sesaran pada t = 7 ialah 7 m, tetapi jumlah jarak ialah 25 m!"
+                }
+              ],
+              "answer": "Jumlah jarak dalam 7 saat pertama = 25 m.",
+              "spokenText": "Kad lima membimbing Contoh Lima buku teks yang sangat penting. Zarah bermula di ou, bergerak sembilan meter ke kiri hingga negatif sembilan pada saat ketiga, kemudian berpatah balik ke kanan sehingga positif tujuh pada saat ketujuh. Jadi jumlah jarak sebenar ialah sembilan tambah enam belas bersamaan dua puluh lima meter."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh kerja di zon tiga. Kesilapan paling lazim ialah menyamakan jumlah jarak dengan nilai sesaran akhir. Sentiasa periksa sama ada zarah menukar arah di tengah perjalanan dan jumlahkan nilai mutlak bagi setiap segmen secara berasingan."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 8.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Halaju suatu zarah diberi oleh v = t² - 5t + 4 m s⁻¹. Tentukan julat masa t apabila zarah bergerak ke arah kiri.",
+              "options": [
+                "1 < t < 4",
+                "t < 1 atau t > 4",
+                "0 <= t < 1",
+                "t > 4"
+              ],
+              "answer": 0,
+              "explanation": "Bergerak ke kiri bermakna v < 0. Faktorkan t² - 5t + 4 < 0 -> (t - 1)(t - 4) < 0, memberi julat 1 < t < 4.",
+              "spokenText": "Soalan pertama pada kad enam menguji tafsiran tanda halaju. Zarah bergerak ke arah kiri apabila halajunya kurang daripada sifar. Faktorkan ti kuasa dua tolak lima ti tambah empat dan pilih julat masa yang tepat."
+            },
+            {
+              "q": "Suatu zarah bermula di O (s = 0), bergerak ke kiri sehingga s = -9 m pada t = 3 s, lalu bergerak ke kanan sehingga s = +7 m pada t = 7 s. Apakah jumlah jarak yang dilalui?",
+              "options": [
+                "25 m",
+                "7 m",
+                "16 m",
+                "2 m"
+              ],
+              "answer": 0,
+              "explanation": "Jumlah jarak menggabungkan laluan ke kiri dan ke kanan: |-9 - 0| + |7 - (-9)| = 9 + 16 = 25 m.",
+              "spokenText": "Pada kad tujuh, kira jumlah jarak sebenar yang dilalui oleh zarah yang bergerak ke kiri sejauh sembilan meter dari titik ou dan kemudian berpatah balik ke kanan hingga kedudukan positif tujuh meter."
+            }
+          ],
+          "spokenText": "Sekarang uji kefahaman asas kinematik kamu di zon empat. Ingat konvensyen kanan positif, kiri negatif dan bezakan antara sesaran dengan jumlah jarak."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 8.1 & Jambatan ke Pembezaan Kinematik",
+          "takeaways": [
+            "Gerakan ke kanan diambil sebagai positif (+), ke kiri sebagai negatif (-), dan titik tetap O sebagai s = 0.",
+            "Zarah berhenti seketika apabila v = 0, manakala halaju maksimum atau minimum berlaku apabila a = 0.",
+            "Jumlah jarak mesti memecahkan selang masa pada setiap titik di mana zarah bertukar arah."
+          ],
+          "examReminder": "Dalam SPM, bezakan 'jarak dalam 7 saat pertama' (selang [0, 7]) dengan 'jarak dalam saat ke-7' (selang [6, 7] sahaja)!",
+          "nextLessonId": "amt5-8-2",
+          "nextLessonLabel": "Sambung Kelas 8.2: Pembezaan Kinematik",
+          "spokenText": "Bagus! Kamu telah menguasai tafsiran sesaran, halaju, pecutan dan jumlah jarak dalam lapan perpuluhan satu. Dalam Kelas lapan perpuluhan dua seterusnya, kita akan menggunakan kalkulus pembezaan untuk menukar fungsi sesaran kepada halaju dan pecutan secara terus."
+        }
+      }
+    },
+    {
+      "id": "amt5-8-2",
+      "code": "8.2",
+      "title": "Pembezaan dalam Kinematik (v = ds/dt, a = dv/dt)",
+      "shortTitle": "Pembezaan Kinematik",
+      "pages": "m.s. 260–266",
+      "sp": "SP 8.2.1 – 8.2.3",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Tangga Pembezaan Kinematik: Dari Sesaran ke Halaju ke Pecutan",
+          "hook": "Kecerunan tangen pada graf sesaran-masa ialah halaju seketika, manakala kecerunan tangen pada graf halaju-masa ialah pecutan seketika. Dengan pembezaan, kita menghubungkan ketiga-tiga fungsi s, v dan a dalam satu rantai mudah.",
+          "objectives": [
+            "Menentukan fungsi halaju v = ds/dt dan fungsi pecutan a = dv/dt = d²s/dt² daripada fungsi sesaran s.",
+            "Mengira masa serta nilai sesaran ekstrem (apabila v = 0) dan halaju ekstrem (apabila a = 0).",
+            "Menentukan julat masa gerakan ke kiri/kanan dan julat pecutan atau nyahpecutan."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas lapan perpuluhan dua mengikut buku teks muka surat dua ratus enam puluh hingga dua ratus enam puluh enam. Di sini kita membina tangga pembezaan kinematik untuk menerbitkan fungsi halaju vi daripada sesaran es dan seterusnya fungsi pecutan ei daripada halaju vi."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Rantai Pembezaan s -> v -> a & Syarat Nilai Ekstrem",
+          "diagramType": "am-kin-diff",
+          "diagramCaption": "Rajah 8.2: Pembezaan pertama sesaran s terhadap t menghasilkan halaju v = ds/dt. Pembezaan kedua menghasilkan pecutan a = dv/dt = d²s/dt².",
+          "formulaBox": "v = ds/dt   |   a = dv/dt = d²s/dt²   |   s maks/min => v = 0   |   v maks/min => a = 0",
+          "diagramSpoken": "Rajah pada kad dua memaparkan rantai pembezaan dari kiri ke kanan. Bermula dengan sesaran es, bezakan sekali terhadap masa ti untuk mendapat halaju vi, dan bezakan sekali lagi untuk memperoleh pecutan ei.",
+          "conceptsSpoken": "Kad tiga merumuskan empat petua pembezaan kinematik. Pertama, halaju seketika ialah terbitan pertama sesaran. Kedua, pecutan seketika ialah terbitan pertama halaju. Ketiga, sesaran maksimum atau minimum berlaku ketika halaju sifar. Keempat, halaju maksimum atau minimum berlaku ketika pecutan sifar dan nyahpecutan apabila pecutan negatif.",
+          "concepts": [
+            {
+              "term": "Halaju Seketika: v = ds/dt",
+              "desc": "Kadar perubahan sesaran terhadap masa (kecerunan tangen graf sesaran-masa). Bezakan setiap sebutan s terhadap t."
+            },
+            {
+              "term": "Pecutan Seketika: a = dv/dt",
+              "desc": "Kadar perubahan halaju terhadap masa, iaitu terbitan kedua d²s/dt². Jika a pemalar (cth. -2), zarah bergerak dengan pecutan malar."
+            },
+            {
+              "term": "Sesaran Ekstrem (v = 0)",
+              "desc": "Sesaran mencapai nilai maksimum atau minimum apabila zarah berhenti seketika, iaitu ds/dt = v = 0."
+            },
+            {
+              "term": "Halaju Ekstrem (a = 0) & Nyahpecutan",
+              "desc": "Halaju maksimum atau minimum berlaku apabila dv/dt = a = 0. Zarah mengalami nyahpecutan apabila pecutan negatif (a < 0)."
+            }
+          ],
+          "spokenText": "Perhatikan tangga pembezaan di zon dua. Satu kesilapan yang wajib dielakkan ialah tertukar syarat nilai ekstrem: ingat bahawa sesaran maksimum atau minimum dicari dengan menyelesaikan vi sama dengan sifar, manakala halaju maksimum atau minimum dicari dengan menyelesaikan ei sama dengan sifar."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 7 & 10: Pembezaan s -> v -> a",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 263 Contoh 7): Halaju Awal, Pegun & Arah Kiri",
+              "problem": "Sesaran zarah dari O ialah s = t³ - 9t² + 24t + 5 m. Cari (a) halaju awal, (b) nilai t apabila berhenti seketika, dan (c) julat t apabila bergerak ke kiri.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bezakan s kepada v & nilai awal (t = 0)",
+                  "math": "v = ds/dt = 3t² - 18t + 24  |  Pada t = 0: v = 24 m s⁻¹",
+                  "note": "Halaju awal sentiasa dinilai dengan menggantikan t = 0 ke dalam v."
+                },
+                {
+                  "label": "Langkah 2 — Cari masa berhenti seketika (v = 0)",
+                  "math": "3t² - 18t + 24 = 0  ->  (t - 2)(t - 4) = 0  =>  t = 2 s, t = 4 s",
+                  "note": "Bahagikan persamaan kuadratik dengan 3 sebelum memfaktor."
+                },
+                {
+                  "label": "Langkah 3 — Selesaikan v < 0 untuk gerakan ke kiri",
+                  "math": "(t - 2)(t - 4) < 0  =>  2 < t < 4",
+                  "note": "Zarah bergerak ke kiri di antara masa t = 2 s hingga t = 4 s."
+                }
+              ],
+              "answer": "(a) 24 m s⁻¹; (b) t = 2 s, 4 s; (c) 2 < t < 4.",
+              "spokenText": "Kad empat memaparkan Contoh Tujuh buku teks. Terbitan sesaran menghasilkan fungsi halaju tiga ti kuasa dua tolak lapan belas ti tambah dua puluh empat, memberi halaju awal dua puluh empat meter per saat. Menyelesaikan vi sama dengan sifar memberi masa berhenti seketika dua dan empat saat, dan zarah bergerak ke kiri di antara dua hingga empat saat."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 265 Contoh 10): Pecutan di O & Halaju Minimum",
+              "problem": "Zarah bermula dari O dengan sesaran s = t³ - 3t² - 4t m. Hitung (a) pecutan apabila melalui O semula (t > 0), dan (b) halaju minimum zarah.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Terbitkan fungsi v dan a",
+                  "math": "v = 3t² - 6t - 4   |   a = dv/dt = 6t - 6",
+                  "note": "Bezakan fungsi sesaran dua kali berturut-turut."
+                },
+                {
+                  "label": "Langkah 2 — Cari masa melalui O semula (s = 0)",
+                  "math": "t(t + 1)(t - 4) = 0 -> t = 4 s (t > 0)  |  a(4) = 6(4) - 6 = 18 m s⁻²",
+                  "note": "Gantikan t = 4 (abaikan t = -1 kerana masa tidak negatif)."
+                },
+                {
+                  "label": "Langkah 3 — Cari halaju minimum apabila a = 0",
+                  "math": "6t - 6 = 0 -> t = 1 s  |  v_min = 3(1)² - 6(1) - 4 = -7 m s⁻¹",
+                  "note": "d²v/dt² = 6 > 0 mengesahkan halaju pada t = 1 ialah minimum."
+                }
+              ],
+              "answer": "(a) 18 m s⁻²; (b) -7 m s⁻¹.",
+              "spokenText": "Dalam kad lima, kita selesaikan Contoh Sepuluh buku teks bersama pengiraan halaju minimum. Bezakan es dua kali untuk mendapat fungsi halaju dan fungsi pecutan enam ti tolak enam. Apabila melalui ou semula, es sama dengan sifar memberi ti sama dengan empat saat dengan pecutan lapan belas, manakala halaju minimum pada ei sifar ialah negatif tujuh meter per saat."
+            }
+          ],
+          "spokenText": "Teliti kedua dua contoh pembezaan di zon tiga. Jangan lupa mempermudahkan persamaan kuadratik sebelum pemfaktoran dan sentiasa tolak nilai masa ti yang negatif kerana masa gerakan sentiasa sifar atau positif."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 8.2 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Sesaran suatu zarah ialah s = t³ - 6t² + 9t + 2 m. Hitung halaju minimum, dalam m s⁻¹, zarah tersebut.",
+              "options": [
+                "-3 m s⁻¹",
+                "0 m s⁻¹",
+                "2 m s⁻¹",
+                "9 m s⁻¹"
+              ],
+              "answer": 0,
+              "explanation": "v = ds/dt = 3t² - 12t + 9 dan a = dv/dt = 6t - 12. Halaju minimum apabila a = 0 -> t = 2 s. Gantikan t = 2: v(2) = 3(4) - 12(2) + 9 = -3 m s⁻¹.",
+              "spokenText": "Uji kemahiran pembezaan dua langkah kamu pada kad enam. Terbitkan fungsi halaju dan pecutan daripada sesaran es, cari masa apabila pecutan sifar, kemudian gantikan masa itu semula ke dalam fungsi halaju untuk mendapat nilai minimumnya."
+            },
+            {
+              "q": "Halaju suatu objek diberi oleh v = 24t - 6t². Untuk julat masa manakah objek mengalami nyahpecutan?",
+              "options": [
+                "t > 2 s",
+                "0 <= t < 2 s",
+                "t > 4 s",
+                "2 < t < 4 s"
+              ],
+              "answer": 0,
+              "explanation": "a = dv/dt = 24 - 12t. Objek mengalami nyahpecutan apabila a < 0 -> 24 - 12t < 0 -> 12t > 24 -> t > 2 s.",
+              "spokenText": "Pada kad tujuh, tentukan bilakah objek mengalami nyahpecutan daripada fungsi halaju dua puluh empat ti tolak enam ti kuasa dua. Bezakan vi untuk mencari ei dan selesaikan ketaksamaan pecutan kurang daripada sifar."
+            }
+          ],
+          "spokenText": "Selesaikan dua soalan semak faham di zon empat ini untuk memastikan kamu benar benar cekap menggunakan pembezaan dalam kinematik."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 8.2 & Jambatan ke Pengamiran Kinematik",
+          "takeaways": [
+            "Gunakan tangga pembezaan: v = ds/dt dan a = dv/dt = d²s/dt².",
+            "Selesaikan v = 0 untuk masa berhenti seketika / sesaran ekstrem; selesaikan a = 0 untuk halaju ekstrem.",
+            "Nyahpecutan bermaksud a < 0, manakala bergerak ke kiri bermaksud v < 0."
+          ],
+          "examReminder": "Dalam SPM, baca soalan dengan teliti supaya tidak mencari a = 0 apabila soalan meminta sesaran maksimum (sepatutnya v = 0)!",
+          "nextLessonId": "amt5-8-3",
+          "nextLessonLabel": "Sambung Kelas 8.3: Pengamiran Kinematik",
+          "spokenText": "Syabas! Kamu telah menguasai pembezaan kinematik dalam lapan perpuluhan dua. Sekarang, dalam Kelas lapan perpuluhan tiga seterusnya, kita akan melangkah arah bertentangan iaitu mengamirkan pecutan kembali kepada halaju dan sesaran."
+        }
+      }
+    },
+    {
+      "id": "amt5-8-3",
+      "code": "8.3",
+      "title": "Pengamiran dalam Kinematik (v = int a dt, s = int v dt)",
+      "shortTitle": "Pengamiran Kinematik",
+      "pages": "m.s. 267–271",
+      "sp": "SP 8.3.1 – 8.3.3",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Menuruni Tangga Songsangan: Dari Pecutan ke Halaju ke Sesaran",
+          "hook": "Jika fungsi pecutan atau halaju diberi, bagaimana kita membina semula fungsi sesaran zarah? Pengamiran membalikkan pembezaan, dengan syarat kita sentiasa menentukan pemalar pengamiran c menggunakan syarat sempadan.",
+          "objectives": [
+            "Menentukan fungsi halaju v = kamir a dt + c₁ dan fungsi sesaran s = kamir v dt + c₂ melalui pengamiran.",
+            "Menentukan nilai pemalar c berdasarkan maklumat awal (t = 0) atau nilai pada masa t tertentu.",
+            "Menghitung jarak yang dilalui dalam saat ke-n menggunakan rumus |s(n) - s(n - 1)|."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke Kelas lapan perpuluhan tiga mengikut buku teks muka surat dua ratus enam puluh tujuh hingga dua ratus tujuh puluh satu. Kali ini kita menuruni tangga songsangan menggunakan pengamiran. Setiap kali kita mengamirkan pecutan kepada halaju atau halaju kepada sesaran, nilai pemalar si wajib ditentukan terlebih dahulu."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Aliran Pengamiran a -> v -> s & Syarat Pemalar c",
+          "diagramType": "am-kin-int",
+          "diagramCaption": "Rajah 8.3: Kamirkan a terhadap t untuk fungsi v, dan kamirkan v terhadap t untuk fungsi s. Pemalar c wajib dicari dengan menggantikan syarat awal atau syarat masa yang diberi.",
+          "formulaBox": "v = kamir a dt + c₁   |   s = kamir v dt + c₂   |   Jarak saat ke-n = |s(n) - s(n - 1)|",
+          "diagramSpoken": "Rajah pada kad dua menunjukkan aliran pengamiran dari kiri ke kanan. Bermula dengan pecutan ei, kamirkan terhadap ti untuk mendapat halaju vi, lalu kamirkan sekali lagi untuk mendapat sesaran es. Kotak amaran di bawah mengingatkan supaya mencari pemalar si menggunakan syarat yang diberi.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan penting pengamiran kinematik. Pertama, kamirkan satu tingkat demi satu tingkat bersama pemalar si. Kedua, tafsir frasa seperti keadaan rehat atau melalui titik ou untuk nilai pada ti sifar. Ketiga, jangan andaikan si sentiasa sifar. Keempat, bezakan jarak dalam saat ke en daripada jarak dalam en saat pertama.",
+          "concepts": [
+            {
+              "term": "Aliran Pengamiran a -> v -> s",
+              "desc": "Gunakan v = kamir a dt + c₁ dan s = kamir v dt + c₂. Naikkan kuasa t sebanyak 1 dan bahagi dengan kuasa baharu."
+            },
+            {
+              "term": "Mentafsir Syarat Pemalar c",
+              "desc": "'Dari keadaan rehat' -> v = 0 pada t = 0. 'Melalui titik tetap O' -> s = 0 pada t = 0. 'Pada t = 1, v = -10' -> ganti t = 1 ke dalam v."
+            },
+            {
+              "term": "Awas Pemalar Bukan Sifar",
+              "desc": "Jika halaju awal ialah 12 m s⁻¹ atau sesaran awal ialah 2 m di kanan O, nilai pemalar c ialah 12 atau 2 — bukan 0!"
+            },
+            {
+              "term": "Jarak Dalam Saat ke-n",
+              "desc": "Jarak dalam saat ke-n ialah jarak pada selang 1 saat terakhir [n - 1, n], iaitu |s(n) - s(n - 1)| apabila tiada patah balik di antaranya."
+            }
+          ],
+          "spokenText": "Teliti rajah aliran pengamiran dan empat panduan di zon dua. Perhatikan perangkap paling kerap berlaku: jangan sekali kali mengabaikan pemalar si atau menganggapnya sifar sebelum menyemak halaju awal serta kedudukan awal zarah pada masa sifar."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 11 & 12: Pengamiran & Jarak Saat ke-7",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 267–268 Contoh 11): Halaju & Halaju Maksimum",
+              "problem": "Zarah melalui O dengan halaju awal 4 m s⁻¹ dan pecutan a = 4 - 2t m s⁻². Cari (a) fungsi v dan nilai v pada t = 7 s, serta (b) halaju maksimum zarah.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kamir pecutan a dan cari pemalar c",
+                  "math": "v = kamir (4 - 2t) dt = 4t - t² + c  |  t = 0, v = 4 => c = 4  |  v = 4t - t² + 4",
+                  "note": "Halaju awal pada t = 0 menentukan pemalar c = 4."
+                },
+                {
+                  "label": "Langkah 2 — Hitung halaju seketika pada t = 7 s",
+                  "math": "v(7) = 4(7) - (7)² + 4 = 28 - 49 + 4 = -17 m s⁻¹",
+                  "note": "Tanda negatif menunjukkan arah gerakan ke kiri."
+                },
+                {
+                  "label": "Langkah 3 — Cari halaju maksimum (a = 0)",
+                  "math": "4 - 2t = 0 -> t = 2 s  |  v_maks = 4(2) - (2)² + 4 = 8 m s⁻¹",
+                  "note": "Oleh sebab d²v/dt² = -2 < 0, nilai 8 m s⁻¹ ialah maksimum."
+                }
+              ],
+              "answer": "(a) v = 4t - t² + 4, v(7) = -17 m s⁻¹; (b) 8 m s⁻¹.",
+              "spokenText": "Pada kad empat, kita laksanakan Contoh Sebelas buku teks. Kamirkan pecutan empat tolak dua ti untuk mendapat empat ti tolak ti kuasa dua tambah si, dan gantikan halaju awal empat bagi memperoleh pemalar si sama dengan empat. Kemudian halaju pada saat ketujuh ialah negatif tujuh belas dan halaju maksimum ketika pecutan sifar ialah lapan meter per saat."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 269–270 Contoh 12): Kamiran Dua Kali & Saat ke-7",
+              "problem": "Dengan halaju awal 12 m s⁻¹ di O dan a = 4 - 2t m s⁻², cari (a) sesaran ketika zarah pegun seketika, dan (b) jarak yang dilalui dalam saat ke-7.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kamir dua kali untuk fungsi v & s",
+                  "math": "v = 12 + 4t - t²   |   s = 12t + 2t² - (1/3)t³  (kerana t = 0, s = 0 -> c = 0)",
+                  "note": "Sahkan dahulu nilai pemalar c dalam v ialah 12 sebelum mengamirkan ke s."
+                },
+                {
+                  "label": "Langkah 2 — Cari masa pegun (v = 0) dan sesaran s(6)",
+                  "math": "t² - 4t - 12 = 0 -> t = 6 s (t >= 0)  |  s(6) = 12(6) + 2(36) - 72 = 72 m",
+                  "note": "Zarah berhenti seketika pada t = 6 s dengan sesaran 72 m."
+                },
+                {
+                  "label": "Langkah 3 — Hitung jarak dalam saat ke-7 [6, 7]",
+                  "math": "s(7) = 84 + 98 - 114 1/3 = 67 2/3 m  |  Jarak = |67 2/3 - 72| = 4 1/3 m",
+                  "note": "Jarak dalam saat ke-7 ialah perubahan kedudukan antara t = 6 dan t = 7."
+                }
+              ],
+              "answer": "(a) 72 m pada t = 6 s; (b) 4 1/3 m.",
+              "spokenText": "Kad lima membimbing Contoh Dua Belas buku teks dengan pengamiran dua kali berturut turut. Setelah mendapat fungsi sesaran dengan pemalar sifar di titik ou, kita dapati zarah pegun pada saat keenam pada sesaran tujuh puluh dua meter. Jarak dalam saat ketujuh pula dikira antara saat keenam dengan saat ketujuh iaitu empat satu per tiga meter."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh pengamiran di zon tiga. Kesilapan mencari pemalar si pada peringkat halaju akan menjejaskan seluruh fungsi sesaran di langkah seterusnya. Sentiasa semak pemalar dan bezakan maksud saat ketujuh dengan tujuh saat pertama."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 8.3 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Pecutan suatu zarah ialah a = 12t - 8 m s⁻². Diberi halaju pada t = 1 s ialah -10 m s⁻¹. Cari ungkapan v dalam sebutan t.",
+              "options": [
+                "v = 6t² - 8t - 8",
+                "v = 6t² - 8t - 10",
+                "v = 6t² - 8t + 2",
+                "v = 12t² - 8t - 10"
+              ],
+              "answer": 0,
+              "explanation": "v = kamir (12t - 8) dt = 6t² - 8t + c. Gantikan t = 1 dan v = -10: -10 = 6(1) - 8(1) + c -> c = -8. Jadi v = 6t² - 8t - 8.",
+              "spokenText": "Soalan pertama pada kad enam menguji cara mencari pemalar si apabila maklumat diberi bukan pada masa sifar. Kamirkan dua belas ti tolak lapan, kemudian gantikan ti sama dengan satu dan halaju negatif sepuluh untuk mendapatkan nilai pemalar yang betul."
+            },
+            {
+              "q": "Fungsi sesaran suatu zarah diberi oleh s = 12t + 2t² - (1/3)t³ m. Cari jarak yang dilalui oleh zarah itu dalam saat ke-7.",
+              "options": [
+                "4 1/3 m",
+                "67 2/3 m",
+                "72 m",
+                "13 1/3 m"
+              ],
+              "answer": 0,
+              "explanation": "Saat ke-7 ialah selang dari t = 6 ke t = 7. s(6) = 72 m dan s(7) = 67 2/3 m. Jarak = |67 2/3 - 72| = 4 1/3 m.",
+              "spokenText": "Pada kad tujuh, hitung jarak yang dilalui dalam saat ketujuh bagi fungsi sesaran dua belas ti tambah dua ti kuasa dua tolak satu per tiga ti kuasa tiga. Cari kedudukan pada saat keenam dan saat ketujuh sebelum mengambil nilai mutlak perbezaannya."
+            }
+          ],
+          "spokenText": "Uji kecekapan pengamiran kinematik kamu dalam zon empat ini. Pastikan nilai pemalar si dan selang masa saat ke en dikira dengan tepat."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 8.3 & Jambatan ke Aplikasi KBAT",
+          "takeaways": [
+            "Kamirkan pecutan kepada halaju (v = kamir a dt + c₁) dan halaju kepada sesaran (s = kamir v dt + c₂).",
+            "Sentiasa cari nilai pemalar c dengan menggantikan syarat awal atau syarat masa yang diberi dalam soalan.",
+            "Jarak dalam saat ke-n ialah |s(n) - s(n - 1)|, iaitu antara t = n - 1 hingga t = n."
+          ],
+          "examReminder": "Jika syarat diberi pada t = 1 s (bukan t = 0), JANGAN terus anggap pemalar c sama dengan nilai halaju itu — wajib gantikan t = 1 untuk mengira c!",
+          "nextLessonId": "amt5-8-4",
+          "nextLessonLabel": "Sambung Kelas 8.4: Aplikasi Kinematik",
+          "spokenText": "Hebat! Kamu telah menguasai pengamiran kinematik daripada pecutan hingga sesaran dalam lapan perpuluhan tiga. Sekarang mari melangkah ke kelas terakhir Matematik Tambahan Tingkatan Lima iaitu lapan perpuluhan empat untuk menyelesaikan masalah aplikasi dan kei bat gaya peperiksaan."
+        }
+      }
+    },
+    {
+      "id": "amt5-8-4",
+      "code": "8.4",
+      "title": "Aplikasi Kinematik & Jumlah Jarak Dilalui (KBAT)",
+      "shortTitle": "Aplikasi Kinematik",
+      "pages": "m.s. 272–274",
+      "sp": "SP 8.4.1",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Menggabungkan Pembezaan, Pengamiran & Jumlah Jarak Dalam KBAT",
+          "hook": "Dari larian atlet di trek sehingga pelancaran roket air, soalan KBAT SPM menggabungkan pembezaan, pengamiran, kamiran tentu serta pengesanan titik patah balik untuk membezakan sesaran bersih daripada jumlah jarak sebenar.",
+          "objectives": [
+            "Menggabungkan pembezaan (a = dv/dt) dan pengamiran (s = kamir v dt) untuk menyelesaikan masalah gerakan linear.",
+            "Menggunakan kamiran tentu atau pecahan segmen pada v = 0 bagi mencari jumlah jarak yang dilalui.",
+            "Menentukan pemalar tak diketahui m, n daripada syarat awal dan syarat pegun dalam soalan KBAT."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke kelas penutup Bab Lapan iaitu lapan perpuluhan empat mengikut buku teks muka surat dua ratus tujuh puluh dua hingga dua ratus tujuh puluh empat. Di sini kita gabungkan semua teknik pembezaan, pengamiran dan kamiran tentu untuk menakluki soalan aplikasi dunia nyata dan masalah kei bat es pi em."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Sesaran Bersih vs Jumlah Jarak, Kamiran Tentu & Pemalar m, n",
+          "diagramType": "am-kin-apps",
+          "diagramCaption": "Rajah 8.4: Apabila zarah berpatah balik (v = 0) pada t_1 di dalam selang [0, t_2], jumlah jarak mestilah dipecahkan kepada |s(t_1) - s(0)| + |s(t_2) - s(t_1)|.",
+          "formulaBox": "v >= 0: Jarak = kamir_a^b v dt   |   Ada v = 0 di t_1: Jumlah Jarak = |s(t_1) - s(0)| + |s(t_2) - s(t_1)|",
+          "diagramSpoken": "Rajah pada kad dua menjelaskan perbezaan antara sesaran bersih dengan jumlah jarak dilalui apabila zarah berpatah balik pada halaju sifar di masa ti satu. Kita mesti memecahkan selang masa di titik patah balik itu lalu menjumlahkan nilai mutlak kedua dua segmen.",
+          "conceptsSpoken": "Kad tiga merumuskan empat strategi utama aplikasi kinematik. Pertama, gabungkan pembezaan dan pengamiran apabila fungsi halaju diberi. Kedua, gunakan kamiran tentu jika arah gerakan tidak bertukar. Ketiga, pecahkan segmen jumlah jarak setiap kali zarah berhenti seketika. Keempat, tukarkan syarat gerakan kepada dua persamaan untuk mencari pemalar tak diketahui.",
+          "concepts": [
+            {
+              "term": "Gabungan Pembezaan & Pengamiran",
+              "desc": "Daripada fungsi v(t), bezakan ke bawah untuk mencari masa pecutan sifar (a = 0) dan kamirkan ke atas untuk memperoleh sesaran s(t)."
+            },
+            {
+              "term": "Kamiran Tentu (Halaju Sehala)",
+              "desc": "Jika v(t) >= 0 sepanjang selang [a, b] tanpa berpatah balik, jarak yang dilalui bersamaan kamiran tentu kamir_a^b v dt."
+            },
+            {
+              "term": "Pecah Segmen Jumlah Jarak",
+              "desc": "Sentiasa semak punca v = 0 dalam selang [0, T]. Jika ada t_1, hitung s(0), s(t_1), s(T) berasingan dan jumlahkan jarak mutlak setiap segmen."
+            },
+            {
+              "term": "Masalah Pemalar m dan n",
+              "desc": "Apabila a = m + nt diberi bersama dua syarat (cth. pecutan awal & masa pegun v = 0), bentuk dua persamaan untuk menyelesaikan m dan n."
+            }
+          ],
+          "spokenText": "Teliti strategi pada zon dua. Sebelum mengira jumlah jarak menggunakan fungsi sesaran atau kamiran tentu, langkah pertama yang wajib dilakukan ialah menguji sama ada halaju menjadi sifar di dalam julat masa yang diberi. Jika tiada punca, kamir terus; jika ada punca, wajib pecahkan segmen."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 13 & Masalah KBAT: Larian Fariza serta Pemalar m, n",
+          "examples": [
+            {
+              "title": "Contoh 1 (Buku Teks m.s. 272–273 Contoh 13): Larian Fariza & Kamiran Tentu",
+              "problem": "Halaju larian Fariza ialah v = 0.9t - 0.03t² m s⁻¹ untuk 0 <= t <= 30. Cari (a) masa apabila pecutannya sifar, dan (b) jarak yang dilalui dalam 30 saat.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bezakan v kepada a dan selesaikan a = 0",
+                  "math": "a = dv/dt = 0.9 - 0.06t = 0  ->  0.06t = 0.9  =>  t = 15 s",
+                  "note": "Halaju Fariza mencapai nilai maksimum pada masa t = 15 s."
+                },
+                {
+                  "label": "Langkah 2 — Sahkan halaju sehala (v >= 0)",
+                  "math": "v = 0.03t(30 - t) >= 0 bagi semua 0 <= t <= 30",
+                  "note": "Fariza berlari ke kanan sepanjang masa tanpa berpatah balik."
+                },
+                {
+                  "label": "Langkah 3 — Hitung jarak dengan kamiran tentu [0, 30]",
+                  "math": "Jarak = [0.45t² - 0.01t³]₀³⁰ = 0.45(900) - 0.01(27 000) = 405 - 270 = 135 m",
+                  "note": "Kamiran tentu halaju memberi luas di bawah graf v-t iaitu 135 m."
+                }
+              ],
+              "answer": "(a) t = 15 s; (b) 135 m.",
+              "spokenText": "Pada kad empat, kita teliti Contoh Tiga Belas mengenai larian Fariza. Bezakan fungsi halaju untuk memperoleh masa pecutan sifar iaitu lima belas saat. Oleh sebab halaju sentiasa positif sepanjang tiga puluh saat, kamiran tentu dari sifar hingga tiga puluh memberi jarak larian tepat seratus tiga puluh lima meter."
+            },
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 271 KBAT Q3): Pemalar m, n & Jumlah Jarak 9 Saat",
+              "problem": "Zarah melalui O dengan v = -12 m s⁻¹ dan a = -10 m s⁻². Diberi a = m + nt dan zarah pegun pada t = 6 s. Cari m, n dan jumlah jarak dalam 9 saat pertama.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Cari m daripada a(0) dan n daripada v(6) = 0",
+                  "math": "t=0: m = -10  |  v = 0.5nt² - 10t - 12  |  v(6)=0 -> 18n - 72 = 0 => n = 4",
+                  "note": "Maka fungsi halaju penuh ialah v = 2t² - 10t - 12."
+                },
+                {
+                  "label": "Langkah 2 — Kamir v ke s & nilai pada t = 0, 6, 9",
+                  "math": "s = (2/3)t³ - 5t² - 12t  |  s(0) = 0, s(6) = -108 m, s(9) = -27 m",
+                  "note": "Zarah berpatah balik sekali pada t = 6 s (punca positif tunggal v = 0)."
+                },
+                {
+                  "label": "Langkah 3 — Jumlahkan jarak setiap segmen arah",
+                  "math": "Jumlah jarak = |-108 - 0| + |-27 - (-108)| = 108 + 81 = 189 m",
+                  "note": "Sesaran bersih ialah -27 m, tetapi jumlah jarak ialah 189 m!"
+                }
+              ],
+              "answer": "m = -10, n = 4; jumlah jarak dalam 9 saat pertama = 189 m.",
+              "spokenText": "Kad lima membimbing soalan kei bat penuh dengan pemalar em dan en. Pecutan awal negatif sepuluh memberi em sama dengan negatif sepuluh, manakala syarat berhenti seketika pada saat keenam memberi en sama dengan empat. Mengamirkan halaju kepada sesaran pada sifar, enam dan sembilan saat menghasilkan jumlah jarak seratus lapan tambah lapan puluh satu bersamaan seratus lapan puluh sembilan meter."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh aplikasi dan kei bat di zon tiga. Apabila halaju sentiasa positif seperti larian Fariza, kamiran tentu sudah memadai. Namun apabila zarah bermula dengan halaju negatif lalu berpatah balik, wajib pecahkan kepada segmen sebelum dan selepas titik berhenti seketika."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 8.4 & KBAT SPM",
+          "checks": [
+            {
+              "q": "Sebiji roket air dilancarkan dari tanah (t = 0, s = 0) dengan halaju v = 20 - 10t m s⁻¹. Hitung ketinggian maksimum, dalam m, yang dicapai oleh roket itu.",
+              "options": [
+                "20 m",
+                "10 m",
+                "40 m",
+                "2 m"
+              ],
+              "answer": 0,
+              "explanation": "s = kamir (20 - 10t) dt = 20t - 5t² (c = 0). Roket berhenti seketika di puncak apabila v = 0 -> t = 2 s. s_maks = 20(2) - 5(4) = 20 m.",
+              "spokenText": "Soalan pertama pada kad enam menguji aplikasi roket air. Kamirkan halaju dua puluh tolak sepuluh ti untuk memperoleh fungsi sesaran, cari masa roket berhenti seketika di puncak apabila halaju sifar, dan hitung ketinggian maksimumnya."
+            },
+            {
+              "q": "Suatu zarah melalui O dengan halaju v = t² - 6t + 8 m s⁻¹ dan berhenti seketika di titik P serta titik R. Hitung jarak, dalam m, antara P dengan R.",
+              "options": [
+                "4/3 m",
+                "8/3 m",
+                "20/3 m",
+                "2 m"
+              ],
+              "answer": 0,
+              "explanation": "v = (t - 2)(t - 4) = 0 -> zarah pegun di P (t = 2) dan R (t = 4). s = (1/3)t³ - 3t² + 8t. s(2) = 20/3 m dan s(4) = 16/3 m. Jarak PR = |16/3 - 20/3| = 4/3 m.",
+              "spokenText": "Pada kad tujuh untuk soalan penutup bab, cari masa zarah berhenti seketika di titik pi dan ar daripada fungsi halaju ti kuasa dua tolak enam ti tambah lapan. Kamirkan kepada fungsi sesaran dan hitung jarak mutlak di antara kedua dua titik tersebut."
+            }
+          ],
+          "spokenText": "Cuba jawab dua soalan aplikasi dan kei bat dalam zon empat ini untuk mengesahkan penguasaan lengkap Bab Lapan sebelum menempuh ujian topikal."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 8! Sedia Untuk Latihan Topikal Kinematik Gerakan Linear",
+          "takeaways": [
+            "Gunakan v = ds/dt dan a = dv/dt untuk membeza; v = kamir a dt + c₁ dan s = kamir v dt + c₂ untuk mengamir.",
+            "Sentiasa cari pemalar pengamiran c dan uji punca v = 0 sebelum mengira jumlah jarak.",
+            "Anda telah menamatkan keseluruhan Bab 8 Kinematik Gerakan Linear mengikut buku teks KSSM Tingkatan 5!"
+          ],
+          "examReminder": "Dalam soalan KBAT SPM, jangan kelirukan 'sesaran dari O' (boleh negatif) dengan 'jumlah jarak dilalui' (sentiasa pecah segmen pada v = 0)!",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Latihan Topikal Bab 8 Kinematik Gerakan Linear",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan keseluruhan Bab Lapan Kinematik Gerakan Linear serta keseluruhan sukatan Matematik Tambahan Tingkatan Lima daripada konsep sesaran hingga aplikasi kei bat. Teruskan dengan latihan topikal Bab Lapan untuk menggilap kepantasan dan ketepatan kamu menjelang peperiksaan es pi em."
+        }
+      }
+    }
+  ]
+}

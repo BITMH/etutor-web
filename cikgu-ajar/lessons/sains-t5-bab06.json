@@ -1,0 +1,854 @@
+{
+  "chapterId": "sains-t5-bab06",
+  "form": 5,
+  "subject": "Sains",
+  "subjectCode": "55",
+  "bab": 6,
+  "title": "Elektrokimia",
+  "pages": "m.s. 184–211",
+  "spRange": "SP 6.1.1 – 6.2.2",
+  "summary": "Kuasai prinsip Sel Elektrolitik dan perbezaan elektrolit dengan bukan elektrolit, elektrolisis leburan PbBr2 serta larutan akueus mengikut Siri Elektrokimia, faktor kepekatan elektrolit dan jenis elektrod, empat aplikasi elektrolisis industri (pengekstrakan, penulenan, penyaduran dan elektro-penggumpalan), serta Sel Kimia ringkas dan penjana tenaga semula jadi mengikut buku teks KSSM Sains Tingkatan 5.",
+  "practiceUrl": "../kssm/tingkatan-5/sains/bab-6/",
+  "lessons": [
+    {
+      "id": "sn5-6-1",
+      "code": "6.1–6.2",
+      "title": "Sel Elektrolitik, Elektrolit Leburan/Akueus & Siri Elektrokimia Ion Dinyahcas",
+      "shortTitle": "Sel Elektrolitik & Siri Elektrokimia",
+      "pages": "m.s. 186–196",
+      "sp": "SP 6.1.1 – 6.1.3",
+      "durationMin": 7,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bagaimana Arus Elektrik Menguraikan Garam Pepejal Menjadi Logam dan Gas?",
+          "diagramType": "s5-b06-sel-elektrolitik",
+          "diagramCaption": "Rajah 6.1: Struktur Sel Elektrolitik lengkap menunjukkan bateri, anod (+), katod (-) dan pergerakan ion dalam leburan PbBr2.",
+          "hook": "Serbuk plumbum(II) bromida yang kering tidak menyalakan mentol sama sekali, tetapi sebaik sahaja dipanaskan hingga melebur, gas perang beracun terbebas di anod dan logam kelabu plumbum terbentuk di katod. Mengapa?",
+          "objectives": [
+            "Membezakan Sel Elektrolitik dengan Sel Kimia serta mengenal pasti elektrolit dan bukan elektrolit.",
+            "Menghuraikan komponen Sel Elektrolitik dan proses nyahcas ion dalam leburan PbBr2 (Eksperimen 6.1).",
+            "Menentukan ion yang dipilih untuk dinyahcas dalam larutan akueus berdasarkan Siri Elektrokimia (Eksperimen 6.2)."
+          ],
+          "spokenText": "Selamat datang ke kelas Sains tingkatan lima bab enam iaitu Elektrokimia. Tahukah kamu bahawa bateri kereta elektrik dan penyaduran emas beroperasi melalui tindak balas antara elektrik dengan kimia? Dalam pelajaran ini, kamu akan mempelajari komponen sel elektrolitik, perbezaan elektrolit dengan bukan elektrolit, eksperimen leburan plumbum dua bromida serta pemilihan ion mengikut siri elektrokimia.",
+          "image": {
+            "src": "images/sains/sn5-6-1-c1.webp",
+            "alt": "Bagaimana Arus Elektrik Menguraikan Garam Pepejal Menjadi Logam dan Gas?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn5-6-1.mp4",
+            "poster": "images/sains/sn5-6-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Elektrolit vs Bukan Elektrolit",
+          "title": "Komponen Sel Elektrolitik & Jadual 6.1 (Ion Bebas Bergerak)",
+          "facts": [
+            {
+              "lead": "Sel Elektrolitik vs Sel Kimia:",
+              "text": "Sel elektrolitik menggunakan arus elektrik daripada bateri untuk memacu tindak balas kimia (Tenaga elektrik -> Tenaga kimia). Sel kimia pula menjana elektrik daripada dua logam berbeza (Tenaga kimia -> Tenaga elektrik)."
+            },
+            {
+              "lead": "Elektrolit (Jadual 6.1):",
+              "text": "Sebatian ion dalam keadaan LEBURAN atau AKUEUS (cth. leburan PbBr2, leburan NaCl, larutan CuSO4, larutan NaOH) kerana mempunyai ion bebas bergerak untuk mengkonduksikan elektrik."
+            },
+            {
+              "lead": "Bukan Elektrolit & Pepejal Ionik:",
+              "text": "Molekul neutral seperti naftalena, asetamida, larutan glukosa dan etanol tidak mengion dan tidak mengalirkan elektrik; pepejal serbuk PbBr2 juga gagal mengkonduksi kerana ionnya terikat tetap dalam kekisi."
+            }
+          ],
+          "analogy": "Ion dalam pepejal umpama murid yang duduk terikat di kerusi dewan; sebaik sahaja melebur atau larut dalam air, mereka bebas bergerak membawa cas elektrik merentasi elektrolit.",
+          "spokenText": "Bidang elektrokimia melibatkan dua sel utama iaitu sel elektrolitik yang menukarkan tenaga elektrik kepada tenaga kimia, serta sel kimia yang menukarkan tenaga kimia kepada tenaga elektrik. Elektrolit ialah sebatian ion dalam keadaan leburan atau akueus kerana mengandungi ion bebas bergerak. Sebaliknya, bahan molekul neutral seperti glukosa, etanol, naftalena dan asetamida serta pepejal ionik kering tidak mengkonduksikan elektrik."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Pergerakan Ion & Eksperimen 6.1",
+          "title": "Bagaimana Leburan Plumbum(II) Bromida Dinyahcas di Anod dan Katod?",
+          "chain": [
+            {
+              "step": "Pemanasan Hingga Melebur",
+              "text": "Serbuk PbBr2 dipanaskan di dalam mangkuk pijar di dalam kebuk wasap sehingga lebur, membebaskan ion Pb2+ dan Br- bergerak bebas lalu mentol menyala."
+            },
+            {
+              "step": "Anod (+) Menarik Anion Br-",
+              "text": "Ion bromida (Br-) bergerak ke anod (terminal positif bateri), lalu menderma elektron untuk menjadi molekul gas bromin berwarna perang yang beracun."
+            },
+            {
+              "step": "Katod (-) Menarik Kation Pb2+",
+              "text": "Ion plumbum(II) (Pb2+) bergerak ke katod (terminal negatif bateri), lalu menerima elektron untuk membentuk enapan pepejal kelabu logam plumbum."
+            }
+          ],
+          "mnemonic": "Hafal pasangan Anod-Katod: Anod = Positif (tarik Anion yang Derma elektron); Katod = Negatif (tarik Kation yang Terima elektron)!",
+          "spokenText": "Dalam eksperimen enam perpuluhan satu, serbuk plumbum dua bromida dipanaskan hingga melebur di dalam kebuk wasap kerana gas bromin yang terbebas bersifat beracun dan mengakis. Anod ialah elektrod yang disambungkan ke terminal positif bateri untuk menarik anion bromida yang menderma elektron menjadi gas perang bromin. Katod pula pada terminal negatif menarik kation plumbum untuk menerima elektron menjadi enapan kelabu plumbum."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Siri Elektrokimia (Rajah 6.7)",
+          "title": "Faktor 1: Kedudukan Ion dalam Siri Elektrokimia & Ujian Gas",
+          "diagramType": "s5-b06-siri-elektrokimia",
+          "diagramCaption": "Rajah 6.2: Susunan kation dan anion dalam Siri Elektrokimia (ion di bahagian bawah lebih mudah dinyahcas) berserta ujian gas oksigen dan hidrogen.",
+          "clauses": [
+            {
+              "clause": "Susunan Kation (Atas -> Bawah):",
+              "text": "K+, Na+, Ca2+, Mg2+, Al3+, Zn2+, Fe2+, Sn2+, Pb2+, H+, Cu2+, Ag+. Ion lebih BAWAH (kurang elektropositif) lebih mudah dinyahcas di katod (H+ mengatasi Na+/Mg2+, manakala Cu2+/Ag+ mengatasi H+)."
+            },
+            {
+              "clause": "Susunan Anion (Atas -> Bawah):",
+              "text": "F-, SO4^2-, NO3-, Cl-, Br-, I-, OH-. Dalam larutan akueus cair dengan elektrod karbon, ion OH- berada paling bawah (kurang elektronegatif) lalu paling mudah dinyahcas membebaskan gas O2."
+            },
+            {
+              "clause": "Info Sains Ujian Gas (m.s. 195):",
+              "text": "Gas Oksigen (O2): kayu uji BERBARA dimasukkan ke dalam tabung uji menyala semula. Gas Hidrogen (H2): kayu uji BERNYALA di mulut tabung uji berbunyi 'pop'."
+            }
+          ],
+          "spokenText": "Dalam larutan akueus, kehadiran air menambah ion hidrogen dan ion hidroksida untuk bersaing dengan ion garam. Mengikut siri elektrokimia, ion yang berada lebih bawah dalam siri lebih mudah dinyahcas kerana kurang elektropositif bagi kation dan kurang elektronegatif bagi anion. Untuk mengesahkan gas yang terbebas, kayu uji berbara menyala semula bagi gas oksigen, manakala kayu uji bernyala berbunyi pop bagi gas hidrogen.",
+          "image": {
+            "src": "images/sains/sn5-6-1-c4.webp",
+            "alt": "Faktor 1: Kedudukan Ion dalam Siri Elektrokimia & Ujian Gas",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham Satu",
+          "title": "Mengenal Pasti Hasil Leburan PbBr2 dan Langkah Keselamatan",
+          "q": "Semasa menjalankan Eksperimen 6.1 ke atas leburan plumbum(II) bromida menggunakan dua rod karbon, apakah hasil di anod dan katod serta mengapakah ia dilakukan di dalam kebuk wasap?",
+          "options": [
+            "Anod: Gas bromin perang | Katod: Enapan kelabu plumbum | Kebuk wasap mengelak sedutan gas bromin beracun",
+            "Anod: Enapan kelabu plumbum | Katod: Gas oksigen | Kebuk wasap menyejukkan mentol",
+            "Anod: Gas hidrogen | Katod: Gas bromin perang | Kebuk wasap menaikkan suhu pepejal",
+            "Mentol tidak menyala kerana leburan plumbum(II) bromida ialah bukan elektrolit"
+          ],
+          "answer": 0,
+          "explanation": "Anion Br- bergerak ke anod (+) membebaskan gas bromin berwarna perang yang beracun (wajib dalam kebuk wasap), manakala kation Pb2+ ke katod (-) menjadi enapan kelabu logam plumbum.",
+          "spokenText": "Semak pemahaman kamu tentang eksperimen leburan plumbum dua bromida. Apakah hasil yang terbentuk pada anod dan katod setelah pepejal itu melebur, serta mengapakah penyiasatan ini wajib dijalankan di dalam kebuk wasap?"
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Kes Na2SO4(aq) vs CuSO4(aq)",
+          "title": "Contoh Siri Elektrokimia dalam Eksperimen 6.2 & Larutan CuSO4",
+          "facts": [
+            {
+              "lead": "Larutan Na2SO4(aq) / Mg(NO3)2(aq) dengan Karbon:",
+              "text": "Di katod, ion H+ dipilih (lebih bawah daripada Na+/Mg2+) menghasilkan gas H2. Di anod, ion OH- dipilih (lebih bawah daripada SO4^2-/NO3-) menghasilkan gas O2."
+            },
+            {
+              "lead": "Larutan CuSO4(aq) dengan Karbon (m.s. 194):",
+              "text": "Ion hadir ialah Cu2+, H+, SO4^2- dan OH-. Di katod, ion Cu2+ lebih bawah daripada H+ lalu dipilih dinyahcas membentuk enapan perang logam kuprum, sementara OH- di anod membebaskan gas O2."
+            },
+            {
+              "lead": "Mengapa Warna Biru CuSO4 Semakin Pudar?",
+              "text": "Kerana ion Cu2+ terus dinyahcas menjadi atom kuprum pada katod tanpa digantikan, menyebabkan kepekatan ion Cu2+ dalam larutan berkurang."
+            }
+          ],
+          "mnemonic": "Ingat mnemonik kation: Kalau Nak Cari Makanan Ada Zat Ferum Sedap Pergi Hutan Cari Ayam (K, Na, Ca, Mg, Al, Zn, Fe, Sn, Pb, H, Cu, Ag)!",
+          "spokenText": "Mari bandingkan larutan natrium sulfat dengan larutan kuprum dua sulfat menggunakan elektrod karbon. Dalam natrium sulfat atau magnesium nitrat, ion hidrogen menghasilkan gas hidrogen di katod dan ion hidroksida menghasilkan gas oksigen di anod. Sebaliknya, dalam kuprum dua sulfat, ion kuprum dua lebih bawah daripada ion hidrogen, maka enapan perang kuprum terbentuk di katod dan warna biru larutan semakin pudar.",
+          "image": {
+            "src": "images/sains/sn5-6-1-c6.webp",
+            "alt": "Contoh Siri Elektrokimia dalam Eksperimen 6.2 & Larutan CuSO4",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Leburan vs Akueus",
+          "title": "Perbandingan Elektrolisis Sebatian Lebur vs Larutan Akueus (Karbon)",
+          "columns": [
+            "Elektrolisis Leburan (cth. PbBr2)",
+            "Elektrolisis Larutan Akueus (cth. Na2SO4)"
+          ],
+          "rows": [
+            {
+              "aspect": "Bilangan Jenis Ion Hadir",
+              "left": "Hanya 2 jenis ion daripada sebatian garam itu sahaja (cth. Pb2+ dan Br-).",
+              "right": "4 jenis ion: kation & anion garam ditambah ion H+ dan ion OH- daripada air."
+            },
+            {
+              "aspect": "Persaingan Nyahcas Ion",
+              "left": "Tiada persaingan ion; kedua-dua kation dan anion sebatian terus dinyahcas.",
+              "right": "Berlaku persaingan; ion yang lebih bawah dalam Siri Elektrokimia dipilih dinyahcas."
+            },
+            {
+              "aspect": "Hasil Elektrod Lazim",
+              "left": "Logam tulen di katod dan unsur bukan logam (cth. gas halogen) di anod.",
+              "right": "Gas H2 atau logam kurang elektropositif (Cu/Ag) di katod; gas O2 di anod larutan cair."
+            }
+          ],
+          "mnemonic": "Leburan = 2 ion (terus nyahcas); Akueus = 4 ion (+ H+ dan OH-, ikut tangga Siri Elektrokimia)!",
+          "spokenText": "Jangan keliru antara elektrolisis leburan dengan larutan akueus. Dalam sebatian leburan seperti plumbum dua bromida, hanya dua jenis ion hadir tanpa persaingan, maka logam plumbum dan gas bromin terus terhasil. Dalam larutan akueus pula, molekul air membekalkan ion hidrogen dan ion hidroksida, jadi empat jenis ion bersaing mengikut kedudukan dalam siri elektrokimia."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Info Sains Proses Nyahcas",
+          "title": "Bagaimana Kation dan Anion Menjadi Atom atau Molekul Neutral?",
+          "facts": [
+            {
+              "lead": "Nyahcas di Katod (-):",
+              "text": "Kation bercas positif bergerak ke katod yang kaya elektron dan MENERIMA elektron untuk membentuk atom logam neutral (cth. Cu2+ -> Cu) atau molekul gas hidrogen (H+ -> H2)."
+            },
+            {
+              "lead": "Nyahcas di Anod (+):",
+              "text": "Anion bercas negatif bergerak ke anod dan MENDERMA elektron untuk membentuk atom atau molekul gas neutral seperti gas bromin (Br2) atau gas oksigen (O2)."
+            },
+            {
+              "lead": "Sebab Kertas 2 Pemilihan Ion (Sumatif 6 S2d):",
+              "text": "Sentiasa nyatakan frasa tepat: 'Ion H+ dipilih untuk dinyahcas di katod kerana ion H+ kurang elektropositif berbanding ion Na+ dalam Siri Elektrokimia'."
+            }
+          ],
+          "analogy": "Katod negatif berkongsi elektron dengan kation yang kekurangan elektron, manakala anod positif mengutip lebihan elektron daripada anion supaya semuanya menjadi neutral.",
+          "spokenText": "Proses nyahcas bermaksud ion kehilangan cas elektriknya untuk bertukar menjadi atom atau molekul neutral. Di katod yang disambung pada terminal negatif, kation menerima elektron menjadi atom neutral seperti kuprum atau gas hidrogen. Di anod pula, anion menderma elektron menjadi gas seperti oksigen atau bromin. Pastikan juga kamu tidak tertukar antara kayu uji berbara untuk oksigen dengan kayu uji bernyala untuk hidrogen.",
+          "image": {
+            "src": "images/sains/sn5-6-1-c8.webp",
+            "alt": "Bagaimana Kation dan Anion Menjadi Atom atau Molekul Neutral?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham Dua",
+          "title": "Menentukan Ion Dinyahcas Dalam Larutan CuSO4 dan Ujian Gas",
+          "q": "Apabila larutan CuSO4(aq) 0.5 mol dm^-3 dielektrolisis menggunakan elektrod karbon, apakah pemerhatian di katod, anod dan warna larutan?",
+          "options": [
+            "Katod: Enapan perang kuprum | Anod: Gas O2 (nyalakan kayu uji berbara) | Larutan: Warna biru semakin pudar",
+            "Katod: Gelembung gas H2 | Anod: Enapan perang kuprum | Larutan: Warna biru semakin pekat",
+            "Katod: Enapan perak | Anod: Gas bromin perang | Larutan: Bertukar hijau",
+            "Katod: Tiada perubahan | Anod: Gas hidrogen bunyi pop | Larutan: Kekal biru tua"
+          ],
+          "answer": 0,
+          "explanation": "Ion Cu2+ lebih bawah daripada H+ lalu dinyahcas menjadi enapan perang Cu di katod (warna biru pudar kerana kepekatan Cu2+ turun), manakala ion OH- dinyahcas menjadi gas O2 di anod.",
+          "spokenText": "Uji kefahaman kamu ke atas larutan kuprum dua sulfat menggunakan elektrod karbon. Apakah pemerhatian yang terbentuk pada katod dan anod serta bagaimana warna biru larutan berubah sepanjang eksperimen?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Jawapan Kertas 2",
+          "title": "Menganalisis Sel Elektrolitik NaNO3 (Praktis Sumatif 6 Soalan 2)",
+          "marks": "Bahagian B · Struktur (4 Markah)",
+          "question": "Elektrod karbon P disambung ke terminal positif bateri manakala elektrod karbon Q disambung ke terminal negatif di dalam larutan natrium nitrat, NaNO3(aq). Namakan elektrod P dan Q, serta nyatakan ion yang dipilih untuk dinyahcas di Q berserta alasannya. [4 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Identiti Elektrod P & Q:",
+              "text": "P ialah anod (disambung ke terminal positif), manakala Q ialah katod (disambung ke terminal negatif)."
+            },
+            {
+              "code": "F2",
+              "label": "Ion Tertarik ke Katod Q:",
+              "text": "Ion natrium (Na+) dan ion hidrogen (H+) bergerak menuju ke katod Q."
+            },
+            {
+              "code": "F3",
+              "label": "Ion Dipilih Dinyahcas:",
+              "text": "Ion hidrogen (H+) dipilih untuk dinyahcas di katod Q menghasilkan gas hidrogen (H2)."
+            },
+            {
+              "code": "H1",
+              "label": "Alasan Skema KSSM:",
+              "text": "Ion H+ kurang elektropositif (berada lebih bawah) berbanding ion Na+ dalam Siri Elektrokimia."
+            }
+          ],
+          "tip": "Untuk penerangan di anod pula, guna istilah 'kurang elektronegatif' (ion OH- kurang elektronegatif berbanding ion NO3-); untuk katod, guna 'kurang elektropositif'!",
+          "spokenText": "Dalam soalan kertas dua larutan natrium nitrat dengan dua elektrod karbon, kenal pasti terminal bateri dahulu supaya tidak tersilap anod dan katod. Elektrod pada terminal positif ialah anod dan menarik anion, manakala terminal negatif ialah katod menarik kation. Pada katod, ion hidrogen dipilih kerana kurang elektropositif berbanding ion natrium dalam siri elektrokimia."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan Aplikasi",
+          "title": "Menguji Pengkonduksian Bahan Berdasarkan Keadaan Ion",
+          "q": "Antara bahan berikut, manakah TIDAK dapat menyalakan mentol dalam sel elektrolitik walaupun dipanaskan hingga melebur?",
+          "options": [
+            "Plumbum(II) bromida",
+            "Natrium klorida",
+            "Naftalena dan asetamida",
+            "Larutan kuprum(II) sulfat"
+          ],
+          "answer": 2,
+          "explanation": "Naftalena dan asetamida (Jadual 6.1) ialah sebatian kovalen bermolekul neutral tanpa ion bebas bergerak walaupun dalam keadaan lebur, maka kedua-duanya ialah bukan elektrolit.",
+          "spokenText": "Soalan aplikasi terakhir untuk bahagian ini. Antara bahan makmal daripada jadual enam perpuluhan satu berikut, bahan manakah tergolong sebagai bukan elektrolit yang gagal menyalakan mentol walaupun telah dileburkan?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran",
+          "title": "Rumusan 6.1–6.2: Sel Elektrolitik & Siri Elektrokimia",
+          "takeaways": [
+            "Elektrolit (sebatian ion lebur atau akueus) mengkonduksikan elektrik; bukan elektrolit (glukosa, etanol, naftalena, asetamida) dan pepejal ionik tidak mengkonduksikan elektrik.",
+            "Dalam sel elektrolitik: Anod (+) menarik anion (derma elektron), Katod (-) menarik kation (terima elektron).",
+            "Mengikut Siri Elektrokimia, ion di bahagian bawah lebih mudah dinyahcas (H+, Cu2+, Ag+ di katod; OH- di anod). Ujian O2: kayu uji berbara menyala; Ujian H2: kayu uji bernyala bunyi 'pop'."
+          ],
+          "mnemonic": "Anod = Positif (Anion Derma elektron); Katod = Negatif (Kation Terima elektron) — Sentiasa ikut bawah tangga Siri Elektrokimia!",
+          "examReminder": "Fokus Peperiksaan: Ingat kebuk wasap bagi Br2 beracun dan bezakan kayu uji berbara (O2) vs bernyala (H2).",
+          "nextLessonId": "sn5-6-2",
+          "nextLessonLabel": "Sambung 6.3–6.4: Faktor Kepekatan, Jenis Elektrod & Aplikasi Industri",
+          "spokenText": "Tahniah kerana berjaya menguasai asas sel elektrolitik, eksperimen leburan plumbum dua bromida serta pemilihan ion mengikut siri elektrokimia. Ingat kata kunci kurang elektropositif bagi katod dan kurang elektronegatif bagi anod. Dalam pelajaran seterusnya, kita akan mengkaji bagaimana kepekatan dan jenis elektrod mengubah hasil elektrolisis serta empat aplikasi utama dalam industri.",
+          "image": {
+            "src": "images/sains/sn5-6-1-c12.webp",
+            "alt": "Rumusan 6.1–6.2: Sel Elektrolitik & Siri Elektrokimia",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sn5-6-2",
+      "code": "6.3–6.4",
+      "title": "Faktor Kepekatan Elektrolit, Jenis Elektrod & Aplikasi Elektrolisis Industri",
+      "shortTitle": "Kepekatan, Jenis Elektrod & Industri",
+      "pages": "m.s. 197–203",
+      "sp": "SP 6.1.3 – 6.1.4",
+      "durationMin": 7,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Mengapa NaCl Pekat Bebas Gas Klorin dan Anod Kuprum Mengekalkan Warna Biru?",
+          "diagramType": "s5-b06-kepekatan-elektrod",
+          "diagramCaption": "Rajah 6.3: Kesan faktor kepekatan elektrolit (NaCl/HCl pekat vs cair) serta faktor jenis elektrod (karbon lengai vs kuprum aktif dalam CuSO4).",
+          "hook": "Siri Elektrokimia boleh dipintas oleh dua faktor lain: kepekatan ion halida yang tinggi dan penggunaan elektrod logam aktif. Bagaimana pula prinsip yang sama menyadur sudu perak dan merawat air sisa kilang?",
+          "objectives": [
+            "Menghuraikan kesan kepekatan ion halida di anod dan ujian kertas litmus lembap (Eksperimen 6.3).",
+            "Membandingkan elektrod lengai (karbon) dengan elektrod aktif (kuprum/argentum) dalam Eksperimen 6.4.",
+            "Menjelaskan empat aplikasi elektrolisis industri: pengekstrakan, penulenan, penyaduran dan elektro-penggumpalan."
+          ],
+          "spokenText": "Selamat kembali ke kelas Sains tingkatan lima bab enam. Mengapakah larutan natrium klorida pekat membebaskan gas klorin di anod dan bukannya gas oksigen? Mengapakah warna biru kuprum dua sulfat kekal sama apabila menggunakan elektrod kuprum? Hari ini kita akan membongkar faktor kepekatan dan jenis elektrod serta empat aplikasi industri termasuk penyaduran dan rawatan air sisa.",
+          "image": {
+            "src": "images/sains/sn5-6-2-c1.webp",
+            "alt": "Mengapa NaCl Pekat Bebas Gas Klorin dan Anod Kuprum Mengekalkan Warna Biru?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn5-6-2.mp4",
+            "poster": "images/sains/sn5-6-2-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Faktor 2 & Faktor 3",
+          "title": "Faktor Kepekatan Halida (Eksperimen 6.3) & Jenis Elektrod (Eksperimen 6.4)",
+          "facts": [
+            {
+              "lead": "Faktor Kepekatan (NaCl / HCl 1.0 M vs 0.0001 M):",
+              "text": "HANYA mengubah hasil ANOD bagi larutan halida pekat: kepekatan tinggi ion Cl- menyebabkan Cl- dipilih (mengatasi OH-) membebaskan gas klorin (Cl2). Di katod, ion H+ tetap dipilih menjadi gas H2!"
+            },
+            {
+              "lead": "Info Sains Kertas Litmus Lembap (m.s. 198):",
+              "text": "Gas halogen (Cl2) menukarkan kertas litmus biru lembap kepada merah lalu MELUNTURKAN warnanya (putih). Gas asid menukarkan litmus biru ke merah tanpa luntur; gas alkali menukarkan merah ke biru."
+            },
+            {
+              "lead": "Faktor Jenis Elektrod (Cu dalam CuSO4 / Ag dalam AgNO3):",
+              "text": "Jika logam anod sama dengan ion logam dalam elektrolit, tiada anion dinyahcas di anod. Atom kuprum anod mengion melarut menjadi Cu2+ (anod menipis) pada kadar sama dengan enapan di katod, maka warna biru larutan KEKAL MALAR."
+            }
+          ],
+          "mnemonic": "Kepekatan pekat = halida di ANOD (katod kekal H2)! Elektrod sama jenis = ANOD MELARUT, kepekatan larutan KEKAL MALAR!",
+          "spokenText": "Dua faktor tambahan dalam pemilihan ion ialah kepekatan elektrolit dan jenis elektrod. Dalam larutan natrium klorida atau asid hidroklorik pekat satu mol per desimeter padu, ion klorida sangat pekat lalu dipilih di anod membebaskan gas klorin yang melunturkan kertas litmus biru lembap, manakala katod tetap membebaskan gas hidrogen. Jika elektrod kuprum digunakan dalam kuprum dua sulfat pula, anod kuprum melarut supaya warna biru kekal malar."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Mengapa Kepekatan Larutan Kuprum Tidak Berubah?",
+          "title": "Keseimbangan Pengionan Anod dan Nyahcas Katod dengan Elektrod Aktif",
+          "chain": [
+            {
+              "step": "Anod Kuprum (+) Mengion",
+              "text": "Atom kuprum pada anod aktif melepaskan elektron lalu mengion ke dalam larutan membentuk ion Cu2+. Jisim anod berkurang dan menipis."
+            },
+            {
+              "step": "Katod (-) Menerima Enapan",
+              "text": "Ion Cu2+ dari larutan bergerak ke katod, menerima elektron dan dinyahcas menjadi atom kuprum yang terenap lalu menebalkan katod."
+            },
+            {
+              "step": "Kadar Sama = Warna Biru Malar",
+              "text": "Oleh sebab kadar pengionan atom Cu di anod sama dengan kadar nyahcas ion Cu2+ di katod, kepekatan ion Cu2+ dalam larutan tidak berubah dan warna biru kekal malar."
+            }
+          ],
+          "analogy": "Seperti tangki air yang paip masuknya (anod) mengisi satu liter sesaat dan paip keluarnya (katod) mengalirkan satu liter sesaat — paras air (kepekatan ion Cu2+) kekal malar!",
+          "spokenText": "Soalan kertas dua kerap menanyakan sebab kepekatan larutan kuprum dua sulfat atau argentum nitrat tidak berubah apabila menggunakan elektrod logam yang sama jenis. Jawapannya ialah tiada anion dinyahcas di anod, sebaliknya atom logam anod mengion menjadi ion ke dalam larutan. Kadar atom logam mengion di anod adalah sama dengan kadar ion logam dinyahcas lalu terenap di katod."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Empat Aplikasi Elektrolisis Industri",
+          "title": "Pengekstrakan, Penulenan, Penyaduran & Elektro-penggumpalan",
+          "diagramType": "s5-b06-aplikasi-industri",
+          "diagramCaption": "Rajah 6.4: Empat aplikasi industri utama elektrolisis daripada pengekstrakan aluminium hingga rawatan air sisa elektro-penggumpalan.",
+          "clauses": [
+            {
+              "clause": "1. Pengekstrakan & 2. Penulenan Logam:",
+              "text": "Logam reaktif (K, Na, Ca, Mg, Al) diekstrak secara elektrolisis LEBURAN bijih (cth. Al2O3 bercampur kriolit). Dalam penulenan logam, logam TAK TULEN dijadikan ANOD (+) yang melarut dan logam TULEN sebagai KATOD (-)."
+            },
+            {
+              "clause": "3. Penyaduran Logam (Tahan Kakisan & Menarik):",
+              "text": "Objek yang ingin disadur (sudu atau paku besi) wajib dijadikan KATOD (-), kepingan logam penyadur (emas, perak, kuprum) sebagai ANOD (+), dan elektrolit mengandungi ion logam penyadur (cth. AgNO3 / CuSO4)."
+            },
+            {
+              "clause": "4. Pengolahan Air Sisa Secara Elektro-penggumpalan (Rajah 6.12):",
+              "text": "Anod aluminium mengion menjadi ion Al3+ manakala katod membebaskan gas H2. Ion Al3+, ion OH- dan bahan pencemar bergabung membentuk gumpalan FLOK (terapung dibawa gas H2 atau tenggelam ke dasar)."
+            }
+          ],
+          "spokenText": "Subtopik ini turut merangkumi empat aplikasi elektrolisis dalam industri. Pertama, pengekstrakan logam reaktif seperti aluminium daripada leburan bijihnya bersama kriolit. Kedua, penulenan logam dengan meletakkan logam tak tulen di anod dan logam tulen di katod. Ketiga, penyaduran objek tahan karat dengan meletakkan objek di katod. Keempat, rawatan air sisa melalui elektropenggumpalan yang membentuk flok.",
+          "image": {
+            "src": "images/sains/sn5-6-2-c4.webp",
+            "alt": "Pengekstrakan, Penulenan, Penyaduran & Elektro-penggumpalan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham Satu",
+          "title": "Menguji Faktor Kepekatan dan Kertas Litmus Lembap",
+          "q": "Dalam Eksperimen 6.3 menggunakan asid hidroklorik pekat (1.0 mol dm^-3) dan elektrod karbon, apakah hasil di anod dan katod serta keputusan ujian kertas litmus biru lembap di anod?",
+          "options": [
+            "Anod: Gas klorin (Cl2) | Katod: Gas hidrogen (H2) | Litmus biru lembap bertukar merah lalu meluntur warna",
+            "Anod: Gas oksigen (O2) | Katod: Gas klorin (Cl2) | Litmus biru lembap kekal biru",
+            "Anod: Gas hidrogen (H2) | Katod: Logam natrium | Litmus merah bertukar biru",
+            "Anod: Tiada gas | Katod: Gas oksigen | Kayu uji berbara menyala semula di anod"
+          ],
+          "answer": 0,
+          "explanation": "Pada kepekatan tinggi 1.0 mol dm^-3, ion Cl- dipilih di anod membebaskan gas Cl2 (melunturkan kertas litmus biru lembap), manakala di katod ion H+ tetap dinyahcas menjadi gas H2.",
+          "spokenText": "Uji pemahaman faktor kepekatan kamu dalam eksperimen enam perpuluhan tiga. Apabila asid hidroklorik pekat satu mol per desimeter padu dielektrolisiskan dengan rod karbon, apakah gas pada anod dan katod serta kesannya terhadap kertas litmus biru lembap?"
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Langkah Elektro-penggumpalan Rajah 6.12",
+          "title": "Bagaimana Rawatan Air Sisa Menggabungkan Elektrolisis & Penggumpalan?",
+          "facts": [
+            {
+              "lead": "Peringkat Elektrolisis (Anod Al & Katod):",
+              "text": "Elektrod aluminium di anod mengion ke dalam air sisa menghasilkan ion aluminium (Al3+), manakala di katod ion hidrogen (H+) dinyahcas membebaskan gelembung gas hidrogen (H2)."
+            },
+            {
+              "lead": "Pembentukan Gumpalan Flok:",
+              "text": "Ion Al3+ daripada anod, ion hidroksida (OH-) dan bahan pencemar terampai dalam air sisa bergabung membentuk gumpalan pepejal yang disebut FLOK."
+            },
+            {
+              "lead": "Pengasingan Flok dari Air Bersih:",
+              "text": "Sebahagian flok terperangkap dalam gelembung gas H2 dan terapung ke permukaan untuk disauk, manakala flok selebihnya tenggelam ke dasar tangki rawatan."
+            }
+          ],
+          "mnemonic": "Flok = Al3+ (dari anod) + OH- + Bahan pencemar -> naik dibawa H2 atau tenggelam ke dasar!",
+          "spokenText": "Proses elektropenggumpalan ialah teknik rawatan air sisa yang sangat cekap dengan menggabungkan proses elektrolisis dan penggumpalan. Pada anod, logam aluminium mengion menghasilkan ion aluminium, manakala pada katod terbebas gelembung gas hidrogen. Ion aluminium kemudian bergabung dengan ion hidroksida dan bahan pencemar membentuk gumpalan flok yang terapung bersama gelembung hidrogen atau tenggelam ke dasar.",
+          "image": {
+            "src": "images/sains/sn5-6-2-c6.webp",
+            "alt": "Bagaimana Rawatan Air Sisa Menggabungkan Elektrolisis & Penggumpalan?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Karbon vs Kuprum (Eksp. 6.4)",
+          "title": "Elektrolisis CuSO4(aq) Menggunakan Elektrod Karbon vs Elektrod Kuprum",
+          "columns": [
+            "Elektrod Karbon (Lengai)",
+            "Elektrod Kuprum (Aktif)"
+          ],
+          "rows": [
+            {
+              "aspect": "Tindak Balas di Anod (+)",
+              "left": "Ion OH- dinyahcas membebaskan gelembung gas oksigen (menyalakan kayu uji berbara).",
+              "right": "Tiada gas terbebas; atom kuprum anod mengion melarut menjadi ion Cu2+ dan anod menipis."
+            },
+            {
+              "aspect": "Tindak Balas di Katod (-)",
+              "left": "Ion Cu2+ dinyahcas membentuk enapan perang logam kuprum (katod menebal).",
+              "right": "Ion Cu2+ dinyahcas membentuk enapan perang logam kuprum (katod menebal)."
+            },
+            {
+              "aspect": "Warna Biru Larutan CuSO4",
+              "left": "Semakin PUDAR kerana kepekatan ion Cu2+ dalam larutan berkurang.",
+              "right": "KEKAL MALAR kerana kadar pengionan di anod sama dengan kadar nyahcas di katod."
+            }
+          ],
+          "mnemonic": "Anod Karbon = Gas O2 & Warna Pudar; Anod Kuprum = Anod Menipis & Warna Kekal Malar!",
+          "spokenText": "Jadual perbandingan ini sering muncul dalam soalan eksperimen enam perpuluhan empat. Kedua dua sel menghasilkan enapan perang kuprum di katod. Perbezaan utamanya berlaku di anod: elektrod karbon menghasilkan gelembung gas oksigen sehingga warna biru kuprum dua sulfat menjadi pudar, manakala elektrod kuprum tidak membebaskan gas tetapi melarut menipis bagi mengekalkan warna biru larutan."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Peraturan Emas Penyaduran",
+          "title": "Melindungi Besi Daripada Karat Melalui Penyaduran Logam",
+          "facts": [
+            {
+              "lead": "Peraturan O-K-P-A dalam Penyaduran:",
+              "text": "OBJEK yang hendak disadur (cincin, sudu besi, paku besi) mesti dijadikan KATOD (-), manakala logam PENYADUR (argentum, kuprum, emas) dijadikan ANOD (+)."
+            },
+            {
+              "lead": "Pemilihan Elektrolit Tepat:",
+              "text": "Elektrolit MESTI merupakan larutan akueus yang mengandungi ion logam penyadur (cth. AgNO3 untuk penyaduran perak; CuSO4 untuk penyaduran kuprum)."
+            },
+            {
+              "lead": "Kes Paku Besi Rohani (Praktis Sumatif 6 S3):",
+              "text": "Untuk mengelakkan pengaratan paku besi, paku disambung ke katod (-), rod logam tahan kakisan di anod (+), dan dipusingkan perlahan untuk lapisan sekata yang menghalang sentuhan udara dan air."
+            }
+          ],
+          "analogy": "Ingat O-K-P-A: Objek di Katod (menerima salutan logam berkilat) dan Penyadur di Anod (melarut membekalkan ion ke larutan).",
+          "spokenText": "Dalam aplikasi penyaduran logam, susunan radas yang terbalik akan merosakkan objek yang hendak disadur. Oleh itu, ingat hukum mudah bahawa objek yang ingin disadur seperti sudu atau paku besi mesti diletakkan di katod negatif, manakala logam penyadur seperti perak atau kuprum diletakkan di anod positif. Elektrolit pula wajib mengandungi ion logam penyadur tersebut supaya lapisan tahan karat terbentuk.",
+          "image": {
+            "src": "images/sains/sn5-6-2-c8.webp",
+            "alt": "Melindungi Besi Daripada Karat Melalui Penyaduran Logam",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham Dua",
+          "title": "Memilih Radas Penyaduran dan Mengenal Pasti Penulenan Logam",
+          "q": "Seorang murid ingin menyadur sebatang sudu besi dengan lapisan perak berkilat. Apakah susunan Anod (+), Katod (-) dan Elektrolit yang BETUL?",
+          "options": [
+            "Anod: Sudu besi | Katod: Jalur argentum | Elektrolit: Larutan natrium klorida",
+            "Anod: Jalur argentum | Katod: Sudu besi | Elektrolit: Larutan argentum nitrat, AgNO3(aq)",
+            "Anod: Rod karbon | Katod: Sudu besi | Elektrolit: Larutan glukosa",
+            "Anod: Jalur argentum | Katod: Sudu besi | Elektrolit: Larutan kuprum(II) sulfat"
+          ],
+          "answer": 1,
+          "explanation": "Untuk menyadur perak: sudu besi (objek) dijadikan katod (-), jalur argentum (logam penyadur) dijadikan anod (+), dan elektrolit mengandungi ion Ag+ iaitu larutan AgNO3(aq).",
+          "spokenText": "Uji kemahiran reka bentuk radas penyaduran kamu. Jika seorang murid mahu menyadur sebatang sudu besi dengan logam perak, apakah pasangan bahan yang betul bagi anod, katod dan larutan elektrolitnya?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Jawapan Kertas 2",
+          "title": "Membandingkan Sel Karbon vs Sel Kuprum (Praktis Sumatif 6 Soalan 1)",
+          "marks": "Bahagian B · Struktur (5 Markah)",
+          "question": "Sel P dan Sel Q mengandungi larutan CuSO4(aq). Sel P menggunakan elektrod karbon manakala Sel Q menggunakan elektrod kuprum. Nyatakan hasil di anod Sel P dan Sel Q, terangkan perubahan warna larutan dalam Sel Q, dan namakan satu aplikasi industri bagi Sel Q. [5 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Hasil Anod Sel P (Karbon):",
+              "text": "Ion OH- dipilih untuk dinyahcas lalu membebaskan gas oksigen (O2)."
+            },
+            {
+              "code": "F2",
+              "label": "Hasil Anod Sel Q (Kuprum):",
+              "text": "Tiada ion dinyahcas; atom kuprum anod mengion melarut membentuk ion Cu2+ (anod menipis)."
+            },
+            {
+              "code": "H1",
+              "label": "Warna Larutan Sel Q:",
+              "text": "Warna biru larutan kekal malar kerana kadar pengionan Cu di anod sama dengan kadar nyahcas ion Cu2+ di katod."
+            },
+            {
+              "code": "F3",
+              "label": "Aplikasi Industri Sel Q:",
+              "text": "Penulenan logam kuprum (anod kuprum tak tulen melarut dan kuprum tulen terenap di katod)."
+            }
+          ],
+          "tip": "Pastikan anda menulis 'tiada ion dinyahcas di anod' bagi Sel Q sebelum menerangkan bahawa atom kuprum sendiri mengion melarut menjadi ion Cu2+!",
+          "spokenText": "Soalan perbandingan sel dengan elektrod karbon berbanding elektrod kuprum adalah sangat popular dalam kertas dua. Bagi sel dengan elektrod karbon, ion hidroksida menghasilkan gas oksigen di anod dan larutan biru pudar. Bagi sel dengan elektrod kuprum, nyatakan tiada ion dinyahcas di anod kerana atom kuprum melarut pada kadar sama dengan enapan di katod, dan aplikasi industrinya ialah penulenan logam."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan Aplikasi",
+          "title": "Menjelaskan Pembentukan Flok dalam Elektro-penggumpalan",
+          "q": "Dalam rawatan air sisa secara elektro-penggumpalan (Rajah 6.12), apakah tiga komponen yang bergabung membentuk gumpalan flok sebelum terapung atau tenggelam?",
+          "options": [
+            "Ion aluminium (Al3+), ion hidroksida (OH-) dan bahan pencemar dalam air sisa",
+            "Ion kuprum (Cu2+), gas klorin (Cl2) dan minyak sawit",
+            "Ion natrium (Na+), gas oksigen dan serbuk karbon diaktifkan",
+            "Atom plumbum (Pb), asid sulfurik pekat dan naftalena"
+          ],
+          "answer": 0,
+          "explanation": "Anod aluminium menghasilkan ion Al3+ yang bergabung dengan ion OH- dan bahan pencemar dalam air sisa membentuk gumpalan flok, lalu diasingkan oleh gelembung gas H2 dari katod atau mendap di dasar.",
+          "spokenText": "Soalan aplikasi terakhir untuk pelajaran ini. Dalam proses elektropenggumpalan bagi merawat air sisa kilang, apakah tiga komponen utama yang bergabung membentuk gumpalan pepejal flok?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran",
+          "title": "Rumusan 6.3–6.4: Kepekatan, Jenis Elektrod & Industri",
+          "takeaways": [
+            "Larutan halida pekat (1.0 M NaCl/HCl) memilih ion halida di anod membentuk gas Cl2 yang melunturkan litmus biru lembap, manakala katod kekal gas H2.",
+            "Elektrod aktif sama jenis (Cu dalam CuSO4; Ag dalam AgNO3) menyebabkan anod melarut menipis dan kepekatan warna larutan kekal malar.",
+            "Empat aplikasi industri: Pengekstrakan logam reaktif (leburan), Penulenan (anod tak tulen -> katod tulen), Penyaduran (objek di katod) dan Elektro-penggumpalan air sisa (flok)."
+          ],
+          "mnemonic": "3 Faktor Elektrolisis: (1) Siri Elektrokimia, (2) Kepekatan Halida di Anod, (3) Jenis Elektrod Sama Jenis (Warna Kekal Malar)!",
+          "examReminder": "Fokus Peperiksaan: Hafal ujian litmus biru lembap meluntur (Cl2) dan susunan O-K-P-A bagi penyaduran logam.",
+          "nextLessonId": "sn5-6-3",
+          "nextLessonLabel": "Sambung 6.5–6.6: Sel Kimia Ringkas & Penjana Tenaga Semula Jadi",
+          "spokenText": "Syabas kerana menamatkan bahagian faktor kepekatan, jenis elektrod dan aplikasi elektrolisis industri. Ingat bagaimana kepekatan hanya mengubah hasil anod bagi halida pekat, manakala elektrod aktif mengekalkan warna larutan kuprum dua sulfat. Dalam pelajaran penutup bab enam nanti, kita akan mempelajari sel kimia ringkas serta penjana elektrik daripada buah dan kentang.",
+          "image": {
+            "src": "images/sains/sn5-6-2-c12.webp",
+            "alt": "Rumusan 6.3–6.4: Kepekatan, Jenis Elektrod & Industri",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sn5-6-3",
+      "code": "6.5–6.6",
+      "title": "Sel Kimia Ringkas, Keupayaan Elektrod & Penjana Tenaga Semula Jadi",
+      "shortTitle": "Sel Kimia & Penjana Tenaga Semula Jadi",
+      "pages": "m.s. 204–211",
+      "sp": "SP 6.2.1 – 6.2.2",
+      "durationMin": 6,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Bagaimana Dua Kepingan Logam dan Sebiji Kentang Menjana Elektrik Tanpa Bateri?",
+          "diagramType": "s5-b06-sel-kimia",
+          "diagramCaption": "Rajah 6.5: Sel kimia ringkas magnesium dan kuprum dalam larutan CuSO4(aq) yang menjana aliran elektron ke voltmeter tanpa bateri.",
+          "hook": "Jika Sel Elektrolitik memerlukan bateri untuk memacu tindak balas kimia, Sel Kimia pula melakukan perkara sebaliknya: dua logam berlainan dalam elektrolit bertindak sebagai kilang elektrik mini!",
+          "objectives": [
+            "Menghuraikan penghasilan tenaga elektrik dalam Sel Kimia ringkas melalui pemindahan elektron.",
+            "Menentukan terminal negatif, terminal positif, arah aliran elektron serta kaitan jarak Siri Elektrokimia dengan voltan (Aktiviti 6.2).",
+            "Mereka bentuk penjana tenaga semula jadi daripada buah, kentang dan air laut secara sesiri dan selari (Aktiviti 6.3)."
+          ],
+          "spokenText": "Selamat datang ke pelajaran penutup Sains tingkatan lima bab enam tentang Sel Kimia. Berbeza dengan sel elektrolitik yang memerlukan bekalan bateri, sel kimia tidak mempunyai bateri tetapi menjana arus elektrik sendiri melalui tindak balas dua logam berlainan di dalam elektrolit. Hari ini kamu akan mempelajari penentuan terminal negatif dan positif, aliran elektron serta sel buah dan kentang.",
+          "image": {
+            "src": "images/sains/sn5-6-3-c1.webp",
+            "alt": "Bagaimana Dua Kepingan Logam dan Sebiji Kentang Menjana Elektrik Tanpa Bateri?",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/sains/sn5-6-3.mp4",
+            "poster": "images/sains/sn5-6-3-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Prinsip Sel Kimia Ringkas (Mg–Cu)",
+          "title": "Menentukan Terminal Negatif, Terminal Positif & Aliran Elektron",
+          "facts": [
+            {
+              "lead": "Terminal Negatif (-) — Logam Lebih Elektropositif:",
+              "text": "Contoh pasangan Mg–Cu dalam CuSO4(aq): Magnesium berada lebih atas dalam Siri Elektrokimia berbanding kuprum lalu lebih mudah MENDERMA elektron. Atom Mg mengion membentuk Mg2+ (pita Mg menipis)."
+            },
+            {
+              "lead": "Arah Aliran Elektron di Litar Luar:",
+              "text": "Elektron sentiasa mengalir dari Terminal Negatif (magnesium) melalui wayar penyambung luar dan voltmeter menuju ke Terminal Positif (kuprum)."
+            },
+            {
+              "lead": "Terminal Positif (+) — Logam Kurang Elektropositif:",
+              "text": "Di jalur kuprum dalam larutan CuSO4(aq), ion Cu2+ menerima elektron membentuk enapan perang kuprum (jika elektrolit ialah NaCl(aq), ion H+ menerima elektron membebaskan gas H2)."
+            }
+          ],
+          "mnemonic": "Ingat S-K-M: Sel Kimia -> Kimia ke Elektrik; Terminal Negatif = logam LEBIH elektropositif yang MENDERMA elektron!",
+          "spokenText": "Dalam sel kimia ringkas, dua logam berlainan dicelupkan ke dalam larutan elektrolit dan disambungkan kepada voltmeter. Logam yang kedudukannya lebih atas dalam siri elektrokimia bersifat lebih elektropositif lalu menjadi terminal negatif. Atom logam ini mengion dan menderma elektron yang mengalir melalui dawai luar menuju ke logam kurang elektropositif sebagai terminal positif."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Aktiviti 6.2: Jarak Siri Elektrokimia & Voltan",
+          "title": "Bagaimana Pasangan Logam Mempengaruhi Bacaan Voltmeter?",
+          "chain": [
+            {
+              "step": "Gosok dengan Kertas Pasir",
+              "text": "Sebelum dicelup ke dalam elektrolit NaCl 1.0 M, kedua-dua jalur logam digosok dengan kertas pasir untuk menyingkirkan lapisan oksida pada permukaan logam."
+            },
+            {
+              "step": "Jarak Jauh = Voltan Tinggi",
+              "text": "Semakin JAUH jarak antara dua logam dalam Siri Elektrokimia (cth. Mg–Cu berbanding Fe–Cu atau Zn–Cu), semakin BESAR perbezaan keelektropositifan dan semakin TINGGI bacaan voltmeter."
+            },
+            {
+              "step": "Pasangan Logam Sama = 0.00 V",
+              "text": "Jika dua logam yang sama jenis digunakan (cth. Mg–Mg atau Cu–Cu), bacaan voltmeter ialah 0.00 V kerana tiada perbezaan keupayaan menderma elektron."
+            }
+          ],
+          "analogy": "Voltan sel kimia umpama beza ketinggian air terjun: semakin jauh jarak dua logam dalam tangga Siri Elektrokimia, semakin tinggi jatuhan air dan semakin kuat arus elektrik terjana.",
+          "spokenText": "Dalam aktiviti enam perpuluhan dua, jalur logam perlu digosok dengan kertas pasir terlebih dahulu untuk membuang lapisan oksida supaya sentuhan dengan elektrolit sempurna. Semakin jauh jarak antara dua logam yang dipasangkan dalam siri elektrokimia, contohnya magnesium dengan kuprum berbanding ferum dengan kuprum, semakin tinggi bacaan voltmeter. Jika dua logam sama digunakan, bacaannya ialah sifar volt."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Sel Buah, Kentang & Air Laut (Aktiviti 6.3)",
+          "title": "Penjana Tenaga Semula Jadi serta Litar Sesiri vs Litar Selari",
+          "diagramType": "s5-b06-sel-buah-litar",
+          "diagramCaption": "Rajah 6.6: Sel buah atau kentang menggunakan dua logam berlainan (Fe/Zn dan Cu) serta perbandingan susunan litar sesiri dan selari.",
+          "clauses": [
+            {
+              "clause": "Elektrolit Semula Jadi (Aktiviti 6.3):",
+              "text": "Jus asid buah sitrus (lemon, limau), kandungan air dan garam mineral dalam ubi kentang, serta air laut mengandungi ion bebas yang berfungsi sebagai elektrolit apabila dicucuk dua logam berlainan (cth. paku besi/zink dan rod kuprum)."
+            },
+            {
+              "clause": "Susunan Litar SESIRI (Kecerahan Maksimum):",
+              "text": "Menyambungkan paku besi (-) sel 1 ke rod kuprum (+) sel 2 secara berturutan menjumlahkan voltan kesemua sel (cth. 3 kentang sesiri), menghasilkan nyalaan mentol PALING TERANG."
+            },
+            {
+              "clause": "Susunan Litar SELARI (Tahan Paling Lama):",
+              "text": "Menyambungkan semua paku besi bersama dan semua rod kuprum bersama mengekalkan voltan satu sel tetapi membekalkan tenaga elektrik yang TAHAN PALING LAMA."
+            }
+          ],
+          "spokenText": "Aktiviti enam perpuluhan tiga membuktikan bahawa bahan semula jadi seperti lemon, ubi kentang dan air laut boleh menjadi elektrolit apabila dicucuk dengan dua logam berbeza seperti paku besi dan rod kuprum. Untuk mendapatkan kecerahan mentol maksimum daripada tiga biji kentang, susun sel secara sesiri agar voltannya dijumlahkan. Untuk nyalaan yang tahan paling lama pula, sambungkan secara selari.",
+          "image": {
+            "src": "images/sains/sn5-6-3-c4.webp",
+            "alt": "Penjana Tenaga Semula Jadi serta Litar Sesiri vs Litar Selari",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham Satu",
+          "title": "Menentukan Terminal, Aliran Elektron dan Bacaan 0 V",
+          "q": "Dalam Aktiviti 6.2, pita magnesium dipasangkan dengan jalur zink di dalam larutan natrium klorida. Apakah yang berlaku kepada arah aliran elektron dan apakah bacaan voltmeter jika dua pita magnesium digunakan?",
+          "options": [
+            "Elektron mengalir dari Magnesium ke Zink (Mg ialah terminal negatif); pasangan Mg–Mg membaca 0.00 V",
+            "Elektron mengalir dari Zink ke Magnesium (Zn ialah terminal negatif); pasangan Mg–Mg membaca 2.70 V",
+            "Tiada aliran elektron antara Magnesium dan Zink; pasangan Mg–Mg menghasilkan gas klorin",
+            "Elektron mengalir di dalam elektrolit sahaja; pasangan Mg–Mg menyalakan mentol paling terang"
+          ],
+          "answer": 0,
+          "explanation": "Magnesium berada lebih atas daripada zink dalam Siri Elektrokimia, maka Mg menjadi terminal negatif dan menderma elektron ke Zn. Dua logam sama (Mg–Mg) tidak menghasilkan beza keupayaan (0.00 V).",
+          "spokenText": "Uji pemahaman sel kimia kamu. Apabila pita magnesium dipasangkan dengan jalur zink dalam larutan garam, ke manakah arah aliran elektron dan berapakah bacaan voltmeter jika kedua dua logam ialah magnesium?"
+        },
+        {
+          "type": "story",
+          "tag": "Kad 6 · Kesan Terminal Positif & Pemilihan Elektrolit",
+          "title": "Apa Berlaku di Terminal Positif Sel Kimia dalam CuSO4 vs NaCl?",
+          "facts": [
+            {
+              "lead": "Dalam Larutan CuSO4(aq):",
+              "text": "Ion Cu2+ (lebih bawah daripada H+) menerima elektron di permukaan jalur kuprum membentuk enapan perang kuprum."
+            },
+            {
+              "lead": "Dalam Larutan NaCl(aq) atau Asid Cair:",
+              "text": "Tiada ion Cu2+; maka ion H+ daripada air atau asid menerima elektron pada permukaan kuprum lalu membebaskan gelembung gas hidrogen."
+            },
+            {
+              "lead": "Syarat Wajib Penjanaan Elektrik Sel Kimia:",
+              "text": "Mesti menggunakan DUA LOGAM BERLAINAN jenis yang dicelup dalam elektrolit berion bebas — larutan glukosa atau minyak tidak akan menyalakan mentol atau menggerakkan jarum voltmeter."
+            }
+          ],
+          "mnemonic": "Terminal Negatif = logam lebih tinggi (melarut menipis); Terminal Positif = terima elektron (enapan Cu atau gas H2)!",
+          "spokenText": "Pemerhatian pada terminal positif sel kimia bergantung kepada jenis elektrolit yang digunakan. Jika elektrolit ialah larutan kuprum dua sulfat, ion kuprum dua menerima elektron membentuk enapan perang pada jalur kuprum. Jika elektrolit ialah larutan natrium klorida atau jus buah berasid, ion hidrogen akan menerima elektron lalu membentuk gelembung gas hidrogen pada permukaan terminal positif.",
+          "image": {
+            "src": "images/sains/sn5-6-3-c6.webp",
+            "alt": "Apa Berlaku di Terminal Positif Sel Kimia dalam CuSO4 vs NaCl?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Dua Jenis Sel Bab 6",
+          "title": "Perbandingan Menyeluruh Sel Elektrolitik vs Sel Kimia Ringkas",
+          "columns": [
+            "Sel Elektrolitik",
+            "Sel Kimia (Voltan / Galvani)"
+          ],
+          "rows": [
+            {
+              "aspect": "Perubahan Bentuk Tenaga",
+              "left": "Tenaga elektrik (daripada bateri) ditukarkan kepada tenaga kimia.",
+              "right": "Tenaga kimia (tindak balas spontan) ditukarkan kepada tenaga elektrik."
+            },
+            {
+              "aspect": "Bekalan Bateri & Jenis Elektrod",
+              "left": "WAJIB ada bateri; kedua-dua elektrod boleh sama jenis (spt. karbon-karbon).",
+              "right": "TIADA bateri luar; WAJIB guna dua logam yang berlainan jenis."
+            },
+            {
+              "aspect": "Kekutuban & Arah Elektron",
+              "left": "Anod (+) dan Katod (-); elektron mengalir dari terminal (-) bateri ke katod dan dari anod ke terminal (+).",
+              "right": "Terminal (-) ialah logam lebih elektropositif yang menderma elektron ke Terminal (+) melalui litar luar."
+            }
+          ],
+          "mnemonic": "Elektrolitik = Ada bateri, elektrik -> kimia, elektrod boleh sama; Sel Kimia = Tiada bateri, kimia -> elektrik, wajib dua logam berlainan!",
+          "spokenText": "Jadual perbandingan ini menyatukan keseluruhan bab enam. Sel elektrolitik memerlukan bekalan bateri untuk menukarkan tenaga elektrik kepada kimia dan elektrodnya boleh sama jenis seperti karbon dengan karbon. Sebaliknya, sel kimia tidak memerlukan bateri kerana ia menukarkan tenaga kimia kepada elektrik, namun wajib menggunakan dua jenis logam yang berlainan."
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 8 · Menggabungkan Sel Kimia & Sel Elektrolitik",
+          "title": "Bolehkah Sel Kimia Menjadi Bateri untuk Menjalankan Sel Penyaduran?",
+          "chain": [
+            {
+              "step": "Sel Kimia Sebagai Sumber Kuasa",
+              "text": "Pasangan jalur zink dan kuprum dalam asid sulfurik cair menghasilkan voltan elektrik: Zink = terminal (-) dan Kuprum = terminal (+)."
+            },
+            {
+              "step": "Sambungan ke Sel Penyaduran",
+              "text": "Zink (-) disambung kepada objek yang hendak disadur (sudu besi = Katod) dan Kuprum (+) disambung kepada logam penyadur (argentum = Anod) dalam AgNO3(aq)."
+            },
+            {
+              "step": "Penyaduran Berjaya",
+              "text": "Elektron mengalir dari zink ke sudu besi membolehkan ion Ag+ terenap menyaluti sudu dengan perak manakala anod argentum melarut mengekalkan kepekatan."
+            }
+          ],
+          "analogy": "Sel kimia zink-kuprum bertindak seperti bateri mudah alih yang membekalkan tenaga terus kepada sel penyaduran di sebelahnya.",
+          "spokenText": "Dalam soalan kebolehfikiran aras tinggi litar berkembar, sebuah sel kimia zink dan kuprum boleh disambungkan sebagai sumber kuasa kepada sel elektrolitik penyaduran. Oleh sebab zink lebih elektropositif daripada kuprum, zink menjadi terminal negatif dan mesti disambung kepada objek seperti sudu besi agar menjadi katod. Kuprum pula menjadi terminal positif untuk disambung ke anod logam penyadur.",
+          "image": {
+            "src": "images/sains/sn5-6-3-c8.webp",
+            "alt": "Bolehkah Sel Kimia Menjadi Bateri untuk Menjalankan Sel Penyaduran?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham Dua",
+          "title": "Mereka Bentuk Litar Kentang Sesiri dan Selari (Praktis Pengayaan 4)",
+          "q": "Anda dibekalkan 3 biji ubi kentang, 3 paku besi dan 3 rod kuprum. Bagaimanakah susunan litar yang betul untuk mendapatkan (a) kecerahan mentol maksimum dan (b) nyalaan mentol tahan paling lama?",
+          "options": [
+            "(a) Susun 3 sel kentang secara SESIRI | (b) Susun 3 sel kentang secara SELARI",
+            "(a) Susun 3 sel kentang secara SELARI | (b) Susun 3 sel kentang secara SESIRI",
+            "(a) Cucuk 3 paku besi sahaja dalam satu kentang | (b) Guna 3 rod kuprum sahaja",
+            "(a) Ganti kentang dengan minyak masak | (b) Guna dawai penebat plastik"
+          ],
+          "answer": 0,
+          "explanation": "Sambungan sesiri (paku besi sel 1 -> rod kuprum sel 2 -> paku besi sel 3...) menjumlahkan voltan untuk kecerahan maksimum; sambungan selari membekalkan tenaga tahan lebih lama.",
+          "spokenText": "Cuba selesaikan tugasan membina sel semula jadi ini. Dengan tiga biji kentang, tiga paku besi dan tiga rod kuprum, bagaimanakah cara menyambung litar supaya mentol menyala paling terang dan tahan paling lama?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Jawapan Kertas 2",
+          "title": "Menerangkan Sel Kimia Mg–Cu (Praktis Formatif 6.2 Soalan 3)",
+          "marks": "Bahagian B · Struktur (4 Markah)",
+          "question": "Satu sel kimia ringkas dibina dengan mencelupkan pita magnesium dan jalur kuprum ke dalam larutan kuprum(II) sulfat, lalu disambungkan kepada voltmeter. Nyatakan logam yang menjadi terminal negatif, arah aliran elektron, pemerhatian pada pita magnesium serta perubahan bentuk tenaga yang berlaku. [4 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Terminal Negatif:",
+              "text": "Pita magnesium kerana magnesium lebih elektropositif (lebih tinggi dalam Siri Elektrokimia) berbanding kuprum."
+            },
+            {
+              "code": "F2",
+              "label": "Arah Aliran Elektron:",
+              "text": "Elektron mengalir daripada pita magnesium melalui litar luar menuju ke jalur kuprum."
+            },
+            {
+              "code": "P1",
+              "label": "Pemerhatian pada Magnesium:",
+              "text": "Pita magnesium menjadi semakin nipis (melarut) kerana atom Mg mengion membentuk ion Mg2+."
+            },
+            {
+              "code": "F3",
+              "label": "Perubahan Tenaga:",
+              "text": "Tenaga kimia ditukarkan kepada tenaga elektrik."
+            }
+          ],
+          "tip": "Dalam Sel Kimia, elakkan menulis istilah 'Anod' dan 'Katod' pada jawapan utama jika soalan meminta 'terminal negatif' dan 'terminal positif'!",
+          "spokenText": "Apabila menjawab soalan struktur sel kimia magnesium dengan kuprum, gunakan istilah terminal negatif dan terminal positif mengikut kehendak buku teks. Nyatakan bahawa pita magnesium menjadi terminal negatif kerana lebih elektropositif lalu menderma elektron ke kuprum melalui litar luar, menyebabkan pita magnesium melarut menipis dan tenaga kimia bertukar kepada tenaga elektrik."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan Aplikasi",
+          "title": "Menyusun Pasangan Logam Mengikut Bacaan Voltan Tertinggi",
+          "q": "Berdasarkan urutan Siri Elektrokimia (Mg, Zn, Fe, Pb, Cu), pasangan logam manakah di dalam larutan NaCl(aq) akan menghasilkan bacaan voltmeter PALING TINGGI?",
+          "options": [
+            "Magnesium dan Kuprum (Mg – Cu)",
+            "Zink dan Ferum (Zn – Fe)",
+            "Plumbum dan Kuprum (Pb – Cu)",
+            "Kuprum dan Kuprum (Cu – Cu)"
+          ],
+          "answer": 0,
+          "explanation": "Semakin jauh jarak dua logam dalam Siri Elektrokimia, semakin tinggi bacaan voltan. Antara pilihan yang diberi, Magnesium dan Kuprum mempunyai jarak paling jauh.",
+          "spokenText": "Soalan aplikasi terakhir bab enam. Antara pasangan logam berikut apabila dicelup ke dalam larutan natrium klorida, pasangan manakah yang menghasilkan bacaan voltmeter paling tinggi?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran",
+          "title": "Rumusan 6.5–6.6: Sel Kimia & Penjana Semula Jadi",
+          "takeaways": [
+            "Sel Kimia menukarkan tenaga kimia kepada tenaga elektrik menggunakan dua logam berlainan dalam elektrolit tanpa bateri.",
+            "Logam lebih elektropositif menjadi terminal negatif (menderma elektron ke litar luar dan melarut menipis); logam kurang elektropositif menjadi terminal positif.",
+            "Semakin jauh jarak antara dua logam dalam Siri Elektrokimia, semakin tinggi bacaan voltan (pasangan sama = 0 V); buah, kentang dan air laut bertindak sebagai elektrolit semula jadi (sesiri = paling terang, selari = tahan paling lama)."
+          ],
+          "mnemonic": "Sel Kimia: Lebih Elektropositif = Terminal Negatif = Derma Elektron! Sesiri = Terang; Selari = Tahan Lama!",
+          "examReminder": "Fokus Peperiksaan: Kuasai jadual perbezaan Sel Elektrolitik vs Sel Kimia serta kaedah penentuan terminal dan aliran elektron.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Latih Tubi KSSM Sains Tingkatan 5 Bab 6",
+          "spokenText": "Tahniah kerana berjaya menamatkan keseluruhan Bab enam Elektrokimia. Kamu telah menguasai sel elektrolitik, pemilihan ion mengikut siri elektrokimia, faktor kepekatan dan jenis elektrod, empat aplikasi industri serta sel kimia ringkas dan sel buah. Teruskan dengan menjawab latih tubi untuk memantapkan penguasaan peperiksaan akhir kamu.",
+          "image": {
+            "src": "images/sains/sn5-6-3-c12.webp",
+            "alt": "Rumusan 6.5–6.6: Sel Kimia & Penjana Semula Jadi",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

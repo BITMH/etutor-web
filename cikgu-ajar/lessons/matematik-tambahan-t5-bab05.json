@@ -1,0 +1,470 @@
+{
+  "chapterId": "matematik-tambahan-t5-bab05",
+  "form": 5,
+  "subject": "Matematik Tambahan",
+  "bab": 5,
+  "title": "Taburan Kebarangkalian",
+  "textbookRef": "Buku Teks KSSM Matematik Tambahan Tingkatan 5 (m.s. 142–183)",
+  "practiceUrl": "../kssm/tingkatan-5/matematik-tambahan/bab-5/",
+  "lessons": [
+    {
+      "id": "amt5-5-1",
+      "code": "5.1",
+      "title": "Pemboleh Ubah Rawak Diskret dan Selanjar",
+      "shortTitle": "Pemboleh Ubah Rawak",
+      "pages": "m.s. 142–151",
+      "sp": "SP 5.1.1 – 5.1.4",
+      "durationMin": 5,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Beza Bilangan Gol dengan Masa Larian 100 Meter",
+          "hook": "Bilangan gol yang dijaringkan ialah nombor bulat yang boleh dibilang, manakala masa larian seorang atlet diukur secara berterusan dalam suatu selang. Hari ini kita membezakan pemboleh ubah rawak diskret dan selanjar serta membina taburan kebarangkalian.",
+          "objectives": [
+            "Menghuraikan maksud pemboleh ubah rawak serta membezakan jenis diskret dan selanjar.",
+            "Menulis semua kesudahan pemboleh ubah rawak dalam tatatanda set yang tepat.",
+            "Membina jadual dan graf taburan kebarangkalian pemboleh ubah rawak diskret dengan jumlah 1."
+          ],
+          "video": null,
+          "spokenText": "Assalamualaikum dan selamat datang ke kelas Cikgu Ajar Matematik Tambahan Tingkatan Lima, Bab Lima. Hari ini kita belajar subtopik lima perpuluhan satu mengikut buku teks muka surat seratus empat puluh dua hingga seratus lima puluh satu. Pernahkah kamu membezakan antara bilangan gol yang dibilang secara bulat dengan masa larian yang diukur? Mari kita kuasai pemboleh ubah rawak diskret dan selanjar serta taburan kebarangkaliannya."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Pemboleh Ubah Rawak Diskret vs Selanjar & Syarat Jumlah 1",
+          "diagramType": "am-random-var",
+          "diagramCaption": "Rajah 5.1: Pemboleh ubah diskret mengambil nilai integer boleh dibilang dengan jumlah P(X = r) = 1, manakala pemboleh ubah selanjar mengambil nilai dalam selang ukuran dengan jumlah luas di bawah lengkung = 1.",
+          "formulaBox": "Diskret: X = {0, 1, 2, ...},  Sum P(X = r) = 1   |   Selanjar: {x : a <= x <= b},  P(X = k) = 0",
+          "diagramSpoken": "Perhatikan rajah pada kad dua bagi pemboleh ubah rawak eks. Di kotak kiri ialah pemboleh ubah diskret yang diperoleh dengan membilang seperti sifar, satu, dua dan tiga, serta jumlah kesemua kebarangkaliannya mestilah tepat satu. Di kotak kanan ialah pemboleh ubah selanjar yang diperoleh melalui ukuran seperti jisim atau masa, dengan luas di bawah lengkung bersamaan satu.",
+          "conceptsSpoken": "Kad tiga merumuskan empat perkara asas subtopik ini. Pertama, pemboleh ubah rawak ialah nilai berangka daripada fenomena rawak. Kedua, jenis diskret ditulis sebagai set nombor bulat manakala jenis selanjar ditulis dalam bentuk selang ketaksamaan. Ketiga, rajah pokok membantu menyenaraikan kesudahan percubaan berturutan. Keempat, taburan diskret sah hanya jika setiap kebarangkalian tidak negatif dan jumlahnya tepat satu.",
+          "concepts": [
+            {
+              "term": "Pemboleh Ubah Rawak (X)",
+              "desc": "Pemboleh ubah dengan nilai berangka yang ditentukan oleh kesudahan suatu eksperimen atau fenomena rawak."
+            },
+            {
+              "term": "Diskret (Membilang)",
+              "desc": "Nilai boleh dibilang (sifar & integer positif), ditulis dalam set seperti X = {0, 1, 2, 3}. Contoh: bilangan lampu rosak."
+            },
+            {
+              "term": "Selanjar (Mengukur)",
+              "desc": "Nilai berada dalam suatu selang ukuran berterusan, ditulis sebagai X = {x : a <= x <= b}. Contoh: tinggi, jisim dan masa."
+            },
+            {
+              "term": "Syarat Kesahan Taburan Diskret",
+              "desc": "Setiap kebarangkalian memenuhi 0 <= P(X = r) <= 1 dan hasil tambah semua kebarangkalian mestilah tepat sama dengan 1."
+            }
+          ],
+          "spokenText": "Teliti rajah dan empat konsep utama di zon dua. Perhatikan perbezaan cara menulis tatatanda set antara pemboleh ubah diskret yang menyenaraikan integer dengan pemboleh ubah selanjar yang menggunakan selang ketaksamaan. Sentiasa semak bahawa jumlah semua kebarangkalian dalam jadual taburan diskret bersamaan satu."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 2 & 5: Tatatanda Set & Jadual Kebarangkalian",
+          "examples": [
+            {
+              "title": "Contoh 2 (Buku Teks m.s. 144): Set Diskret vs Selanjar",
+              "problem": "Tulis kesudahan dalam tatatanda set dan kelaskan: (a) Sebiji dadu adil dilambung 3 kali dan X ialah bilangan mendapat nombor 4. (b) X ialah masa menunggu bas antara 5 minit hingga 55 minit.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kesudahan lambungan dadu (a)",
+                  "math": "X = {0, 1, 2, 3}",
+                  "note": "Bilangan kali mendapat nombor 4 boleh dibilang (integer 0 hingga 3)."
+                },
+                {
+                  "label": "Langkah 2 — Kesudahan masa menunggu (b)",
+                  "math": "X = {x : x ialah masa dalam minit, 5 <= x <= 55}",
+                  "note": "Masa diukur secara berterusan dalam selang 5 hingga 55 minit."
+                },
+                {
+                  "label": "Langkah 3 — Kesimpulan jenis pemboleh ubah",
+                  "math": "(a) Diskret   |   (b) Selanjar",
+                  "note": "Membilang -> diskret; mengukur dalam selang -> selanjar."
+                }
+              ],
+              "answer": "(a) X = {0, 1, 2, 3} (Diskret);   (b) X = {x : 5 <= x <= 55} (Selanjar).",
+              "spokenText": "Kad empat membimbing Contoh Dua daripada buku teks. Apabila sebiji dadu dilambung tiga kali, bilangan nombor empat yang muncul hanya boleh mengambil integer sifar, satu, dua atau tiga, maka ini ialah pemboleh ubah rawak diskret. Sebaliknya, masa menunggu bas antara lima hingga lima puluh lima minit melibatkan ukuran dalam selang berterusan, menjadikannya pemboleh ubah rawak selanjar."
+            },
+            {
+              "title": "Contoh 5 (Buku Teks m.s. 150): Jadual Taburan Kebarangkalian",
+              "problem": "70% murid 5 Dahlia mendapat gred A Sains. 2 orang murid dipilih secara rawak dan X mewakili bilangan murid yang TIDAK mendapat gred A. Bina jadual taburan kebarangkalian X.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Tentukan P(tidak A) & P(A)",
+                  "math": "P(tidak A) = 1 - 0.7 = 0.3   |   P(A) = 0.7   |   X = {0, 1, 2}",
+                  "note": "X mengira murid yang tidak mendapat gred A."
+                },
+                {
+                  "label": "Langkah 2 — Hitung setiap kebarangkalian",
+                  "math": "P(X=0) = 0.7×0.7 = 0.49  |  P(X=1) = 2(0.3×0.7) = 0.42  |  P(X=2) = 0.3×0.3 = 0.09",
+                  "note": "Bagi X = 1, wujud dua cabang iaitu (tidak A, A) dan (A, tidak A)."
+                },
+                {
+                  "label": "Langkah 3 — Semak jumlah kebarangkalian",
+                  "math": "0.49 + 0.42 + 0.09 = 1.00",
+                  "note": "Jumlah tepat 1 mengesahkan jadual adalah sah."
+                }
+              ],
+              "answer": "X = {0, 1, 2} dengan P(X = 0) = 0.49, P(X = 1) = 0.42, P(X = 2) = 0.09.",
+              "spokenText": "Pada kad lima, kita selesaikan Contoh Lima buku teks. Tujuh puluh peratus murid mendapat gred ei, bermakna kebarangkalian tidak mendapat gred ei ialah sifar perpuluhan tiga. Apabila dua murid dipilih, eks boleh bernilai sifar, satu atau dua. Hitung kebarangkalian setiap kesudahan lalu semak hasil tambahnya iaitu sifar perpuluhan empat sembilan tambah sifar perpuluhan empat dua tambah sifar perpuluhan sifar sembilan bersamaan satu."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh kerja di papan putih zon tiga. Pastikan anda membaca dengan teliti definisi eks dalam soalan sebelum mengira kebarangkalian dan sentiasa semak jumlah keseluruhan jadual supaya tepat satu."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 5.1 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Suatu pemboleh ubah rawak diskret X = {1, 2, 3} mempunyai P(X = 1) = 0.25, P(X = 2) = 2k dan P(X = 3) = 0.35. Hitung nilai pemalar k.",
+              "options": [
+                "0.40",
+                "0.20",
+                "0.15",
+                "0.25"
+              ],
+              "answer": 1,
+              "explanation": "Jumlah semua kebarangkalian mestilah 1: 0.25 + 2k + 0.35 = 1 -> 2k + 0.60 = 1 -> 2k = 0.40 -> k = 0.20.",
+              "spokenText": "Soalan pertama pada kad enam menguji syarat jumlah kebarangkalian bersamaan satu. Diberi pemboleh ubah eks bernilai satu, dua dan tiga dengan kebarangkalian sifar perpuluhan dua lima, dua kei, dan sifar perpuluhan tiga lima. Cari nilai pemalar kei."
+            },
+            {
+              "q": "Tiga keping syiling adil dilambung serentak. Jika X mewakili bilangan Gambar yang diperoleh, apakah nilai P(X = 2)?",
+              "options": [
+                "1/8",
+                "1/2",
+                "3/8",
+                "5/8"
+              ],
+              "answer": 2,
+              "explanation": "Ruang sampel mempunyai 2³ = 8 kesudahan. Kesudahan dengan tepat dua Gambar ialah {GGA, GAG, AGG}, iaitu 3 kesudahan. Maka P(X = 2) = 3/8.",
+              "spokenText": "Pada kad tujuh, bayangkan tiga keping syiling adil dilambung serentak menghasilkan lapan kesudahan ruang sampel. Hitung kebarangkalian mendapat tepat dua gambar daripada lapan kesudahan tersebut."
+            }
+          ],
+          "spokenText": "Uji kefahaman kamu tentang pemboleh ubah rawak di zon empat. Gunakan sifat jumlah kebarangkalian sama dengan satu dan senaraikan kesudahan ruang sampel dengan cermat."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 5.1 & Sedia Ke Taburan Binomial",
+          "takeaways": [
+            "Pemboleh ubah diskret melibatkan pembilangan (integer), manakala selanjar melibatkan pengukuran dalam selang.",
+            "Dalam tatatanda set: diskret ditulis X = {0, 1, 2, ...} manakala selanjar ditulis X = {x : a <= x <= b}.",
+            "Jumlah semua kebarangkalian dalam mana-mana taburan diskret mestilah tepat sama dengan 1."
+          ],
+          "examReminder": "Dalam SPM, jangan tertinggal cabang berulang semasa melukis gambar rajah pokok (contohnya (A, B) dan (B, A) adalah dua kesudahan berbeza).",
+          "nextLessonId": "amt5-5-2",
+          "nextLessonLabel": "Sambung Kelas 5.2: Taburan Binomial B(n, p), Min & Varians",
+          "spokenText": "Bagus! Kamu telah menguasai konsep asas pemboleh ubah rawak diskret dan selanjar dalam subtopik lima perpuluhan satu. Dalam Kelas lima perpuluhan dua seterusnya, kita akan pelajari rumus pantas untuk percubaan berulang dua kesudahan iaitu Taburan Binomial."
+        }
+      }
+    },
+    {
+      "id": "amt5-5-2",
+      "code": "5.2",
+      "title": "Taburan Binomial B(n, p), Min & Varians",
+      "shortTitle": "Taburan Binomial",
+      "pages": "m.s. 152–165",
+      "sp": "SP 5.2.1 – 5.2.4",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Berjaya atau Gagal: Kuasa Percubaan Bernoulli Berulang",
+          "hook": "Jika sebiji dadu dilambung sepuluh kali atau seratus biji kek disemak kualitinya, gambar rajah pokok menjadi terlalu panjang. Taburan Binomial membolehkan kita mengira kebarangkalian, min dan varians dengan satu rumus ringkas.",
+          "objectives": [
+            "Mengenal pasti ciri percubaan Bernoulli dan eksperimen Binomial X ~ B(n, p).",
+            "Menghitung kebarangkalian P(X = r), P(X >= r) dan bilangan minimum n menggunakan rumus Binomial.",
+            "Menentukan min (np), varians (npq) dan sisihan piawai bagi suatu taburan Binomial."
+          ],
+          "video": null,
+          "spokenText": "Selamat kembali ke Kelas lima perpuluhan dua mengikut buku teks muka surat seratus lima puluh dua hingga seratus enam puluh lima. Apabila suatu percubaan hanya mempunyai dua kesudahan iaitu berjaya atau gagal dan diulang secara tak bersandar, ia membentuk taburan binomial. Mari kita kuasai rumus kebarangkalian, min, varians serta soalan bilangan minimum es pi em."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Rumus Taburan Binomial B(n, p), Min np & Varians npq",
+          "diagramType": "am-binomial",
+          "diagramCaption": "Rajah 5.2: Bagi X ~ B(n, p) dengan q = 1 − p, kebarangkalian tepat r kejayaan ialah nCr p^r q^(n − r), manakala min = np, varians = npq dan sisihan piawai = punca(npq).",
+          "formulaBox": "P(X = r) = nCr p^r q^(n - r)   |   Min = np   |   Varians = npq   |   Varians / Min = q",
+          "diagramSpoken": "Perhatikan rajah taburan binomial pada kad dua. Di atas ialah rumus utama kebarangkalian iaitu en si ar darab pi kuasa ar darab kiu kuasa en tolak ar, dengan kiu bersamaan satu tolak pi. Di bahagian bawah terdapat tiga kotak parameter iaitu min sama dengan en pi, varians sama dengan en pi kiu, dan sisihan piawai ialah punca kuasa dua bagi en pi kiu.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan penting taburan binomial. Pertama, eksperimen binomial mesti ada en percubaan tetap, dua kesudahan sahaja, nilai pi malar dan percubaan tak bersandar. Kedua, nilai pi mengawal bentuk graf sama ada pencong ke kanan, simetri atau pencong ke kiri. Ketiga, nisbah varians dibahagi min terus memberi nilai kiu. Keempat, taktik pelengkap satu tolak kebarangkalian sifar memudahkan soalan mencari bilangan minimum en.",
+          "concepts": [
+            {
+              "term": "4 Syarat Taburan Binomial",
+              "desc": "Bilangan percubaan n tetap, setiap percubaan tak bersandar, hanya 2 kesudahan (Berjaya p / Gagal q = 1 − p), dan nilai p malar."
+            },
+            {
+              "term": "Bentuk Graf & Nilai p",
+              "desc": "Apabila p = 0.5, graf berbentuk simetri; p < 0.5 graf pencong ke kanan (puncak di kiri); p > 0.5 graf pencong ke kiri."
+            },
+            {
+              "term": "Pintasan Min & Varians",
+              "desc": "Min (μ) = np dan Varians (σ²) = npq. Jika diberi min dan varians, terus bahagi Varians ÷ Min untuk memperoleh q = 1 − p."
+            },
+            {
+              "term": "Pelengkap P(X >= 1)",
+              "desc": "Untuk mencari bilangan minimum n supaya P(X >= 1) > k, tukar menjadi 1 − qⁿ > k, iaitu qⁿ < 1 − k, lalu guna logaritma."
+            }
+          ],
+          "spokenText": "Teliti rajah dan empat konsep di zon dua. Ingat bahawa tanpa penggantian akan menyebabkan kebarangkalian berubah dan bukan lagi taburan binomial. Apabila soalan memberi nilai min serta varians serentak, terus bahagikan varians dengan min untuk mendapat nilai kiu dengan pantas."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 8, 11 & 12: Binomial, Min & Bilangan Minimum n",
+          "examples": [
+            {
+              "title": "Contoh 8 & 11 (Buku Teks m.s. 157 & 162): Hari Hujan & Min Varians",
+              "problem": "(a) Kebarangkalian hujan pada suatu hari ialah 0.45. Cari kebarangkalian hujan turun sekurang-kurangnya 2 hari dalam seminggu (n = 7). (b) 95% dewasa ada lesen memandu. Bagi sampel 160 orang, cari min dan variansnya.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Guna pelengkap untuk hujan >= 2 hari",
+                  "math": "P(X >= 2) = 1 - [P(X = 0) + P(X = 1)]",
+                  "note": "Jauh lebih cepat daripada mengira X = 2 hingga 7."
+                },
+                {
+                  "label": "Langkah 2 — Ganti n = 7, p = 0.45, q = 0.55",
+                  "math": "1 - [7C0(0.45)⁰(0.55)⁷ + 7C1(0.45)¹(0.55)⁶] = 1 - 0.0152 - 0.0872 = 0.8976",
+                  "note": "Simpan 4 tempat perpuluhan pada setiap langkah."
+                },
+                {
+                  "label": "Langkah 3 — Min & Varians bagi n = 160, p = 0.95",
+                  "math": "Min = 160 × 0.95 = 152   |   Varians = 160 × 0.95 × 0.05 = 7.60",
+                  "note": "Sisihan piawai = punca(7.60) = 2.76."
+                }
+              ],
+              "answer": "(a) 0.8976;   (b) Min = 152, Varians = 7.60.",
+              "spokenText": "Pada kad empat, kita gunakan Contoh Lapan dan Sebelas buku teks. Untuk mencari kebarangkalian hujan sekurang kurangnya dua hari dalam tujuh hari apabila pi bersamaan sifar perpuluhan empat lima, gunakan kaedah pelengkap iaitu satu tolak jumlah kebarangkalian sifar hari dan satu hari, menghasilkan sifar perpuluhan lapan sembilan tujuh enam. Bagi seratus enam puluh orang dengan pi sifar perpuluhan sembilan lima, min ialah seratus lima puluh dua dan varians ialah tujuh perpuluhan enam sifar."
+            },
+            {
+              "title": "Contoh 12 (Buku Teks m.s. 163): Bilangan Minimum Kek Coklat",
+              "problem": "12% kek coklat berjisim kurang daripada 1 kg. Cari bilangan minimum kek n yang perlu dipantau supaya kebarangkalian sekurang-kurangnya sebiji kurang 1 kg melebihi 0.85.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Bina ketaksamaan pelengkap",
+                  "math": "P(X >= 1) > 0.85  ->  1 - P(X = 0) > 0.85  ->  (0.88)ⁿ < 0.15",
+                  "note": "Diberi p = 0.12, maka q = 1 - 0.12 = 0.88."
+                },
+                {
+                  "label": "Langkah 2 — Ambil logaritma asas 10",
+                  "math": "n log 0.88 < log 0.15  ->  n > log(0.15) / log(0.88)",
+                  "note": "Tanda < bertukar kepada > kerana log(0.88) bernilai negatif!"
+                },
+                {
+                  "label": "Langkah 3 — Bundar ke integer atas",
+                  "math": "n > 14.84  ->  n minimum = 15",
+                  "note": "Nilai n mestilah integer bulat lebih besar daripada 14.84."
+                }
+              ],
+              "answer": "Bilangan minimum kek coklat ialah n = 15.",
+              "spokenText": "Kad lima menunjukkan soalan wajib es pi em daripada Contoh Dua Belas. Kebarangkalian kek kurang satu kilogram ialah sifar perpuluhan satu dua, maka kiu ialah sifar perpuluhan lapan lapan. Ketaksamaan kebarangkalian sekurang kurangnya satu melebihi sifar perpuluhan lapan lima ditukar menjadi sifar perpuluhan lapan lapan kuasa en kurang daripada sifar perpuluhan satu lima. Apabila membahagi dengan log sifar perpuluhan lapan lapan yang negatif, tanda ketaksamaan diterbalikkan memberi en lebih besar daripada empat belas perpuluhan lapan empat, jadi en minimum ialah lima belas."
+            }
+          ],
+          "spokenText": "Perhatikan langkah kerja di zon tiga. Kesilapan paling biasa pelajar dalam soalan mencari en minimum ialah terlupa menterbalikkan tanda ketaksamaan semasa membahagi dengan log nilai kiu yang negatif."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 5.2 Dalam Kelas",
+          "checks": [
+            {
+              "q": "Pemboleh ubah rawak binomial X ~ B(n, p) mempunyai min 5 dan varians 4. Cari nilai n dan p. (Latihan Formatif 5.2 Q5a)",
+              "options": [
+                "n = 25, p = 0.2",
+                "n = 20, p = 0.25",
+                "n = 25, p = 0.8",
+                "n = 10, p = 0.5"
+              ],
+              "answer": 0,
+              "explanation": "Bahagi varians dengan min: q = npq / np = 4 / 5 = 0.8. Maka p = 1 − 0.8 = 0.2. Daripada np = 5, n(0.2) = 5 -> n = 25.",
+              "spokenText": "Soalan pertama pada kad enam menguji pintasan min dan varians. Diberi taburan binomial mempunyai min lima dan varians empat. Bahagikan varians dengan min dahulu untuk memperoleh kiu, kemudian cari nilai pi dan en."
+            },
+            {
+              "q": "Kebarangkalian seunit cip elektronik rosak ialah 0.05. Jika 5 unit cip dipilih secara rawak, cari kebarangkalian tepat 1 unit cip rosak.",
+              "options": [
+                "0.7738",
+                "0.2036",
+                "0.0407",
+                "0.2262"
+              ],
+              "answer": 1,
+              "explanation": "X ~ B(5, 0.05) dengan q = 0.95. P(X = 1) = 5C1 × (0.05)¹ × (0.95)⁴ = 5 × 0.05 × 0.814506 = 0.2036.",
+              "spokenText": "Pada kad tujuh, kira kebarangkalian tepat satu daripada lima unit cip rosak apabila kebarangkalian rosak bagi seunit ialah sifar perpuluhan sifar lima. Gantikan en lima, ar satu, pi sifar perpuluhan sifar lima dan kiu sifar perpuluhan sembilan lima ke dalam rumus binomial."
+            }
+          ],
+          "spokenText": "Uji kefahaman kamu terhadap taburan binomial di zon empat. Pastikan nilai pi dan kiu ditetapkan dengan betul sebelum membuat pengiraan."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Nota Ringkas 5.2 & Sedia Ke Taburan Normal",
+          "takeaways": [
+            "Taburan Binomial X ~ B(n, p) mengira r kejayaan dengan P(X = r) = nCr p^r q^(n − r).",
+            "Min = np, Varians = npq, dan nisbah Varians ÷ Min sentiasa menghasilkan nilai q.",
+            "Soalan bilangan minimum n menggunakan pelengkap 1 − P(X = 0) dan pembalikan tanda semasa membahagi log q."
+          ],
+          "examReminder": "Sentiasa semak terjemahan frasa: 'sekurang-kurangnya r' ialah X >= r, 'lebih daripada r' ialah X > r, dan 'tidak lebih daripada r' ialah X <= r.",
+          "nextLessonId": "amt5-5-3",
+          "nextLessonLabel": "Sambung Kelas 5.3: Taburan Normal Piawai (Z) & Skor-Z",
+          "spokenText": "Tahniah, subtopik lima perpuluhan dua selesai! Kamu sudah mahir menggunakan rumus binomial, min dan varians. Dalam Kelas lima perpuluhan tiga seterusnya, kita akan pelajari cara mengira kebarangkalian data selanjar menggunakan lengkung loceng Taburan Normal dan sifir skor zed."
+        }
+      }
+    },
+    {
+      "id": "amt5-5-3",
+      "code": "5.3",
+      "title": "Taburan Normal Piawai (Z) & Skor-Z",
+      "shortTitle": "Taburan Normal & Skor-Z",
+      "pages": "m.s. 166–183",
+      "sp": "SP 5.3.1 – 5.3.5",
+      "durationMin": 6,
+      "zones": {
+        "z1": {
+          "num": 1,
+          "tag": "Set Induksi & Objektif",
+          "title": "Lengkung Loceng & Kuasa Skor-Z Menyeragamkan Semua Data",
+          "hook": "Ketinggian pelajar, jisim buah di ladang dan markah peperiksaan kebangsaan semuanya membentuk lengkung loceng simetri. Dengan menukar sebarang data kepada Skor-Z piawai, satu sifir tunggal cukup untuk mencari kebarangkaliannya.",
+          "objectives": [
+            "Mengenal pasti ciri graf taburan normal N(μ, σ²) serta syarat hampiran normal bagi taburan binomial.",
+            "Menukarkan pemboleh ubah selanjar X kepada skor piawai Z = (X − μ) / σ.",
+            "Menentukan kebarangkalian serta mencari nilai X, μ atau σ secara songsang daripada sifir normal piawai."
+          ],
+          "video": null,
+          "spokenText": "Selamat datang ke Kelas lima perpuluhan tiga mengikut buku teks muka surat seratus enam puluh enam hingga seratus lapan puluh tiga. Apabila data selanjar bertabur secara normal, grafnya membentuk lengkung loceng yang simetri pada nilai min. Mari kita pelajari cara memiawaikan data kepada skor zed serta membaca sifir taburan normal piawai dengan tepat."
+        },
+        "z2": {
+          "num": 2,
+          "tag": "Konsep & Rajah Buku Teks",
+          "title": "Keluk Loceng Simetri, Penukaran Skor-Z & Sifir Ekor Kanan",
+          "diagramType": "am-normal-dist",
+          "diagramCaption": "Rajah 5.3: Lengkung normal piawai Z ~ N(0, 1) bersimetri pada Z = 0 dengan jumlah luas = 1. Gunakan simetri P(Z < −a) = P(Z > a) dan pelengkap P(Z < a) = 1 − P(Z > a).",
+          "formulaBox": "Z = (X - mu) / sigma   |   X ~ N(mu, sigma^2)   |   Hampiran Binomial: np >= 10 dan nq >= 10",
+          "diagramSpoken": "Perhatikan rajah lengkung loceng taburan normal piawai pada kad dua. Garis tengah pada zed bersamaan sifar membahagikan jumlah luas satu kepada dua bahagian simetri masing masing sifar perpuluhan lima. Di kotak kanan terpapar rumus penukaran skor zed iaitu kurungan eks tolak miu dibahagi sigma, serta dua identiti simetri sifir iaitu kebarangkalian zed kurang daripada negatif ei sama dengan kebarangkalian zed lebih daripada ei.",
+          "conceptsSpoken": "Kad tiga merumuskan empat peraturan emas taburan normal. Pertama, tatatanda en miu sigma kuasa dua memberi nilai varians di tempat kedua, maka wajib ambil punca kuasa dua untuk mendapat sisihan piawai. Kedua, sifir normal piawai kei es es em hanya membaca luas ekor kanan iaitu zed lebih besar daripada ei. Ketiga, dalam soalan songsang, tentukan sama ada skor zed positif atau negatif dengan membandingkan luas dengan sifar perpuluhan lima. Keempat, taburan binomial boleh dihampirkan dengan normal apabila en pi dan en kiu kedua duanya sekurang kurangnya sepuluh.",
+          "concepts": [
+            {
+              "term": "Tatatanda N(μ, σ²)",
+              "desc": "Angka pertama ialah min (μ) dan angka kedua ialah VARIANS (σ²). Wajib puncakan angka kedua untuk memperoleh sisihan piawai σ!"
+            },
+            {
+              "term": "Simetri Sifir Ekor Kanan",
+              "desc": "Sifir hanya memberi P(Z > a) untuk a >= 0. Guna simetri: P(Z < −a) = P(Z > a), P(Z < a) = 1 − P(Z > a), dan P(|Z| <= a) = 1 − 2P(Z > a)."
+            },
+            {
+              "term": "Tanda Skor-Z Songsang",
+              "desc": "Lakar lengkung dahulu! Jika P(Z > k) < 0.5 maka k positif; jika P(Z > k) > 0.5 maka k negatif. Begitu juga P(Z < k) < 0.5 memberi k negatif."
+            },
+            {
+              "term": "Hampiran Normal kepada Binomial",
+              "desc": "Apabila n besar sehingga np >= 10 dan n(1 − p) >= 10, taburan binomial B(n, p) boleh dihampirkan dengan taburan normal N(np, npq)."
+            }
+          ],
+          "spokenText": "Teliti rajah dan empat konsep utama di zon dua. Perangkap paling kerap dalam kertas peperiksaan ialah tersilap memasukkan nilai varians sebagai sisihan piawai dalam penyebut rumus skor zed. Sentiasa lakar lengkung loceng kecil supaya anda yakin sama ada nilai skor zed itu positif atau negatif."
+        },
+        "z3": {
+          "num": 3,
+          "tag": "Contoh Kerja di Papan",
+          "title": "Contoh Buku Teks 18, 22 & 23: Kebarangkalian & Skor-Z Songsang",
+          "examples": [
+            {
+              "title": "Contoh 22(a) (Buku Teks m.s. 180): Ketebalan Kertas antara Dua Nilai",
+              "problem": "Ketebalan kertas bertaburan normal dengan min 1.05 mm dan sisihan piawai 0.02 mm. Cari kebarangkalian ketebalan antara 1.02 mm dengan 1.09 mm.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Piawaikan kedua-dua sempadan kepada Z",
+                  "math": "P(1.02 < X < 1.09) = P((1.02 - 1.05)/0.02 < Z < (1.09 - 1.05)/0.02)",
+                  "note": "Ganti μ = 1.05 dan σ = 0.02."
+                },
+                {
+                  "label": "Langkah 2 — Ringkaskan julat Z",
+                  "math": "P(-1.5 < Z < 2.0) = 1 - P(Z < -1.5) - P(Z > 2.0)",
+                  "note": "Tolak kedua-dua ekor daripada jumlah luas 1."
+                },
+                {
+                  "label": "Langkah 3 — Tukar ekor kiri guna simetri & baca sifir",
+                  "math": "1 - P(Z > 1.5) - P(Z > 2.0) = 1 - 0.0668 - 0.0228 = 0.9104",
+                  "note": "P(Z > 1.5) = 0.0668 dan P(Z > 2.0) = 0.0228 daripada sifir."
+                }
+              ],
+              "answer": "Kebarangkalian = 0.9104.",
+              "spokenText": "Pada kad empat, kita selesaikan Contoh Dua Puluh Dua ei daripada buku teks. Diberi min satu perpuluhan sifar lima dan sisihan piawai sifar perpuluhan sifar dua. Apabila satu perpuluhan sifar dua dan satu perpuluhan sifar sembilan ditukar kepada skor zed, kita mendapat julat negatif satu perpuluhan lima hingga dua. Tolakkan kedua dua luas ekor iaitu sifar perpuluhan sifar enam enam lapan dan sifar perpuluhan sifar dua dua lapan daripada satu untuk mendapat sifar perpuluhan sembilan satu sifar empat."
+            },
+            {
+              "title": "Contoh 23(b) (Buku Teks m.s. 181): Mencari Nilai m Secara Songsang",
+              "problem": "Jisim ayam bertaburan normal dengan min 1.2 kg dan sisihan piawai 0.3 kg. Diberi 10% daripada ayam berjisim kurang daripada m kg, cari nilai m.",
+              "steps": [
+                {
+                  "label": "Langkah 1 — Kenal pasti ekor kiri & tanda Z",
+                  "math": "P(X < m) = 0.10  ->  P(Z < z) = 0.10 < 0.5  (maka z negatif)",
+                  "note": "Kerana luas di kiri m hanya 0.10, garis m berada di kiri min."
+                },
+                {
+                  "label": "Langkah 2 — Baca sifir bagi luas ekor 0.1000",
+                  "math": "P(Z > 1.281) = 0.1000  ->  skor-Z bagi m ialah z = -1.281",
+                  "note": "Sifir memberi nilai positif 1.281, letak tanda negatif kerana di kiri."
+                },
+                {
+                  "label": "Langkah 3 — Selesaikan nilai m",
+                  "math": "(m - 1.2) / 0.3 = -1.281  ->  m = 1.2 - 0.3843 = 0.8157 kg",
+                  "note": "Semak: 0.8157 < 1.2 adalah munasabah."
+                }
+              ],
+              "answer": "m = 0.8157 kg.",
+              "spokenText": "Kad lima menunjukkan soalan songsang daripada Contoh Dua Puluh Tiga bi. Sepuluh peratus ayam mempunyai jisim kurang daripada em kilogram, bermakna luas ekor kiri ialah sifar perpuluhan satu sifar yang lebih kecil daripada sifar perpuluhan lima. Oleh itu nilai skor zed mestilah negatif iaitu negatif satu perpuluhan dua lapan satu daripada sifir. Selesaikan persamaan menghasilkan em bersamaan sifar perpuluhan lapan satu lima tujuh kilogram."
+            }
+          ],
+          "spokenText": "Perhatikan kedua dua contoh kerja di papan putih zon tiga. Sentiasa tukar kebarangkalian ekor kiri atau kawasan tengah kepada bentuk ekor kanan zed lebih besar daripada nilai positif sebelum membaca jadual sifir."
+        },
+        "z4": {
+          "num": 4,
+          "tag": "Semak Faham",
+          "title": "Uji Kefahaman 5.3 & KBAT SPM",
+          "checks": [
+            {
+              "q": "Diberi pemboleh ubah rawak selanjar X ~ N(64, 16). Hitung skor-Z yang sepadan dengan X = 70.",
+              "options": [
+                "0.375",
+                "1.50",
+                "-1.50",
+                "6.00"
+              ],
+              "answer": 1,
+              "explanation": "Daripada N(64, 16), min μ = 64 dan varians σ² = 16, maka sisihan piawai σ = punca(16) = 4. Jadi Z = (70 − 64) / 4 = 6 / 4 = 1.50.",
+              "spokenText": "Awas perangkap klasik pada kad enam! Diberi eks bertabur secara normal dengan min enam puluh empat dan varians enam belas. Ingat untuk mengambil punca kuasa dua bagi enam belas sebelum menghitung skor zed apabila eks sama dengan tujuh puluh."
+            },
+            {
+              "q": "Diberi X ~ N(μ, 25) dengan P(X < 40) = 0.1587. Jika daripada sifir P(Z > 1.00) = 0.1587, hitung nilai min μ.",
+              "options": [
+                "35",
+                "65",
+                "45",
+                "41"
+              ],
+              "answer": 2,
+              "explanation": "Kerana P(X < 40) = 0.1587 < 0.5, skor-Z ialah negatif: z = −1.00. Dengan σ = punca(25) = 5, (40 − μ) / 5 = −1.00 -> 40 − μ = −5 -> μ = 45.",
+              "spokenText": "Soalan pada kad tujuh menguji gabungan mencari min dan tanda skor zed. Jika kebarangkalian eks kurang daripada empat puluh ialah sifar perpuluhan satu lima lapan tujuh dan varians ialah dua puluh lima, tentukan tanda negatif skor zed dahulu sebelum mencari nilai min miu."
+            }
+          ],
+          "spokenText": "Uji kefahaman kamu dalam zon empat ini. Pastikan anda sentiasa mengambil punca kuasa dua bagi varians dan menyemak tanda skor zed mengikut kedudukan kawasan berlorek."
+        },
+        "z5": {
+          "num": 5,
+          "tag": "Rumusan & Sambung",
+          "title": "Tamat Bab 5! Sedia Untuk Ujian Topikal SPM",
+          "takeaways": [
+            "Dalam N(μ, σ²), nilai kedua ialah varians σ² — wajib ambil punca(σ²) untuk mendapat σ.",
+            "Sentiasa lakar keluk loceng untuk menentukan tanda (+) atau (−) skor-Z sebelum membaca sifir ekor kanan.",
+            "Anda telah menamatkan keseluruhan Bab 5 Taburan Kebarangkalian (5.1 hingga 5.3) KSSM Tingkatan 5!"
+          ],
+          "examReminder": "Dalam soalan kertas 2 SPM, tulis langkah piawaian P((X − μ)/σ) dan tunjukkan lakaran rantau berlorek untuk mengelakkan kesilapan tanda.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Buka Ujian Topikal Bab 5 (Latihan KSSM & KBAT SPM)",
+          "spokenText": "Tahniah! Kamu telah berjaya menamatkan kesemua tiga pelajaran dalam Bab Lima Taburan Kebarangkalian daripada pemboleh ubah rawak hingga taburan normal piawai. Klik terus ke halaman Ujian Topikal Bab Lima untuk mengukuhkan kemahiran dengan soalan berformat es pi em."
+        }
+      }
+    }
+  ]
+}

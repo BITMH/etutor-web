@@ -1,0 +1,855 @@
+{
+  "chapterId": "kimia-t5-bab02",
+  "form": 5,
+  "subject": "Kimia",
+  "subjectCode": "4541",
+  "bab": 2,
+  "title": "Sebatian Karbon",
+  "pages": "62-115",
+  "spRange": "SP 2.1.1 – 2.4.3",
+  "summary": "Kuasai pengelasan sebatian karbon (organik vs tak organik, hidrokarbon tepu vs tak tepu), penyulingan berperingkat petroleum dan proses peretakan bermangkin Al₂O₃/SiO₂, ciri enam siri homolog, tindak balas alkana serta lima tindak balas penambahan alkena, ujian heksana vs heksena, penapaian dan pengesteran etanol, serta keisomeran struktur dan penamaan IUPAC mengikut buku teks KSSM Kimia Tingkatan 5.",
+  "practiceUrl": "../nota-interaktif/kimia-t5-bab02/",
+  "lessons": [
+    {
+      "id": "km5-2-1",
+      "code": "2.1–2.2",
+      "title": "Jenis Sebatian Karbon, Penyulingan Petroleum, Peretakan & Enam Siri Homolog",
+      "shortTitle": "Petroleum & 6 Siri Homolog",
+      "pages": "m.s. 64–79",
+      "sp": "SP 2.1.1 – 2.2.3",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Satu Tong Minyak Mentah Menjadi Gas Memasak, Petrol hingga Bitumen Jalan",
+          "diagramType": "k5-b02-kelas-karbon",
+          "diagramCaption": "Rajah 2.1: Pengelasan sebatian karbon kepada sebatian organik (hidrokarbon tepu/tak tepu & bukan hidrokarbon) dan sebatian tak organik.",
+          "hook": "Petroleum mentah yang pekat dan hitam itu sebenarnya campuran ratusan hidrokarbon berbeza panjang rantai karbon. Bagaimanakah kilang penapis memisahkan petrol daripada bitumen, dan mengapa alkohol bukanlah hidrokarbon walaupun mengandungi banyak atom karbon?",
+          "objectives": [
+            "Mengelaskan sebatian karbon kepada organik dan tak organik serta membezakan hidrokarbon tepu, tak tepu dan bukan hidrokarbon.",
+            "Menjelaskan prinsip penyulingan berperingkat petroleum mengikut takat didih dan kepentingan proses peretakan bermangkin Al₂O₃/SiO₂.",
+            "Mengenal pasti formula am, kumpulan berfungsi dan trend sifat fizik bagi enam siri homolog KSSM."
+          ],
+          "spokenText": "Selamat datang ke kelas Kimia tingkatan lima bab dua mengenai Sebatian Karbon. Minyak mentah yang hitam dan pekat mengandungi ratusan jenis hidrokarbon dengan saiz molekul berbeza. Hari ini kita akan mempelajari cara mengelaskan sebatian karbon, memisahkan pecahan petroleum melalui penyulingan berperingkat, memecahkan rantai panjang melalui peretakan, serta mengenali enam siri homolog utama.",
+          "image": {
+            "src": "images/kimia/km5-2-1-c1.webp",
+            "alt": "Satu Tong Minyak Mentah Menjadi Gas Memasak, Petrol hingga Bitumen Jalan",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/kimia/km5-2-1.mp4",
+            "poster": "images/kimia/km5-2-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Pengelasan Sebatian Karbon",
+          "title": "Organik vs Tak Organik & Hidrokarbon vs Bukan Hidrokarbon",
+          "facts": [
+            {
+              "lead": "Sebatian Organik vs Tak Organik:",
+              "text": "Sebatian organik berasal daripada benda hidup dan mengandungi karbon terikat secara kovalen, manakala oksida karbon (CO, CO₂) dan garam karbonat (CaCO₃, PbCO₃) ialah sebatian TAK ORGANIK."
+            },
+            {
+              "lead": "Hidrokarbon Tepu vs Tak Tepu:",
+              "text": "Hidrokarbon hanya mengandungi unsur C dan H sahaja; hidrokarbon tepu mempunyai ikatan kovalen tunggal C–C sahaja (alkana), manakala tak tepu mempunyai sekurang-kurangnya satu ikatan ganda dua (>C=C<) atau ganda tiga (–C≡C–)."
+            },
+            {
+              "lead": "Bukan Hidrokarbon:",
+              "text": "Sebatian organik yang selain C dan H turut mengandungi unsur lain seperti oksigen, nitrogen, fosforus atau halogen (contohnya alkohol, asid karboksilik dan ester)."
+            }
+          ],
+          "mnemonic": "Hidrokarbon = HANYA Hidrogen + Karbon! Ada satu sahaja atom O, N, P atau halogen → terus menjadi BUKAN hidrokarbon.",
+          "spokenText": "Perangkap pertama bab dua melibatkan pengelasan sebatian karbon. Walaupun karbon dioksida dan plumbum dua karbonat mengandungi atom karbon, kedua duanya tergolong sebagai sebatian tak organik. Bagi sebatian organik pula, hanya molekul yang terbina daripada unsur karbon dan hidrogen semata mata dipanggil hidrokarbon. Sebatian seperti alkohol dan asid karboksilik yang mengandungi atom oksigen dikelaskan sebagai bukan hidrokarbon.",
+          "image": {
+            "src": "images/kimia/km5-2-1-c2.webp",
+            "alt": "Organik vs Tak Organik & Hidrokarbon vs Bukan Hidrokarbon",
+            "credit": "Wikimedia Commons (CC BY 3.0)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Trend Takat Didih & Keterlarutan",
+          "title": "Mengapa Saiz Molekul Mengawal Takat Didih dan Kelikatan Pecahan?",
+          "chain": [
+            {
+              "step": "Pertambahan Saiz Molekul",
+              "text": "Apabila bilangan atom karbon per molekul meningkat (seperti dari C₁ hingga C₇₀ dalam menara petroleum atau menuruni siri homolog), jisim molekul dan saiz molekul bertambah besar."
+            },
+            {
+              "step": "Daya Tarikan Antara Molekul",
+              "text": "Daya tarikan van der Waals antara molekul menjadi semakin kuat, maka lebih banyak tenaga haba diperlukan untuk mengatasinya semasa pendidihan."
+            },
+            {
+              "step": "Perubahan Sifat Fizik",
+              "text": "Takat didih, ketumpatan, kelikatan dan kejelagaan nyalaan meningkat, manakala keterlarutan alkohol dalam air menurun kerana rantai karbon hidrofobik semakin panjang."
+            }
+          ],
+          "analogy": "Pendidihan molekul kovalen hanya memutuskan daya van der Waals yang lemah di antara molekul, BUKAN memutuskan ikatan kovalen C–C atau C–H di dalam molekul!",
+          "spokenText": "Apabila bilangan atom karbon meningkat dalam siri homolog atau menuruni menara penyulingan petroleum, saiz dan jisim molekul menjadi lebih besar. Akibatnya, daya tarikan van der Waals antara molekul bertambah kuat dan memerlukan lebih banyak tenaga haba untuk diatasi, lalu menaikkan takat didih. Ingat bahawa pendidihan hanya mengatasi daya tarikan antara molekul, bukannya memutuskan ikatan kovalen di dalam molekul."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Penyulingan Petroleum & Peretakan",
+          "title": "Menara Penyulingan Berperingkat (8 Pecahan) dan Proses Peretakan",
+          "diagramType": "k5-b02-menara-petroleum",
+          "diagramCaption": "Rajah 2.2: Pemisahan pecahan petroleum mengikut takat didih di dalam menara penyulingan serta pemecahan hidrokarbon rantai panjang melalui peretakan.",
+          "clauses": [
+            {
+              "clause": "Prinsip Penyulingan Berperingkat (Aktiviti Makmal 2A):",
+              "text": "Pecahan petroleum dipisahkan kerana setiap pecahan mempunyai takat didih berbeza. Dalam Aktiviti 2A, serpihan porselin mencegah lonjakan cecair dan termometer 0–360 °C digunakan kerana pecahan atas 110 °C."
+            },
+            {
+              "clause": "Pecahan Utama & Kegunaan:",
+              "text": "Gas petroleum (< 40 °C: LPG), Petrol (40–75 °C: kereta), Nafta (75–150 °C: plastik), Kerosin (160–250 °C: pesawat jet), Diesel (250–350 °C: bas/lori), Pelincir, Minyak bahan api, dan Bitumen (> 500 °C: menurap jalan)."
+            },
+            {
+              "clause": "Proses Peretakan (Cracking) & Biojisim:",
+              "text": "Hidrokarbon rantai panjang dipecahkan menjadi alkana dan alkena rantai pendek bermangkin campuran aluminium oksida (Al₂O₃) dan silikon(IV) oksida (SiO₂) bagi memenuhi permintaan tinggi petrol dan bahan mentah polimer."
+            }
+          ],
+          "mnemonic": "Peretakan guna dua oksida: Al₂O₃ + SiO₂ (~600 °C) untuk hasilkan lebih banyak petrol + alkena pendek.",
+          "spokenText": "Dalam menara penyulingan berperingkat, minyak mentah dipisahkan kepada lapan pecahan berguna berdasarkan perbezaan takat didih. Pecahan ringan seperti gas petroleum dan petrol naik ke bahagian atas menara, manakala kerosin untuk kapal terbang, diesel untuk kenderaan berat dan bitumen untuk jalan raya dikumpulkan di bahagian lebih bawah. Oleh sebab permintaan petrol dan alkena rantai pendek melebihi bekalan, proses peretakan menggunakan mangkin aluminium oksida dan silikon empat oksida dijalankan.",
+          "image": {
+            "src": "images/kimia/km5-2-1-c4.webp",
+            "alt": "Menara Penyulingan Berperingkat (8 Pecahan) dan Proses Peretakan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Membandingkan Pecahan Petroleum dan Proses Peretakan",
+          "q": "Dalam penyulingan berperingkat petroleum (Aktiviti 2A), apakah pemerhatian yang benar bagi Pecahan 4 (160–200 °C) berbanding Pecahan 1 (30–80 °C), dan mengapakah termometer 0–360 °C digunakan?",
+          "options": [
+            "Pecahan 4 berwarna lebih cerah dan kurang berjelaga; termometer 0–360 °C kerana air mendidih pada 360 °C",
+            "Pecahan 4 berwarna kuning lebih gelap, lebih likat dan meninggalkan lebih banyak jelaga; termometer 0–360 °C kerana takat didih pecahan tinggi melebihi 110 °C",
+            "Kedua-dua pecahan mempunyai kelikatan yang sama; termometer 0–110 °C sudah memadai",
+            "Pecahan 4 terkumpul di puncak menara kerana jisim molekulnya lebih kecil daripada Pecahan 1"
+          ],
+          "answer": 1,
+          "explanation": "Semakin tinggi julat takat didih pecahan (160–200 °C), semakin besar saiz molekul, maka warnanya lebih gelap, kelikatannya lebih tinggi dan nyalaannya lebih berjelaga. Termometer 0–360 °C diperlukan kerana termometer makmal biasa (0–110 °C) tidak dapat menyukat suhu pecahan tinggi.",
+          "spokenText": "Uji kefahaman kamu tentang aktiviti penyulingan berperingkat petroleum. Bandingkan sifat pecahan empat pada julat suhu seratus enam puluh hingga dua ratus darjah Celsius berbanding pecahan satu, serta sebab pemilihan julat termometer."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Ciri Siri Homolog",
+          "title": "Lima Ciri Siri Homolog, Nama Induk dan Kumpulan Berfungsi",
+          "clauses": [
+            {
+              "clause": "5 Ciri Utama Siri Homolog:",
+              "text": "Ahli siri berkongsi formula am yang sama, kumpulan berfungsi yang sama (sifat kimia serupa), kaedah penyediaan yang sama, peningkatan –CH₂– (JMR bertambah 14) setiap ahli berturutan, dan sifat fizik berubah beransur-ansur."
+            },
+            {
+              "clause": "Nama Induk Bilangan Karbon (1–10):",
+              "text": "1: Met-, 2: Et-, 3: Prop-, 4: But-, 5: Pent-, 6: Heks-, 7: Hept-, 8: Okt-, 9: Non-, 10: Dek-."
+            },
+            {
+              "clause": "Sifat Khas Alkohol (–OH) & Asid Karboksilik (–COOH):",
+              "text": "Kumpulan hidroksil (–OH) pada alkohol terikat secara kovalen tanpa ion OH⁻ (neutral), manakala karbon dalam karboksil (–COOH) sudah membentuk tiga ikatan (=O dan –OH) maka sentiasa berada di karbon hujung (C-1) dan bermula daripada n = 0 (HCOOH)."
+            }
+          ],
+          "spokenText": "Siri homolog memudahkan kita mempelajari beribu sebatian organik secara tersusun. Semua ahli dalam satu siri homolog berkongsi formula am dan kumpulan berfungsi yang sama, serta bertambah sebanyak satu kumpulan metilena iaitu jisim molekul relatif empat belas pada setiap ahli berikutnya. Perhatikan bahawa kumpulan hidroksil dalam alkohol ialah ikatan kovalen neutral tanpa ion hidroksida bebas, manakala asid karboksilik bermula daripada asid metanoik dengan nilai en sama dengan sifar.",
+          "image": {
+            "src": "images/kimia/km5-2-1-c6.webp",
+            "alt": "Lima Ciri Siri Homolog, Nama Induk dan Kumpulan Berfungsi",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Jadual Enam Siri Homolog",
+          "title": "Membandingkan Formula Am dan Kumpulan Berfungsi 6 Siri Homolog",
+          "diagramType": "k5-b02-enam-siri-homolog",
+          "diagramCaption": "Rajah 2.3: Ringkasan enam siri homolog KSSM termasuk formula am, kumpulan berfungsi dan sifat utama.",
+          "columns": [
+            "Siri Hidrokarbon (C & H Sahaja)",
+            "Siri Bukan Hidrokarbon (C, H & O)"
+          ],
+          "rows": [
+            {
+              "aspect": "Ahli & Formula Am",
+              "left": "Alkana (CₙH₂ₙ₊₂, n≥1), Alkena (CₙH₂ₙ, n≥2), Alkuna (CₙH₂ₙ₋₂, n≥2).",
+              "right": "Alkohol (CₙH₂ₙ₊₁OH, n≥1), Asid Karboksilik (CₙH₂ₙ₊₁COOH, n≥0), Ester (CₘH₂ₘ₊₁COOCₙH₂ₙ₊₁)."
+            },
+            {
+              "aspect": "Kumpulan Berfungsi",
+              "left": "Alkana: ikatan tunggal C–C; Alkena: ganda dua >C=C<; Alkuna: ganda tiga –C≡C–.",
+              "right": "Alkohol: hidroksil (–OH); Asid Karboksilik: karboksil (–COOH); Ester: karboksilat (–COO–)."
+            },
+            {
+              "aspect": "Keterlarutan & Keadaan",
+              "left": "Tidak larut dalam air, larut dalam pelarut organik; etena & butena ialah gas pada suhu bilik.",
+              "right": "Alkohol & asid rantai pendek larut dalam air; ester tidak larut dan terapung di atas air."
+            }
+          ],
+          "analogy": "Bayangkan kumpulan berfungsi sebagai 'enjin kimia' pada molekul: semua ahli siri homolog yang berkongsi kumpulan berfungsi sama akan bertindak balas dengan cara yang serupa!",
+          "spokenText": "Jadual ini membandingkan tiga siri hidrokarbon iaitu alkana, alkena dan alkuna dengan tiga siri bukan hidrokarbon iaitu alkohol, asid karboksilik dan ester. Pastikan kamu mengingati nilai en minimum bagi setiap siri: alkena dan alkuna bermula daripada dua karbon, manakala asid karboksilik bermula dengan sifar untuk kumpulan alkil supaya asid metanoik mempunyai satu atom karbon sahaja."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Sifat Fizik",
+          "title": "Mengelak Perangkap Keadaan Bilik dan Formula Pengimbangan Peretakan",
+          "facts": [
+            {
+              "lead": "Keadaan Fizik pada Suhu Bilik (25 °C):",
+              "text": "Alkana C₁–C₄ dan alkena C₂–C₄ (termasuk butena, C₄H₈ dengan t.d. -6 °C) wujud sebagai GAS pada suhu bilik, manakala heptana (C₇H₁₆, t.d. 98 °C) dan alkohol C₁–C₁₁ ialah CECAIR."
+            },
+            {
+              "lead": "Mengimbangi Persamaan Peretakan:",
+              "text": "Sentiasa jumlahkan atom C dan H sebelah kiri dan kanan supaya tepat seimbang. Contoh: C₁₈H₃₈ → C₄H₈ + C₃H₆ + Y menghasilkan Y = C₁₁H₂₄ (undekana)."
+            }
+          ],
+          "mnemonic": "Taktik mudah peretakan: Jumlah karbon kiri = jumlah karbon kanan; jumlah hidrogen kiri = jumlah hidrogen kanan!",
+          "spokenText": "Sebelum menjawab soalan semakan kedua, elakkan dua kesilapan biasa ini. Pertama, dalam jadual sifat fizik, butena dengan empat atom karbon bertakat didih negatif enam darjah Celsius, maka ia wujud sebagai gas pada suhu bilik, bukannya cecair. Kedua, apabila diberi persamaan peretakan yang belum lengkap, cuma tolakkan jumlah atom karbon dan hidrogen hasil yang diketahui daripada molekul asal untuk mendapatkan formula hidrokarbon yang hilang.",
+          "image": {
+            "src": "images/kimia/km5-2-1-c8.webp",
+            "alt": "Mengelak Perangkap Keadaan Bilik dan Formula Pengimbangan Peretakan",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menentukan Formula Hasil Peretakan dan Kumpulan Berfungsi",
+          "q": "Satu molekul oktadekana (C₁₈H₃₈) mengalami proses peretakan bermangkin M membentuk butena (C₄H₈), propena (C₃H₆) dan hidrokarbon Y. Apakah formula molekul Y dan identiti mangkin M?",
+          "options": [
+            "Y = C₁₁H₂₄; Mangkin M = campuran aluminium oksida (Al₂O₃) dan silikon(IV) oksida (SiO₂)",
+            "Y = C₁₁H₂₂; Mangkin M = nikel pada 180 °C",
+            "Y = C₁₀H₂₂; Mangkin M = asid sulfurik pekat",
+            "Y = C₁₁H₂₄; Mangkin M = enzim zimase yis pada 78 °C"
+          ],
+          "answer": 0,
+          "explanation": "Atom C yang tinggal = 18 − (4 + 3) = 11; atom H yang tinggal = 38 − (8 + 6) = 24, maka Y ialah C₁₁H₂₄. Mangkin piawai proses peretakan ialah campuran Al₂O₃ dan SiO₂.",
+          "spokenText": "Cuba hitung formula molekul hidrokarbon wai daripada proses peretakan oktadekana dan kenal pasti mangkin yang digunakan."
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Takat Didih Siri Homolog & Pengelasan Karbon (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Takat didih heptana (C₇H₁₆, 98 °C) jauh lebih tinggi daripada butena (C₄H₈, -6 °C). Jelaskan perbezaan ini pada peringkat molekul dan nyatakan mengapa serpihan porselin dimasukkan semasa penyulingan petroleum. [4 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Saiz Molekul:",
+              "text": "Saiz molekul heptana (C₇H₁₆) lebih besar daripada saiz molekul butena (C₄H₈)."
+            },
+            {
+              "code": "F2",
+              "label": "Daya Antara Molekul:",
+              "text": "Daya tarikan van der Waals antara molekul heptana adalah lebih kuat berbanding antara molekul butena."
+            },
+            {
+              "code": "F3",
+              "label": "Tenaga Haba:",
+              "text": "Lebih banyak tenaga haba diperlukan untuk mengatasi daya tarikan antara molekul heptana semasa pendidihan."
+            },
+            {
+              "code": "F4",
+              "label": "Fungsi Porselin:",
+              "text": "Serpihan porselin dimasukkan ke dalam kelalang dasar bulat untuk mengelakkan lonjakan atau hentakan cecair semasa pemanasan."
+            }
+          ],
+          "tip": "Tiga kata kunci wajib soalan takat didih hidrokarbon: (1) Saiz molekul besar, (2) Daya tarikan van der Waals kuat, (3) Lebih banyak tenaga haba diperlukan untuk mengatasinya.",
+          "spokenText": "Apabila menjawab soalan kertas dua tentang perbandingan takat didih antara dua ahli hidrokarbon, tulis tiga langkah wajib mengikut urutan. Pertama, nyatakan saiz molekul yang lebih besar. Kedua, nyatakan daya tarikan van der Waals antara molekul menjadi lebih kuat. Ketiga, nyatakan lebih banyak tenaga haba diperlukan untuk mengatasi daya tersebut. Jangan lupa fungsi serpihan porselin adalah untuk mencegah hentakan cecair semasa penyulingan."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Membezakan Sifat Kumpulan –OH Alkohol dan –COOH Asid Karboksilik",
+          "q": "Manakah kenyataan yang paling tepat mengenai struktur dan sifat kumpulan berfungsi dalam alkohol berbanding asid karboksilik?",
+          "options": [
+            "Alkohol mengion lengkap dalam air menghasilkan ion OH⁻ manakala asid karboksilik tidak mengion",
+            "Kumpulan hidroksil (–OH) alkohol terikat secara kovalen tanpa ion OH⁻ bebas, manakala karbon dalam –COOH sentiasa berada di hujung rantai (C-1)",
+            "Kumpulan –COOH boleh diletakkan pada karbon ketiga (C-3) di tengah rantai heksana",
+            "Ahli pertama siri asid karboksilik mempunyai dua atom karbon (n = 1)"
+          ],
+          "answer": 1,
+          "explanation": "Alkohol ialah molekul kovalen neutral tanpa ion OH⁻. Dalam kumpulan karboksil (–COOH), atom karbon sudah menggunakan tiga ikatan (=O dan –OH), maka hanya satu ikatan berbaki memaksanya sentiasa terletak di hujung rantai sebagai karbon pertama (C-1).",
+          "spokenText": "Soalan kei bat ini menguji kefahaman struktur molekul. Mengapakah alkohol bersifat neutral dan di manakah kedudukan kumpulan karboksil pada rantai karbon?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 1",
+          "title": "Rumusan: Pengelasan Karbon, Petroleum & Siri Homolog",
+          "takeaways": [
+            "CO₂ dan garam karbonat ialah sebatian tak organik; hidrokarbon hanya ada C dan H, manakala alkohol, asid karboksilik dan ester ialah bukan hidrokarbon.",
+            "Penyulingan berperingkat memisahkan 8 pecahan mengikut takat didih; peretakan memecahkan rantai panjang kepada alkana + alkena pendek menggunakan mangkin Al₂O₃ dan SiO₂.",
+            "Saiz molekul meningkat → daya van der Waals lebih kuat → takat didih, kelikatan dan kejelagaan meningkat."
+          ],
+          "mnemonic": "Alkana (C–C), Alkena (C=C), Alkuna (C≡C), Alkohol (–OH neutral), Karboksilik (–COOH hujung), Ester (–COO– wangi).",
+          "examReminder": "Fokus SPM: Sentiasa gunakan istilah 'mengatasi daya tarikan antara molekul (van der Waals)' apabila menerangkan takat didih, bukan memutuskan ikatan kovalen.",
+          "nextLessonId": "km5-2-2",
+          "nextLessonLabel": "Teruskan ke 2.3 · Tindak Balas & Pengesteran",
+          "spokenText": "Tahniah kerana selesai pelajaran pertama bab dua. Kamu kini menguasai perbezaan sebatian organik dan tak organik, penyulingan berperingkat petroleum, peretakan bermangkin, serta enam siri homolog utama. Dalam pelajaran kedua, kita akan mengkaji sifat kimia alkana, alkena, alkohol, asid karboksilik dan tindak balas pengesteran.",
+          "image": {
+            "src": "images/kimia/km5-2-1-c12.webp",
+            "alt": "Rumusan: Pengelasan Karbon, Petroleum & Siri Homolog",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "km5-2-2",
+      "code": "2.3",
+      "title": "Sifat Kimia Alkana, Alkena, Alkohol, Asid Karboksilik & Pengesteran",
+      "shortTitle": "Tindak Balas & Pengesteran",
+      "pages": "m.s. 80–100",
+      "sp": "SP 2.3.1 – 2.3.2",
+      "durationMin": 9,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Dua Botol Tak Berlabel: Bagaimana Membezakan Heksana dan Heksena?",
+          "diagramType": "k5-b02-heksana-vs-heksena",
+          "diagramCaption": "Rajah 2.4: Perbandingan tiga ujian kimia membezakan heksana (alkana tepu, C₆H₁₄) dengan heksena (alkena tak tepu, C₆H₁₂).",
+          "hook": "Heksana dan heksena kedua-duanya cecair jernih tidak berwarna dengan enam atom karbon. Namun apabila diuji dengan air bromin dan larutan kalium manganat(VII) berasid, satu botol kekal tidak berubah manakala satu lagi terus menghilangkan warna reagen sekelip mata!",
+          "objectives": [
+            "Membezakan kereaktifan alkana (pembakaran dan penukargantian UV) dengan lima tindak balas penambahan alkena serta pempolimeran penambahan.",
+            "Menghuraikan eksperimen membezakan heksana dan heksena termasuk pengiraan peratus jisim karbon (%C) dan definisi secara operasi.",
+            "Menguasai penyediaan etanol (penapaian yis 78 °C), pengoksidaan refluks, pendehidratan, sifat asid karboksilik dan pengesteran."
+          ],
+          "spokenText": "Selamat kembali ke pelajaran kedua bab dua Sebatian Karbon. Bayangkan kamu diberikan dua botol cecair jernih iaitu heksana dan heksena yang sama sama mempunyai enam atom karbon. Bagaimana cara mengenal pasti yang mana satu alkana tepu dan yang mana satu alkena tak tepu? Hari ini kita akan menguasai tindak balas alkana, alkena, alkohol, asid karboksilik, serta pengesteran.",
+          "image": {
+            "src": "images/kimia/km5-2-2-c1.webp",
+            "alt": "Dua Botol Tak Berlabel: Bagaimana Membezakan Heksana dan Heksena?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Alkana vs Alkena & Pembakaran",
+          "title": "Kereaktifan Alkana dan Penjelasan Kejelagaan Nyalaan",
+          "facts": [
+            {
+              "lead": "Tindak Balas Alkana Tepu:",
+              "text": "Alkana kurang reaktif kerana hanya ada ikatan tunggal C–C dan C–H yang kuat; ia hanya mengalami pembakaran lengkap (menghasilkan CO₂ + H₂O) dan penukargantian dengan halogen (Cl₂ / Br₂) di bawah sinaran ultraungu (UV)."
+            },
+            {
+              "lead": "Formula Peratus Jisim Karbon (%C):",
+              "text": "Kejelagaan nyalaan berkadar terus dengan %C per molekul. Bagi heksena C₆H₁₂, %C = (72 ÷ 84) × 100% = 85.71%, lebih tinggi daripada heksana C₆H₁₄ iaitu (72 ÷ 86) × 100% = 83.72%."
+            },
+            {
+              "lead": "Istilah Pemerhatian Wajib SPM:",
+              "text": "Untuk alkena + air bromin, tulis 'warna perang air bromin dinyahwarnakan menjadi TANPA WARNA' (JANGAN tulis 'jernih'); untuk alkana, tulis 'tiada perubahan'."
+            }
+          ],
+          "mnemonic": "Jangan sesekali jawab 'air bromin jadi jernih' dalam SPM! Skema mewajibkan frasa 'dinyahwarnakan kepada TANPA WARNA'.",
+          "spokenText": "Alkana ialah hidrokarbon tepu yang kurang reaktif dan hanya bertindak balas dengan gas klorin apabila terdedah kepada sinaran ultraungu melalui tindak balas penukargantian. Apabila membakar heksana dan heksena, nyalaan heksena lebih berjelaga kerana peratus jisim karbon per molekul heksena lebih tinggi iaitu lapan puluh lima perpuluhan tujuh satu peratus berbanding lapan puluh tiga perpuluhan tujuh dua peratus bagi heksana. Ingat juga dalam ujian air bromin, nyatakan warna perang dinyahwarnakan menjadi tanpa warna.",
+          "image": {
+            "src": "images/kimia/km5-2-2-c2.webp",
+            "alt": "Kereaktifan Alkana dan Penjelasan Kejelagaan Nyalaan",
+            "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Penapaian Yis & Pengasingan Etanol",
+          "title": "Dari Glukosa ke Etanol Tulen Melalui Penapaian dan Penyulingan 78 °C",
+          "chain": [
+            {
+              "step": "Penapaian Anaerobik (Enzim Zimase Yis)",
+              "text": "Yis merembeskan enzim zimase untuk menukarkan larutan glukosa kepada etanol dan gas karbon dioksida (C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂) pada ~30–35 °C tanpa oksigen (air kapur menjadi keruh)."
+            },
+            {
+              "step": "Mengapa Tanpa Oksigen?",
+              "text": "Jika oksigen masuk, bakteria boleh mengoksidakan etanol yang terbentuk menjadi asid etanoik yang masam dan merosakkan hasil."
+            },
+            {
+              "step": "Penyulingan Berperingkat pada 78 °C",
+              "text": "Campuran dituras dan disuling pada suhu 78 °C untuk mengasingkan etanol tulen kerana takat didih etanol (78 °C) lebih rendah daripada takat didih air (100 °C)."
+            }
+          ],
+          "analogy": "Etanol juga boleh disediakan secara industri dengan lebih pantas melalui penghidratan gas etena dengan stim (H₃PO₄, 300 °C, 60 atm), dan ia terbakar dengan nyalaan biru tanpa jelaga!",
+          "spokenText": "Di makmal, etanol disediakan melalui penapaian larutan glukosa atau jus buah buahan manis menggunakan enzim zimase daripada yis. Tindak balas ini mesti dijalankan dalam keadaan tanpa oksigen sambil menyalurkan gas yang terbebas ke dalam air kapur sehingga air kapur menjadi keruh oleh karbon dioksida. Selepas itu, etanol ditulenkan melalui penyulingan pada suhu tujuh puluh lapan darjah Celsius kerana takat didih etanol lebih rendah daripada air pada seratus darjah Celsius."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · 5 Tindak Balas Penambahan Alkena",
+          "title": "Penambahan Alkena dan Pempolimeran Penambahan (Politena)",
+          "diagramType": "k5-b02-tindak-balas-alkena",
+          "diagramCaption": "Rajah 2.5: Lima tindak balas penambahan pada ikatan ganda dua >C=C< alkena serta syarat pempolimeran penambahan membentuk politena.",
+          "clauses": [
+            {
+              "clause": "1. Penghidrogenan (+ H₂) & 2. Penghidratan (+ Stim H₂O):",
+              "text": "Penghidrogenan menggunakan mangkin Ni atau Pt pada 180 °C (digunakan dalam industri menukarkan minyak sayuran tak tepu kepada marjerin pepejal); penghidratan menggunakan mangkin H₃PO₄ pada 300 °C dan 60 atm."
+            },
+            {
+              "clause": "3. Penghalogenan (+ Br₂/Cl₂) & 4. Pengoksidaan (+ KMnO₄/H⁺):",
+              "text": "Kedua-duanya berlaku pada keadaan bilik dan menjadi definisi secara operasi hidrokarbon tak tepu: menyahwarnakan warna perang air bromin atau warna ungu KMnO₄ berasid membentuk 1,2-dibromoalkana atau diol."
+            },
+            {
+              "clause": "5. Pempolimeran Penambahan (200 °C, 1200 atm):",
+              "text": "Ribuan monomer etena membuka ikatan ganda dua dan bergabung membentuk rantai panjang polimer politena: n(CH₂=CH₂) → –(CH₂–CH₂)ₙ–."
+            }
+          ],
+          "mnemonic": "Hafal 3 angka mangkin wajib: H₂ (Ni, 180 °C) | Stim (H₃PO₄, 300 °C, 60 atm) | Polimer (200 °C, 1200 atm).",
+          "spokenText": "Kehadiran ikatan ganda dua membolehkan alkena menjalani lima tindak balas penambahan utama. Pertama, penghidrogenan bersama mangkin nikel pada seratus lapan puluh darjah Celsius yang turut digunakan untuk membuat marjerin daripada minyak sayuran. Kedua, penghidratan dengan stim bermangkin asid fosforik pada tiga ratus darjah Celsius dan enam puluh atmosfera menghasilkan alkohol. Ketiga dan keempat ialah penghalogenan dengan air bromin dan pengoksidaan dengan kalium manganat tujuh berasid. Kelima ialah pempolimeran pada dua ratus darjah Celsius dan seribu dua ratus atmosfera membentuk politena.",
+          "image": {
+            "src": "images/kimia/km5-2-2-c4.webp",
+            "alt": "Penambahan Alkena dan Pempolimeran Penambahan (Politena)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Syarat Industri Penghidrogenan & Definisi Secara Operasi Alkena",
+          "q": "Manakah kenyataan paling tepat mengenai penghasilan marjerin dalam industri dan definisi secara operasi bagi hidrokarbon tak tepu di makmal?",
+          "options": [
+            "Marjerin terhasil melalui penghidratan minyak sayuran pada 300 °C; definisi operasi ialah nyalaan biru tanpa jelaga",
+            "Marjerin terhasil melalui penghidrogenan minyak sayuran dengan H₂ bermangkin Ni pada 180 °C; definisi operasi ialah bahan yang menyahwarnakan air bromin atau KMnO₄ berasid",
+            "Marjerin terhasil melalui pempolimeran pada 1200 atm; definisi operasi ialah tindak balas penukargantian dengan cahaya UV",
+            "Marjerin terhasil melalui pengesteran dengan H₂SO₄ pekat; definisi operasi ialah menguraikan CaCO₃"
+          ],
+          "answer": 1,
+          "explanation": "Penghidrogenan menepukan ikatan C=C dalam minyak sayuran cecair menggunakan H₂ dan mangkin Ni pada 180 °C menjadi lemak pepejal (marjerin). Definisi operasi hidrokarbon tak tepu ialah sebatian yang menyahwarnakan warna perang air bromin atau ungu KMnO₄ berasid.",
+          "spokenText": "Semak kefahaman kamu tentang aplikasi industri alkena. Pilih gabungan jawapan yang betul mengenai proses penghasilan marjerin dan definisi secara operasi bagi hidrokarbon tak tepu."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Alkohol, Asid Karboksilik & Pengesteran",
+          "title": "Tindak Balas Alkohol, Sifat Asid Lemah Karboksilik dan Pengesteran",
+          "clauses": [
+            {
+              "clause": "Pengoksidaan Refluks vs Pendehidratan Alkohol:",
+              "text": "Pengoksidaan etanol dengan K₂Cr₂O₇ berasid (jingga → hijau) atau KMnO₄ berasid (ungu → tanpa warna) secara refluks menghasilkan asid etanoik berbau cuka; pendehidratan melalui serpihan porselin panas menyingkirkan air menjadi etena."
+            },
+            {
+              "clause": "3 Tindak Balas Asid Karboksilik (Asid Lemah):",
+              "text": "Asid etanoik (CH₃COOH) bertindak balas dengan logam Mg membentuk (CH₃COO)₂Mg + H₂, dengan Na₂CO₃ membebaskan CO₂ (keruhkan air kapur), dan dengan serbuk hitam CuO membentuk larutan biru (CH₃COO)₂Cu + H₂O."
+            },
+            {
+              "clause": "Pengesteran (Asid Karboksilik + Alkohol + H₂SO₄ Pekat):",
+              "text": "Pemanasan asid etanoik dan propanol bermangkin H₂SO₄ pekat menyingkirkan air (–OH daripada asid + –H daripada alkohol) menghasilkan ester propil etanoat yang berbau manis buah-buahan, tidak larut dan terapung di permukaan air."
+            }
+          ],
+          "spokenText": "Sekarang lihat bagaimana alkohol berubah menjadi siri homolog lain. Apabila etanol dipanaskan secara refluks dengan kalium dikromat enam berasid, warna jingga bertukar hijau dan asid etanoik terbentuk. Apabila wap etanol dialirkan ke atas serpihan porselin panas, air disingkirkan lalu membebaskan gas etena. Asid etanoik menunjukkan sifat asid lemah apabila bertindak balas dengan magnesium, natrium karbonat dan kuprum dua oksida. Akhir sekali, tindak balas asid karboksilik dengan alkohol bermangkin asid sulfurik pekat menghasilkan ester yang harum dan terapung di atas air.",
+          "image": {
+            "src": "images/kimia/km5-2-2-c6.webp",
+            "alt": "Tindak Balas Alkohol, Sifat Asid Lemah Karboksilik dan Pengesteran",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Peta Saling Pertukaran",
+          "title": "Menggabungkan Penukaran Alkena, Alkohol, Asid dan Ester",
+          "diagramType": "k5-b02-saling-pertukaran",
+          "diagramCaption": "Rajah 2.6: Peta laluan saling pertukaran lengkap antara glukosa, etena, etanol, asid etanoik dan ester etil etanoat.",
+          "columns": [
+            "Pengoksidaan Alkohol (Tabung Didih A)",
+            "Pendehidratan Alkohol (Tabung Didih B)"
+          ],
+          "rows": [
+            {
+              "aspect": "Reagen & Syarat",
+              "left": "Larutan K₂Cr₂O₇ / KMnO₄ berasid dipanaskan secara refluks.",
+              "right": "Wap alkohol dialirkan melalui serpihan porselin atau Al₂O₃ panas."
+            },
+            {
+              "aspect": "Produk & Kumpulan",
+              "left": "Asid karboksilik (cth: etanol → asid etanoik; propanol → asid propanoik).",
+              "right": "Alkena + Air (cth: etanol → etena + H₂O; propanol → propena + H₂O)."
+            },
+            {
+              "aspect": "Pemerhatian Kunci",
+              "left": "Jingga → hijau (K₂Cr₂O₇) atau ungu → tanpa warna (KMnO₄); bau cuka, litmus biru → merah.",
+              "right": "Gas tak berwarna terbebas yang menyahwarnakan air bromin dan KMnO₄ berasid."
+            }
+          ],
+          "analogy": "Serpihan porselin panas umpama span pengering pada suhu tinggi yang merentap molekul H₂O keluar daripada alkohol lalu membentuk ikatan ganda dua alkena!",
+          "spokenText": "Peta aliran dan jadual ini merumuskan perbezaan pengoksidaan dengan pendehidratan alkohol. Dalam pengoksidaan menggunakan agen pengoksidaan secara refluks, alkohol bertukar menjadi asid karboksilik berbau cuka dan menukarkan litmus biru kepada merah. Dalam pendehidratan melalui serpihan porselin panas pula, molekul air disingkirkan untuk menghasilkan gas alkena yang boleh menyahwarnakan air bromin. Apabila asid karboksilik bertindak balas pula dengan alkohol bersama asid sulfurik pekat, ester terbentuk."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Formula Garam Etanoat & Ester",
+          "title": "Jangan Terbalikkan Formula (CH₃COO)₂Mg dan Nama Ester!",
+          "facts": [
+            {
+              "lead": "Kurungan dalam Garam Etanoat:",
+              "text": "Ion etanoat CH₃COO⁻ bercas -1 manakala Mg²⁺ dan Cu²⁺ bercas +2, maka formula garamnya wajib ditulis dengan kurungan: (CH₃COO)₂Mg dan (CH₃COO)₂Cu."
+            },
+            {
+              "lead": "Susunan Nama Ester dalam Formula Struktur:",
+              "text": "Dalam formula CH₃COOC₃H₇, bahagian kiri (CH₃COO–) datang daripada asid etanoik ('etanoat') dan bahagian kanan (–C₃H₇) datang daripada propanol ('propil'), maka namanya ialah Propil etanoat."
+            }
+          ],
+          "mnemonic": "Baca formula ester dari KANAN ke KIRI untuk namanya: CH₃COO | C₃H₇ = Propil | etanoat!",
+          "spokenText": "Berhati hati dengan dua perangkap formula dalam peperiksaan. Pertama, apabila menulis persamaan asid etanoik dengan magnesium atau kuprum dua oksida, ion etanoat bercas negatif satu memerlukan tanda kurungan dua kali menjadi formula magnesium etanoat dan kuprum dua etanoat yang betul. Kedua, bagi formula struktur ester, bahagian asid berada di kiri tetapi disebut di hujung nama dengan akhiran oat, manakala bahagian alkil daripada alkohol berada di kanan tetapi disebut dahulu.",
+          "image": {
+            "src": "images/kimia/km5-2-2-c8.webp",
+            "alt": "Jangan Terbalikkan Formula (CH₃COO)₂Mg dan Nama Ester!",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menyediakan Propil Etanoat & Menyuling Etanol 78 °C",
+          "q": "Apakah pasangan bahan dan mangkin untuk menyediakan propil etanoat, serta mengapakah penyulingan campuran penapaian dijalankan pada suhu 78 °C?",
+          "options": [
+            "Etanol + asid propanoik (+ H₂SO₄ pekat); kerana takat didih glukosa ialah 78 °C",
+            "Propanol + asid etanoik (+ H₂SO₄ pekat); kerana takat didih etanol (78 °C) lebih rendah daripada air (100 °C)",
+            "Propana + asid etanoik; kerana enzim yis hanya aktif pada suhu 78 °C",
+            "Metanol + asid butanoik; kerana air mendidih lebih dahulu daripada etanol"
+          ],
+          "answer": 1,
+          "explanation": "Bahagian 'propil' berasal daripada propanol (C₃H₇OH) dan 'etanoat' berasal daripada asid etanoik (CH₃COOH) dengan mangkin H₂SO₄ pekat. Etanol disuling keluar dahulu pada 78 °C sebelum air mendidih pada 100 °C.",
+          "spokenText": "Uji kebolehan kamu mengenal pasti bahan mentah ester. Pilih padanan bahan yang betul untuk menghasilkan propil etanoat berserta alasan suhu penyulingan tujuh puluh lapan darjah Celsius."
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Penukaran Siri Homolog & Stoikiometri Pembakaran (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Lengkapkan pengiraan isi padu gas CO₂ yang terbebas pada keadaan bilik (Isi padu molar = 24 dm³ mol⁻¹) apabila 2.3 g etanol (C₂H₅OH, JMR = 46) terbakar lengkap, dan nyatakan dua pemerhatian apabila wap etanol dialirkan melalui serpihan porselin lalu diuji dengan air bromin. [4 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Persamaan Seimbang:",
+              "text": "C₂H₅OH(ce) + 3O₂(g) → 2CO₂(g) + 3H₂O(ce)."
+            },
+            {
+              "code": "F2",
+              "label": "Bilangan Mol Etanol:",
+              "text": "n(C₂H₅OH) = 2.3 ÷ 46 = 0.05 mol."
+            },
+            {
+              "code": "F3",
+              "label": "Isi Padu Gas CO₂:",
+              "text": "Nisbah mol etanol : CO₂ = 1 : 2 → n(CO₂) = 0.10 mol → Isi padu = 0.10 × 24 = 2.4 dm³."
+            },
+            {
+              "code": "F4",
+              "label": "Pemerhatian Ujian:",
+              "text": "Gas etena yang terhasil menyahwarnakan warna perang air bromin menjadi tanpa warna."
+            }
+          ],
+          "tip": "Sentiasa semak nisbah stoikiometri dalam persamaan pembakaran lengkap (1 mol etanol menghasilkan 2 mol CO₂, bukan 1 mol!).",
+          "spokenText": "Dalam bengkel kertas dua ini, ikuti empat langkah teratur untuk pengiraan pembakaran etanol. Langkah pertama, tulis persamaan pembakaran lengkap yang seimbang iaitu satu mol etanol menghasilkan dua mol karbon dioksida dan tiga mol air. Langkah kedua, kira bilangan mol etanol daripada dua perpuluhan tiga gram dibahagi empat puluh enam iaitu sifar perpuluhan sifar lima mol. Langkah ketiga, darab dua untuk mendapat sifar perpuluhan satu mol gas karbon dioksida lalu didarab dua puluh empat desimeter padu menghasilkan dua perpuluhan empat desimeter padu. Langkah keempat, nyatakan etena daripada pendehidratan menyahwarnakan warna perang air bromin."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Mentafsir Rangkaian Tindak Balas Saling Pertukaran",
+          "q": "Glukosa ditapai menghasilkan cecair Q. Apabila Q dialirkan ke atas serpihan porselin panas, gas R terbebas. Apabila Q direfluks dengan KMnO₄ berasid, sebatian S terhasil dan bertindak balas dengan Q (+ H₂SO₄ pekat) membentuk ester T. Apakah R, S dan T?",
+          "options": [
+            "R = Etana, S = Metanol, T = Metil metanoat",
+            "R = Etena, S = Asid etanoik, T = Etil etanoat",
+            "R = Karbon dioksida, S = Asid propanoik, T = Propil etanoat",
+            "R = Etena, S = Asid metanoik, T = Etil metanoat"
+          ],
+          "answer": 1,
+          "explanation": "Penapaian glukosa menghasilkan Q = Etanol. Pendehidratan Q menghasilkan gas R = Etena. Pengoksidaan Q menghasilkan S = Asid etanoik. Pengesteran Q + S menghasilkan T = Etil etanoat.",
+          "spokenText": "Soalan kei bat ini menggabungkan keseluruhan peta aliran sebatian karbon. Daripada glukosa kepada cecair kiu, kemudian menjadi gas ar melalui porselin atau sebatian es melalui pengoksidaan, sebelum membentuk ester ti. Kenal pasti identiti ar, es dan ti dengan tepat."
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 2",
+          "title": "Rumusan: Alkana, Alkena, Alkohol, Asid & Pengesteran",
+          "takeaways": [
+            "Heksena (C₆H₁₂, 85.71% C) membakar lebih berjelaga dan menyahwarnakan air bromin serta KMnO₄ berasid, manakala heksana (C₆H₁₄) tiada perubahan.",
+            "Alkena menjalani 5 penambahan (Ni 180 °C, H₃PO₄ 300 °C/60 atm, Br₂, KMnO₄) serta pempolimeran (200 °C, 1200 atm).",
+            "Etanol diperoleh daripada penapaian glukosa (disuling 78 °C) atau penghidratan etena; pengoksidaan membentuk asid etanoik, pendehidratan membentuk etena, dan pengesteran (+ H₂SO₄ pekat) membentuk ester berbau buah."
+          ],
+          "mnemonic": "Air bromin + KMnO₄ = Ujian Sah Alkena; Porselin = Alkena; Refluks = Asid; H₂SO₄ pekat = Ester!",
+          "examReminder": "Fokus SPM: Jangan lupa tulis 'warna perang air bromin dinyahwarnakan kepada tanpa warna' dan tulis kurungan dalam (CH₃COO)₂Mg.",
+          "nextLessonId": "km5-2-3",
+          "nextLessonLabel": "Teruskan ke 2.4 · Isomer Struktur & Penamaan IUPAC",
+          "spokenText": "Tahniah kerana menamatkan pelajaran kedua bab dua. Kamu kini menguasai perbezaan heksana dan heksena, lima tindak balas penambahan alkena, penyediaan serta penukaran etanol, sifat asid karboksilik, dan pengesteran. Dalam pelajaran terakhir bab dua nanti, kita akan menguasai keisomeran struktur, penamaan ayu pek, serta perisa ester dalam kehidupan harian.",
+          "image": {
+            "src": "images/kimia/km5-2-2-c12.webp",
+            "alt": "Rumusan: Alkana, Alkena, Alkohol, Asid & Pengesteran",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "km5-2-3",
+      "code": "2.4",
+      "title": "Keisomeran Struktur, Penamaan IUPAC & Kegunaan Siri Homolog",
+      "shortTitle": "Isomer & Penamaan IUPAC",
+      "pages": "m.s. 101–113",
+      "sp": "SP 2.4.1 – 2.4.3",
+      "durationMin": 7,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Formula Molekul C₅H₁₂ Sama, Mengapa Takat Didihnya Berbeza Hingga 26 °C?",
+          "diagramType": "k5-b02-jenis-isomer",
+          "diagramCaption": "Rajah 2.7: Keisomeran rantai dan keisomeran kedudukan, bilangan isomer wajib SPM serta kesan percabangan terhadap takat didih.",
+          "hook": "Pentana lurus mendidih pada 36.1 °C, tetapi isomernya 2,2-dimetilpropana yang mempunyai tepat lima karbon dan dua belas hidrogen mendidih pada 9.5 °C — sudah menjadi gas pada suhu bilik! Mengapakah bentuk cabang mengubah takat didih dan bagaimanakah cara menamakan isomer mengikut sistem IUPAC tanpa tersalah rantai terpanjang?",
+          "objectives": [
+            "Menakrifkan keisomeran struktur serta membezakan keisomeran rantai daripada keisomeran kedudukan.",
+            "Melukis dan menamakan isomer alkana, alkena, alkuna dan alkohol mengikut aturan penamaan IUPAC.",
+            "Menghubungkaitkan kegunaan enam siri homolog, tiga perisa ester utama serta bahaya penyalahgunaan alkohol."
+          ],
+          "spokenText": "Selamat datang ke pelajaran ketiga bab dua Kimia tingkatan lima. Tahukah kamu bahawa tiga molekul yang kesemuanya mempunyai formula lima karbon dua belas hidrogen boleh mempunyai takat didih yang berbeza jauh? Fenomena ini dikenali sebagai keisomeran. Hari ini kita akan belajar melukis isomer rantai dan kedudukan, menamakan isomer mengikut sistem ayu pek, serta mengenali kegunaan siri homolog dan perisa ester.",
+          "image": {
+            "src": "images/kimia/km5-2-3-c1.webp",
+            "alt": "Formula Molekul C₅H₁₂ Sama, Mengapa Takat Didihnya Berbeza Hingga 26 °C?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Prinsip Keisomeran & Bilangan Isomer",
+          "title": "Mengapa Isomer Berkongsi Sifat Kimia Tetapi Berbeza Takat Didih?",
+          "facts": [
+            {
+              "lead": "Takrif Isomer & Sifat:",
+              "text": "Isomer ialah molekul yang mempunyai formula molekul yang sama tetapi formula struktur yang berbeza. Isomer dalam siri homolog sama mempunyai sifat kimia yang SAMA (kumpulan berfungsi sama) tetapi sifat fizik BERBEZA."
+            },
+            {
+              "lead": "Kesan Percabangan terhadap Takat Didih:",
+              "text": "Semakin banyak cabang alkil, bentuk molekul semakin bulat dan padat sehingga luas permukaan sentuhan berkurang; daya tarikan van der Waals menjadi lebih lemah lalu takat didih menurun."
+            },
+            {
+              "lead": "Bilangan Isomer Wajib Dihafal (SPM):",
+              "text": "Metana, etana, propana, etena, propena, metanol dan etanol TIADA isomer! Butana (C₄H₁₀) = 2; Pentana (C₅H₁₂) = 3; Butena (C₄H₈) = 3; Pentena (C₅H₁₀) = 5; Propanol = 2; Butanol = 4."
+            }
+          ],
+          "mnemonic": "Hafal siri nombor isomer: Butana-2, Pentana-3 | Butena-3, Pentena-5 | Propanol-2, Butanol-4.",
+          "spokenText": "Isomer ialah molekul dengan formula molekul yang sama tetapi susunan struktur berbeza. Oleh sebab kumpulan berfungsinya masih sama, semua isomer dalam satu siri homolog mempunyai sifat kimia yang sama, namun sifat fiziknya berbeza. Apabila rantai karbon menjadi semakin bercabang, molekul menjadi lebih padat dengan luas permukaan sentuhan lebih kecil. Daya tarikan antara molekul melemah lalu merendahkan takat didih. Ingat bahawa metana, etana dan propana tidak mempunyai isomer.",
+          "image": {
+            "src": "images/kimia/km5-2-3-c2.webp",
+            "alt": "Mengapa Isomer Berkongsi Sifat Kimia Tetapi Berbeza Takat Didih?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Mengelakkan Nama Isomer Palsu",
+          "title": "Mengapa '3-Metilpropena' dan '2-Etilbutana' Ialah Nama Salah?",
+          "chain": [
+            {
+              "step": "Kesilapan Memilih Rantai Induk",
+              "text": "Pelajar melukis 3 karbon dengan cabang metil di hujung karbon ke-3 atau cabang etil di C-2 lalu menamakannya tanpa menyemak laluan berterusan paling panjang."
+            },
+            {
+              "step": "Semakan Rantai Berterusan Terpanjang",
+              "text": "Cabang metil di hujung rantai sebenarnya memanjangkan rantai induk kepada 4 karbon (sebenarnya ialah but-1-ena), manakala '2-etilbutana' sebenarnya mempunyai rantai terpanjang 5 karbon (3-metilpentana)!"
+            },
+            {
+              "step": "Ujian Keunikan Struktur",
+              "text": "Sebelum menambah isomer baharu, sentiasa namakan dahulu mengikut IUPAC — jika namanya sama dengan struktur sebelumnya, kedua-duanya adalah molekul yang sama."
+            }
+          ],
+          "analogy": "Rantai induk karbon boleh membengkok ke atas atau ke bawah di atas kertas; ia tidak semestinya lurus mendatar!",
+          "spokenText": "Perangkap terbesar ketika melukis isomer ialah menghasilkan struktur yang kelihatan berbeza pada kertas tetapi sebenarnya sama apabila rantai terpanjang dikira semula. Cabang alkil di hujung rantai bukanlah cabang, sebaliknya memanjangkan rantai induk asal. Misalnya nama tiga metilpropena adalah salah kerana rantai berterusan terpanjang ialah empat karbon, menjadikannya but satu ena. Sentiasa periksa rantai karbon terpanjang yang mengandungi kumpulan berfungsi terlebih dahulu."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Aturan Penamaan IUPAC",
+          "title": "Tiga Langkah Membina Nama IUPAC Isomer & Penamaan Ester",
+          "diagramType": "k5-b02-penamaan-iupac",
+          "diagramCaption": "Rajah 2.8: Struktur penamaan IUPAC terdiri daripada Imbuhan (cabang alkil), Nama Induk (rantai terpanjang) dan Akhiran (siri homolog), serta aturan penamaan ester.",
+          "clauses": [
+            {
+              "clause": "Langkah 1 — Rantai Induk & Penomboran Terendah:",
+              "text": "Cari rantai karbon berterusan terpanjang yang MENGANDUNGI kumpulan berfungsi (>C=C<, –C≡C– atau –OH). Nomborkan karbon dari hujung yang memberi nombor TERENDAH kepada kumpulan berfungsi."
+            },
+            {
+              "clause": "Langkah 2 — Kenal Pasti Imbuhan Cabang Alkil (CₙH₂ₙ₊₁):",
+              "text": "Namakan cabang seperti metil (–CH₃) atau etil (–C₂H₅) berserta nombor kedudukannya. Gunakan awalan 'di-' atau 'tri-' jika ada cabang serupa dan susun mengikut abjad (etil sebelum metil)."
+            },
+            {
+              "clause": "Langkah 3 — Gabung Imbuhan + Nama Induk + Akhiran:",
+              "text": "Contoh: rantai 3 karbon dengan –OH di C-2 dan –CH₃ di C-2 dinamakan 2-metilpropan-2-ol; rantai 5 karbon dengan –OH di C-2 dan –CH₃ di C-3 dinamakan 3-metilpentan-2-ol."
+            }
+          ],
+          "mnemonic": "Keutamaan penomboran: Kumpulan Berfungsi (C=C / –OH) SENTIASA mengalahkan cabang alkil (metil/etil)!",
+          "spokenText": "Untuk menamakan sebarang isomer secara tepat mengikut sistem ayu pek, ikuti tiga langkah mudah. Pertama, cari rantai karbon terpanjang yang mengandungi kumpulan berfungsi dan mulakan penomboran dari hujung yang paling hampir dengan kumpulan berfungsi itu, bukan yang paling hampir dengan cabang metil. Kedua, kenal pasti cabang alkil dan nombor kedudukannya. Ketiga, gabungkan imbuhan cabang, nama induk bilangan karbon, nombor kedudukan kumpulan berfungsi dan akhiran siri homolog.",
+          "image": {
+            "src": "images/kimia/km5-2-3-c4.webp",
+            "alt": "Tiga Langkah Membina Nama IUPAC Isomer & Penamaan Ester",
+            "credit": "Wikimedia Commons (CC0)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Menentukan Takat Didih Isomer & Nama IUPAC Alkohol Bercabang",
+          "q": "Antara tiga isomer C₅H₁₂ berikut, yang manakah mempunyai takat didih PALING RENDAH, dan apakah nama IUPAC bagi alkohol berantai induk 3 karbon dengan kumpulan –OH serta –CH₃ kedua-duanya terikat pada karbon kedua?",
+          "options": [
+            "Pentana; 2-metilpropan-1-ol",
+            "2,2-dimetilpropana; 2-metilpropan-2-ol",
+            "2-metilbutana; 1-metilpropan-2-ol",
+            "2,2-dimetilpropana; 3-metilpropan-2-ol"
+          ],
+          "answer": 1,
+          "explanation": "2,2-dimetilpropana mempunyai dua cabang metil (paling bulat, daya van der Waals paling lemah) lalu memberi takat didih paling rendah (9.5 °C). Rantai 3 karbon ('propan-') dengan –OH di C-2 ('-2-ol') dan –CH₃ di C-2 ('2-metil') ialah 2-metilpropan-2-ol.",
+          "spokenText": "Uji kefahaman kamu tentang kesan percabangan terhadap takat didih dan penamaan ayu pek. Pilih isomer yang mempunyai takat didih paling rendah serta nama ayu pek yang tepat bagi alkohol bercabang tersebut."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Kegunaan Siri Homolog & Bahaya Alkohol",
+          "title": "Aplikasi Industri 6 Siri Homolog & Kesan Penyalahgunaan Alkohol",
+          "clauses": [
+            {
+              "clause": "Alkana, Alkena & Alkuna:",
+              "text": "Gas metana/propana sebagai bahan api; etena untuk menghasilkan plastik politena dan etanol; but-1,3-diena untuk getah sintetik tayar; etuna (asetilena) menghasilkan nyalaan oksi-asetilena untuk memotong dan mengimpal logam."
+            },
+            {
+              "clause": "Alkohol & Asid Karboksilik:",
+              "text": "Etanol digunakan sebagai pelarut organik (cat, kosmetik, minyak wangi), bahan api bersih dan antiseptik; asid etanoik untuk cuka makanan dan pengawet; asid metanoik (HCOOH) untuk menggumpalkan lateks getah."
+            },
+            {
+              "clause": "Kesan Penyalahgunaan Alkohol:",
+              "text": "Pengambilan minuman beralkohol berlebihan memperlahankan sistem saraf pusat (tindak balas lambat, hilang imbangan), merosakkan sel hati (sirosis hati), menyebabkan ulser perut serta ketagihan sosial."
+            }
+          ],
+          "spokenText": "Setiap siri homolog memainkan peranan besar dalam kehidupan dan industri. Alkana menjadi bahan api harian, etena menjadi bahan asas polimer, but satu tiga diena menghasilkan getah sintetik, dan etuna digunakan untuk mengimpal logam. Alkohol pula menjadi pelarut dan bahan api bersih, manakala asid metanoik menggumpalkan lateks. Namun, penyalahgunaan minuman beralkohol memudaratkan sistem saraf pusat, merosakkan hati dan mengundang masalah ketagihan.",
+          "image": {
+            "src": "images/kimia/km5-2-3-c6.webp",
+            "alt": "Aplikasi Industri 6 Siri Homolog & Kesan Penyalahgunaan Alkohol",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Perisa Ester Wajib SPM",
+          "title": "Membandingkan Struktur dan Bau Buah Tiga Ester Utama (Jadual 2.18)",
+          "diagramType": "k5-b02-kegunaan-ester",
+          "diagramCaption": "Rajah 2.9: Tiga pasangan ester dan bau buah-buahan dalam Jadual 2.18 serta kegunaan utama siri homolog dalam industri.",
+          "columns": [
+            "Ester & Formula Molekul",
+            "Bahan Asal (Asid + Alkohol) & Bau Buah"
+          ],
+          "rows": [
+            {
+              "aspect": "Ester Perisa Epal",
+              "left": "Metil butanoat (C₃H₇COOCH₃)",
+              "right": "Asid butanoik + Metanol (+ H₂SO₄ pekat) → Bau buah EPAL."
+            },
+            {
+              "aspect": "Ester Perisa Pisang",
+              "left": "Pentil etanoat (CH₃COOC₅H₁₁)",
+              "right": "Asid etanoik + Pentanol (+ H₂SO₄ pekat) → Bau buah PISANG."
+            },
+            {
+              "aspect": "Ester Perisa Nanas",
+              "left": "Etil butanoat (C₃H₇COOC₂H₅)",
+              "right": "Asid butanoik + Etanol (+ H₂SO₄ pekat) → Bau buah NANAS."
+            }
+          ],
+          "analogy": "Selain tiga ester utama di atas, Sudut Pengayaan KSSM juga menyebut pentil butanoat menghasilkan bau buah aprikot!",
+          "spokenText": "Dalam topik pengesteran dan kegunaan ester, hafal tiga pasangan bau buah daripada jadual dua perpuluhan satu lapan tanpa tertukar. Metil butanoat memberikan bau buah epal, pentil etanoat menghasilkan bau buah pisang, dan etil butanoat menghasilkan bau buah nanas. Perhatikan cara menentukan bahan asalnya dengan mudah iaitu bahagian depan nama berasal daripada alkohol dan bahagian belakang berasal daripada asid karboksilik."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Perangkap Isomer Siri Berbeza",
+          "title": "Jangan Terpedaya dengan Pasangan Formula Molekul yang Tidak Sama!",
+          "facts": [
+            {
+              "lead": "Syarat Mutlak Isomer:",
+              "text": "But-1-una (C₄H₆) atau butan-1-ol (C₄H₉OH) BUKAN isomer kepada butena (C₄H₈) kerana formula molekulnya berbeza. Begitu juga C₄H₈ dan C₄H₁₀ bukan isomer antara satu sama lain."
+            },
+            {
+              "lead": "Contoh Uji Kendiri 2.4 (Heksana vs Pentana):",
+              "text": "2,3-dimetilbutana mempunyai jumlah 4 + 2 = 6 karbon (C₆H₁₄), maka ia ialah isomer kepada HEKSANA, bukan pentana (C₅H₁₂)!"
+            }
+          ],
+          "mnemonic": "Langkah 0 sebelum semak isomer: KIRA dahulu jumlah atom C, H dan O — jika tidak sama, terus TOLAK!",
+          "spokenText": "Elakkan perangkap klasik dalam soalan aneka pilihan mengenai isomer. Sebelum memeriksa bentuk struktur atau rantai bercabang, kira dahulu jumlah atom karbon, hidrogen dan oksigen pada kedua dua molekul. Sebagai contoh, dua tiga dimetilbutana mempunyai empat karbon rantai induk dan dua karbon cabang, menjadikannya enam karbon iaitu isomer kepada heksana, bukannya pentana. Molekul butena dan butana juga bukan isomer kerana bilangan hidrogennya berbeza.",
+          "image": {
+            "src": "images/kimia/km5-2-3-c8.webp",
+            "alt": "Jangan Terpedaya dengan Pasangan Formula Molekul yang Tidak Sama!",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Mengenal Pasti Pasangan Isomer & Perisa Ester",
+          "q": "Pasangan manakah yang merupakan isomer struktur yang sah, dan ester manakah yang menghasilkan bau buah pisang?",
+          "options": [
+            "But-1-ena dan butana; Metil butanoat",
+            "2,3-dimetilbutana dan heksana; Pentil etanoat",
+            "But-1-una dan but-2-ena; Etil butanoat",
+            "Pentana dan 2,3-dimetilbutana; Pentil etanoat"
+          ],
+          "answer": 1,
+          "explanation": "2,3-dimetilbutana dan heksana kedua-duanya mempunyai formula molekul C₆H₁₄, maka ia pasangan isomer yang sah. Pentil etanoat (daripada pentanol + asid etanoik) berbau buah pisang.",
+          "spokenText": "Uji kefahaman kamu sekarang. Kenal pasti pasangan molekul yang mempunyai formula molekul yang sama sebagai isomer sah serta nama ester yang memberikan aroma buah pisang."
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Melukis, Menamakan Isomer C₄H₈ & Prosedur Ester (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Nyatakan tiga isomer bagi butena (C₄H₈) mengikut nama IUPAC dan huraikan secara ringkas prosedur menyediakan pentil etanoat di makmal. [4 markah]",
+          "steps": [
+            {
+              "code": "F1",
+              "label": "Isomer Kedudukan 1 & 2:",
+              "text": "But-1-ena (ikatan C=C pada C-1) dan But-2-ena (ikatan C=C pada C-2)."
+            },
+            {
+              "code": "F2",
+              "label": "Isomer Rantai:",
+              "text": "2-metilpropena (rantai 3 karbon dengan C=C pada C-1 dan cabang –CH₃ pada C-2)."
+            },
+            {
+              "code": "F3",
+              "label": "Reagen & Mangkin:",
+              "text": "Campurkan asid etanoik glasial dan pentanol di dalam tabung didih serta titiskan beberapa titis asid sulfurik pekat (H₂SO₄) sebagai mangkin."
+            },
+            {
+              "code": "F4",
+              "label": "Pemanasan & Pengasingan:",
+              "text": "Panaskan campuran secara perlahan (refluks/kukus air), kemudian tuangkan ke dalam air suling sejuk; lapisan minyak berbau pisang terapung di permukaan."
+            }
+          ],
+          "tip": "Pastikan nombor kedudukan ditulis dengan tanda sempang (contoh: but-1-ena, bukan 1-butena) mengikut konvensyen IUPAC terkini buku teks KSSM.",
+          "spokenText": "Dalam soalan kertas dua bab ini, gunakan format penamaan ayu pek terkini seperti but satu ena, but dua ena dan dua metilpropena bagi ketiga tiga isomer butena. Untuk prosedur penyediaan ester pentil etanoat di makmal, nyatakan pencampuran asid etanoik dan pentanol dengan beberapa titis asid sulfurik pekat, pemanasan secara perlahan, dan penuangan hasil ke dalam air sejuk supaya lapisan ester berbau pisang terapung."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Mengaudit Penamaan Isomer & Jenis Keisomeran",
+          "q": "Mengapakah pasangan but-1-ena dan but-2-ena dikelaskan sebagai keisomeran kedudukan, manakala pasangan but-1-ena dan 2-metilpropena dikelaskan sebagai keisomeran rantai?",
+          "options": [
+            "But-1-ena dan but-2-ena mempunyai bilangan atom karbon yang berbeza pada rantai induknya",
+            "But-1-ena dan but-2-ena berubah kedudukan ikatan ganda dua C=C pada rantai lurus 4C, manakala 2-metilpropena mengubah bentuk rantai lurus menjadi bercabang (3C + cabang metil)",
+            "But-1-ena dan 2-metilpropena mempunyai formula molekul yang berlainan",
+            "But-2-ena tergolong dalam siri alkana manakala 2-metilpropena ialah alkohol"
+          ],
+          "answer": 1,
+          "explanation": "Keisomeran kedudukan melibatkan perubahan nombor kedudukan kumpulan berfungsi (>C=C< pada C-1 vs C-2) tanpa mengubah panjang rantai induk, manakala keisomeran rantai mengubah susunan rantai lurus 4C menjadi rantai bercabang 3C dengan satu cabang metil.",
+          "spokenText": "Soalan kei bat penutup bab dua ini menguji keupayaan kamu membezakan keisomeran kedudukan dengan keisomeran rantai bagi tiga isomer butena. Pilih penerangan saintifik yang tepat."
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Bab 2",
+          "title": "Rumusan: Keisomeran Struktur, IUPAC & Kegunaan Siri Homolog",
+          "takeaways": [
+            "Isomer mempunyai formula molekul sama tetapi formula struktur berbeza; pertambahan cabang menurunkan takat didih kerana luas sentuhan dan daya van der Waals melemah.",
+            "Penamaan IUPAC: Imbuhan cabang + Nama Induk (rantai terpanjang ada kumpulan berfungsi bernombor terendah) + Akhiran (-ana, -ena, -una, -ol).",
+            "Tiga perisa ester wajib: Metil butanoat (epal), Pentil etanoat (pisang), Etil butanoat (nanas); etanol berguna sebagai pelarut tetapi penyalahgunaannya merosakkan saraf dan hati."
+          ],
+          "mnemonic": "Kira jumlah C-H-O dulu, cari rantai terpanjang ada kumpulan berfungsi, beri nombor terendah kepada kumpulan berfungsi!",
+          "examReminder": "Fokus SPM: Hafal jumlah isomer Butana(2), Pentana(3), Butena(3), Pentena(5), Propanol(2), Butanol(4) dan semak format penamaan IUPAC moden (cth. pentan-2-ol).",
+          "nextLessonId": null,
+          "nextLessonLabel": "Uji Penguasaan dalam Nota Interaktif Bab 2",
+          "spokenText": "Tahniah kerana berjaya menamatkan bab dua Sebatian Karbon. Kamu kini menguasai pengelasan sebatian karbon, penyulingan berperingkat dan peretakan petroleum, enam siri homolog, ujian heksana dan heksena, tindak balas alkohol dan pengesteran, serta penamaan isomer mengikut ayu pek. Teruskan berlatih melalui nota interaktif.",
+          "image": {
+            "src": "images/kimia/km5-2-3-c12.webp",
+            "alt": "Rumusan: Keisomeran Struktur, IUPAC & Kegunaan Siri Homolog",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,870 @@
+{
+  "chapterId": "fizik-t5-bab07",
+  "form": 5,
+  "subject": "Fizik",
+  "subjectCode": "4531",
+  "bab": 7,
+  "title": "Fizik Kuantum",
+  "pages": "228-255",
+  "spRange": "SP 7.1.1 – 7.3.5",
+  "summary": "Kuasai jasad hitam dan bencana ultraungu, perkembangan teori kuantum daripada tokoh klasik (Newton, Young, Dalton, Thomson) kepada pelopor kuantum (Planck, Einstein, Bohr, de Broglie), kuantum tenaga foton E = hf = hc/λ, sifat kedualan gelombang-zarah λ = h/p serta kuasa foton P = nhf, litar sel foto vakum dan empat ciri eksperimen kesan fotoelektrik, penentuan pemalar Planck melalui Aktiviti 7.5 Kit LED, serta Teori Fotoelektrik Einstein hf = W + K_maks, graf K_maks melawan f dan aplikasi sel suria, pintu automatik serta ISS bagi KSSM Fizik Tingkatan 5.",
+  "practiceUrl": "../nota-interaktif/fizik-t5-bab07/",
+  "lessons": [
+    {
+      "id": "fz5-7-1",
+      "code": "7.1",
+      "title": "Jasad Hitam, Kuanta Tenaga & Kedualan Gelombang-Zarah",
+      "shortTitle": "Jasad Hitam, Foton & de Broglie",
+      "pages": "m.s. 228–237",
+      "sp": "SP 7.1.1 – 7.1.5",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Percanggahan Bencana Ultraungu yang Melahirkan Fizik Kuantum",
+          "diagramType": "f5-b07-jasad-hitam",
+          "diagramCaption": "Rajah 7.1: Graf keamatan sinaran jasad hitam melawan panjang gelombang menunjukkan ramalan klasik (bencana ultraungu) berbanding data eksperimen.",
+          "hook": "Pada penghujung abad ke-19, teori fizik klasik meramalkan setiap ketuhar panas atau bintang sepatutnya memancarkan sinar ultraungu tak terhingga dan membakar segalanya! Mengapakah realiti tidak begitu, dan bagaimanakah satu paket kecil bernama kuantum menyelamatkan fizik moden?",
+          "objectives": [
+            "Menghuraikan ciri jasad hitam, kegagalan teori klasik (bencana ultraungu) serta sumbangan 4 tokoh klasik dan 4 pelopor teori kuantum.",
+            "Membezakan spektrum selanjar dengan spektrum garis dan menghitung tenaga foton menggunakan E = hf = hc / λ.",
+            "Menerangkan sifat kedualan gelombang-zarah melalui hipotesis de Broglie (λ = h / mv), pembelauan elektron dan kuasa foton P = nhf."
+          ],
+          "spokenText": "Selamat datang ke bab tujuh iaitu bab terakhir Fizik tingkatan lima mengenai fizik kuantum. Pada penghujung abad kesembilan belas, teori fizik klasik menghadapi krisis besar apabila gagal menerangkan graf sinaran jasad hitam sehingga mencetuskan ramalan bencana ultraungu. Hari ini kita akan mengenali idea kuantum tenaga oleh Max Planck, pengiraan tenaga foton serta sifat kedualan gelombang zarah.",
+          "image": {
+            "src": "images/fizik/fz5-7-1-c1.webp",
+            "alt": "Percanggahan Bencana Ultraungu yang Melahirkan Fizik Kuantum",
+            "credit": "Ilustrasi AI eTutor"
+          },
+          "video": {
+            "src": "video/fizik/fz5-7-1.mp4",
+            "poster": "images/fizik/fz5-7-1-c1.webp"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Jasad Hitam & Idea Kuantum Planck",
+          "title": "Apa Itu Jasad Hitam dan Bagaimana Kuantum Menyelesaikan Krisis?",
+          "facts": [
+            {
+              "lead": "Takrif Jasad Hitam Unggul:",
+              "text": "Jasad unggul yang menyerap 100% sinaran elektromagnet tuju dan memancarkan sinaran termal berbentuk spektrum selanjar yang hanya bergantung pada suhunya (contoh: rongga berlubang kecil, elemen pemanas, mentol filamen)."
+            },
+            {
+              "lead": "Kesan Suhu pada Puncak Graf:",
+              "text": "Apabila suhu jasad hitam meningkat (contoh 4 500 K kepada 9 000 K), panjang gelombang puncak semakin memendek (frekuensi naik) dan warna cahaya berubah daripada kuning jingga kepada putih dan biru-putih."
+            },
+            {
+              "lead": "Kuantum Tenaga Max Planck (1900):",
+              "text": "Teori klasik menganggap tenaga selanjar hingga mencetuskan bencana ultraungu; Planck mencadangkan tenaga dipancarkan dalam paket diskrit (kuantum) E = hf agar keamatan menjunam ke sifar pada frekuensi amat tinggi."
+            }
+          ],
+          "mnemonic": "Klasik = tenaga SELANJAR (bencana ultraungu). Kuantum = tenaga DISKRIT dalam paket E = hf.",
+          "spokenText": "Jasad hitam ialah jasad unggul yang menyerap semua sinaran elektromagnet yang jatuh padanya dan memancarkan sinaran termal bergantung hanya pada suhunya. Apabila suhu meningkat, puncak graf bergeser ke panjang gelombang yang lebih pendek. Berbeza dengan teori klasik yang menganggap tenaga selanjar, Max Planck memperkenalkan idea bahawa tenaga dipancarkan dalam paket diskrit yang dipanggil kuantum.",
+          "image": {
+            "src": "images/fizik/fz5-7-1-c2.webp",
+            "alt": "Apa Itu Jasad Hitam dan Bagaimana Kuantum Menyelesaikan Krisis?",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Spektrum Selanjar vs Garis & Tenaga Foton",
+          "title": "Mengapa Gas Teruja Hanya Memancar Garis Warna Tertentu?",
+          "chain": [
+            {
+              "step": "Spektrum Selanjar (Cahaya Putih)",
+              "text": "Prisma menyerakkan cahaya putih kepada jalur warna berterusan dari 400 nm (ungu) hingga 750 nm (merah) tanpa jurang gelap."
+            },
+            {
+              "step": "Petala Tenaga Diskrit (Niels Bohr)",
+              "text": "Elektron di dalam atom hanya boleh wujud pada aras tenaga diskrit; apabila elektron jatuh ke aras lebih rendah, satu foton tunggal E = ΔE = hf dipancarkan."
+            },
+            {
+              "step": "Spektrum Garis Unik",
+              "text": "Lampu gas seperti wap merkuri menghasilkan garis warna terpisah (ungu 4.91×10⁻¹⁹ J hingga kuning jingga 3.44×10⁻¹⁹ J) yang bertindak seperti cap jari mengenal pasti unsur."
+            }
+          ],
+          "analogy": "Spektrum selanjar ibarat tanjakan landai yang membolehkan anda berdiri di mana-mana ketinggian, manakala spektrum garis ibarat tangga bertingkat diskrit.",
+          "spokenText": "Berbeza daripada cahaya putih yang membentuk spektrum selanjar dari empat ratus hingga tujuh ratus lima puluh nanometer, gas teruja seperti wap merkuri menghasilkan spektrum garis yang terpisah. Niels Bohr menjelaskan fenomena ini melalui perpindahan elektron antara petala tenaga diskrit yang memancarkan satu foton bagi setiap lompatan. Oleh sebab itu, spektrum garis menjadi tanda unik untuk mengenal pasti sesuatu unsur."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Tokoh Klasik vs Kuantum & Rumus Foton",
+          "title": "Lapan Tokoh Revolusi Fizik dan Pengiraan Tenaga Foton",
+          "diagramType": "f5-b07-tokoh-spektrum",
+          "diagramCaption": "Rajah 7.2: Perbandingan 4 tokoh klasik dengan 4 pelopor teori kuantum serta rumus tenaga foton E = hf = hc / λ.",
+          "clauses": [
+            {
+              "clause": "4 Tokoh Fizik Klasik & Hadnya:",
+              "text": "Newton (1704: cahaya zarah corpuscles, silap pembiasan), Young (1801: gelombang dwicelah, gagal terangkan jasad hitam), Dalton (atom asas) dan Thomson (1897: temui elektron, gagal terangkan spektrum garis)."
+            },
+            {
+              "clause": "4 Pelopor Teori Kuantum:",
+              "text": "Max Planck (1900: kuantum tenaga jasad hitam), Albert Einstein (1905: foton & kesan fotoelektrik), Niels Bohr (spektrum garis hidrogen) dan Louis de Broglie (1924: kedualan gelombang-zarah)."
+            },
+            {
+              "clause": "Rumus Tenaga Satu Foton:",
+              "text": "E = hf = hc / λ, dengan h = 6.63 × 10⁻³⁴ J s dan c = 3.00 × 10⁸ m s⁻¹. Contohnya, foton 400 nm membawa 4.97 × 10⁻¹⁹ J manakala 750 nm hanya 2.65 × 10⁻¹⁹ J."
+            }
+          ],
+          "mnemonic": "4 Pelopor Kuantum (P-E-B-D): Planck (Jasad Hitam), Einstein (Fotoelektrik), Bohr (Spektrum Garis), de Broglie (Gelombang Zarah).",
+          "spokenText": "Empat pelopor utama melahirkan fizik kuantum moden bagi mengatasi had teori klasik. Max Planck mengemukakan kuantum tenaga jasad hitam, Albert Einstein memperkenalkan foton dan kesan fotoelektrik, Niels Bohr menghuraikan spektrum garis hidrogen, manakala Louis de Broglie mencadangkan sifat kedualan gelombang zarah. Tenaga satu foton dikira dengan mendarab pemalar planck hec dengan frekuensi atau membahagi hec si dengan panjang gelombang.",
+          "image": {
+            "src": "images/fizik/fz5-7-1-c4.webp",
+            "alt": "Lapan Tokoh Revolusi Fizik dan Pengiraan Tenaga Foton",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Sumbangan Tokoh & Mengira Tenaga Foton",
+          "q": "Satu sumber cahaya memancarkan foton dengan panjang gelombang λ = 300 nm. Berapakah tenaga bagi satu foton tersebut? [h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹]",
+          "options": [
+            "6.63 × 10⁻²⁸ J",
+            "6.63 × 10⁻¹⁹ J",
+            "6.63 × 10⁻²¹ J",
+            "2.21 × 10⁻⁴⁰ J"
+          ],
+          "answer": 1,
+          "explanation": "Tukarkan λ = 300 nm = 300 × 10⁻⁹ m = 3.00 × 10⁻⁷ m. Tenaga foton E = hc / λ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) / (3.00 × 10⁻⁷) = 6.63 × 10⁻¹⁹ J.",
+          "spokenText": "Mari uji kemahiran kamu mengira tenaga satu foton. Jika panjang gelombang cahaya ialah tiga ratus nanometer, berapakah tenaga yang dibawa oleh satu foton tersebut?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Kedualan Gelombang-Zarah",
+          "title": "Hipotesis de Broglie (λ = h / p), Mikroskop Elektron & Kuasa Foton",
+          "clauses": [
+            {
+              "clause": "Hipotesis de Broglie (1924):",
+              "text": "Semua zarah yang bergerak mempunyai sifat gelombang dengan panjang gelombang λ = h / p = h / (mv). Eksperimen 1927 membuktikan alur elektron melalui grafit nipis membentuk cincin pembelauan seiras laser!"
+            },
+            {
+              "clause": "Mengapa Objek Makroskopik Tidak Membelau?:",
+              "text": "Sebutir pasir (m = 5 × 10⁻¹⁰ kg, v = 0.4 m s⁻¹) mempunyai λ ≈ 3.3 × 10⁻²⁴ m yang teramat kecil berbanding saiz bukaan 1 mm, jadi tiada corak pembelauan kelihatan."
+            },
+            {
+              "clause": "Mikroskop Elektron & Kuasa Foton:",
+              "text": "Panjang gelombang elektron 1 000–10 000 kali lebih pendek daripada cahaya tampak (400–750 nm) lalu memberi resolusi amat tinggi. Kuasa foton ialah P = nhf = nhc / λ, dengan n = bilangan foton terpancar PER SAAT."
+            }
+          ],
+          "mnemonic": "Sebutan tepat: 'de Broy' | λ = h / mv | Kuasa foton P = nhf (n = bilangan foton sesaat, unit s⁻¹).",
+          "spokenText": "Cahaya dan zarah subatom seperti elektron memiliki sifat kedualan gelombang zarah. Menurut hipotesis de broy, panjang gelombang sesuatu zarah bersamaan pemalar planck hec dibahagi momentumnya. Oleh sebab panjang gelombang alur elektron ribuan kali lebih pendek daripada cahaya tampak, mikroskop elektron menghasilkan resolusi gambar yang jauh lebih tajam. Bagi sumber cahaya, kuasa foton ialah bilangan foton sesaat didarab tenaga satu foton.",
+          "image": {
+            "src": "images/fizik/fz5-7-1-c6.webp",
+            "alt": "Hipotesis de Broglie (λ = h / p), Mikroskop Elektron & Kuasa Foton",
+            "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Kuasa Resolusi & Foton",
+          "title": "Mikroskop Elektron vs Cahaya serta Momentum Foton",
+          "diagramType": "f5-b07-de-broglie",
+          "diagramCaption": "Rajah 7.3: Rumus de Broglie λ = h / mv, kelebihan resolusi mikroskop elektron dan pengiraan kuasa foton P = nhf.",
+          "columns": [
+            "Mikroskop Cahaya",
+            "Mikroskop Elektron"
+          ],
+          "rows": [
+            {
+              "aspect": "Panjang Gelombang Sumber",
+              "left": "Cahaya tampak (400 nm hingga 750 nm) yang agak panjang.",
+              "right": "Alur elektron berhalaju tinggi dengan λ sekitar 1 000 hingga 10 000 kali lebih pendek."
+            },
+            {
+              "aspect": "Kesan Pembelauan & Resolusi",
+              "left": "Pembelauan lebih ketara apabila melihat objek seni, membataskan pembesaran dan ketajaman.",
+              "right": "Pembelauan amat minimum, memberikan pembesaran dan kuasa pembezaan (resolusi) sangat tinggi."
+            },
+            {
+              "aspect": "Pengiraan Tenaga & Momentum",
+              "left": "Foton: E = hc / λ, momentum p = h / λ, kuasa P = nhc / λ.",
+              "right": "Elektron: λ = h / √(2mK) kerana K = ½mv² = p² / 2m."
+            }
+          ],
+          "analogy": "Gelombang yang lebih pendek ibarat hujung pensel yang jauh lebih tajam untuk melukis butiran mikroskopik tanpa kabur.",
+          "spokenText": "Perbandingan antara mikroskop cahaya dengan mikroskop elektron merupakan topik kegemaran kertas dua. Alur elektron mempunyai panjang gelombang de broy yang ribuan kali lebih pendek daripada cahaya tampak. Panjang gelombang yang pendek ini meminimumkan kesan pembelauan, sekali gus menghasilkan kuasa pembezaan dan pembesaran yang jauh lebih tinggi."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Kesilapan Lazim 7.1",
+          "title": "Perangkap Unit nm, Kecekapan Mentol dan Jasad Hitam",
+          "facts": [
+            {
+              "lead": "Kesilapan Unit Nanometer (nm):",
+              "text": "Sentiasa tukar 600 nm -> 600 × 10⁻⁹ m (6.00 × 10⁻⁷ m) sebelum memasukkan ke dalam E = hc / λ atau P = nhc / λ."
+            },
+            {
+              "lead": "Perangkap Kecekapan Sumber Cahaya:",
+              "text": "Jika mentol 100 W hanya menukar 10% kuasanya kepada cahaya, jangan masukkan 100 W! Gunakan P_output = 0.10 × 100 W = 10 W dalam P = nhf."
+            },
+            {
+              "lead": "Aplikasi Fizik Kuantum Moden:",
+              "text": "Selain komputer kuantum (simulasi kimia, astronomi, kewangan), teori kuantum memacu penyulitan dan tandatangan digital yang lebih selamat."
+            }
+          ],
+          "mnemonic": "Tukar nm -> ×10⁻⁹ m | Semak % kecekapan kuasa P_output | n = bilangan foton SESAAAT.",
+          "spokenText": "Pastikan kamu tidak terjatuh ke dalam perangkap unit dan kecekapan dalam subtopik ini. Pertama, sentiasa tukar unit nanometer kepada meter dengan mendarab sepuluh kuasa negatif sembilan. Kedua, jika soalan menyatakan peratusan kecekapan mentol atau laser, hitung kuasa output cahaya yang sebenar dahulu sebelum membahaginya dengan tenaga satu foton untuk mencari bilangan foton sesaat.",
+          "image": {
+            "src": "images/fizik/fz5-7-1-c8.webp",
+            "alt": "Perangkap Unit nm, Kecekapan Mentol dan Jasad Hitam",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Mengira Bilangan Foton Dipancarkan Sesaat",
+          "q": "Sebuah penunjuk laser 5.0 mW memancarkan cahaya merah berpanjang gelombang 663 nm dengan kecekapan 100%. Berapakah bilangan foton yang dipancarkan sesaat? [h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹]",
+          "options": [
+            "1.67 × 10¹⁶ foton s⁻¹",
+            "1.67 × 10¹⁹ foton s⁻¹",
+            "3.00 × 10⁻¹⁹ foton s⁻¹",
+            "1.67 × 10¹³ foton s⁻¹"
+          ],
+          "answer": 0,
+          "explanation": "P = 5.0 mW = 5.0 × 10⁻³ W dan λ = 663 × 10⁻⁹ m. Tenaga satu foton E = hc / λ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) / (663 × 10⁻⁹) = 3.00 × 10⁻¹⁹ J. Bilangan foton sesaat n = P / E = (5.0 × 10⁻³) / (3.00 × 10⁻¹⁹) = 1.67 × 10¹⁶ foton s⁻¹.",
+          "spokenText": "Cuba selesaikan pengiraan kuasa foton ini. Sebuah penunjuk laser lima miliwatt memancarkan cahaya enam ratus enam puluh tiga nanometer. Berapakah bilangan foton yang dipancarkan setiap saat?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Mikroskop Elektron & Panjang Gelombang de Broglie (5 Markah)",
+          "marks": "Soalan Berstruktur KSSM (5 Markah)",
+          "question": "(a) Terangkan mengapa mikroskop elektron menghasilkan imej yang lebih jelas daripada mikroskop cahaya. [2 markah] (b) Hitungkan panjang gelombang de Broglie bagi elektron berhalaju 2.2 × 10⁶ m s⁻¹. [m = 9.11 × 10⁻³¹ kg, h = 6.63 × 10⁻³⁴ J s] [3 markah]",
+          "steps": [
+            {
+              "code": "M1",
+              "label": "Panjang Gelombang Lebih Pendek:",
+              "text": "Alur elektron mempunyai panjang gelombang de Broglie yang jauh lebih pendek daripada cahaya tampak."
+            },
+            {
+              "code": "M2",
+              "label": "Kesan Pembelauan & Resolusi:",
+              "text": "Pembelauan gelombang berkurang dengan ketara sehingga menghasilkan kuasa pembezaan (resolusi) yang jauh lebih tinggi."
+            },
+            {
+              "code": "D1",
+              "label": "Rumus & Gantian:",
+              "text": "λ = h / (mv) = 6.63 × 10⁻³⁴ / (9.11 × 10⁻³¹ × 2.2 × 10⁶)."
+            },
+            {
+              "code": "D2",
+              "label": "Jawapan Akhir:",
+              "text": "λ = 3.31 × 10⁻¹⁰ m (atau 0.331 nm)."
+            }
+          ],
+          "tip": "Dalam bahagian (a), wajib kaitkan 'panjang gelombang lebih pendek' dengan 'pembelauan berkurang -> resolusi lebih tinggi'.",
+          "spokenText": "Dalam soalan struktur tentang mikroskop elektron, dua markah penuh diperoleh dengan menyatakan panjang gelombang de broy elektron jauh lebih pendek daripada cahaya tampak, lalu mengurangkan kesan pembelauan supaya kuasa pembezaan lebih tinggi. Bagi pengiraan pula, tulis gantian lengkap jisim elektron dan halajunya di bawah pemalar planck sebelum menulis jawapan berunit meter."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Perubahan Spektrum Jasad Hitam Apabila Suhu Digandakan",
+          "q": "Sebuah jasad hitam pada suhu 4 500 K kelihatan berwarna kuning jingga. Apabila dipanaskan sehingga 9 000 K, bagaimanakah warna serta kedudukan puncak graf keamatan melawan panjang gelombangnya berubah?",
+          "options": [
+            "Warna kekal kuning jingga tetapi keamatan keseluruhan berkurang",
+            "Warna bertukar ke putih hingga biru-putih dan puncak graf bergeser ke panjang gelombang yang lebih pendek",
+            "Warna bertukar ke merah tua dan puncak graf bergeser ke panjang gelombang yang lebih panjang",
+            "Keamatan pada panjang gelombang pendek menjunam naik tanpa batas (bencana ultraungu)"
+          ],
+          "answer": 1,
+          "explanation": "Mengikut lengkung eksperimen jasad hitam, apabila suhu meningkat daripada 4 500 K kepada 9 000 K, tenaga purata foton meningkat lalu panjang gelombang puncak bergeser ke nilai lebih pendek (frekuensi lebih tinggi), menukar warna ke putih-biru.",
+          "spokenText": "Soalan kei bat terakhir ini menguji tafsiran graf sinaran jasad hitam. Apabila suhu jasad hitam dinaikkan daripada empat ribu lima ratus kelvin kepada sembilan ribu kelvin, bagaimanakah warna pancaran dan kedudukan puncak graf berubah?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 1",
+          "title": "Rumusan: Jasad Hitam, Foton & Kedualan Gelombang-Zarah",
+          "takeaways": [
+            "Jasad hitam menyerap 100% sinaran; idea kuantum Planck (E = hf) menyelesaikan bencana ultraungu ramalan klasik selanjar.",
+            "Tenaga foton E = hf = hc / λ (tukar nm ke ×10⁻⁹ m); kuasa foton P = nhf = nhc / λ (n = foton sesaat).",
+            "Kedualan gelombang-zarah de Broglie (λ = h / mv): dibuktikan oleh cincin pembelauan elektron dan membolehkan mikroskop elektron mencapai resolusi tinggi."
+          ],
+          "mnemonic": "E = hf = hc/λ | λ_deBroglie = h/mv | P = nhf.",
+          "examReminder": "Fokus SPM 7.1: Ingat sumbangan 4 tokoh kuantum (Planck, Einstein, Bohr, de Broglie) dan sentiasa semak % kecekapan dalam P = nhf.",
+          "nextLessonId": "fz5-7-2",
+          "nextLessonLabel": "Teruskan ke 7.2 · Kesan Fotoelektrik, 4 Ciri & Kit LED",
+          "spokenText": "Tahniah kerana menamatkan pelajaran pertama bab tujuh. Kamu kini memahami sinaran jasad hitam, kuantum tenaga foton, tokoh fizik kuantum dan hipotesis kedualan gelombang zarah. Seterusnya dalam pelajaran kedua, kita akan mendalami mekanisme kesan fotoelektrik, empat ciri eksperimen serta aktiviti menentukan pemalar planck menggunakan kit diod pemancar cahaya.",
+          "image": {
+            "src": "images/fizik/fz5-7-1-c12.webp",
+            "alt": "Rumusan: Jasad Hitam, Foton & Kedualan Gelombang-Zarah",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz5-7-2",
+      "code": "7.2",
+      "title": "Kesan Fotoelektrik, 4 Ciri Eksperimen & Kit LED",
+      "shortTitle": "Kesan Fotoelektrik & Kit LED",
+      "pages": "m.s. 238–244",
+      "sp": "SP 7.2.1 – 7.2.4",
+      "durationMin": 8,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Cahaya Merah Terang Gagal, Cahaya Ungu Malap Berjaya!",
+          "diagramType": "f5-b07-sel-foto",
+          "diagramCaption": "Rajah 7.4: Litar sel foto vakum dengan katod semisilinder peka cahaya (-), anod rod (+) dan miliammeter pengesan arus fotoelektrik.",
+          "hook": "Mengapakah lampu merah yang amat terang gagal melepaskan walau sebiji elektron daripada kepingan zink, sedangkan sinar ultraungu yang amat malap serta-merta memecutkan fotoelektron menghasilkan arus? Fenomena inilah yang meruntuhkan fizik klasik!",
+          "objectives": [
+            "Menerangkan mekanisme kesan fotoelektrik dan fungsi katod semisilinder serta anod dalam litar sel foto vakum.",
+            "Menghuraikan empat ciri utama eksperimen kesan fotoelektrik yang gagal dijelaskan oleh teori gelombang klasik.",
+            "Menganalisis graf linear V_a melawan 1/λ daripada Aktiviti 7.5 Kit LED untuk menentukan nilai pemalar Planck h."
+          ],
+          "spokenText": "Selamat kembali ke pelajaran kedua bab tujuh. Bayangkan kamu menyinari permukaan logam dengan cahaya merah yang sangat terang tetapi tiada satu pun elektron terpancar keluar, namun sebaik sahaja disinari cahaya ultraungu yang malap, elektron terpancar serta merta. Fenomena pelik ini dikenali sebagai kesan fotoelektrik. Hari ini kita akan mengkaji sel foto vakum, empat ciri kesan fotoelektrik dan eksperimen kit diod pemancar cahaya.",
+          "image": {
+            "src": "images/fizik/fz5-7-2-c1.webp",
+            "alt": "Cahaya Merah Terang Gagal, Cahaya Ungu Malap Berjaya!",
+            "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Sel Foto Vakum & Fotoelektron",
+          "title": "Struktur Sel Foto (Rajah 7.7) dan Sifat Sebenar Fotoelektron",
+          "facts": [
+            {
+              "lead": "Komponen Litar Sel Foto:",
+              "text": "Tiub kaca vakum mengandungi katod berbentuk semisilinder bersalut logam peka cahaya (keupayaan negatif) dan anod berbentuk rod logam sejajar paksi katod (keupayaan positif), disambung bersiri kepada miliammeter."
+            },
+            {
+              "lead": "Penghasilan Arus Fotoelektrik:",
+              "text": "Apabila cahaya berfrekuensi sekurang-kurangnya mencapai frekuensi ambang f₀ menyinari katod, fotoelektron terpancar dan dipecut ke anod (+) lalu melengkapkan litar dan memberi bacaan pada miliammeter."
+            },
+            {
+              "lead": "Sifat Fotoelektron:",
+              "text": "Fotoelektron ialah elektron biasa yang dibebaskan melalui penyerapan foton cahaya — casnya tetap −1.60 × 10⁻¹⁹ C dan jisimnya tetap 9.11 × 10⁻³¹ kg."
+            }
+          ],
+          "mnemonic": "Katod Semisilinder = Peka cahaya (bebas fotoelektron) | Anod Rod = Tarik fotoelektron -> bacaan miliammeter.",
+          "spokenText": "Kesan fotoelektrik ialah pemancaran elektron daripada permukaan logam apabila disinari cahaya berfrekuensi tertentu. Di dalam sel foto vakum, katod berbentuk separuh silinder disalut logam peka cahaya untuk memancarkan fotoelektron apabila menerima foton. Anod berbentuk rod yang positif menarik fotoelektron tersebut merentasi ruang vakum lalu menghasilkan bacaan arus fotoelektrik pada miliammeter.",
+          "image": {
+            "src": "images/fizik/fz5-7-2-c2.webp",
+            "alt": "Struktur Sel Foto (Rajah 7.7) dan Sifat Sebenar Fotoelektron",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Kegagalan Teori Gelombang Klasik",
+          "title": "Mengapa Teori Klasik Salah Meramalkan Kesan Fotoelektrik?",
+          "chain": [
+            {
+              "step": "Andaian Salah Teori Klasik",
+              "text": "Teori gelombang klasik menganggap tenaga cahaya selanjar dan bergantung pada amplitud (kecerahan/keamatan), bukan pada frekuensi."
+            },
+            {
+              "step": "Ramalan Klasik Yang Gagal",
+              "text": "Klasik meramal cahaya frekuensi rendah pun boleh membebaskan elektron asalkan cukup terang atau disinari cukup lama (perlu masa lengah untuk kumpul tenaga)."
+            },
+            {
+              "step": "Realiti Eksperimen Kuantum",
+              "text": "Jika f < f₀, tiada elektron keluar walaupun cahaya amat terang; tetapi jika f ≥ f₀, elektron terpancar SERTA-MERTA walaupun cahaya amat malap!"
+            }
+          ],
+          "analogy": "Foton ialah syiling diskrit: untuk membeli tiket masuk RM 5 (fungsi kerja), satu keping syiling RM 5 (foton frekuensi tinggi) terus berjaya serta-merta, tetapi sejuta keping duit 10 sen (foton cahaya merah) tetap ditolak jika hanya satu keping boleh diserap sebiji elektron.",
+          "spokenText": "Teori gelombang klasik gagal menjelaskan kesan fotoelektrik kerana ia menyangka kecerahan cahaya menentukan tenaga gelombang. Mengikut teori klasik, cahaya merah yang sangat terang sepatutnya mampu mengumpul tenaga dan menolak elektron keluar selepas beberapa ketika. Sebaliknya, eksperimen membuktikan bahawa jika frekuensi cahaya di bawah frekuensi ambang, elektron tidak akan terpancar langsung walaupun keamatan cahaya amat tinggi."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Empat Ciri Eksperimen",
+          "title": "Empat Ciri Kesan Fotoelektrik vs Pancaran Termion",
+          "diagramType": "f5-b07-empat-ciri-fotoelektrik",
+          "diagramCaption": "Rajah 7.5: Empat ciri diskrit kesan fotoelektrik yang membuktikan sifat foton cahaya.",
+          "clauses": [
+            {
+              "clause": "Ciri 1 & 2 (Frekuensi f & Ambang f₀):",
+              "text": "Semakin tinggi frekuensi cahaya f, semakin tinggi tenaga kinetik maksimum fotoelektron (K_maks). Wujud frekuensi minimum dipanggil frekuensi ambang f₀ bagi setiap logam; di bawah f₀, kesan fotoelektrik langsung tidak berlaku."
+            },
+            {
+              "clause": "Ciri 3 & 4 (Keamatan & Serta-Merta):",
+              "text": "Tenaga kinetik K_maks TIDAK bergantung pada keamatan cahaya — keamatan lebih tinggi hanya menambah BILANGAN fotoelektron sesaat (arus fotoelektrik). Fotoelektron terpancar serta-merta tanpa masa lengah."
+            },
+            {
+              "clause": "Beza dengan Pancaran Termion:",
+              "text": "Pancaran termion berlaku akibat tenaga haba (mengambil masa untuk memanaskan katod) pada sebarang logam panas, manakala kesan fotoelektrik berlaku serta-merta melalui penyerapan foton berfrekuensi f ≥ f₀."
+            }
+          ],
+          "mnemonic": "Frekuensi (f) kawal TENAGA (K_maks) setiap elektron | Keamatan (Kecerahan) kawal BILANGAN elektron (Arus)!",
+          "spokenText": "Hafal empat ciri utama kesan fotoelektrik ini. Pertama, frekuensi foton menentukan tenaga kinetik maksimum fotoelektron. Kedua, wujud frekuensi ambang minimum untuk memulakan pemancaran. Ketiga, keamatan cahaya hanya meningkatkan bilangan fotoelektron sesaat iaitu arus, bukan tenaga kinetiknya. Keempat, fotoelektron terpancar secara serta merta tanpa sebarang masa lengah.",
+          "image": {
+            "src": "images/fizik/fz5-7-2-c4.webp",
+            "alt": "Empat Ciri Kesan Fotoelektrik vs Pancaran Termion",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Kesan Meningkatkan Keamatan vs Frekuensi Cahaya",
+          "q": "Sebuah sel foto sedang disinari cahaya biru berfrekuensi f > f₀ dan menghasilkan arus fotoelektrik. Jika kecerahan (keamatan) lampu biru itu digandakan sambil mengekalkan warnanya, apakah yang berubah?",
+          "options": [
+            "Tenaga kinetik maksimum setiap fotoelektron bertambah 2 kali ganda",
+            "Frekuensi ambang logam f₀ berkurang separuh",
+            "Bilangan fotoelektron terpancar sesaat (arus fotoelektrik) bertambah 2 kali ganda, manakala K_maks kekal sama",
+            "Fotoelektron mengambil masa dua kali lebih lama untuk terpancar"
+          ],
+          "answer": 2,
+          "explanation": "Meningkatkan keamatan cahaya pada frekuensi yang sama bermakna lebih banyak foton tiba setiap saat. Oleh sebab setiap foton masih membawa tenaga hf yang sama, K_maks kekal sama tetapi bilangan fotoelektron terpancar sesaat (arus) berganda.",
+          "spokenText": "Mari uji pemahaman kamu tentang perbezaan antara frekuensi dengan keamatan. Jika keamatan cahaya biru digandakan tanpa menukar warnanya, apakah yang berlaku kepada arus fotoelektrik dan tenaga kinetik maksimum fotoelektron?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Aktiviti 7.5 Kit LED",
+          "title": "Menentukan Pemalar Planck Menggunakan Kit LED (Aktiviti 7.5)",
+          "clauses": [
+            {
+              "clause": "Susunan Radas & 4 Warna LED:",
+              "text": "Gunakan bateri 9 V, potensiometer 1 kΩ, miliammeter, voltmeter dan empat LED berlainan warna: Merah (623 nm), Oren (586 nm), Hijau (567 nm) dan Biru (467 nm)."
+            },
+            {
+              "clause": "Kaedah Mendapat Voltan Pengaktifan V_a:",
+              "text": "Laras potensiometer daripada 0.2 V hingga 3.0 V, catat arus I dan plot graf I melawan V bagi setiap LED; pintasan pada paksi voltan V (apabila LED mula menyala) ialah voltan pengaktifan V_a."
+            },
+            {
+              "clause": "Pengiraan h daripada Graf V_a vs 1/λ:",
+              "text": "Oleh sebab eV_a = hc / λ, plot graf V_a melawan 1/λ menghasilkan garis lurus berkecerunan m = hc / e. Maka nilai pemalar Planck diperoleh daripada h = (m × e) / c."
+            }
+          ],
+          "mnemonic": "Kit LED Aktiviti 7.5: Plot V_a vs 1/λ -> Kecerunan m = hc / e -> h = me / c!",
+          "spokenText": "Dalam aktiviti tujuh perpuluhan lima di makmal, nilai pemalar planck ditentukan secara eksperimen menggunakan kit diod pemancar cahaya berwarna merah, oren, hijau dan biru. Bagi setiap warna, voltan pengaktifan vi ei dibaca daripada pintasan paksi voltan graf arus melawan voltan. Apabila voltan pengaktifan diplot melawan salingan panjang gelombang, kecerunan garis lurus em bersamaan pemalar planck darab laju cahaya bahagi cas elektron, maka pemalar planck ialah kecerunan darab cas elektron bahagi laju cahaya.",
+          "image": {
+            "src": "images/fizik/fz5-7-2-c6.webp",
+            "alt": "Menentukan Pemalar Planck Menggunakan Kit LED (Aktiviti 7.5)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Warna LED & Analisis Graf",
+          "title": "Graf Linear Kit LED dan Hubungan Warna dengan Voltan Pengaktifan",
+          "diagramType": "f5-b07-kit-led-planck",
+          "diagramCaption": "Rajah 7.6: Graf linear voltan pengaktifan LED (V_a) melawan salingan panjang gelombang (1/λ) untuk menentukan pemalar Planck h.",
+          "columns": [
+            "LED Merah (λ = 623 nm)",
+            "LED Biru (λ = 467 nm)"
+          ],
+          "rows": [
+            {
+              "aspect": "Nilai Salingan 1/λ (m⁻¹)",
+              "left": "Lebih kecil: 1 / (6.23 × 10⁻⁷) = 1.61 × 10⁶ m⁻¹.",
+              "right": "Lebih besar: 1 / (4.67 × 10⁻⁷) = 2.14 × 10⁶ m⁻¹."
+            },
+            {
+              "aspect": "Tenaga Foton (hf = hc/λ)",
+              "left": "Lebih rendah (~1.99 eV) kerana panjang gelombang panjang.",
+              "right": "Lebih tinggi (~2.66 eV) kerana panjang gelombang pendek."
+            },
+            {
+              "aspect": "Voltan Pengaktifan V_a",
+              "left": "Memerlukan voltan pengaktifan V_a lebih RENDAH (~1.8–2.0 V) untuk menyala.",
+              "right": "Memerlukan voltan pengaktifan V_a lebih TINGGI (~2.6–2.7 V) untuk menyala."
+            }
+          ],
+          "analogy": "Setiap elektron di dalam LED biru perlu diberi tenaga elektrik eV_a yang lebih tinggi sebelum dapat melahirkan sebiji foton biru bertenaga tinggi.",
+          "spokenText": "Mengapakah diod pemancar cahaya biru memerlukan voltan pengaktifan yang lebih tinggi berbanding diod pemancar cahaya merah? Kerana cahaya biru mempunyai panjang gelombang yang lebih pendek dan tenaga foton yang lebih tinggi. Oleh sebab tenaga elektrik yang dibekalkan kepada satu elektron bertukar menjadi satu foton, voltan pengaktifan meningkat secara linear apabila salingan panjang gelombang bertambah."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Kesilapan Lazim Aktiviti 7.5 & Sel Foto",
+          "title": "Perangkap Jadual 1/λ dan Kekeliruan Keamatan vs Frekuensi",
+          "facts": [
+            {
+              "lead": "Perangkap Unit 1/λ dalam Jadual:",
+              "text": "Jangan bahagi 1 dengan 623 nm terus! Tukar 623 nm kepada 6.23 × 10⁻⁷ m dahulu sebelum mengira 1/λ dalam unit m⁻¹."
+            },
+            {
+              "lead": "Mengapa Nilai h Aktiviti 7.5 Sedikit Berbeza?:",
+              "text": "Sebahagian kecil tenaga elektrik bertukar kepada haba dalam simpang semikonduktor LED atau ralat menentukan titik tepat LED mula menyala."
+            },
+            {
+              "lead": "Jangan Keliru Arus vs Tenaga Kinetik:",
+              "text": "Jika lampu merah berkeamatan tinggi disinari pada katod berfrekuensi ambang di cahaya hijau, arus tetap 0 mA kerana satu elektron hanya menyerap satu foton sahaja."
+            }
+          ],
+          "mnemonic": "Tukar nm -> m (×10⁻⁹) dahulu sebelum kira 1/λ! Keamatan -> Arus; Frekuensi -> K_maks.",
+          "spokenText": "Berjaga jaga dengan satu kesilapan klasik dalam jadual analisis aktiviti tujuh perpuluhan lima: pastikan panjang gelombang nanometer ditukar kepada meter terlebih dahulu sebelum menyongsangkannya kepada salingan panjang gelombang dalam unit meter kuasa negatif satu. Jika tidak, kecerunan graf dan nilai pemalar planck akan tersasar sebanyak sembilan kuasa sepuluh.",
+          "image": {
+            "src": "images/fizik/fz5-7-2-c8.webp",
+            "alt": "Perangkap Jadual 1/λ dan Kekeliruan Keamatan vs Frekuensi",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Menghitung Pemalar Planck daripada Kecerunan Graf Kit LED",
+          "q": "Dalam Aktiviti 7.5, graf V_a melawan 1/λ menghasilkan garis lurus berkecerunan m = 1.24 × 10⁻⁶ V m. Hitungkan nilai pemalar Planck h daripada eksperimen ini. [e = 1.60 × 10⁻¹⁹ C, c = 3.00 × 10⁸ m s⁻¹]",
+          "options": [
+            "6.61 × 10⁻³⁴ J s",
+            "6.61 × 10⁻²⁵ J s",
+            "2.33 × 10⁻¹⁸ J s",
+            "3.72 × 10⁻² J s"
+          ],
+          "answer": 0,
+          "explanation": "Daripada eV_a = hc / λ, kecerunan m = hc / e. Maka h = (m × e) / c = (1.24 × 10⁻⁶ × 1.60 × 10⁻¹⁹) / (3.00 × 10⁸) = 6.61 × 10⁻³⁴ J s.",
+          "spokenText": "Uji kemahiran kamu menganalisis data eksperimen kit diod pemancar cahaya. Jika kecerunan graf voltan pengaktifan melawan salingan panjang gelombang ialah satu perpuluhan dua empat darab sepuluh kuasa negatif enam volt meter, berapakah nilai pemalar planck yang diperoleh?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Kegagalan Teori Klasik & Kesan Fotoelektrik (4 Markah)",
+          "marks": "Soalan Berstruktur KSSM (4 Markah)",
+          "question": "Apabila cahaya kuning (f < f₀) disinari pada sel foto, tiada arus dikesan walaupun lampu didekatkan agar amat terang. Apabila cahaya ungu malap (f > f₀) digunakan, miliammeter terus menunjukkan bacaan serta-merta. Terangkan pemerhatian ini mengikut teori kuantum. [4 markah]",
+          "steps": [
+            {
+              "code": "Q1",
+              "label": "Foton Cahaya Kuning:",
+              "text": "Setiap foton cahaya kuning mempunyai frekuensi f < f₀ dan tenaga hf lebih kecil daripada tenaga minimum untuk membebaskan elektron (fungsi kerja)."
+            },
+            {
+              "code": "Q2",
+              "label": "Kesan Kecerahan:",
+              "text": "Mendekatkan lampu hanya menambah bilangan foton (keamatan) tanpa menambah tenaga setiap foton, jadi tiada fotoelektron terpancar."
+            },
+            {
+              "code": "Q3",
+              "label": "Foton Cahaya Ungu:",
+              "text": "Setiap foton cahaya ungu mempunyai f > f₀, maka tenaga fotonnya mencukupi untuk membebaskan fotoelektron daripada permukaan logam."
+            },
+            {
+              "code": "Q4",
+              "label": "Pemancaran Serta-Merta:",
+              "text": "Tenaga dipindahkan dalam satu paket diskrit kepada satu elektron, maka pemancaran berlaku serta-merta tanpa masa lengah."
+            }
+          ],
+          "tip": "Pastikan frasa 'satu foton memindahkan tenaga kepada satu elektron' dan 'keamatan hanya menambah bilangan foton' ditulis jelas.",
+          "spokenText": "Dalam soalan kertas dua yang membandingkan cahaya terang berfrekuensi rendah dengan cahaya malap berfrekuensi tinggi, nyatakan empat fakta kunci ini: cahaya kuning mempunyai tenaga foton lebih rendah daripada tenaga minimum pembebasan; mendekatkan lampu hanya menambah bilangan foton bukan tenaga seunit foton; cahaya ungu melebihi frekuensi ambang; dan pemindahan tenaga secara diskrit berlaku serta merta."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Mencari Voltan Pengaktifan LED Hijau",
+          "q": "Sebuah LED hijau memancarkan cahaya berpanjang gelombang 567 nm. Anggarkan voltan pengaktifan minimum V_a bagi LED hijau tersebut jika semua tenaga elektrik eV_a bertukar kepada foton cahaya. [h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, e = 1.60 × 10⁻¹⁹ C]",
+          "options": [
+            "1.45 V",
+            "2.19 V",
+            "3.51 V",
+            "0.46 V"
+          ],
+          "answer": 1,
+          "explanation": "Gunakan eV_a = hc / λ -> V_a = hc / (eλ) = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) / (1.60 × 10⁻¹⁹ × 567 × 10⁻⁹) = 2.19 V.",
+          "spokenText": "Soalan kei bat ini mengira voltan pengaktifan diod pemancar cahaya hijau daripada panjang gelombangnya. Jika panjang gelombang ialah lima ratus enam puluh tujuh nanometer, berapakah anggaran voltan pengaktifan minimum yang diperlukan?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Pelajaran 2",
+          "title": "Rumusan: Kesan Fotoelektrik, 4 Ciri & Kit LED",
+          "takeaways": [
+            "Sel foto vakum: katod semisilinder peka cahaya membebaskan fotoelektron apabila f ≥ f₀, lalu ditarik ke anod rod menghasilkan arus fotoelektrik.",
+            "4 Ciri: (1) f naik -> K_maks naik; (2) Wujud frekuensi ambang f₀; (3) Keamatan kawal bilangan elektron/arus (bukan K_maks); (4) Terpancar serta-merta.",
+            "Aktiviti 7.5 Kit LED: eV_a = hc / λ menghasilkan graf linear V_a vs 1/λ berkecerunan m = hc / e, maka h = me / c."
+          ],
+          "mnemonic": "f kawal K_maks | Keamatan kawal Arus | Aktiviti 7.5: h = me / c (tukar nm -> m dahulu!).",
+          "examReminder": "Fokus SPM 7.2: Jangan kelirukan kesan fotoelektrik (serta-merta, f ≥ f₀) dengan pancaran termion (haba, perlukan masa pemanasan).",
+          "nextLessonId": "fz5-7-3",
+          "nextLessonLabel": "Teruskan ke 7.3 · Teori Einstein, Graf K_maks vs f & Aplikasi",
+          "spokenText": "Syabas kerana telah menamatkan pelajaran kedua bab tujuh. Kamu kini menguasai operasi sel foto vakum, empat ciri kesan fotoelektrik serta cara menentukan pemalar planck melalui aktiviti kit diod pemancar cahaya. Dalam pelajaran akhir bab tujuh nanti, kita akan menguasai persamaan fotoelektrik einstein, analisis graf kei maks melawan frekuensi dan aplikasi sel suria serta pintu automatik.",
+          "image": {
+            "src": "images/fizik/fz5-7-2-c12.webp",
+            "alt": "Rumusan: Kesan Fotoelektrik, 4 Ciri & Kit LED",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fz5-7-3",
+      "code": "7.3",
+      "title": "Teori Fotoelektrik Einstein, Graf Kmaks vs f & Aplikasi",
+      "shortTitle": "Teori Einstein & Aplikasi",
+      "pages": "m.s. 245–255",
+      "sp": "SP 7.3.1 – 7.3.5",
+      "durationMin": 9,
+      "durationSec": 180,
+      "cards": [
+        {
+          "type": "hook",
+          "tag": "Kad 1 · Set Induksi",
+          "title": "Persamaan Einstein yang Memenangi Hadiah Nobel 1921",
+          "diagramType": "f5-b07-persamaan-einstein",
+          "diagramCaption": "Rajah 7.7: Persamaan Fotoelektrik Einstein hf = W + ½mv_maks² bersama takrif fungsi kerja W = hf₀ = hc / λ₀ dan penukaran 1 eV.",
+          "hook": "Walaupun terkenal dengan E = mc², Albert Einstein sebenarnya memenangi Hadiah Nobel Fizik kerana menerangkan kesan fotoelektrik! Satu persamaan mudahnya bukan sahaja menjelaskan misteri pintu automatik pasar raya, malah menguasakan sayap panel suria Stesen Angkasa Antarabangsa (ISS).",
+          "objectives": [
+            "Menerangkan Persamaan Fotoelektrik Einstein (hf = W + K_maks), fungsi kerja W = hf₀ dan panjang gelombang ambang λ₀.",
+            "Mentafsir graf K_maks melawan f (kecerunan h, pintasan-x = f₀, pintasan-y ekstrapolasi = −W) serta jadual logam Jadual 7.4 dan 7.5.",
+            "Menghuraikan aplikasi kesan fotoelektrik dalam sel suria (lampu jalan, Noor Complex, ISS), pintu automatik, pengesan imej dan penglihatan malam."
+          ],
+          "spokenText": "Selamat datang ke pelajaran penutup Fizik tingkatan lima. Tahukah kamu bahawa Albert Einstein memenangi hadiah nobel fizik bukan kerana teori relativiti, tetapi kerana persamaan fotoelektrik yang membuktikan kewujudan foton? Hari ini kita akan menguasai persamaan einstein, membaca maklumat daripada graf tenaga kinetik maksimum melawan frekuensi serta menerangkan aplikasi kesan fotoelektrik dalam kehidupan dan teknologi angkasa.",
+          "image": {
+            "src": "images/fizik/fz5-7-3-c1.webp",
+            "alt": "Persamaan Einstein yang Memenangi Hadiah Nobel 1921",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "story",
+          "tag": "Kad 2 · Fungsi Kerja W & Panjang Gelombang Ambang",
+          "title": "Persamaan hf = W + K_maks dan Unit Elektronvolt (eV)",
+          "facts": [
+            {
+              "lead": "Persamaan Fotoelektrik Einstein:",
+              "text": "Tenaga satu foton (hf) dibahagikan kepada dua: fungsi kerja W (membebaskan elektron dari permukaan logam) dan baki menjadi tenaga kinetik maksimum fotoelektron (K_maks = ½mv_maks²): hf = W + K_maks."
+            },
+            {
+              "lead": "Fungsi Kerja W & Ambang λ₀:",
+              "text": "Fungsi kerja W = hf₀ = hc / λ₀ ialah tenaga minimum untuk membebaskan fotoelektron. Panjang gelombang ambang λ₀ ialah panjang gelombang MAKSIMUM yang masih menghasilkan kesan fotoelektrik (syarat berlaku: λ ≤ λ₀ atau f ≥ f₀)."
+            },
+            {
+              "lead": "Contoh Logam & Unit eV:",
+              "text": "1 eV = 1.60 × 10⁻¹⁹ J. Cesium mempunyai W = 2.14 eV (λ₀ = 579 nm), manakala Litium mempunyai W lebih tinggi iaitu 2.50 eV, jadi ia memerlukan λ₀ lebih pendek (496 nm)."
+            }
+          ],
+          "mnemonic": "Syarat fotoelektrik berlaku: E ≥ W | f ≥ f₀ | λ ≤ λ₀ (panjang gelombang mesti LEBIH PENDEK atau sama dengan ambang!).",
+          "spokenText": "Mengikut teori fotoelektrik einstein, apabila sebiji foton diserap oleh elektron, sebahagian tenaganya bersamaan fungsi kerja digunakan untuk membebaskan elektron dari permukaan logam, manakala bakinya menjadi tenaga kinetik maksimum fotoelektron. Logam yang mempunyai fungsi kerja lebih tinggi seperti litium memerlukan frekuensi ambang lebih tinggi dan panjang gelombang ambang yang lebih pendek berbanding cesium.",
+          "image": {
+            "src": "images/fizik/fz5-7-3-c2.webp",
+            "alt": "Persamaan hf = W + K_maks dan Unit Elektronvolt (eV)",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "cause_effect",
+          "tag": "Kad 3 · Keabadian Tenaga Pada Frekuensi Berbeza",
+          "title": "Apa Berlaku Apabila Frekuensi Cahaya Tuju Melebihi f₀?",
+          "chain": [
+            {
+              "step": "Keadaan Tepat Pada f = f₀",
+              "text": "Tenaga foton hf₀ tepat menyamai fungsi kerja W, maka fotoelektron sekadar berjaya keluar ke permukaan dengan K_maks = 0."
+            },
+            {
+              "step": "Keadaan f > f₀",
+              "text": "Lebihan tenaga daripada foton iaitu h(f − f₀) ditukarkan terus menjadi tenaga kinetik maksimum K_maks = ½mv_maks²."
+            },
+            {
+              "step": "Mengapa Halaju Berjulat 0 hingga v_maks?",
+              "text": "Elektron di lapisan permukaan keluar dengan halaju maksimum v_maks, manakala elektron di lapisan lebih dalam kehilangan sedikit tenaga akibat perlanggaran sebelum keluar."
+            }
+          ],
+          "analogy": "Jika yuran pintu masuk (W) ialah RM 10 dan anda membawa RM 15 (hf), baki poket maksimum anda ialah RM 5 (K_maks); jika anda membawa RM 10 tepat (hf₀), anda masuk dengan baki RM 0.",
+          "spokenText": "Mengapakah tenaga kinetik maksimum meningkat secara linear apabila frekuensi melebihi frekuensi ambang? Kerana yuran pembebasan atau fungsi kerja logam adalah tetap bagi sesuatu jenis logam. Apabila cahaya berfrekuensi tepat menyamai frekuensi ambang, fotoelektron terlepas dengan tenaga kinetik sifar. Apabila frekuensi dinaikkan lagi, semua lebihan tenaga foton menjadi tenaga kinetik maksimum elektron tersebut."
+        },
+        {
+          "type": "document",
+          "tag": "Kad 4 · Analisis Graf K_maks vs f",
+          "title": "Tiga Maklumat Penting Daripada Graf K_maks Melawan f",
+          "diagramType": "f5-b07-graf-kmaks-f",
+          "diagramCaption": "Rajah 7.8: Graf K_maks melawan f bagi Cesium dan Litium menunjukkan garis lurus selari berkecerunan h, pintasan-x pada f₀ dan pintasan-y pada −W.",
+          "clauses": [
+            {
+              "clause": "1. Kecerunan Garis Lurus (m = h):",
+              "text": "Daripada y = mx + c -> K_maks = hf − W. Maka kecerunan graf ialah pemalar Planck h = 6.63 × 10⁻³⁴ J s, dan garis bagi SEMUA logam adalah SELARI."
+            },
+            {
+              "clause": "2. Pintasan Paksi-x (K_maks = 0):",
+              "text": "Titik graf memotong paksi frekuensi mendatar ialah frekuensi ambang f₀ bagi logam tersebut (semakin ke kanan seperti Pt atau Li, semakin tinggi W)."
+            },
+            {
+              "clause": "3. Pintasan Paksi-y Ekstrapolasi (−W):",
+              "text": "Apabila garis lurus diekstrapolasi ke belakang memotong paksi menegak (f = 0), nilai pintasan tersebut ialah negatif fungsi kerja (−W)."
+            }
+          ],
+          "mnemonic": "Graf K_maks vs f: Kecerunan = h (SELARI semua logam) | Pintasan-x = f₀ | Pintasan-y = −W!",
+          "spokenText": "Berdasarkan persamaan einstein, graf tenaga kinetik maksimum melawan frekuensi membentuk garis lurus dengan tiga maklumat penting. Pertama, kecerunan graf bagi semua logam adalah sama iaitu pemalar planck, menjadikan garis garisnya selari. Kedua, pintasan pada paksi mendatar memberikan frekuensi ambang. Ketiga, apabila garis diekstrapolasi ke paksi menegak, pintasan negatifnya memberikan nilai negatif fungsi kerja.",
+          "image": {
+            "src": "images/fizik/fz5-7-3-c4.webp",
+            "alt": "Tiga Maklumat Penting Daripada Graf K_maks Melawan f",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 5 · Semak Faham 1",
+          "title": "Mentafsir Graf K_maks Melawan Frekuensi Bagi Dua Logam",
+          "q": "Graf K_maks melawan f bagi Logam P (f₀ = 5.16 × 10¹⁴ Hz) dan Logam Q (f₀ = 6.03 × 10¹⁴ Hz) diplot pada paksi yang sama. Pernyataan manakah yang TEPAT?",
+          "options": [
+            "Garis Logam Q mempunyai kecerunan yang lebih curam daripada Logam P",
+            "Kedua-dua garis selari dengan kecerunan h, dan Logam Q mempunyai fungsi kerja W lebih besar",
+            "Pintasan paksi-y ekstrapolasi bagi Logam P berada lebih bawah (lebih negatif) daripada Logam Q",
+            "Logam Q memerlukan panjang gelombang ambang λ₀ yang lebih panjang daripada Logam P"
+          ],
+          "answer": 1,
+          "explanation": "Kecerunan graf K_maks vs f bagi semua logam sentiasa sama (m = h = 6.63 × 10⁻³⁴ J s), jadi kedua-dua garis adalah selari. Logam Q mempunyai f₀ lebih tinggi, maka fungsi kerjanya W = hf₀ lebih besar (pintasan-y lebih negatif) dan λ₀ lebih pendek.",
+          "spokenText": "Uji kemahiran kamu mentafsir graf tenaga kinetik maksimum melawan frekuensi bagi dua logam berlainan. Jika logam kiu mempunyai frekuensi ambang lebih tinggi daripada logam pi, pernyataan manakah yang tepat?"
+        },
+        {
+          "type": "document",
+          "tag": "Kad 6 · Pengiraan Lengkap Einstein",
+          "title": "Contoh Pengiraan Dengan Jadual Fungsi Kerja & Rumus E(eV)",
+          "clauses": [
+            {
+              "clause": "Menukar Fungsi Kerja eV ke Joule:",
+              "text": "Bagi Litium (W = 2.50 eV), W(J) = 2.50 × 1.60 × 10⁻¹⁹ = 4.00 × 10⁻¹⁹ J. Frekuensi ambang f₀ = W / h = 4.00 × 10⁻¹⁹ / 6.63 × 10⁻³⁴ = 6.03 × 10¹⁴ Hz."
+            },
+            {
+              "clause": "Mengira K_maks & Halaju Maksimum v_maks:",
+              "text": "Jika cahaya berfrekuensi f = 8.00 × 10¹⁴ Hz menyinari Litium, hf = 6.63 × 10⁻³⁴ × 8.00 × 10¹⁴ = 5.30 × 10⁻¹⁹ J. Maka K_maks = 5.30 × 10⁻¹⁹ − 4.00 × 10⁻¹⁹ = 1.30 × 10⁻¹⁹ J."
+            },
+            {
+              "clause": "Jalan Pantas Kira Tenaga Foton dalam eV:",
+              "text": "E(eV) = (1.243 × 10³ eV nm) / λ(nm). Contohnya bagi λ = 400 nm, E = 1 243 / 400 = 3.11 eV (terus bandingkan dengan W dalam eV!)."
+            }
+          ],
+          "mnemonic": "Tukar eV -> J dengan darab 1.60 × 10⁻¹⁹ sebelum guna K_maks = ½mv_maks² atau mencari kecerunan h!",
+          "spokenText": "Apabila menyelesaikan soalan pengiraan persamaan einstein yang memberikan fungsi kerja dalam unit elektron volt, sentiasa darab nilai tersebut dengan satu perpuluhan enam sifar darab sepuluh kuasa negatif sembilan belas untuk menukarnya kepada unit joule. Selepas memperoleh tenaga kinetik maksimum dalam joule, barulah halaju maksimum fotoelektron dapat dihitung menggunakan jisim elektron.",
+          "image": {
+            "src": "images/fizik/fz5-7-3-c6.webp",
+            "alt": "Contoh Pengiraan Dengan Jadual Fungsi Kerja & Rumus E(eV)",
+            "credit": "Wikimedia Commons (CC BY-SA 2.0)"
+          }
+        },
+        {
+          "type": "comparison",
+          "tag": "Kad 7 · Banding Beza Aplikasi Moden",
+          "title": "Aplikasi Kesan Fotoelektrik: Penjanaan Kuasa vs Penderia Cahaya",
+          "diagramType": "f5-b07-aplikasi-fotoelektrik",
+          "diagramCaption": "Rajah 7.9: Empat aplikasi kesan fotoelektrik merangkumi sel suria (lampu jalan, Noor Complex, ISS), pintu automatik, kamera dan penglihatan malam.",
+          "columns": [
+            "Penjanaan Tenaga Bersih (Sel Suria)",
+            "Penderia & Kawalan Cahaya (Sel Foto)"
+          ],
+          "rows": [
+            {
+              "aspect": "Contoh Utama Buku Teks",
+              "left": "Lampu jalan LED sel suria; Noor Complex Solar Power Plant Sahara (580 MW); Panel suria ISS (16 sayap, 84–120 kW).",
+              "right": "Pintu automatik pasar raya (alur inframerah); Pengesan imej kamera resolusi tinggi; Peralatan penglihatan malam."
+            },
+            {
+              "aspect": "Prinsip Kerja",
+              "left": "Sel suria menukar cahaya matahari terus kepada elektrik (siang cas bateri, malam nyalakan LED / kuasa ISS).",
+              "right": "Alur cahaya/inframerah menjana arus fotoelektrik; apabila alur terhalang oleh manusia, arus terputus -> suis membuka pintu."
+            },
+            {
+              "aspect": "Ciri Bahan Diperlukan",
+              "left": "Panel bersaiz luas (cth. sayap ISS 35 m × 12 m, 33 ribu sel) untuk menangkap foton maksimum.",
+              "right": "Penglihatan malam menggunakan logam ber-W rendah supaya peka kepada cahaya malam yang amat lemah."
+            }
+          ],
+          "analogy": "Sel suria menjadikan cahaya sebagai bahan api elektrik, manakala sel foto pintu automatik menjadikan alur cahaya sebagai suis keselamatan tanpa sentuhan.",
+          "spokenText": "Kesan fotoelektrik mempunyai dua cabang aplikasi besar. Pertama, penjanaan tenaga bersih melalui sel suria seperti lampu jalan pintar, loji suria noor berkapasiti lima ratus lapan puluh megawatt serta panel suria stesen angkasa antarabangsa. Kedua, penderia cahaya seperti pengesan pintu automatik yang menggunakan alur inframerah; apabila pejalan kaki menghalang alur tersebut, arus fotoelektrik terputus lalu pintu kekal terbuka."
+        },
+        {
+          "type": "story",
+          "tag": "Kad 8 · Kesilapan Lazim 7.3",
+          "title": "Tiga Perangkap Graf eV dan Panjang Gelombang Ambang λ₀",
+          "facts": [
+            {
+              "lead": "Perangkap 1 — Graf K_maks dalam Unit eV:",
+              "text": "Jika paksi-y graf dilabel dalam eV (bukan Joule), JANGAN terus bahagi ΔK_maks dengan Δf untuk mencari h! Darabkan ΔK_maks dengan 1.60 × 10⁻¹⁹ J dahulu."
+            },
+            {
+              "lead": "Perangkap 2 — Syarat Arah Panjang Gelombang λ ≤ λ₀:",
+              "text": "Calon sering menyangka lebih panjang gelombang lagi bagus — SALAH! Panjang gelombang ambang λ₀ ialah HAD MAKSIMUM; cahaya tuju mesti ber-λ LEBIH PENDEK atau sama (λ ≤ λ₀)."
+            },
+            {
+              "lead": "Perangkap 3 — Huraian Pintu Automatik Kertas 2:",
+              "text": "Wajib tulis 3 langkah: alur inframerah terhalang -> arus fotoelektrik dalam litar terputus -> suis mengaktifkan motor untuk membuka/menahan pintu."
+            }
+          ],
+          "mnemonic": "Paksi-y eV? Darab 1.60×10⁻¹⁹! Syarat panjang gelombang? λ MESTI ≤ λ₀ (lebih pendek = lebih bertenaga)!",
+          "spokenText": "Elakkan tiga perangkap lazim dalam subtopik akhir ini. Pertama, jika paksi tenaga kinetik graf diberikan dalam unit elektron volt, tukarkan perubahannya kepada joule dahulu sebelum membahaginya dengan perubahan frekuensi untuk mendapat pemalar planck. Kedua, ingat bahawa panjang gelombang ambang ialah nilai maksimum yang dibenarkan, maka cahaya tuju mesti berpanjang gelombang lebih pendek.",
+          "image": {
+            "src": "images/fizik/fz5-7-3-c8.webp",
+            "alt": "Tiga Perangkap Graf eV dan Panjang Gelombang Ambang λ₀",
+            "credit": "Wikimedia Commons (Public domain)"
+          }
+        },
+        {
+          "type": "check",
+          "tag": "Kad 9 · Semak Faham 2",
+          "title": "Mengira Tenaga Kinetik Maksimum Fotoelektron",
+          "q": "Permukaan logam Cesium mempunyai fungsi kerja W = 2.14 eV dan disinari cahaya berfrekuensi f = 7.50 × 10¹⁴ Hz. Berapakah tenaga kinetik maksimum fotoelektron yang terpancar? [h = 6.63 × 10⁻³⁴ J s, 1 eV = 1.60 × 10⁻¹⁹ J]",
+          "options": [
+            "1.55 × 10⁻¹⁹ J",
+            "3.42 × 10⁻¹⁹ J",
+            "4.97 × 10⁻¹⁹ J",
+            "8.39 × 10⁻¹⁹ J"
+          ],
+          "answer": 0,
+          "explanation": "Tenaga foton hf = 6.63 × 10⁻³⁴ × 7.50 × 10¹⁴ = 4.97 × 10⁻¹⁹ J. Fungsi kerja W = 2.14 × 1.60 × 10⁻¹⁹ = 3.42 × 10⁻¹⁹ J. Maka K_maks = hf − W = 4.97 × 10⁻¹⁹ − 3.42 × 10⁻¹⁹ = 1.55 × 10⁻¹⁹ J.",
+          "spokenText": "Selesaikan pengiraan persamaan einstein ini. Permukaan cesium berfungsi kerja dua perpuluhan satu empat elektron volt disinari cahaya berfrekuensi tujuh perpuluhan lima sifar darab sepuluh kuasa empat belas hertz. Berapakah tenaga kinetik maksimum fotoelektron dalam unit joule?"
+        },
+        {
+          "type": "exam_model",
+          "tag": "Kad 10 · Bengkel Kertas 2",
+          "title": "Menjawab Soalan Pintu Automatik & Panjang Gelombang Ambang (5 Markah)",
+          "marks": "Soalan Berstruktur KSSM (5 Markah)",
+          "question": "(a) Terangkan bagaimana sistem pengesan cahaya di pintu automatik pasar raya berfungsi apabila seorang pelanggan melaluinya. [3 markah] (b) Satu logam mempunyai fungsi kerja 3.68 × 10⁻¹⁹ J. Hitungkan panjang gelombang ambang λ₀ logam itu. [2 markah]",
+          "steps": [
+            {
+              "code": "P1",
+              "label": "Alur Cahaya Terhalang:",
+              "text": "Apabila pelanggan melintas, tubuhnya menghalang alur cahaya inframerah daripada sampai ke sel foto."
+            },
+            {
+              "code": "P2",
+              "label": "Arus Fotoelektrik Terputus:",
+              "text": "Kesan fotoelektrik terhenti dan arus fotoelektrik di dalam litar pengesan terputus."
+            },
+            {
+              "code": "P3",
+              "label": "Tindakan Suis Pintu:",
+              "text": "Suis geganti diaktifkan supaya pintu terbuka dan kekal terbuka selagi laluan terhalang."
+            },
+            {
+              "code": "L1",
+              "label": "Pengiraan λ₀:",
+              "text": "W = hc / λ₀ -> λ₀ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) / (3.68 × 10⁻¹⁹) = 5.41 × 10⁻⁷ m (541 nm)."
+            }
+          ],
+          "tip": "Sentiasa nyatakan hubungan terputusnya arus fotoelektrik apabila alur cahaya terhalang sebagai titik tengah mekanisme pintu automatik.",
+          "spokenText": "Bagi soalan struktur pintu automatik tiga markah, susun jawapan kamu kepada tiga langkah ringkas tetapi padat: pelanggan menghalang alur inframerah ke sel foto, arus fotoelektrik dalam litar terputus, lalu suis membuka pintu atau memastikannya kekal terbuka. Untuk mengira panjang gelombang ambang pula, gunakan rumus hec si bahagi fungsi kerja dalam unit joule."
+        },
+        {
+          "type": "check",
+          "tag": "Kad 11 · Soalan KBAT",
+          "title": "Menilai Kesesuaian Logam Untuk Cahaya Tampak Merah",
+          "q": "Seorang jurutera ingin membina pengesan cahaya yang bertindak balas terhadap cahaya merah (λ = 650 nm). Berdasarkan nilai fungsi kerja berikut, logam manakah yang MAMPU menghasilkan kesan fotoelektrik dengan cahaya merah? [hc = 1.989 × 10⁻²⁵ J m, 1 eV = 1.60 × 10⁻¹⁹ J]",
+          "options": [
+            "Litium (W = 2.50 eV)",
+            "Cesium (W = 2.14 eV)",
+            "Kalium (W = 2.30 eV)",
+            "Sesuatu aloi khas berfungsi kerja W = 1.80 eV"
+          ],
+          "answer": 3,
+          "explanation": "Tenaga foton cahaya merah 650 nm ialah E = 1 243 / 650 = 1.91 eV (atau 3.06 × 10⁻¹⁹ J). Kesan fotoelektrik hanya berlaku jika E ≥ W. Hanya aloi dengan W = 1.80 eV lebih kecil daripada 1.91 eV!",
+          "spokenText": "Soalan kei bat penutup ini menguji syarat mutlak kesan fotoelektrik. Cahaya merah enam ratus lima puluh nanometer membawa tenaga kira kira satu perpuluhan sembilan satu elektron volt. Antara pilihan berikut, logam manakah yang berupaya memancarkan fotoelektron apabila disinari cahaya merah tersebut?"
+        },
+        {
+          "type": "summary",
+          "tag": "Kad 12 · Rumusan Bab 7",
+          "title": "Rumusan Lengkap Bab 7: Fizik Kuantum",
+          "takeaways": [
+            "Jasad hitam & kuantum tenaga Planck (E = hf = hc / λ) menyelesaikan bencana ultraungu; de Broglie (λ = h / mv) menghurai kedualan gelombang-zarah & mikroskop elektron.",
+            "Kesan fotoelektrik berlaku serta-merta apabila f ≥ f₀ (keamatan hanya menambah bilangan fotoelektron/arus); Aktiviti 7.5 Kit LED menentukan h = me / c.",
+            "Teori Einstein: hf = W + K_maks = hf₀ + ½mv_maks²; graf K_maks vs f mempunyai kecerunan h, pintasan-x f₀, pintasan-y −W; aplikasi sel suria, ISS & pintu automatik."
+          ],
+          "mnemonic": "7.1 E = hc/λ, λ = h/mv | 7.2 h = me/c | 7.3 hf = W + K_maks (Pintasan-x = f₀, Pintasan-y = −W).",
+          "examReminder": "Fokus SPM Bab 7: Tukar nm -> m (×10⁻⁹) dan eV -> J (×1.60×10⁻¹⁹), bezakan kesan frekuensi vs keamatan, dan kuasai graf K_maks vs f.",
+          "nextLessonId": null,
+          "nextLessonLabel": "Latih Tubi KSSM Fizik T5 Bab 7",
+          "spokenText": "Tahniah kerana telah menamatkan keseluruhan bab tujuh dan silibus Fizik tingkatan lima dengan cemerlang. Kamu kini menguasai teori kuantum daripada sinaran jasad hitam, kedualan gelombang zarah, eksperimen sel foto dan kit diod pemancar cahaya hingga kepada persamaan fotoelektrik einstein serta aplikasi moden. Teruskan ke latihan tubi untuk mengukuhkan persediaan es pi em kamu.",
+          "image": {
+            "src": "images/fizik/fz5-7-3-c12.webp",
+            "alt": "Rumusan Lengkap Bab 7: Fizik Kuantum",
+            "credit": "Ilustrasi AI eTutor"
+          }
+        }
+      ]
+    }
+  ]
+}
